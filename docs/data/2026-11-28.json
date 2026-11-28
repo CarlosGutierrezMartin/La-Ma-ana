@@ -1,10 +1,10 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T14:34:43.265289+00:00",
+ "generated_at": "2026-11-28T15:51:32.873100+00:00",
  "stats": {
-  "fetched": 1795,
-  "fresh": 602,
-  "stories": 557,
+  "fetched": 1784,
+  "fresh": 581,
+  "stories": 539,
   "selected": 87
  },
  "brief": null,
@@ -17,19 +17,19 @@
    "items": [
     "8d60663796",
     "11e500ffa6",
-    "f375679b38",
     "6afb007d77",
+    "f375679b38",
     "14d67eed12",
     "a352294845",
     "567e75bf83",
-    "e14e0b698a",
+    "2902be00f4",
     "98806677e7",
     "895ea84045",
     "3affa96199",
     "9a1fe6462d",
     "d6fdde4165",
-    "2b7d08e693",
-    "93472c1a4d"
+    "93472c1a4d",
+    "f3c2a5b9c4"
    ]
   },
   {
@@ -59,18 +59,18 @@
    "name": "Tecnología y big tech",
    "short": "Tech",
    "items": [
-    "6afb007d77",
     "83d192b296",
+    "6afb007d77",
     "0f169c0098",
     "4675c9f38c",
-    "e14e0b698a",
     "4499caf6a2",
+    "e14e0b698a",
     "8946d043c4",
     "f19a4afedc",
+    "04a639a6d4",
     "2bd008a908",
     "a7d71b306e",
-    "f80545a51c",
-    "47fb376d58"
+    "f80545a51c"
    ]
   },
   {
@@ -80,16 +80,16 @@
    "items": [
     "e7a8acdf29",
     "83d192b296",
-    "e0c69bdf1a",
     "a1b9f275df",
+    "e0c69bdf1a",
     "765ab0a36b",
     "f6b8d9f553",
     "d29fe5823b",
     "127bfd2860",
     "d17a77a55e",
     "092f5c8112",
-    "7853491ba1",
-    "2704af33d4"
+    "2704af33d4",
+    "1c648f8f7e"
    ]
   },
   {
@@ -132,15 +132,15 @@
    "short": "Óptica",
    "items": [
     "d6fdde4165",
-    "4c72c07150",
     "7ec5cc2013",
     "5136ae5bd3",
     "273a2e446d",
-    "7c75ea1438",
     "8d0e7716ce",
+    "6702bea404",
     "cb961b9b37",
     "2bd008a908",
-    "9fba509ad9"
+    "9fba509ad9",
+    "f76f72d3a1"
    ]
   },
   {
@@ -167,13 +167,13 @@
    "items": [
     "f3c2a5b9c4",
     "376f3f2785",
-    "d6fdde4165",
     "ba0c0a0c98",
     "5faf0e6f19",
-    "e1f62419a5",
+    "d6fdde4165",
     "aa1ae8a767",
-    "a10206dbd7",
+    "e1f62419a5",
     "2bd008a908",
+    "0283857b7e",
     "3e6f527cbb"
    ]
   },
@@ -186,9 +186,8 @@
     "9a1fe6462d",
     "8f67a85581",
     "d14adaea61",
-    "e1f62419a5",
     "970b3abded",
-    "7853491ba1",
+    "e1f62419a5",
     "f6b8d9f553",
     "2bd008a908",
     "84dff3e706"
@@ -215,8 +214,8 @@
  "analysis": [
   "307f828f05",
   "f2be24a804",
-  "8876a8e90e",
   "4499caf6a2",
+  "8876a8e90e",
   "8946d043c4",
   "cfe1d18872",
   "c2193df545",
@@ -237,7 +236,7 @@
    "topics": [
     "salud"
    ],
-   "score": 14.752,
+   "score": 14.254,
    "also": []
   },
   "11e500ffa6": {
@@ -253,7 +252,7 @@
     "medtech",
     "salud"
    ],
-   "score": 11.276,
+   "score": 11.12,
    "also": [
     {
      "source_id": "medtech_search",
@@ -262,21 +261,6 @@
      "title": "UK hospital completes world-first implantation of new Medtronic pacemaker"
     }
    ]
-  },
-  "f375679b38": {
-   "title": "Kate Middleton comparte sus sentimientos en el \"peregrinaje\" del cáncer: \"Esto es por los niños. Me dieron el motivo para salir del hospital\"",
-   "url": "https://www.elmundo.es/internacional/2026/11/28/6b0ad8f1e4d4d8db678b45a4.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-28T13:37:12+00:00",
-   "summary": "La princesa de Gales, esposa del heredero británico, desvela sus ansiedades y temores al enfrentarse a su mortalidad en el documental 'Heal' Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958728216616.jpg",
-   "topics": [
-    "salud"
-   ],
-   "score": 10.715,
-   "also": []
   },
   "6afb007d77": {
    "title": "OpenAI countersues Apple for stealing trade secrets",
@@ -291,7 +275,7 @@
     "ia",
     "tech"
    ],
-   "score": 10.586,
+   "score": 10.37,
    "also": [
     {
      "source_id": "eleconomista",
@@ -307,6 +291,21 @@
     }
    ]
   },
+  "f375679b38": {
+   "title": "Kate Middleton comparte sus sentimientos en el \"peregrinaje\" del cáncer: \"Esto es por los niños. Me dieron el motivo para salir del hospital\"",
+   "url": "https://www.elmundo.es/internacional/2026/11/28/6b0ad8f1e4d4d8db678b45a4.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-11-28T13:37:12+00:00",
+   "summary": "La princesa de Gales, esposa del heredero británico, desvela sus ansiedades y temores al enfrentarse a su mortalidad en el documental 'Heal' Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958728216616.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 10.357,
+   "also": []
+  },
   "14d67eed12": {
    "title": "Nueve leyes de Sanidad en el cajón, pendientes del próximo Gobierno",
    "url": "https://www.diariomedico.com/medicina/politica/nueve-leyes-sanidad-cajon-pendientes-proximo-gobierno.html",
@@ -320,7 +319,7 @@
     "salud",
     "espana"
    ],
-   "score": 8.935,
+   "score": 8.692,
    "also": [
     {
      "source_id": "eleconomista",
@@ -342,7 +341,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.831,
+   "score": 8.568,
    "also": [
     {
      "source_id": "elmundo",
@@ -364,7 +363,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.282,
+   "score": 8.056,
    "also": []
   },
   "567e75bf83": {
@@ -380,7 +379,22 @@
     "espana",
     "economia"
    ],
-   "score": 7.817,
+   "score": 7.622,
+   "also": []
+  },
+  "2902be00f4": {
+   "title": "Elecciones generales del 29-N, la jornada de reflexión en directo | Sánchez pasa el día haciendo deporte, Montero pasea con su perra y Rufián come con la familia, mientras Feijóo viaja a Ceuta",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/ultima-hora-de-la-jornada-de-reflexion-de-las-elecciones-generales-del-29-n-en-directo.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-28T15:50:19+00:00",
+   "summary": "El Gobierno asegura que todo está listo para que el 29-N se celebre “con total normalidad” | Más de 38,6 millones de electores están llamados a las urnas",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/PQKYNKFGDJNRTCMFTRXCQLLMLY.jpg?auth=127f1633ccfc7d8ad256d951b0df2efd97000418bcd4d943aa3485e43db1e78f",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.596,
    "also": []
   },
   "e14e0b698a": {
@@ -395,7 +409,7 @@
    "topics": [
     "tech"
    ],
-   "score": 7.739,
+   "score": 7.537,
    "also": [
     {
      "source_id": "elmundo",
@@ -404,21 +418,6 @@
      "title": "Revisamos a fondo las ofertas de Black Friday en Amazon: estas son las 100 mejores"
     }
    ]
-  },
-  "2902be00f4": {
-   "title": "Elecciones generales del 29-N, la jornada de reflexión en directo | Sánchez pasa el día haciendo deporte, Montero pasea con su perra y Rufián come con la familia, mientras Feijóo viaja a Ceuta",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/ultima-hora-de-la-jornada-de-reflexion-de-las-elecciones-generales-del-29-n-en-directo.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-11-28T13:42:55+00:00",
-   "summary": "El Gobierno asegura que todo está listo para que el 29-N se celebre “con total normalidad” | Más de 38,6 millones de electores están llamados a las urnas",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/PQKYNKFGDJNRTCMFTRXCQLLMLY.jpg?auth=127f1633ccfc7d8ad256d951b0df2efd97000418bcd4d943aa3485e43db1e78f",
-   "topics": [
-    "espana"
-   ],
-   "score": 7.422,
-   "also": []
   },
   "98806677e7": {
    "title": "La relevancia de la estrategia en el marketing no languidece en la era de la IA",
@@ -433,7 +432,7 @@
     "marketing",
     "ia"
    ],
-   "score": 7.367,
+   "score": 7.153,
    "also": []
   },
   "895ea84045": {
@@ -448,7 +447,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.144,
+   "score": 6.962,
    "also": []
   },
   "3affa96199": {
@@ -464,7 +463,7 @@
     "ia",
     "salud"
    ],
-   "score": 7.098,
+   "score": 6.86,
    "also": []
   },
   "b18ee0545c": {
@@ -479,7 +478,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.017,
+   "score": 6.81,
    "also": []
   },
   "9a1fe6462d": {
@@ -495,7 +494,7 @@
     "medtech",
     "ia"
    ],
-   "score": 6.869,
+   "score": 6.784,
    "also": [
     {
      "source_id": "medtech_search",
@@ -518,7 +517,23 @@
     "optica",
     "pharma"
    ],
-   "score": 6.741,
+   "score": 6.578,
+   "also": []
+  },
+  "93472c1a4d": {
+   "title": "El criterio humano, la ventaja competitiva del marketing frente a la IA",
+   "url": "https://ipmark.com/criterio-humano-ventaja-competitiva-de-marketing-frente-a-ia/",
+   "source": "IPMARK",
+   "source_id": "ipmark",
+   "published": "2026-11-27T11:29:39+00:00",
+   "summary": "Los anunciantes advierten de los riesgos de la homogeneización publicitaria y reclaman mayor supervisión humana y pensamiento crítico. La entrada El criterio humano, la ventaja competitiva del marketing frente a la IA se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing",
+    "ia"
+   ],
+   "score": 6.336,
    "also": []
   },
   "e1f62419a5": {
@@ -535,7 +550,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 6.492,
+   "score": 6.294,
    "also": []
   },
   "2b7d08e693": {
@@ -551,7 +566,7 @@
     "espana",
     "economia"
    ],
-   "score": 6.49,
+   "score": 6.276,
    "also": []
   },
   "33d44cedb4": {
@@ -566,23 +581,23 @@
    "topics": [
     "espana"
    ],
-   "score": 6.466,
+   "score": 6.255,
    "also": []
   },
-  "93472c1a4d": {
-   "title": "El criterio humano, la ventaja competitiva del marketing frente a la IA",
-   "url": "https://ipmark.com/criterio-humano-ventaja-competitiva-de-marketing-frente-a-ia/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-11-27T11:29:39+00:00",
-   "summary": "Los anunciantes advierten de los riesgos de la homogeneización publicitaria y reclaman mayor supervisión humana y pensamiento crítico. La entrada El criterio humano, la ventaja competitiva del marketing frente a la IA se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+  "a1b9f275df": {
+   "title": "\"Es una mala idea\": el CEO de Anthropic tacha de línea roja cederle el poder a la IA",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbVY1LVFxenJqVXFwenNIUVlia3BxYjJkUmJRNmoxbUpWWmN4UzV2Z2R1TmQ5NURMRDR5Z3QwcmJVQTlEel9kak5UekREX19YWmhHd2MwWkI4NS1DY0RCMVJpQXk1TUlGNnM1Y2tzTTdxUTVCSVZzSFYwUEJJN1FHQjJyUjZ2WFRoS2N2OW5OcHhvWG95cHdXWXlabFNfOFV6bUN6QUJMN3QtOUxiLWVZR2JXUGRjQkNkejJaeG0wMHZ3ak53QVBreVRieWdCa1gxZWlwTGRTakV6eTd1VmxWcFJBYw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-27T16:02:39+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "marketing",
-    "ia"
+    "ia",
+    "negocios"
    ],
-   "score": 6.416,
+   "score": 6.221,
    "also": []
   },
   "e0c69bdf1a": {
@@ -599,23 +614,7 @@
     "negocios",
     "economia"
    ],
-   "score": 6.344,
-   "also": []
-  },
-  "a1b9f275df": {
-   "title": "\"Es una mala idea\": el CEO de Anthropic tacha de línea roja cederle el poder a la IA",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbVY1LVFxenJqVXFwenNIUVlia3BxYjJkUmJRNmoxbUpWWmN4UzV2Z2R1TmQ5NURMRDR5Z3QwcmJVQTlEel9kak5UekREX19YWmhHd2MwWkI4NS1DY0RCMVJpQXk1TUlGNnM1Y2tzTTdxUTVCSVZzSFYwUEJJN1FHQjJyUjZ2WFRoS2N2OW5OcHhvWG95cHdXWXlabFNfOFV6bUN6QUJMN3QtOUxiLWVZR2JXUGRjQkNkejJaeG0wMHZ3ak53QVBreVRieWdCa1gxZWlwTGRTakV6eTd1VmxWcFJBYw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-11-27T16:02:39+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 6.317,
+   "score": 6.186,
    "also": []
   },
   "f3c2a5b9c4": {
@@ -630,7 +629,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.114,
+   "score": 6.038,
    "also": [
     {
      "source_id": "consalud",
@@ -652,7 +651,22 @@
    "topics": [
     "salud"
    ],
-   "score": 6.064,
+   "score": 5.991,
+   "also": []
+  },
+  "0f169c0098": {
+   "title": "Un ciberataque vulnera la principal plataforma en la nube de las Fuerzas Aéreas de EEUU",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcGhFbzdfYTBiTThtbVZxaUxNZms5ZHZvdzdMdk5QeU9QR3JEQURINTNXMTg5ay1ITG1QZVZoRGk5MS15Zm9ZMDJNR19aZWtobHhrNzNoVzdXTF80M2M2ZVpudXAzamJPYkRsRmhvYUI3MGw5YjN1Vlg5c21mM2tJVEdpQmdhVXluSWNpTm5kZldXcVRIM1pzV0VaTzFfS2FqVlRxWktQZGlieVk3cEJmNFp2ZXprT0xHa010VUQ1M2dTeHloWFpHODhGeloyTmc0ajlXZ0xNWkg2NmpVWnlzeHU0ZzA3YTQzMmF3?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-28T07:33:53+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 5.871,
    "also": []
   },
   "765ab0a36b": {
@@ -668,52 +682,7 @@
     "ia",
     "negocios"
    ],
-   "score": 6.045,
-   "also": []
-  },
-  "0f169c0098": {
-   "title": "Un ciberataque vulnera la principal plataforma en la nube de las Fuerzas Aéreas de EEUU",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcGhFbzdfYTBiTThtbVZxaUxNZms5ZHZvdzdMdk5QeU9QR3JEQURINTNXMTg5ay1ITG1QZVZoRGk5MS15Zm9ZMDJNR19aZWtobHhrNzNoVzdXTF80M2M2ZVpudXAzamJPYkRsRmhvYUI3MGw5YjN1Vlg5c21mM2tJVEdpQmdhVXluSWNpTm5kZldXcVRIM1pzV0VaTzFfS2FqVlRxWktQZGlieVk3cEJmNFp2ZXprT0xHa010VUQ1M2dTeHloWFpHODhGeloyTmc0ajlXZ0xNWkg2NmpVWnlzeHU0ZzA3YTQzMmF3?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-11-28T07:33:53+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 6.038,
-   "also": []
-  },
-  "692d2dec85": {
-   "title": "López Collazo: “El RD-ley 40/2026 parece diseñado para CSIC, no para los institutos de investigación sanitaria, que caemos en tierra de nadie”",
-   "url": "https://www.redaccionmedica.com/innovacion/avances/20261128/lopez-collazo-el-rd-ley-parece-disenado-para-csic-no-los-institutos-de-investigacion-sanitaria-que-caemos-en-tierra-nadie/367087_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-11-28T13:35:22+00:00",
-   "summary": "El Gobierno, en funciones, publicó hace unos días un real decreto-ley sobre ciencia, soberanía estratégica y competitividad en el que obvia a Sanidad. Hemos preguntado a Eduardo López Collazo, exdirector del IdiPAZ, por su visión como científico con responsabilidades de gestión",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/46749.jpg?p=w:1706/h:960&h=gQ1ZIwj-",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.84,
-   "also": []
-  },
-  "cad521dacc": {
-   "title": "La violencia contra profesionales sanitarios se agudiza en zonas de guerra: “Hay una impunidad rampante”",
-   "url": "https://www.redaccionmedica.com/politica/internacional/20261128/la-violencia-contra-profesionales-sanitarios-se-agudiza-en-zonas-de-guerra-hay-una-impunidad-rampante/366733_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-11-28T13:27:00+00:00",
-   "summary": "Las agresiones registradas sobre instalaciones y profesionales se sitúan en una escalada que marca máximos históricos, como consecuencia de un creciente desprecio a la legalidad internacional Y además : El Codem advierte de los ataques a infraestructuras sanitarias en el mundo",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/109528.jpg?p=w:1706/h:960&h=t-7ozAjh",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.818,
+   "score": 5.841,
    "also": []
   },
   "83d192b296": {
@@ -729,7 +698,37 @@
     "tech",
     "negocios"
    ],
-   "score": 5.772,
+   "score": 5.701,
+   "also": []
+  },
+  "692d2dec85": {
+   "title": "López Collazo: “El RD-ley 40/2026 parece diseñado para CSIC, no para los institutos de investigación sanitaria, que caemos en tierra de nadie”",
+   "url": "https://www.redaccionmedica.com/innovacion/avances/20261128/lopez-collazo-el-rd-ley-parece-disenado-para-csic-no-los-institutos-de-investigacion-sanitaria-que-caemos-en-tierra-nadie/367087_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-11-28T13:35:22+00:00",
+   "summary": "El Gobierno, en funciones, publicó hace unos días un real decreto-ley sobre ciencia, soberanía estratégica y competitividad en el que obvia a Sanidad. Hemos preguntado a Eduardo López Collazo, exdirector del IdiPAZ, por su visión como científico con responsabilidades de gestión",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/46749.jpg?p=w:1706/h:960&h=gQ1ZIwj-",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.645,
+   "also": []
+  },
+  "cad521dacc": {
+   "title": "La violencia contra profesionales sanitarios se agudiza en zonas de guerra: “Hay una impunidad rampante”",
+   "url": "https://www.redaccionmedica.com/politica/internacional/20261128/la-violencia-contra-profesionales-sanitarios-se-agudiza-en-zonas-de-guerra-hay-una-impunidad-rampante/366733_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-11-28T13:27:00+00:00",
+   "summary": "Las agresiones registradas sobre instalaciones y profesionales se sitúan en una escalada que marca máximos históricos, como consecuencia de un creciente desprecio a la legalidad internacional Y además : El Codem advierte de los ataques a infraestructuras sanitarias en el mundo",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/109528.jpg?p=w:1706/h:960&h=t-7ozAjh",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.624,
    "also": []
   },
   "aa1ae8a767": {
@@ -745,7 +744,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.463,
+   "score": 5.38,
    "also": [
     {
      "source_id": "reuters",
@@ -767,7 +766,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.384,
+   "score": 5.323,
    "also": [
     {
      "source_id": "medtech_search",
@@ -776,6 +775,22 @@
      "title": "Dongwoon secures digital medical device GMP certification in Korea"
     }
    ]
+  },
+  "04a639a6d4": {
+   "title": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-11-28T15:12:34+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 5.304,
+   "also": []
   },
   "be307de7bd": {
    "title": "La victoria del PSOE y otras sorpresas posibles, según las encuestas",
@@ -789,7 +804,22 @@
    "topics": [
     "espana"
    ],
-   "score": 5.342,
+   "score": 5.209,
+   "also": []
+  },
+  "052cfce164": {
+   "title": "Antonio vota a Vox y Menty al PSOE, la pareja de la España polarizada: \"Ahí tienes la puerta y si quieres te vas\"",
+   "url": "https://www.elmundo.es/elecciones/2026/11/27/6b09b874e4d4d8fb548b4587.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-11-27T21:44:55+00:00",
+   "summary": "Ideológicamente están en las antípodas. \"Me presenta como el que vota a Vox; siempre que puede intenta estigmatizarme\", dice él. \"Le llamo facha porque lo es\", responde ella Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957986730989.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.189,
    "also": []
   },
   "5e96bf815a": {
@@ -805,22 +835,7 @@
     "espana",
     "economia"
    ],
-   "score": 5.303,
-   "also": []
-  },
-  "052cfce164": {
-   "title": "Antonio vota a Vox y Menty al PSOE, la pareja de la España polarizada: \"Ahí tienes la puerta y si quieres te vas\"",
-   "url": "https://www.elmundo.es/elecciones/2026/11/27/6b09b874e4d4d8fb548b4587.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-27T21:44:55+00:00",
-   "summary": "Ideológicamente están en las antípodas. \"Me presenta como el que vota a Vox; siempre que puede intenta estigmatizarme\", dice él. \"Le llamo facha porque lo es\", responde ella Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957986730989.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.292,
+   "score": 5.171,
    "also": []
   },
   "f6b8d9f553": {
@@ -837,7 +852,7 @@
     "negocios",
     "salud"
    ],
-   "score": 5.208,
+   "score": 5.053,
    "also": []
   },
   "d29fe5823b": {
@@ -853,7 +868,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 5.037,
+   "score": 4.959,
    "also": [
     {
      "source_id": "consalud",
@@ -875,22 +890,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.926,
-   "also": []
-  },
-  "127bfd2860": {
-   "title": "Quién fue el ganador de las elecciones generales de 2023 y 2019: estos fueron los resultados",
-   "url": "https://www.elconfidencial.com/espana/2026-11-28/quien-fue-ganador-elecciones-generales-fueron-resultados_4474744/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-11-28T11:27:00+00:00",
-   "summary": "El mapa electoral actual muestra cambios significativos con respecto a la llamada a las urnas de años anteriores",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/Y5J8oXTLLhkI3fbCR9APW0n5Gck=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0dd%2Fb7f%2F992%2F0ddb7f992b0ae0846141e4831b50e66d.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.877,
+   "score": 4.863,
    "also": []
   },
   "8f67a85581": {
@@ -906,7 +906,7 @@
     "medtech",
     "salud"
    ],
-   "score": 4.852,
+   "score": 4.789,
    "also": []
   },
   "4675c9f38c": {
@@ -921,7 +921,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.85,
+   "score": 4.764,
    "also": []
   },
   "2bd008a908": {
@@ -940,7 +940,38 @@
     "optica",
     "pharma"
    ],
-   "score": 4.815,
+   "score": 4.748,
+   "also": []
+  },
+  "0283857b7e": {
+   "title": "FDA Submits 21 CFR Part 806 Medical Device Reports of Removals and Corrections for OMB Review",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1ZaMFlQWnFTTENrUUVXZm5PODNOa2Foa1Q5Z1lQS2RIcTFVY2VRRnVsYnJmVkhQM1lYd3h2am9XcHdFbmhpMWI3RHowdFFFUVdPTS1MVmp3YzVXWm1wTnRmalg3QXBpNHhtWGNjZTVpOXRDT0xUdFViTDhTR0t6c190RS03a1VKbU16M1kyX043eVJndjdDTkVSUWN4YTR4OTJ3a2FONA?oc=5",
+   "source": "CASRAI",
+   "source_id": "medtech_search",
+   "published": "2026-11-28T12:26:55+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "pharma"
+   ],
+   "score": 4.728,
+   "also": []
+  },
+  "127bfd2860": {
+   "title": "Quién fue el ganador de las elecciones generales de 2023 y 2019: estos fueron los resultados",
+   "url": "https://www.elconfidencial.com/espana/2026-11-28/quien-fue-ganador-elecciones-generales-fueron-resultados_4474744/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-11-28T11:27:00+00:00",
+   "summary": "El mapa electoral actual muestra cambios significativos con respecto a la llamada a las urnas de años anteriores",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/Y5J8oXTLLhkI3fbCR9APW0n5Gck=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0dd%2Fb7f%2F992%2F0ddb7f992b0ae0846141e4831b50e66d.jpg",
+   "topics": [
+    "negocios"
+   ],
+   "score": 4.724,
    "also": []
   },
   "e7a8acdf29": {
@@ -955,22 +986,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.769,
-   "also": []
-  },
-  "22bfea9b68": {
-   "title": "De la ruta ciclista de Pedro Sánchez con Begoña Gómez al café de Feijóo con Vivas en Ceuta: así pasan los candidatos su jornada de reflexión",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQckRYTm5aUkFER2dvWEhNSEhOUE5kNU16QU1DU3VtYldWMmIwbWkxWjk3X0dmdUQ4UVAzR1pyOHRJa3pPbXBlaDl0bXpLVFZXS2lDV01vUlNiRUNoakZZM0NNNHlLRzFpVVJULXdjY1VWX1JvMTd1V1RGU045SUlRQmNUcFFJNmFFRkM2LWVHdmI0UWJYUWtPdDk4NXlZaGpvaENmWGlOZlF5NTM3OU9YenptQWdicnR2NmFzQ2xPNmJ2d1hTSTJVbGswdjhUb0RVQ1dza2xpQnJ4NG4yeUZFVEtZMnItOVdRSkJpUDY3WDdmWDlITGhqazJmRVc5STB5b0lCWDdsSHhLd2VJMWk0c1AyMlZTQ2ZtQVdqbHhpOFVjZm9CQnZRUUtMSjZyQmdOMWlIV25kNFdmM2PSAaYCQVVfeXFMTWZvNGw2cDhwLVRNUUc0YWpBa3VUMnpzV2VhMUdoUGhEdnRCXzZmaEVqM3BkUFQ1M0xTT1Y5b2E5MmVnTmFZcDdOUHNONHlySHgyalR3YnAyeE5PQk4tUFFkb1pHamg4RTFxdldkY3JCV0l4SXpyTHpzN25IZk1oTnRnZHo4S1NmWVBCdlhtbk1iLURJQmdxNlQ2TnlsaXVmZGtENVIyNHZ6WFVTdFJwNzVGRGhjc25TYUdlWnhQR1lhaTVQLVptdTQ2eENKZ2NmWWZuNE9ocF9Ea2lDbVhSUWs5Z2ktZTVsZlhIbDJ2NlQybUkwWC1oYjVJc0tDRWhqSkl3NUZnbElKXzN5SVBZTmdhY0owWTdRcXVGOC03YzZHbk1ieHFB?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-11-28T14:17:58+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "espana"
-   ],
-   "score": 4.763,
+   "score": 4.706,
    "also": []
   },
   "f19a4afedc": {
@@ -986,7 +1002,7 @@
     "tech",
     "economia"
    ],
-   "score": 4.732,
+   "score": 4.606,
    "also": []
   },
   "376f3f2785": {
@@ -1002,7 +1018,22 @@
     "pharma",
     "salud"
    ],
-   "score": 4.673,
+   "score": 4.601,
+   "also": []
+  },
+  "22bfea9b68": {
+   "title": "De la ruta ciclista de Pedro Sánchez con Begoña Gómez al café de Feijóo con Vivas en Ceuta: así pasan los candidatos su jornada de reflexión",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQckRYTm5aUkFER2dvWEhNSEhOUE5kNU16QU1DU3VtYldWMmIwbWkxWjk3X0dmdUQ4UVAzR1pyOHRJa3pPbXBlaDl0bXpLVFZXS2lDV01vUlNiRUNoakZZM0NNNHlLRzFpVVJULXdjY1VWX1JvMTd1V1RGU045SUlRQmNUcFFJNmFFRkM2LWVHdmI0UWJYUWtPdDk4NXlZaGpvaENmWGlOZlF5NTM3OU9YenptQWdicnR2NmFzQ2xPNmJ2d1hTSTJVbGswdjhUb0RVQ1dza2xpQnJ4NG4yeUZFVEtZMnItOVdRSkJpUDY3WDdmWDlITGhqazJmRVc5STB5b0lCWDdsSHhLd2VJMWk0c1AyMlZTQ2ZtQVdqbHhpOFVjZm9CQnZRUUtMSjZyQmdOMWlIV25kNFdmM2PSAaYCQVVfeXFMTWZvNGw2cDhwLVRNUUc0YWpBa3VUMnpzV2VhMUdoUGhEdnRCXzZmaEVqM3BkUFQ1M0xTT1Y5b2E5MmVnTmFZcDdOUHNONHlySHgyalR3YnAyeE5PQk4tUFFkb1pHamg4RTFxdldkY3JCV0l4SXpyTHpzN25IZk1oTnRnZHo4S1NmWVBCdlhtbk1iLURJQmdxNlQ2TnlsaXVmZGtENVIyNHZ6WFVTdFJwNzVGRGhjc25TYUdlWnhQR1lhaTVQLVptdTQ2eENKZ2NmWWZuNE9ocF9Ea2lDbVhSUWs5Z2ktZTVsZlhIbDJ2NlQybUkwWC1oYjVJc0tDRWhqSkl3NUZnbElKXzN5SVBZTmdhY0owWTdRcXVGOC03YzZHbk1ieHFB?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-28T14:17:58+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 4.601,
    "also": []
   },
   "d17a77a55e": {
@@ -1017,22 +1048,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.649,
-   "also": []
-  },
-  "8d0e7716ce": {
-   "title": "Takeaways from this week in optometry: November 23-27",
-   "url": "https://www.optometrytimes.com/view/takeaways-from-this-week-in-optometry-november-23-27",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-11-28T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.549,
+   "score": 4.511,
    "also": []
   },
   "a7fc6c78c5": {
@@ -1047,7 +1063,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.497,
+   "score": 4.428,
+   "also": []
+  },
+  "8d0e7716ce": {
+   "title": "Takeaways from this week in optometry: November 23-27",
+   "url": "https://www.optometrytimes.com/view/takeaways-from-this-week-in-optometry-november-23-27",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-11-28T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.409,
    "also": []
   },
   "a7d71b306e": {
@@ -1062,22 +1093,37 @@
    "topics": [
     "tech"
    ],
-   "score": 4.491,
+   "score": 4.375,
    "also": []
   },
-  "4c72c07150": {
-   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
-   "source": "PuroMarketing",
+  "6702bea404": {
+   "title": "La diplopía baja a Marc Márquez de la moto: cuando la salud visual marca el límite",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG9tbnJuV09ETjFPVVpQdWlhSHRHWXVCTjJjdlRyMFdNSVNUdG5qWkIxa0dySmxIUGdUbHJVb180bGpMT3poVTk4M1JudUpSX3hHUHFaanBReUNVTjg1c0NZdzRyLU9ZTkJYS214WnJUMVBKZG9KOEM5Uko4SnNBZUQ3TEhlbWJrQ0FhNlA3azlzT24ta05YT2w4b3hBYjQwX2JDM29UeFE?oc=5",
+   "source": "Modaengafas.com",
    "source_id": "optica_es",
-   "published": "2026-11-26T18:49:03+00:00",
+   "published": "2026-11-28T09:16:16+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "optica"
    ],
-   "score": 4.352,
+   "score": 4.234,
+   "also": []
+  },
+  "7ec5cc2013": {
+   "title": "Los ópticos-optometristas reclaman su incorporación en el SNS y una estrategia estatal de salud visual",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdGtuakVJZk9jd0V4ZXZ3VWxwamc5cUFTa1ZNU0RtVzhFdGxIZHdGRkR6Wmo0V1MyeXkyTi1WN0FZTlNYTlV5RDVGYzY2YkFFUzdvRS1Bek94cmNDaTBDRG5TT0VKNWo2R1JLOTFrODJCd0J6N0tsSk9HVjBQVzg1OHVmMFFObUZ0aDhGR2xIektQOG9FdDl6YTlWSU5vYjVURjFfTVIzWU5Ob2RyWEVpS254ZjBsSlZZTTBlWGQ5NDRpOTBrNnJobHRGdUJXdmlIbVZsN1JHT2VsVHF0ckE?oc=5",
+   "source": "Infosalus",
+   "source_id": "optica_es",
+   "published": "2026-11-26T12:20:27+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.229,
    "also": []
   },
   "3e6f527cbb": {
@@ -1093,22 +1139,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.288,
-   "also": []
-  },
-  "7ec5cc2013": {
-   "title": "Los ópticos-optometristas reclaman su incorporación en el SNS y una estrategia estatal de salud visual",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdGtuakVJZk9jd0V4ZXZ3VWxwamc5cUFTa1ZNU0RtVzhFdGxIZHdGRkR6Wmo0V1MyeXkyTi1WN0FZTlNYTlV5RDVGYzY2YkFFUzdvRS1Bek94cmNDaTBDRG5TT0VKNWo2R1JLOTFrODJCd0J6N0tsSk9HVjBQVzg1OHVmMFFObUZ0aDhGR2xIektQOG9FdDl6YTlWSU5vYjVURjFfTVIzWU5Ob2RyWEVpS254ZjBsSlZZTTBlWGQ5NDRpOTBrNnJobHRGdUJXdmlIbVZsN1JHT2VsVHF0ckE?oc=5",
-   "source": "Infosalus",
-   "source_id": "optica_es",
-   "published": "2026-11-26T12:20:27+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.245,
+   "score": 4.172,
    "also": []
   },
   "d14adaea61": {
@@ -1123,22 +1154,22 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.208,
+   "score": 4.166,
    "also": []
   },
-  "092f5c8112": {
-   "title": "Daniel Goleman, psicólogo: “Hay empresas que toleran a los jefes tóxicos. Ascienden a las personas equivocadas”",
-   "url": "https://elpais.com/economia/negocios/2026-11-28/daniel-goleman-psicologo-hay-empresas-que-toleran-a-los-jefes-toxicos-ascienden-a-las-personas-equivocadas.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-11-28T04:30:00+00:00",
-   "summary": "El autor del libro superventas ‘Inteligencia emocional’ reflexiona sobre la empatía en la toma de decisiones, el impacto de los malos directivos y advierte de que, en plena era de la IA, el reto será no perder de vista al ser humano",
+  "5136ae5bd3": {
+   "title": "Exitosa Noticias. . 🔴🔵 #DRStream 👨‍⚕️🩺 | El oftalmólogo Fernando Soito llegó a Dr Stream para compartir importantes recomendaciones sobre el cuidado de la salud visual. Durante su participación, brindó consejos para proteger nuestra vista y destacó la i",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNFRTUGNnQWVacmQ2elpPQXcxWlpMeVJMaUNnUXBtd2VWdGhVU2FUWUhhRS1LOGM2c3lUNlVIcW9zbGR4dWpzRHFFY3daNGZZSXo2U01MeXBEd0xXaFdOY2NZZ1RKVlU2YXZFa0JScUY1UWg4SHR6bW4wR0JYYk5xOG1uUFhSbml6dDladkRTZDlzTF9QWW41U0FGX29PUGpJRm5qZlZNc1Izb2h3RlRiZVdqdk1GbkxxZEpGSWZaLVFWZFU4YTNVU0JjZF90b2hKNkNJZXc2cUUzdlRYOEtqU2o3WHVZT3MxQTJkVg?oc=5",
+   "source": "Facebook",
+   "source_id": "optica_es",
+   "published": "2026-11-26T00:08:57+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/AZ6Q2JIWZVCCZGR4PYV2CR6QRA.jpg?auth=511aa354ebc2be0f9e9d8afcc555ceae91a09948b871a5a316bec8640c275b44",
+   "image": null,
    "topics": [
-    "negocios"
+    "optica"
    ],
-   "score": 4.164,
+   "score": 4.116,
    "also": []
   },
   "f80545a51c": {
@@ -1154,22 +1185,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.152,
-   "also": []
-  },
-  "5136ae5bd3": {
-   "title": "Exitosa Noticias. . 🔴🔵 #DRStream 👨‍⚕️🩺 | El oftalmólogo Fernando Soito llegó a Dr Stream para compartir importantes recomendaciones sobre el cuidado de la salud visual. Durante su participación, brindó consejos para proteger nuestra vista y destacó la importancia de adoptar buenos hábitos desde la…",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNFRTUGNnQWVacmQ2elpPQXcxWlpMeVJMaUNnUXBtd2VWdGhVU2FUWUhhRS1LOGM2c3lUNlVIcW9zbGR4dWpzRHFFY3daNGZZSXo2U01MeXBEd0xXaFdOY2NZZ1RKVlU2YXZFa0JScUY1UWg4SHR6bW4wR0JYYk5xOG1uUFhSbml6dDladkRTZDlzTF9QWW41U0FGX29PUGpJRm5qZlZNc1Izb2h3RlRiZVdqdk1GbkxxZEpGSWZaLVFWZFU4YTNVU0JjZF90b2hKNkNJZXc2cUUzdlRYOEtqU2o3WHVZT3MxQTJkVg?oc=5",
-   "source": "Facebook",
-   "source_id": "optica_es",
-   "published": "2026-11-26T00:08:57+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.125,
+   "score": 4.103,
    "also": []
   },
   "9d3c136eca": {
@@ -1185,7 +1201,22 @@
     "ia",
     "salud"
    ],
-   "score": 4.122,
+   "score": 4.063,
+   "also": []
+  },
+  "092f5c8112": {
+   "title": "Daniel Goleman, psicólogo: “Hay empresas que toleran a los jefes tóxicos. Ascienden a las personas equivocadas”",
+   "url": "https://elpais.com/economia/negocios/2026-11-28/daniel-goleman-psicologo-hay-empresas-que-toleran-a-los-jefes-toxicos-ascienden-a-las-personas-equivocadas.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-28T04:30:00+00:00",
+   "summary": "El autor del libro superventas ‘Inteligencia emocional’ reflexiona sobre la empatía en la toma de decisiones, el impacto de los malos directivos y advierte de que, en plena era de la IA, el reto será no perder de vista al ser humano",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/AZ6Q2JIWZVCCZGR4PYV2CR6QRA.jpg?auth=511aa354ebc2be0f9e9d8afcc555ceae91a09948b871a5a316bec8640c275b44",
+   "topics": [
+    "negocios"
+   ],
+   "score": 4.06,
    "also": []
   },
   "307f828f05": {
@@ -1201,7 +1232,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.056,
+   "score": 4.055,
    "also": []
   },
   "f2be24a804": {
@@ -1220,6 +1251,22 @@
    "score": 4.055,
    "also": []
   },
+  "4499caf6a2": {
+   "title": "Microsoft Ignite 2026 — A Promise To Do Better",
+   "url": "https://www.forrester.com/blogs/microsoft-ignite-2026-a-promise-to-do-better/",
+   "source": "Forrester",
+   "source_id": "forrester",
+   "published": "2026-11-24T14:40:01+00:00",
+   "summary": "This year’s Ignite was all about shoring up trust and reliability. Unlike last year, which focused heavily on a fictitious frontier company for examples, Microsoft brought to the stage Accenture, Alaska Airlines, BlackRock, BNY, Chevron, Publicis Groupe, Unilever, and others. These companies lent real-world credence to the idea that Microsoft remains a trusted enterprise partner […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech",
+    "marketing"
+   ],
+   "score": 3.993,
+   "also": []
+  },
   "8876a8e90e": {
    "title": "Beyond The Label: What The HHS AI Roadmap Means For Healthcare",
    "url": "https://www.forrester.com/blogs/beyond-the-label-what-the-hhs-ai-roadmap-means-for-healthcare/",
@@ -1235,7 +1282,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.998,
+   "score": 3.993,
    "also": []
   },
   "3063b7c5b2": {
@@ -1251,39 +1298,7 @@
     "economia",
     "espana"
    ],
-   "score": 3.994,
-   "also": []
-  },
-  "4499caf6a2": {
-   "title": "Microsoft Ignite 2026 — A Promise To Do Better",
-   "url": "https://www.forrester.com/blogs/microsoft-ignite-2026-a-promise-to-do-better/",
-   "source": "Forrester",
-   "source_id": "forrester",
-   "published": "2026-11-24T14:40:01+00:00",
-   "summary": "This year’s Ignite was all about shoring up trust and reliability. Unlike last year, which focused heavily on a fictitious frontier company for examples, Microsoft brought to the stage Accenture, Alaska Airlines, BlackRock, BNY, Chevron, Publicis Groupe, Unilever, and others. These companies lent real-world credence to the idea that Microsoft remains a trusted enterprise partner […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "marketing"
-   ],
-   "score": 3.994,
-   "also": []
-  },
-  "7853491ba1": {
-   "title": "Medtech earnings: Surgery slowdown takes a toll",
-   "url": "https://www.medtechdive.com/news/medtech-earnings-surgery-slowdown-takes-a-toll/875737/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-11-25T14:53:24+00:00",
-   "summary": "Lower surgical volumes weighed on results for some top medical device makers in the latest quarter, but not all companies saw an impact. MedTech Dive’s coverage roundup breaks it down.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/JroMTiEO1J3X0W6sE138eLmgWx8i_zGjfigjLKYeNeU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTcwMTc2NjYxLmpwZw==.webp",
-   "topics": [
-    "medtech",
-    "negocios"
-   ],
-   "score": 3.985,
+   "score": 3.946,
    "also": []
   },
   "6c3e34ed31": {
@@ -1298,23 +1313,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.936,
-   "also": []
-  },
-  "9907156804": {
-   "title": "Enfermeras reclaman el reconocimiento efectivo de las especialistas en Geriatría y su baremación justa en la bolsa pública",
-   "url": "https://www.consalud.es/profesionales/enfermeria/el-coecs-reclama-el-reconocimiento-efectivo-de-las-especialistas-en-geriatria-y-su-baremacion-justa-en-la-bolsa-publica.html",
-   "source": "ConSalud",
-   "source_id": "consalud",
-   "published": "2026-11-27T13:02:36+00:00",
-   "summary": "enfermería: Enfermeras reclaman el reconocimiento efectivo de las especialistas en Geriatría y su baremación justa en la bolsa pública",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "economia"
-   ],
-   "score": 3.912,
+   "score": 3.872,
    "also": []
   },
   "8946d043c4": {
@@ -1330,7 +1329,23 @@
     "tech",
     "marketing"
    ],
-   "score": 3.869,
+   "score": 3.867,
+   "also": []
+  },
+  "9907156804": {
+   "title": "Enfermeras reclaman el reconocimiento efectivo de las especialistas en Geriatría y su baremación justa en la bolsa pública",
+   "url": "https://www.consalud.es/profesionales/enfermeria/el-coecs-reclama-el-reconocimiento-efectivo-de-las-especialistas-en-geriatria-y-su-baremacion-justa-en-la-bolsa-publica.html",
+   "source": "ConSalud",
+   "source_id": "consalud",
+   "published": "2026-11-27T13:02:36+00:00",
+   "summary": "enfermería: Enfermeras reclaman el reconocimiento efectivo de las especialistas en Geriatría y su baremación justa en la bolsa pública",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "salud",
+    "economia"
+   ],
+   "score": 3.86,
    "also": []
   },
   "cfe1d18872": {
@@ -1347,7 +1362,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.747,
+   "score": 3.742,
    "also": []
   },
   "3ae89e57fc": {
@@ -1363,7 +1378,7 @@
     "ia",
     "economia"
    ],
-   "score": 3.682,
+   "score": 3.609,
    "also": []
   },
   "ba0c0a0c98": {
@@ -1378,7 +1393,23 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.653,
+   "score": 3.608,
+   "also": []
+  },
+  "1c648f8f7e": {
+   "title": "Pablo Caba, optometrista, explica cómo podría superar Marc Márquez sus problemas de diplopía: “Cuanto más joven, más resultados tienes”",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHAzaXdrZVVHWTItNWdXdmpXS2FpN05sLVNTcGRSeGExRWQ2ZklUR0hOSEkyczdYNTYxR2lVc1ZESllPRWxHNHU2b0hwcWxZa2hfRjBCUkdvd05Pb00wQS1hM1NvNHN2SGNfUEFnVGNkN2ZNVUFfQUNmeE02WXdaSmlVcm9SaDJnQ283WWFRWWJCNTZGTnZTb3M2SGc2aURlVzRjVmN2SG1JbEg1cjFvVTlyeGFRb3lGYXVzQjN6Ry1BZDViOHh4Y3MtdlNoRGdMemNwdmVRVFJPLVB5amJiYnFOMGJIQnBtb2VDXzBmWndIS2kxZlHSAfYBQVVfeXFMUHdzZ0ZranM0bDFCWExxeFNSY0pEV29acy1WY0dfVS1ld3hBdl9aNUpTVGYwMXd3ZTFha21JWkJkUmJnSEM5SVFMRHdRY1JXTzFwNkU5S3Y1WC14YUlPOHJ4TzMwWlhYWGVGaWhEa1B2Y3BpZXJVMXBiOGtEcVoxaHN6dVZlWXVMSU9LZ2EtWENQTENZTnFzbU9ISmdZSTc4TUYzQVlSeEdpa0tQTUZPcDhqclVyZmJNckJRTEFBeW1NeW05UXNkOW9pQWllS3RKMjc2aDBWTTd3Ykl2bnhmaU1WOVN1RTNTaW9DUHc0T0tsanNNYW5n?oc=5",
+   "source": "MARCA",
+   "source_id": "optica_es",
+   "published": "2026-11-27T13:36:40+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica",
+    "negocios"
+   ],
+   "score": 3.59,
    "also": []
   },
   "5faf0e6f19": {
@@ -1393,22 +1424,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.629,
-   "also": []
-  },
-  "47fb376d58": {
-   "title": "Un hackeo al sistema informático de la Fuerza Aérea vuelve a cuestionar la seguridad de las infraestructuras estratégicas de EE UU",
-   "url": "https://elpais.com/us/2026-11-27/un-hackeo-al-sistema-informatico-de-la-fuerza-aerea-vuelve-a-cuestionar-la-seguridad-de-las-infraestructuras-estrategicas-de-ee-uu.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-11-27T16:12:01+00:00",
-   "summary": "La agencia Reuters desvela el ataque a la plataforma de computación en la nube Cloud One después de episodios recientes como la caída de Microsoft y de los vuelos del país",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/JMCHFMHO2JMUJG2P4OFYQ34YXA.jpg?auth=04b4a1d764663b79e8375110ca485fe17cbc5a4fd81eb9f878ac7722766e50ed",
-   "topics": [
-    "tech"
-   ],
-   "score": 3.608,
+   "score": 3.585,
    "also": []
   },
   "cb961b9b37": {
@@ -1423,7 +1439,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.573,
+   "score": 3.482,
    "also": []
   },
   "8d41e9b628": {
@@ -1439,7 +1455,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.362,
+   "score": 3.357,
    "also": []
   },
   "273a2e446d": {
@@ -1454,22 +1470,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.215,
-   "also": []
-  },
-  "7c75ea1438": {
-   "title": "Excimer laser trabeculostomy lowers IOP in glaucoma",
-   "url": "https://www.healio.com/news/ophthalmology/20261124/excimer-laser-trabeculostomy-lowers-iop-in-glaucoma",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-11-25T15:05:05+00:00",
-   "summary": "NEW ORLEANS — Patients who underwent excimer laser trabeculostomy experienced a reduction in IOP, according to a study presented at the American Academy of Ophthalmology meeting. Mark J. Gallardo, MD, presented 24-month data from the excimer laser trabeculostomy (ELT) study. The study evaluated the safety and effectiveness of ELT in combination with cataract surgery in 318 patients with mild-to-moderate primary open…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/osn1126_aao_gallardo_video_og.jpg?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 3.209,
+   "score": 3.21,
    "also": []
   },
   "5ea47e0e9b": {
@@ -1484,22 +1485,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.194,
-   "also": []
-  },
-  "a10206dbd7": {
-   "title": "Bayer deepens China commitment with €500m Beijing manufacturing expansion",
-   "url": "https://pharmaphorum.com/news/bayer-deepens-china-commitment-eu500m-beijing-manufacturing-expansion",
-   "source": "pharmaphorum",
-   "source_id": "pharmaphorum",
-   "published": "2026-11-27T09:03:20+00:00",
-   "summary": "Nicole.Raleigh Fri, 27/11/2026 - 09:03 Nicole.Raleigh Fri, 27/11/2026 - 09:03",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 2.985,
+   "score": 3.147,
    "also": []
   },
   "2704af33d4": {
@@ -1515,7 +1501,7 @@
     "negocios",
     "salud"
    ],
-   "score": 2.763,
+   "score": 2.725,
    "also": []
   },
   "9fba509ad9": {
@@ -1530,7 +1516,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.736,
+   "score": 2.703,
    "also": []
   },
   "613c31fc87": {
@@ -1545,7 +1531,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.506,
+   "score": 2.471,
    "also": []
   },
   "c066f371be": {
@@ -1560,7 +1546,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.45,
+   "score": 2.419,
    "also": []
   },
   "0d4c84f873": {
@@ -1575,7 +1561,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.437,
+   "score": 2.407,
+   "also": []
+  },
+  "f76f72d3a1": {
+   "title": "Select IOLs remotely, decrease stress with Veracity planner",
+   "url": "https://www.healio.com/news/ophthalmology/20261125/select-iols-remotely-decrease-stress-with-veracity-surgery-planner-surgeon-says",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-11-25T19:00:00+00:00",
+   "summary": "NEW ORLEANS — The Veracity surgery planner from Zeiss can increase efficiency in the OR by allowing ophthalmologists to select IOLs remotely, while reducing transcription errors and providing IOL power calculations, according to a speaker. At the American Academy of Ophthalmology Meeting, I. Paul Singh, MD, of the Eye Centers of Racine & Kenosha, overviewed the benefits of the tool for cataract surgeons. Veracity,…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1126_aao_singh_og.jpg?w=300",
+   "topics": [
+    "optica"
+   ],
+   "score": 2.299,
    "also": []
   },
   "84dff3e706": {
@@ -1590,7 +1591,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 1.643,
+   "score": 1.623,
    "also": []
   },
   "c2193df545": {
@@ -1622,7 +1623,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.833,
+   "score": 1.831,
    "also": []
   },
   "77cf6c3edf": {
@@ -1761,7 +1762,7 @@
    "id": "visionmonday",
    "name": "Vision Monday",
    "via": "google-news",
-   "count": 6,
+   "count": 5,
    "ok": true,
    "errors": [
     "https://www.visionmonday.com/rss/latest-news/: TimeoutError: The read operation timed out"
@@ -1787,7 +1788,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 34,
+   "count": 33,
    "ok": true,
    "errors": []
   },
@@ -1907,7 +1908,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 52,
+   "count": 43,
    "ok": true,
    "errors": []
   },
