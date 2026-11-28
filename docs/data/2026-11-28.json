@@ -1,11 +1,11 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T14:16:04.753156+00:00",
+ "generated_at": "2026-11-28T14:34:43.265289+00:00",
  "stats": {
-  "fetched": 1566,
-  "fresh": 367,
-  "stories": 343,
-  "selected": 86
+  "fetched": 1795,
+  "fresh": 602,
+  "stories": 557,
+  "selected": 87
  },
  "brief": null,
  "ai_model": null,
@@ -18,18 +18,18 @@
     "8d60663796",
     "11e500ffa6",
     "f375679b38",
+    "6afb007d77",
+    "14d67eed12",
     "a352294845",
-    "b995443d15",
     "567e75bf83",
     "e14e0b698a",
     "98806677e7",
     "895ea84045",
     "3affa96199",
     "9a1fe6462d",
+    "d6fdde4165",
     "2b7d08e693",
-    "93472c1a4d",
-    "f3c2a5b9c4",
-    "765ab0a36b"
+    "93472c1a4d"
    ]
   },
   {
@@ -37,7 +37,9 @@
    "name": "Inteligencia artificial",
    "short": "IA",
    "items": [
+    "6afb007d77",
     "895ea84045",
+    "a1b9f275df",
     "98806677e7",
     "3affa96199",
     "b18ee0545c",
@@ -46,12 +48,10 @@
     "765ab0a36b",
     "307f828f05",
     "f2be24a804",
-    "6afb007d77",
     "e0c69bdf1a",
     "f80545a51c",
     "9d3c136eca",
-    "8876a8e90e",
-    "bfbd1d96c8"
+    "8876a8e90e"
    ]
   },
   {
@@ -59,18 +59,18 @@
    "name": "Tecnología y big tech",
    "short": "Tech",
    "items": [
+    "6afb007d77",
     "83d192b296",
+    "0f169c0098",
+    "4675c9f38c",
     "e14e0b698a",
     "4499caf6a2",
     "8946d043c4",
     "f19a4afedc",
-    "6afb007d77",
-    "952a8a8241",
+    "2bd008a908",
     "a7d71b306e",
     "f80545a51c",
-    "47fb376d58",
-    "307f828f05",
-    "f2be24a804"
+    "47fb376d58"
    ]
   },
   {
@@ -81,6 +81,7 @@
     "e7a8acdf29",
     "83d192b296",
     "e0c69bdf1a",
+    "a1b9f275df",
     "765ab0a36b",
     "f6b8d9f553",
     "d29fe5823b",
@@ -88,8 +89,7 @@
     "d17a77a55e",
     "092f5c8112",
     "7853491ba1",
-    "2704af33d4",
-    "1b1f214221"
+    "2704af33d4"
    ]
   },
   {
@@ -98,6 +98,7 @@
    "short": "Economía",
    "items": [
     "567e75bf83",
+    "6c3e34ed31",
     "2b7d08e693",
     "e0c69bdf1a",
     "f19a4afedc",
@@ -105,8 +106,7 @@
     "5ea47e0e9b",
     "3063b7c5b2",
     "9907156804",
-    "25e9c6f22c",
-    "079a5a0f6a"
+    "3ae89e57fc"
    ]
   },
   {
@@ -117,13 +117,13 @@
     "567e75bf83",
     "2902be00f4",
     "a352294845",
+    "14d67eed12",
     "33d44cedb4",
     "052cfce164",
     "2b7d08e693",
     "be307de7bd",
-    "5e96bf815a",
-    "14d67eed12",
-    "067bcc1c50"
+    "22bfea9b68",
+    "5e96bf815a"
    ]
   },
   {
@@ -131,16 +131,16 @@
    "name": "Óptica y optometría",
    "short": "Óptica",
    "items": [
+    "d6fdde4165",
+    "4c72c07150",
+    "7ec5cc2013",
+    "5136ae5bd3",
     "273a2e446d",
     "7c75ea1438",
     "8d0e7716ce",
     "cb961b9b37",
-    "952a8a8241",
-    "9fba509ad9",
-    "f76f72d3a1",
-    "5d0ab52295",
-    "2a998a791d",
-    "ff1920b6e5"
+    "2bd008a908",
+    "9fba509ad9"
    ]
   },
   {
@@ -167,14 +167,14 @@
    "items": [
     "f3c2a5b9c4",
     "376f3f2785",
+    "d6fdde4165",
     "ba0c0a0c98",
     "5faf0e6f19",
     "e1f62419a5",
+    "aa1ae8a767",
     "a10206dbd7",
-    "952a8a8241",
-    "3e6f527cbb",
-    "d29fe5823b",
-    "aa1ae8a767"
+    "2bd008a908",
+    "3e6f527cbb"
    ]
   },
   {
@@ -190,7 +190,7 @@
     "970b3abded",
     "7853491ba1",
     "f6b8d9f553",
-    "952a8a8241",
+    "2bd008a908",
     "84dff3e706"
    ]
   },
@@ -204,11 +204,11 @@
     "b995443d15",
     "82237839a7",
     "11e500ffa6",
+    "14d67eed12",
     "e1f62419a5",
     "3affa96199",
     "692d2dec85",
-    "cad521dacc",
-    "14d67eed12"
+    "cad521dacc"
    ]
   }
  ],
@@ -237,7 +237,7 @@
    "topics": [
     "salud"
    ],
-   "score": 14.878,
+   "score": 14.752,
    "also": []
   },
   "11e500ffa6": {
@@ -253,7 +253,7 @@
     "medtech",
     "salud"
    ],
-   "score": 11.316,
+   "score": 11.276,
    "also": [
     {
      "source_id": "medtech_search",
@@ -275,8 +275,60 @@
    "topics": [
     "salud"
    ],
-   "score": 10.806,
+   "score": 10.715,
    "also": []
+  },
+  "6afb007d77": {
+   "title": "OpenAI countersues Apple for stealing trade secrets",
+   "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-11-27T23:00:08+00:00",
+   "summary": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 10.586,
+   "also": [
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRTJ5RmxQVEhkUzVSWmNsaFNaLWZkUExuU213TzhibTNLWFQwQTJuNWUzeFlTaGNvaXB0N1Q0UmJDWklaSWhSVkRnWUM3dUp4djJrRndiZnMxanc1bk90eWxCZTFJbjV4ZC1RYUZQM0pMOFZBanpVTnYwYkhrM25BZDBib3FYOW1OSGw1a1V4VGRmQmhSSEFReVQ4Vl9GTFFqbjRGemdzMUhMZGtSRnhoM0dONjZFWFNKUDZfbXpFNGdlUDAtdDE4NXFTN2t4VE5WMl9XU2t2QmNENXY1NE56bXpaQzc?oc=5",
+     "title": "OpenAI contrademanda a Apple por robo de secretos comerciales y bloqueo a recursos"
+    },
+    {
+     "source_id": "reuters",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5",
+     "title": "OpenAI countersues Apple for stealing trade secrets"
+    }
+   ]
+  },
+  "14d67eed12": {
+   "title": "Nueve leyes de Sanidad en el cajón, pendientes del próximo Gobierno",
+   "url": "https://www.diariomedico.com/medicina/politica/nueve-leyes-sanidad-cajon-pendientes-proximo-gobierno.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-11-28T06:57:00+00:00",
+   "summary": "Política y Normativa cristinaff@uni… Elecciones generales 29-N El resultado de las elecciones de este domingo 29 de noviembre dibujará un nuevo arco parlamentario y unas nuevas Cortes que darán inicio a la siguiente legislatura. Esta que ha finalizado dejando colgados 89 proyectos de ley, entre ellos, nueve en el ámbito de la Sanidad, que el nuevo Gobierno podrá retomar, reescribir o abandonar: Ley de Universalidad…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-11/hemiciclo_1500x1000_ligero.jpg",
+   "topics": [
+    "salud",
+    "espana"
+   ],
+   "score": 8.935,
+   "also": [
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFVKLWNoUG9teHZCQm96cDFicGl6MEVBYjFVYUFVMFpXWThkM1ZpQ21reXR0VEc3TXdDRTNGTnIzRXFIZ1FtNU5zbERUZFlVbW91WWY4MTh1c050bjJCVllNVVltSHBMbjJRX2RFSUQ3RUp2YklwM0J1NWdtdGluWHF5OXRRVmhsSmhyTWpCZTlqb1M4MUh1T1N6Z2xDcG93bU52OTAwY9IBkgFBVV95cUxQMmdaSnp3MmxZUFlUYXNwQjVfZjYzOEt5enBOazNxV2ZRNHBjVElnQW9wd3VyaFZncmFxblgwVFg1NFlLaGlsbFg5YnBsU3Y3Uzh5N2laTXQ5ODFWNUJMdTV5LTgzRDh2N1lVX1luN0ZtbGRUN3hLMi1zWTIwNUFCcFFuVm9lZDhvT1diZ2hZdDhuUQ?oc=5",
+     "title": "Deberes pendientes del próximo Gobierno"
+    }
+   ]
   },
   "a352294845": {
    "title": "Feijóo se desplaza a Ceuta en plena jornada de reflexión para mostrar su \"apoyo y solidaridad\"",
@@ -290,7 +342,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.897,
+   "score": 8.831,
    "also": [
     {
      "source_id": "elmundo",
@@ -312,7 +364,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.339,
+   "score": 8.282,
    "also": []
   },
   "567e75bf83": {
@@ -328,7 +380,7 @@
     "espana",
     "economia"
    ],
-   "score": 7.866,
+   "score": 7.817,
    "also": []
   },
   "e14e0b698a": {
@@ -343,7 +395,7 @@
    "topics": [
     "tech"
    ],
-   "score": 7.79,
+   "score": 7.739,
    "also": [
     {
      "source_id": "elmundo",
@@ -365,7 +417,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.485,
+   "score": 7.422,
    "also": []
   },
   "98806677e7": {
@@ -381,7 +433,7 @@
     "marketing",
     "ia"
    ],
-   "score": 7.422,
+   "score": 7.367,
    "also": []
   },
   "895ea84045": {
@@ -396,7 +448,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.19,
+   "score": 7.144,
    "also": []
   },
   "3affa96199": {
@@ -412,7 +464,7 @@
     "ia",
     "salud"
    ],
-   "score": 7.158,
+   "score": 7.098,
    "also": []
   },
   "b18ee0545c": {
@@ -427,7 +479,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.069,
+   "score": 7.017,
    "also": []
   },
   "9a1fe6462d": {
@@ -443,7 +495,7 @@
     "medtech",
     "ia"
    ],
-   "score": 6.891,
+   "score": 6.869,
    "also": [
     {
      "source_id": "medtech_search",
@@ -453,20 +505,20 @@
     }
    ]
   },
-  "2b7d08e693": {
-   "title": "Las medidas clave del PP: una \"renta de activación\" ligará el cobro del IMV y otros subsidios a la búsqueda de empleo",
-   "url": "https://www.elconfidencial.com/espana/2026-11-28/medidas-clave-pp-renta-de-activacion-cobro-imv-empleo_4462240/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-11-28T13:08:00+00:00",
-   "summary": "Feijóo propone el fin de los 'pinganillos' en el Congreso; la ley del \"concebido no nacido\" de Ayuso; prohibir las regularizaciones masivas por \"arraigo\" o crear centros de retorno de inmigrantes en terceros países",
+  "d6fdde4165": {
+   "title": "Proponen facultar a licenciados en optometría para prescribir medicamentos y fortalecer la salud visual",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ0xJTHppNENxdWVvT3k4Qm5aeTVFWFJ4SDM0QjlFdDYzWE9IM1VuY0I5M0pNbEpjN3N5azlaWlBXd28tdkJrSDVkYTZKWjJndXhPcHRXOUROOFdnNXhzNmhKNjkzSy1CM2RrLW5XQWlNbFN0TElnYXh0aTRnaEltUVJmd21YSnB2U2RUNE16Sjh2ZFJDcm1PWnRlRE9DMVJCdmVqWVMzejhIN0lBam5OZGhVQzN2dXVWbGRlV2pDTWt2NjU1anRtb3E3c3IxM2pf?oc=5",
+   "source": "Dossier de Prensa",
+   "source_id": "optica_es",
+   "published": "2026-11-28T03:30:37+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/y_VzeUcbeXRNc9OsFOSZF3IjrZ0=/0x0:2272x1606/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F798%2Fe1d%2F723%2F798e1d7232af527a1f8fc1ef5b299d0b.jpg",
+   "image": null,
    "topics": [
-    "espana",
-    "economia"
+    "optica",
+    "pharma"
    ],
-   "score": 6.544,
+   "score": 6.741,
    "also": []
   },
   "e1f62419a5": {
@@ -483,7 +535,23 @@
     "medtech",
     "pharma"
    ],
-   "score": 6.543,
+   "score": 6.492,
+   "also": []
+  },
+  "2b7d08e693": {
+   "title": "Las medidas clave del PP: una \"renta de activación\" ligará el cobro del IMV y otros subsidios a la búsqueda de empleo",
+   "url": "https://www.elconfidencial.com/espana/2026-11-28/medidas-clave-pp-renta-de-activacion-cobro-imv-empleo_4462240/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-11-28T13:08:00+00:00",
+   "summary": "Feijóo propone el fin de los 'pinganillos' en el Congreso; la ley del \"concebido no nacido\" de Ayuso; prohibir las regularizaciones masivas por \"arraigo\" o crear centros de retorno de inmigrantes en terceros países",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/y_VzeUcbeXRNc9OsFOSZF3IjrZ0=/0x0:2272x1606/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F798%2Fe1d%2F723%2F798e1d7232af527a1f8fc1ef5b299d0b.jpg",
+   "topics": [
+    "espana",
+    "economia"
+   ],
+   "score": 6.49,
    "also": []
   },
   "33d44cedb4": {
@@ -498,7 +566,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.519,
+   "score": 6.466,
    "also": []
   },
   "93472c1a4d": {
@@ -514,7 +582,7 @@
     "marketing",
     "ia"
    ],
-   "score": 6.436,
+   "score": 6.416,
    "also": []
   },
   "e0c69bdf1a": {
@@ -531,7 +599,23 @@
     "negocios",
     "economia"
    ],
-   "score": 6.384,
+   "score": 6.344,
+   "also": []
+  },
+  "a1b9f275df": {
+   "title": "\"Es una mala idea\": el CEO de Anthropic tacha de línea roja cederle el poder a la IA",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbVY1LVFxenJqVXFwenNIUVlia3BxYjJkUmJRNmoxbUpWWmN4UzV2Z2R1TmQ5NURMRDR5Z3QwcmJVQTlEel9kak5UekREX19YWmhHd2MwWkI4NS1DY0RCMVJpQXk1TUlGNnM1Y2tzTTdxUTVCSVZzSFYwUEJJN1FHQjJyUjZ2WFRoS2N2OW5OcHhvWG95cHdXWXlabFNfOFV6bUN6QUJMN3QtOUxiLWVZR2JXUGRjQkNkejJaeG0wMHZ3ak53QVBreVRieWdCa1gxZWlwTGRTakV6eTd1VmxWcFJBYw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-27T16:02:39+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "negocios"
+   ],
+   "score": 6.317,
    "also": []
   },
   "f3c2a5b9c4": {
@@ -546,7 +630,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.134,
+   "score": 6.114,
    "also": [
     {
      "source_id": "consalud",
@@ -555,6 +639,21 @@
      "title": "El BOE publica el nuevo Estatuto de la Aemps por el que se crea una Dirección Adjunta"
     }
    ]
+  },
+  "82237839a7": {
+   "title": "La fórmula para atraer sanitarios más allá del sueldo: de la cooperación hospitalaria al bienestar personal",
+   "url": "https://www.redaccionmedica.com/politica/20261127/la-formula-para-atraer-sanitarios-mas-alla-del-sueldo-de-la-cooperacion-hospitalaria-al-bienestar-personal/366935_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-11-27T10:43:21+00:00",
+   "summary": "Distintos hospitales presentan sus programas para la retención y atracción de talento asistencial, un objetivo complejo tanto en el ámbito urbano como el rural. Y además: Jara: \"El gran reto de la sanidad es la sostenibilidad social y organizativa\"",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/160816.jpg?p=w:1706/h:960&h=UJP_9lHk",
+   "topics": [
+    "salud"
+   ],
+   "score": 6.064,
+   "also": []
   },
   "765ab0a36b": {
    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -569,22 +668,22 @@
     "ia",
     "negocios"
    ],
-   "score": 6.097,
+   "score": 6.045,
    "also": []
   },
-  "82237839a7": {
-   "title": "La fórmula para atraer sanitarios más allá del sueldo: de la cooperación hospitalaria al bienestar personal",
-   "url": "https://www.redaccionmedica.com/politica/20261127/la-formula-para-atraer-sanitarios-mas-alla-del-sueldo-de-la-cooperacion-hospitalaria-al-bienestar-personal/366935_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-11-27T10:43:21+00:00",
-   "summary": "Distintos hospitales presentan sus programas para la retención y atracción de talento asistencial, un objetivo complejo tanto en el ámbito urbano como el rural. Y además: Jara: \"El gran reto de la sanidad es la sostenibilidad social y organizativa\"",
+  "0f169c0098": {
+   "title": "Un ciberataque vulnera la principal plataforma en la nube de las Fuerzas Aéreas de EEUU",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcGhFbzdfYTBiTThtbVZxaUxNZms5ZHZvdzdMdk5QeU9QR3JEQURINTNXMTg5ay1ITG1QZVZoRGk5MS15Zm9ZMDJNR19aZWtobHhrNzNoVzdXTF80M2M2ZVpudXAzamJPYkRsRmhvYUI3MGw5YjN1Vlg5c21mM2tJVEdpQmdhVXluSWNpTm5kZldXcVRIM1pzV0VaTzFfS2FqVlRxWktQZGlieVk3cEJmNFp2ZXprT0xHa010VUQ1M2dTeHloWFpHODhGeloyTmc0ajlXZ0xNWkg2NmpVWnlzeHU0ZzA3YTQzMmF3?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-28T07:33:53+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/160816.jpg?p=w:1706/h:960&h=UJP_9lHk",
+   "image": null,
    "topics": [
-    "salud"
+    "tech"
    ],
-   "score": 6.082,
+   "score": 6.038,
    "also": []
   },
   "692d2dec85": {
@@ -599,7 +698,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.889,
+   "score": 5.84,
    "also": []
   },
   "cad521dacc": {
@@ -614,7 +713,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.867,
+   "score": 5.818,
    "also": []
   },
   "83d192b296": {
@@ -630,24 +729,31 @@
     "tech",
     "negocios"
    ],
-   "score": 5.789,
+   "score": 5.772,
    "also": []
   },
-  "14d67eed12": {
-   "title": "Nueve leyes de Sanidad en el cajón, pendientes del próximo Gobierno",
-   "url": "https://www.diariomedico.com/medicina/politica/nueve-leyes-sanidad-cajon-pendientes-proximo-gobierno.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-11-28T06:57:00+00:00",
-   "summary": "Política y Normativa cristinaff@uni… Elecciones generales 29-N El resultado de las elecciones de este domingo 29 de noviembre dibujará un nuevo arco parlamentario y unas nuevas Cortes que darán inicio a la siguiente legislatura. Esta que ha finalizado dejando colgados 89 proyectos de ley, entre ellos, nueve en el ámbito de la Sanidad, que el nuevo Gobierno podrá retomar, reescribir o abandonar: Ley de Universalidad…",
+  "aa1ae8a767": {
+   "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
+   "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+   "source": "STAT",
+   "source_id": "statnews",
+   "published": "2026-11-27T16:00:54+00:00",
+   "summary": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns.",
    "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-11/hemiciclo_1500x1000_ligero.jpg",
+   "image": "https://www.statnews.com/wp-content/uploads/2024/08/GettyImages-1763771246-1024x576.jpg",
    "topics": [
-    "salud",
-    "espana"
+    "pharma",
+    "salud"
    ],
-   "score": 5.664,
-   "also": []
+   "score": 5.463,
+   "also": [
+    {
+     "source_id": "reuters",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX293bHdtY3RNdVhHV2o5Y1lFRmYyY3F0M0pHa2lTWTRmY0VsR0tKZmZLWWdxazVtelZjZ2ZHTzc1NUhPTDE5OWJLZ1lJcVRCaWFmQTBaVUlTcEdtWlowb1FpWFdjTUxTaXhWR1Nhdy1yNnJ4d0tmU2R1QXNDZ3dkR3J4ZldHUVFNZXlNRURfczFUNC1JeG1wRk5jaUlRU0RvbmZoVVZUQlRfOU80Z2dtQTV1MHJLa3BC?oc=5",
+     "title": "Vertex Pharma falls after FDA extends review of kidney disease drug"
+    }
+   ]
   },
   "970b3abded": {
    "title": "Dongwoon secures digital medical device GMP certification in South Korea",
@@ -661,7 +767,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.399,
+   "score": 5.384,
    "also": [
     {
      "source_id": "medtech_search",
@@ -683,7 +789,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.376,
+   "score": 5.342,
    "also": []
   },
   "5e96bf815a": {
@@ -699,7 +805,7 @@
     "espana",
     "economia"
    ],
-   "score": 5.337,
+   "score": 5.303,
    "also": []
   },
   "052cfce164": {
@@ -714,7 +820,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.318,
+   "score": 5.292,
    "also": []
   },
   "f6b8d9f553": {
@@ -731,7 +837,7 @@
     "negocios",
     "salud"
    ],
-   "score": 5.247,
+   "score": 5.208,
    "also": []
   },
   "d29fe5823b": {
@@ -747,7 +853,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 5.057,
+   "score": 5.037,
    "also": [
     {
      "source_id": "consalud",
@@ -756,21 +862,6 @@
      "title": "Finaliza el periodo transitorio de RECOPS con más de 340.000 productos sanitarios comunicados"
     }
    ]
-  },
-  "067bcc1c50": {
-   "title": "Detenida una joven de 22 años en Jaca (Huesca) por dar un puñetazo a una concejala de Vox",
-   "url": "https://www.elmundo.es/aragon/2026/11/28/6b0ad255e9cf4ac4118b4570.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-28T13:12:51+00:00",
-   "summary": "Vox emplaza al resto de fuerzas políticas a condenar la agresión Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958714792352.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.052,
-   "also": []
   },
   "7f7fc9eef3": {
    "title": "Addoor firma un acuerdo con Público para gestionar su publicidad nativa",
@@ -784,23 +875,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.942,
-   "also": []
-  },
-  "6afb007d77": {
-   "title": "OpenAI countersues Apple for stealing trade secrets",
-   "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-11-27T23:00:08+00:00",
-   "summary": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 4.927,
+   "score": 4.926,
    "also": []
   },
   "127bfd2860": {
@@ -815,7 +890,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.916,
+   "score": 4.877,
    "also": []
   },
   "8f67a85581": {
@@ -831,13 +906,28 @@
     "medtech",
     "salud"
    ],
-   "score": 4.868,
+   "score": 4.852,
    "also": []
   },
-  "952a8a8241": {
+  "4675c9f38c": {
+   "title": "Chip, cybersecurity stocks attractive post-selloff, market expert says",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UQi1IaHEyb1FpWk1fZmRHUFgzN2NMU01RZVFzVXlqcGROLXlIQXVNVmRFWEtqVFIteHptTW16aDBlZ0cxZVdJOWJwNGE3MGtxT19xdzFIb2FST0pLa1dPWWhlVno5aEk?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-11-27T19:32:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 4.85,
+   "also": []
+  },
+  "2bd008a908": {
    "title": "Mediwhale Announces First FDA 510(k) Clearance for Its Retinal-AI Cardiovascular Risk Assessment Software",
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOd296b1N3bnF3UURHQk8zMTI5VW5CR2EyNEVKMnFJazJTOWVPVC10QlRsQk1zWGFCQ0JXRi13UTY5Nno3SWJjUkRXd1ljUVFxeVo1SURFTjFxbU1nYzNkeG1NVjZkbnJmUHZteTVsYWR3RnllNFRGN1Z0N1NRUTUxVWNHMlgwcHVRRG43Rm1pRVFDbXRid290M2tVTjI5Z19CSi1tRnBDcWpyYnVNOFJXYW9MVHVNYUl2QjFvRmg4bzB0cmJqdlFnZXREcVprelZ5YzFxamM2clJDZHE4RUpfcm81Q0d6WVp6emZhUERsUWpzcVd5VFBrRTBBNjdxYTRPbTFZNkVOMkV5NW1HcnI1TFIyMkhwbkY1aGNXR2g1ajAtcllZRVNXdEZMVVFUT0JHRGV4ZzFkNFk5U0kzVUNvcw?oc=5",
-   "source": "Gwinnett Daily Post",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcjF5dFZ5MDd6NmV5Rk1MakpYQ0I2Qzh0TUxoblAwbnVmUmc1Z3RiVXVJMlFleWM5aWNiQnlUUHNud1ZINGx2QWRKZWpSUVpxalJRUW1pa1Y0T1dXeW9kX0NYRGRjcUM2SlBpLTNmUjZ5c2xpeWpiaE9SYURaQzRGaW9TcXh4ZExrbEJRTGJNOEJGRlV1WjNlSi1pNkdPYlM5VktlaV8ybDZXRG9RU2xYNUJFNHdlU25KSVpfNVkzUmF4LWNYbkVQaGREVzdBLXc3NlNoNy1qY1FxT3Qzb2FEUlpmRExXZmFZamEyR0N6NkFuWXpOZDB2bno0ZXh3YTl2aWlfc3VXZUl3N25YU1JnM0oxM2g?oc=5",
+   "source": "Eastern Progress",
    "source_id": "medtech_search",
    "published": "2026-11-27T14:00:00+00:00",
    "summary": "",
@@ -850,7 +940,7 @@
     "optica",
     "pharma"
    ],
-   "score": 4.833,
+   "score": 4.815,
    "also": []
   },
   "e7a8acdf29": {
@@ -865,7 +955,22 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.785,
+   "score": 4.769,
+   "also": []
+  },
+  "22bfea9b68": {
+   "title": "De la ruta ciclista de Pedro Sánchez con Begoña Gómez al café de Feijóo con Vivas en Ceuta: así pasan los candidatos su jornada de reflexión",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQckRYTm5aUkFER2dvWEhNSEhOUE5kNU16QU1DU3VtYldWMmIwbWkxWjk3X0dmdUQ4UVAzR1pyOHRJa3pPbXBlaDl0bXpLVFZXS2lDV01vUlNiRUNoakZZM0NNNHlLRzFpVVJULXdjY1VWX1JvMTd1V1RGU045SUlRQmNUcFFJNmFFRkM2LWVHdmI0UWJYUWtPdDk4NXlZaGpvaENmWGlOZlF5NTM3OU9YenptQWdicnR2NmFzQ2xPNmJ2d1hTSTJVbGswdjhUb0RVQ1dza2xpQnJ4NG4yeUZFVEtZMnItOVdRSkJpUDY3WDdmWDlITGhqazJmRVc5STB5b0lCWDdsSHhLd2VJMWk0c1AyMlZTQ2ZtQVdqbHhpOFVjZm9CQnZRUUtMSjZyQmdOMWlIV25kNFdmM2PSAaYCQVVfeXFMTWZvNGw2cDhwLVRNUUc0YWpBa3VUMnpzV2VhMUdoUGhEdnRCXzZmaEVqM3BkUFQ1M0xTT1Y5b2E5MmVnTmFZcDdOUHNONHlySHgyalR3YnAyeE5PQk4tUFFkb1pHamg4RTFxdldkY3JCV0l4SXpyTHpzN25IZk1oTnRnZHo4S1NmWVBCdlhtbk1iLURJQmdxNlQ2TnlsaXVmZGtENVIyNHZ6WFVTdFJwNzVGRGhjc25TYUdlWnhQR1lhaTVQLVptdTQ2eENKZ2NmWWZuNE9ocF9Ea2lDbVhSUWs5Z2ktZTVsZlhIbDJ2NlQybUkwWC1oYjVJc0tDRWhqSkl3NUZnbElKXzN5SVBZTmdhY0owWTdRcXVGOC03YzZHbk1ieHFB?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-28T14:17:58+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 4.763,
    "also": []
   },
   "f19a4afedc": {
@@ -881,7 +986,7 @@
     "tech",
     "economia"
    ],
-   "score": 4.763,
+   "score": 4.732,
    "also": []
   },
   "376f3f2785": {
@@ -897,7 +1002,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.692,
+   "score": 4.673,
    "also": []
   },
   "d17a77a55e": {
@@ -912,7 +1017,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.683,
+   "score": 4.649,
    "also": []
   },
   "8d0e7716ce": {
@@ -927,22 +1032,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.585,
-   "also": []
-  },
-  "a7d71b306e": {
-   "title": "Los 20 productos más vendidos ayer en Black Friday que aún siguen rebajados en Amazon",
-   "url": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-productos-mas-vendidos.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-11-28T05:30:00+00:00",
-   "summary": "Reunimos los descuentos más populares que han arrasado entre nuestros lectores en categorías principales como belleza, moda, hogar o tecnología",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/PWQE6QRGARHKLFOMGUAKCT3KKE.png?auth=40a330469bcd2f384d1b0f3c11ffef9792ee7d651e7a844579932dee405d6854",
-   "topics": [
-    "tech"
-   ],
-   "score": 4.52,
+   "score": 4.549,
    "also": []
   },
   "a7fc6c78c5": {
@@ -957,7 +1047,37 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.514,
+   "score": 4.497,
+   "also": []
+  },
+  "a7d71b306e": {
+   "title": "Los 20 productos más vendidos ayer en Black Friday que aún siguen rebajados en Amazon",
+   "url": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-productos-mas-vendidos.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-28T05:30:00+00:00",
+   "summary": "Reunimos los descuentos más populares que han arrasado entre nuestros lectores en categorías principales como belleza, moda, hogar o tecnología",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/PWQE6QRGARHKLFOMGUAKCT3KKE.png?auth=40a330469bcd2f384d1b0f3c11ffef9792ee7d651e7a844579932dee405d6854",
+   "topics": [
+    "tech"
+   ],
+   "score": 4.491,
+   "also": []
+  },
+  "4c72c07150": {
+   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
+   "source": "PuroMarketing",
+   "source_id": "optica_es",
+   "published": "2026-11-26T18:49:03+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.352,
    "also": []
   },
   "3e6f527cbb": {
@@ -973,7 +1093,22 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.318,
+   "score": 4.288,
+   "also": []
+  },
+  "7ec5cc2013": {
+   "title": "Los ópticos-optometristas reclaman su incorporación en el SNS y una estrategia estatal de salud visual",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdGtuakVJZk9jd0V4ZXZ3VWxwamc5cUFTa1ZNU0RtVzhFdGxIZHdGRkR6Wmo0V1MyeXkyTi1WN0FZTlNYTlV5RDVGYzY2YkFFUzdvRS1Bek94cmNDaTBDRG5TT0VKNWo2R1JLOTFrODJCd0J6N0tsSk9HVjBQVzg1OHVmMFFObUZ0aDhGR2xIektQOG9FdDl6YTlWSU5vYjVURjFfTVIzWU5Ob2RyWEVpS254ZjBsSlZZTTBlWGQ5NDRpOTBrNnJobHRGdUJXdmlIbVZsN1JHT2VsVHF0ckE?oc=5",
+   "source": "Infosalus",
+   "source_id": "optica_es",
+   "published": "2026-11-26T12:20:27+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.245,
    "also": []
   },
   "d14adaea61": {
@@ -988,7 +1123,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.218,
+   "score": 4.208,
    "also": []
   },
   "092f5c8112": {
@@ -1003,7 +1138,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.19,
+   "score": 4.164,
    "also": []
   },
   "f80545a51c": {
@@ -1019,7 +1154,22 @@
     "ia",
     "tech"
    ],
-   "score": 4.164,
+   "score": 4.152,
+   "also": []
+  },
+  "5136ae5bd3": {
+   "title": "Exitosa Noticias. . 🔴🔵 #DRStream 👨‍⚕️🩺 | El oftalmólogo Fernando Soito llegó a Dr Stream para compartir importantes recomendaciones sobre el cuidado de la salud visual. Durante su participación, brindó consejos para proteger nuestra vista y destacó la importancia de adoptar buenos hábitos desde la…",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNFRTUGNnQWVacmQ2elpPQXcxWlpMeVJMaUNnUXBtd2VWdGhVU2FUWUhhRS1LOGM2c3lUNlVIcW9zbGR4dWpzRHFFY3daNGZZSXo2U01MeXBEd0xXaFdOY2NZZ1RKVlU2YXZFa0JScUY1UWg4SHR6bW4wR0JYYk5xOG1uUFhSbml6dDladkRTZDlzTF9QWW41U0FGX29PUGpJRm5qZlZNc1Izb2h3RlRiZVdqdk1GbkxxZEpGSWZaLVFWZFU4YTNVU0JjZF90b2hKNkNJZXc2cUUzdlRYOEtqU2o3WHVZT3MxQTJkVg?oc=5",
+   "source": "Facebook",
+   "source_id": "optica_es",
+   "published": "2026-11-26T00:08:57+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.125,
    "also": []
   },
   "9d3c136eca": {
@@ -1035,7 +1185,7 @@
     "ia",
     "salud"
    ],
-   "score": 4.138,
+   "score": 4.122,
    "also": []
   },
   "307f828f05": {
@@ -1067,23 +1217,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.056,
-   "also": []
-  },
-  "3063b7c5b2": {
-   "title": "Golpe de Bruselas a la prioridad nacional de Vox: las medidas de vivienda aprobadas en Valencia vulneran la ley europea",
-   "url": "https://elpais.com/espana/comunidad-valenciana/2026-11-27/golpe-de-bruselas-a-la-prioridad-nacional-de-vox-las-medidas-de-vivienda-aprobadas-en-valencia-vulneran-la-ley-europea.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-11-27T10:30:40+00:00",
-   "summary": "Una ley exige 10 años de empadronamiento para comprar una vivienda protegida cuando la ley europea solo permite dejar un límite de cinco, según una respuesta de la Comisión a Compromís",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/SGS3YC6IPBH27BTP5PIB6ITZOE.JPG?auth=87741b1dcfc3a0f5acaca5a7d27b72683a11c01a272e9df8c449a522084dc7fd",
-   "topics": [
-    "economia",
-    "espana"
-   ],
-   "score": 4.006,
+   "score": 4.055,
    "also": []
   },
   "8876a8e90e": {
@@ -1101,7 +1235,23 @@
     "tech",
     "marketing"
    ],
-   "score": 3.999,
+   "score": 3.998,
+   "also": []
+  },
+  "3063b7c5b2": {
+   "title": "Golpe de Bruselas a la prioridad nacional de Vox: las medidas de vivienda aprobadas en Valencia vulneran la ley europea",
+   "url": "https://elpais.com/espana/comunidad-valenciana/2026-11-27/golpe-de-bruselas-a-la-prioridad-nacional-de-vox-las-medidas-de-vivienda-aprobadas-en-valencia-vulneran-la-ley-europea.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-27T10:30:40+00:00",
+   "summary": "Una ley exige 10 años de empadronamiento para comprar una vivienda protegida cuando la ley europea solo permite dejar un límite de cinco, según una respuesta de la Comisión a Compromís",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/SGS3YC6IPBH27BTP5PIB6ITZOE.JPG?auth=87741b1dcfc3a0f5acaca5a7d27b72683a11c01a272e9df8c449a522084dc7fd",
+   "topics": [
+    "economia",
+    "espana"
+   ],
+   "score": 3.994,
    "also": []
   },
   "4499caf6a2": {
@@ -1117,7 +1267,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.995,
+   "score": 3.994,
    "also": []
   },
   "7853491ba1": {
@@ -1133,22 +1283,22 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.987,
+   "score": 3.985,
    "also": []
   },
-  "bfbd1d96c8": {
-   "title": "El sensor oculto en una muela con el que podrás hablar con la IA sin que nadie te oiga",
-   "url": "https://www.elconfidencial.com/tecnologia/novaceno/2026-11-27/el-sensor-oculto-en-una-muela-con-el-que-podras-hablar-con-la-ia-sin-que-nadie-te-oiga_4474550/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-11-27T18:08:00+00:00",
-   "summary": "Un equipo de la ETH de Zúrich ha creado un aparato que se engancha a una muela y reconoce órdenes dichas en silencio para controlar a la IA",
+  "6c3e34ed31": {
+   "title": "La leve tregua del IPC no enfría la última subida de tipos del BCE del año",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSkk0NnJLWUJpMXhFQ3RpYWFjV1djTTIzZzFwRlo1SlpfMnpWSWRqejR1cFMxOHdQSGJGZS1vWV9iSEN0YkE1QUpmR05WX1JpSnhwUUN3X0hsUjJaOW4tX2NZR3hIUzAzXzgtdVVEelNFRWpOdW5UdUx4N1JoN0ItOG9iSWpqOG93eWhNREtiSUhSeFp4MmhZRlVnaGhOeFdYY3ZBeHZqVmtJTFZ5NnVpa0t3WXhkV2lRSlFuRzlmWXJ2QUN0T2hiLUdscDJBVHd6SkVlQjU3VTdmM1cxdnRVWThvQUNhVnEx0gHTAUFVX3lxTE1IVzY5RGhfN2JLZHhRTmo2MGVDMUxQU2hhLXh4QmNPTzdHLW1uSm1YMm15eE52Sk1HQTJJWVg2MlpScjNDaUFYdHdCNjg0MExZejFncXpYUzcxTFpzYUVoVDFpSVVTQUxlR2xPYmxwdEd0MGtSNXNzQnRleHB5VTAzTGlPN3Z6RlBNOEJ1YVVtVFVrRy1RaXhfSTV5TDFKVHpjcWNzM19DamljdVZxOEV4Ulg4MVpMbjhwQkJIX3BEeXJrcHFmVTE3WF8zQUJlb3JhZ1k?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-27T17:36:40+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/uYLrENVMQBTDTrquQaw4v84Q1qA=/0x0:2272x1187/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffea%2Fc40%2F739%2Ffeac407396c0fb446fe06838db9079a9.jpg",
+   "image": null,
    "topics": [
-    "ia"
+    "economia"
    ],
-   "score": 3.98,
+   "score": 3.936,
    "also": []
   },
   "9907156804": {
@@ -1164,7 +1314,7 @@
     "salud",
     "economia"
    ],
-   "score": 3.926,
+   "score": 3.912,
    "also": []
   },
   "8946d043c4": {
@@ -1197,7 +1347,23 @@
     "marketing",
     "tech"
    ],
-   "score": 3.749,
+   "score": 3.747,
+   "also": []
+  },
+  "3ae89e57fc": {
+   "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RekZvVTFXTjA2S2ljYTJoWlVPRWEwSnA3d05uVG5fRGY0TXFGclhDUVFCZ2pWMS1QdENsb0VlaTdOWHhQQW9mZDhMemhhNG8zRDg1Vkl6YWlCb3Bodlg3M0ZDdUkxTk0?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-11-27T22:12:12+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "economia"
+   ],
+   "score": 3.682,
    "also": []
   },
   "ba0c0a0c98": {
@@ -1212,7 +1378,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.664,
+   "score": 3.653,
    "also": []
   },
   "5faf0e6f19": {
@@ -1227,7 +1393,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.639,
+   "score": 3.629,
    "also": []
   },
   "47fb376d58": {
@@ -1242,7 +1408,7 @@
    "topics": [
     "tech"
    ],
-   "score": 3.622,
+   "score": 3.608,
    "also": []
   },
   "cb961b9b37": {
@@ -1257,7 +1423,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.596,
+   "score": 3.573,
    "also": []
   },
   "8d41e9b628": {
@@ -1273,7 +1439,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.363,
+   "score": 3.362,
    "also": []
   },
   "273a2e446d": {
@@ -1288,7 +1454,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.216,
+   "score": 3.215,
    "also": []
   },
   "7c75ea1438": {
@@ -1303,7 +1469,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.21,
+   "score": 3.209,
    "also": []
   },
   "5ea47e0e9b": {
@@ -1318,23 +1484,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.207,
-   "also": []
-  },
-  "1b1f214221": {
-   "title": "La 'lista de deseos' de las sociedades científicas médicas para el 29N: más inversión, diálogo y reformas",
-   "url": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261127/la-lista-de-deseos-las-sociedades-cientificas-medicas-para-el-mas-inversion-dialogo-reformas/364946_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-11-27T14:45:09+00:00",
-   "summary": "Diferentes instituciones trasladan sus principales reivindicaciones de cara al nuevo Ejecutivo para un mejor funcionamiento del SNS ante la celebración de las elecciones generales Y además: Los pacientes fijan sus prioridades ante el 29N: desbloqueo de la ley y tijeretazo a las listas de espera",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/154472.jpg?p=c:3584:2021:nowe:199:86/w:1706/h:960&h=cDf-MxmZ",
-   "topics": [
-    "salud",
-    "negocios"
-   ],
-   "score": 3.066,
+   "score": 3.194,
    "also": []
   },
   "a10206dbd7": {
@@ -1349,55 +1499,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.993,
-   "also": []
-  },
-  "25e9c6f22c": {
-   "title": "US excess-capacity tariffs put India’s MedTech MSMEs under margin strain",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmRUcU04YlVVMUZXSW9DcFZMaXFnbVhhaWs5eW1seV9ZLVI2SlVocXJsYzNBTlRNeUF5ZGlMQ3hIdEJpNFlBZmZwNHhPOXo3RzJWbWUxakhXZkUyaHJhM091ZWF6cDc4VjNCNC1XeVZCbDRaMjJocnFGWXpBUy15bHp5VHlKSnVzcDI3UnM1QmQ5MVRVZ0luRzZqdVlHZUN5?oc=5",
-   "source": "Medical Buyer",
-   "source_id": "medtech_search",
-   "published": "2026-11-27T02:52:50+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "economia"
-   ],
-   "score": 2.95,
-   "also": []
-  },
-  "aa1ae8a767": {
-   "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-   "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-   "source": "STAT",
-   "source_id": "statnews",
-   "published": "2026-11-27T16:00:54+00:00",
-   "summary": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns.",
-   "ai_summary": null,
-   "image": "https://www.statnews.com/wp-content/uploads/2024/08/GettyImages-1763771246-1024x576.jpg",
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 2.904,
-   "also": []
-  },
-  "079a5a0f6a": {
-   "title": "US tariffs squeeze profit margins of small Indian medical device exporters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNlZLa01TUkpjXzBJSWNUblU4b0xGZDBhMno5SGhjdTZmdjZsRXhxbmMtSzZHZS1qUm54alM1NjRkQ1RlbHBvZGpOdmxZakFyRFZFZUIwcUgydXlraElTTTExd0gtTTloWERweVg1dGg3Y1JuOXUtaThibEJyQnFWbHBRVjZHQ3d3bVJhRHY5TV90V3BKYzVRWXRNVmVKX09Gelc4?oc=5",
-   "source": "FlipItMoney",
-   "source_id": "medtech_search",
-   "published": "2026-11-26T15:57:18+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "economia"
-   ],
-   "score": 2.785,
+   "score": 2.985,
    "also": []
   },
   "2704af33d4": {
@@ -1413,7 +1515,7 @@
     "negocios",
     "salud"
    ],
-   "score": 2.773,
+   "score": 2.763,
    "also": []
   },
   "9fba509ad9": {
@@ -1428,7 +1530,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.745,
+   "score": 2.736,
    "also": []
   },
   "613c31fc87": {
@@ -1443,7 +1545,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.514,
+   "score": 2.506,
    "also": []
   },
   "c066f371be": {
@@ -1458,7 +1560,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.458,
+   "score": 2.45,
    "also": []
   },
   "0d4c84f873": {
@@ -1473,22 +1575,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.445,
-   "also": []
-  },
-  "f76f72d3a1": {
-   "title": "Select IOLs remotely, decrease stress with Veracity planner",
-   "url": "https://www.healio.com/news/ophthalmology/20261125/select-iols-remotely-decrease-stress-with-veracity-surgery-planner-surgeon-says",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-11-25T19:00:00+00:00",
-   "summary": "NEW ORLEANS — The Veracity surgery planner from Zeiss can increase efficiency in the OR by allowing ophthalmologists to select IOLs remotely, while reducing transcription errors and providing IOL power calculations, according to a speaker. At the American Academy of Ophthalmology Meeting, I. Paul Singh, MD, of the Eye Centers of Racine & Kenosha, overviewed the benefits of the tool for cataract surgeons. Veracity,…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1126_aao_singh_og.jpg?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 2.304,
+   "score": 2.437,
    "also": []
   },
   "84dff3e706": {
@@ -1503,52 +1590,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 1.648,
-   "also": []
-  },
-  "5d0ab52295": {
-   "title": "GLP-1 RAs and NAION Pt 2: Nocturnal hypotension and the same-day workup",
-   "url": "https://www.optometrytimes.com/view/glp-1-ras-and-naion-pt-2-nocturnal-hypotension-same-day-workup",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-11-27T18:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 1.324,
-   "also": []
-  },
-  "2a998a791d": {
-   "title": "Study sets choroidal thickness percentiles for pediatric patients aged 6 to 9",
-   "url": "https://www.optometrytimes.com/view/study-sets-choroidal-thickness-percentiles-pediatric-patients-aged-6-to-9",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-11-27T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 1.22,
-   "also": []
-  },
-  "ff1920b6e5": {
-   "title": "OPGx-RDH12 enters clinic with first patient dosed in RDH12-LCA",
-   "url": "https://www.ophthalmologytimes.com/view/opgx-rdh12-enters-clinic-with-first-patient-dosed-in-rdh12-lca",
-   "source": "Ophthalmology Times",
-   "source_id": "ophthalmologytimes",
-   "published": "2026-11-27T12:30:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 1.115,
+   "score": 1.643,
    "also": []
   },
   "c2193df545": {
@@ -1580,7 +1622,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.834,
+   "score": 1.833,
    "also": []
   },
   "77cf6c3edf": {
@@ -1628,7 +1670,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 81,
+   "count": 82,
    "ok": true,
    "errors": []
   },
@@ -1644,12 +1686,11 @@
    "id": "eleconomista",
    "name": "elEconomista",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
+   "count": 100,
+   "ok": true,
    "errors": [
     "https://www.eleconomista.es/rss/rss-portada.php: HTTPError: HTTP Error 403: Forbidden",
-    "https://www.eleconomista.es/rss/rss-empresas.php: HTTPError: HTTP Error 403: Forbidden",
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
+    "https://www.eleconomista.es/rss/rss-empresas.php: HTTPError: HTTP Error 403: Forbidden"
    ]
   },
   {
@@ -1704,11 +1745,9 @@
    "id": "reuters",
    "name": "Reuters",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "count": 99,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "optometrytimes",
@@ -1721,10 +1760,12 @@
   {
    "id": "visionmonday",
    "name": "Vision Monday",
-   "via": "rss",
-   "count": 10,
+   "via": "google-news",
+   "count": 6,
    "ok": true,
-   "errors": []
+   "errors": [
+    "https://www.visionmonday.com/rss/latest-news/: TimeoutError: The read operation timed out"
+   ]
   },
   {
    "id": "healio_eye",
@@ -1746,11 +1787,9 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "count": 34,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "marketingdirecto",
@@ -1838,9 +1877,7 @@
    "via": "google-news",
    "count": 0,
    "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   {
    "id": "fiercepharma",
@@ -1870,7 +1907,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 53,
+   "count": 52,
    "ok": true,
    "errors": []
   },
