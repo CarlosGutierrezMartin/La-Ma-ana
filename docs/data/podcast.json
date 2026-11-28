@@ -1,6 +1,364 @@
 {
  "episodes": [
   {
+   "date": "2026-11-28",
+   "file": "2026-11-28.mp3",
+   "title": "La Mañana: Estrategia publicitaria, IA en sanidad y avances en tecnología médica",
+   "duration": 354,
+   "bytes": 2832353,
+   "published": "2026-11-28T14:27:02.990008+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "8d0e7716ce",
+    "376f3f2785",
+    "970b3abded",
+    "98806677e7",
+    "a7fc6c78c5",
+    "895ea84045",
+    "3affa96199",
+    "b18ee0545c",
+    "765ab0a36b",
+    "307f828f05",
+    "8946d043c4",
+    "86e17d6a37"
+   ],
+   "story_items": [
+    {
+     "id": "8d0e7716ce",
+     "relevance": 62,
+     "title": "Takeaways from this week in optometry: November 23-27",
+     "url": "https://www.optometrytimes.com/view/takeaways-from-this-week-in-optometry-november-23-27",
+     "source": "Optometry Times",
+     "source_id": "optometrytimes",
+     "published": "2026-11-28T11:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 4.585,
+     "also": []
+    },
+    {
+     "id": "376f3f2785",
+     "relevance": 63,
+     "title": "La directora de la EMA insta a combatir la desinformación vacunal desde la empatía",
+     "url": "https://diariofarma.com/2026/11/27/la-directora-de-la-ema-insta-a-combatir-la-desinformacion-vacunal-desde-la-empatia",
+     "source": "Diariofarma",
+     "source_id": "diariofarma",
+     "published": "2026-11-27T16:14:55+00:00",
+     "summary": "La directora ejecutiva de la Agencia Europea de Medicamentos, advierte que el éxito de la regulación sanitaria depende de la confianza pública, y reclamó nuevas vías para trasladar la evidencia sobre las vacunas a la ciudadanía.",
+     "image": "https://diariofarma.com/wp-content/uploads/2023/05/Emer-Cooke-EMA-1200x800.jpg",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 4.692,
+     "also": []
+    },
+    {
+     "id": "970b3abded",
+     "relevance": 73,
+     "title": "Dongwoon secures digital medical device GMP certification in South Korea",
+     "url": "https://www.medicaldevice-network.com/news/dongwoon-medical-device-gmp-certification-korea/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-11-27T09:16:49+00:00",
+     "summary": "South Korea's MFDS has granted digital medical device manufacturing GMP certification to Dongwoon Anatech for its D-SaLife saliva-based glucose monitoring system. The post Dongwoon secures digital medical device GMP certification in South Korea appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 5.399,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "Medical Device Network",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVVZXdi10am56QmJUM3pjbnlsNTFIWDBUTHc0bEVPdWhuTG91OWpqbk9uN3RvM095SGRtZE5QUHh1TjF2cHRWdF95cVVjTk9neTk4elVwT2RfSkRQU0lZU3FUZm1KSHlGY0NhcnJZZzFYTnpjZm1TemZLWTJSUFhibzRXMzNZblJmVzVNV0ltNEhfWlUxTXc?oc=5",
+       "title": "Dongwoon secures digital medical device GMP certification in Korea"
+      }
+     ]
+    },
+    {
+     "id": "98806677e7",
+     "relevance": 100,
+     "title": "La relevancia de la estrategia en el marketing no languidece en la era de la IA",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/relevancia-estrategia-marketing-no-languidece-era-ia",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-11-28T09:00:00+00:00",
+     "summary": "La mitad de los estrategas califica de sólida su influencia en los CMO y los directivos de marketing, frente al 41% que decía lo propio en 2025. La entrada La relevancia de la estrategia en el marketing no languidece en la era de la IA se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia"
+     ],
+     "score": 7.422,
+     "also": []
+    },
+    {
+     "id": "a7fc6c78c5",
+     "relevance": 61,
+     "title": "La campaña electoral a través de las redes sociales: estos son los partidos con más seguidores",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/campana-electoral-redes-sociales-estos-son-partidos-seguidores",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-11-27T15:58:13+00:00",
+     "summary": "Un estudio de Metricool revela que las cuentas políticas con más seguidores no son necesariamente las que generan mayor engagement. La entrada La campaña electoral a través de las redes sociales: estos son los partidos con más seguidores se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 4.514,
+     "also": []
+    },
+    {
+     "id": "895ea84045",
+     "relevance": 97,
+     "title": "AI agents are coming for big business",
+     "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "source_id": "ft",
+     "published": "2026-11-28T05:00:14+00:00",
+     "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 7.19,
+     "also": []
+    },
+    {
+     "id": "3affa96199",
+     "relevance": 96,
+     "title": "“Hemos construido el sistema sanitario en torno a la espera, pero la IA no pide cita”",
+     "url": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261128/hemos-construido-el-sistema-sanitario-en-torno-la-espera-pero-ia-no-pide-cita/366915_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-11-28T13:48:27+00:00",
+     "summary": "Carlos Blanco, cofundador de EpistemAI, ha puesto ante los directivos reunidos en Toledo la magnitud de una realidad: la IA es la mayor desintermediación de acceso a la tecnología que ha surgido nunca y se ha colado ya por las rendijas del sistema, sin pedir permiso ni cita previa.",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/160806.jpg?p=w:1706/h:960&h=pU-8l_uw",
+     "topics": [
+      "ia",
+      "salud"
+     ],
+     "score": 7.158,
+     "also": []
+    },
+    {
+     "id": "b18ee0545c",
+     "relevance": 95,
+     "title": "Cuando blindar el sistema lo hace caer: cómo la inteligencia artificial está acelerando los fallos tecnológicos en EE UU",
+     "url": "https://elpais.com/us/2026-11-28/cuando-blindar-el-sistema-lo-hace-caer-como-la-inteligencia-artificial-esta-acelerando-los-fallos-tecnologicos-en-ee-uu.html",
+     "source": "El País",
+     "source_id": "elpais",
+     "published": "2026-11-28T09:30:00+00:00",
+     "summary": "La IA ayuda a encontrar puntos vulnerables en los sistemas de software, pero a un ritmo difícil de manejar por la maltrecha infraestructura estadounidense",
+     "image": "https://imagenes.elpais.com/resizer/v2/ZMIPK4BWI5J4LKRBHULW522YNI.jpg?auth=f13873105ae78efa298c36692139dfcb6715d26d7f5ff4ec0c4857f469899a2d",
+     "topics": [
+      "ia"
+     ],
+     "score": 7.069,
+     "also": []
+    },
+    {
+     "id": "765ab0a36b",
+     "relevance": 82,
+     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-11-28T14:00:00+00:00",
+     "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+     "image": null,
+     "topics": [
+      "ia",
+      "negocios"
+     ],
+     "score": 6.097,
+     "also": []
+    },
+    {
+     "id": "307f828f05",
+     "relevance": 55,
+     "title": "Large Quantitative Models Move AI From Answers to Analysis",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rcXV1NzVjTFBNZ0w1VmM1ZXotbnZZNm9WTWswMkNJSnJoQlV5clBpUTFhRVp6elZwR1RoQWNMZXVXUlViaTB3SG5IZzBCM0g5Y1F5NzhON01MS1d4aktBazMtekRtWExCekg1eUFrZHZUcklUWEJMN1R5WHVQdw?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-11-23T16:14:29+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 4.056,
+     "also": []
+    },
+    {
+     "id": "8946d043c4",
+     "relevance": 52,
+     "title": "KubeCon North America 2026 — “Cloud-Native Without Limits”",
+     "url": "https://www.forrester.com/blogs/kubecon-north-america-2026-cloud-native-without-limits/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-11-24T14:41:18+00:00",
+     "summary": "It’s no surprise that KubeCon North America 2026 focused on agentic AI, as nearly everything has this year. Among 9,000 attendees in Salt Lake City, Utah, what stood out was the level of collaboration among IT giants, traditional open-source companies, and even chipmakers. Contributions from large technology companies are not new, but the roundtable discussions […]",
+     "image": null,
+     "topics": [
+      "tech",
+      "marketing"
+     ],
+     "score": 3.869,
+     "also": []
+    },
+    {
+     "id": "86e17d6a37",
+     "relevance": 13,
+     "title": "Tribute to Nina Stimson",
+     "url": "https://nicholashallcompany.wordpress.com/2026/11/23/tribute-to-nina-stimson/",
+     "source": "Nicholas Hall",
+     "source_id": "nicholashall",
+     "published": "2026-11-23T11:12:43+00:00",
+     "summary": "Nicholas Hall Writes: It is with the greatest sadness that we pay tribute to our dear friend and colleague, Nina Stimson – Executive Vice President and Member of the Supervisory Board of The Nicholas Hall Group of Companies – who has died unexpectedly at the age of 79 years. We understand that Nina’s death was peaceful […]",
+     "image": "https://1.gravatar.com/avatar/7a63ca6d19dc5f755f1ff0087d8b42384951a1e94b57dc962c06d84fc80e6559?s=96&d=identicon&r=G",
+     "topics": [
+      "pharma"
+     ],
+     "score": 1.001,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diariofarma, El País, Financial Times, Forrester, Gartner, Marketing Directo, Medical Device Network, Nicholas Hall, Optometry Times, Redacción Médica, TechCrunch. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es sábado 28 de noviembre de 2026 y les damos la bienvenida a La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según ha publicado la revista Optometry Times, el especialista James Deom ha planteado una hipótesis sobre cómo la hipotensión nocturna y los fármacos antihipertensivos no ajustados durante la pérdida de peso pueden incidir en nervios ópticos vulnerables."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En esta misma publicación se aborda el protocolo de evaluación de imagen y respuesta rápida el mismo día para pacientes que toman análogos del receptor GLP-uno y sufren una pérdida repentina de visión, además de revisar casos de oclusión binasal."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En información sobre la industria farmacéutica, Diariofarma recoge la intervención de la directora ejecutiva de la Agencia Europea de Medicamentos, Emer Cooke, en un taller celebrado en Ámsterdam."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Cooke ha instado a combatir la reticencia hacia las vacunas en la Unión Europea comunicando desde la empatía. Recordó que los programas de inmunización han salvado al menos ciento cincuenta y cuatro millones de vidas en cincuenta años y advirtió de que la reticencia vacunal amenaza los avances en la salud pública."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de los dispositivos médicos, la publicación Medical Device Network informa de que el Ministerio de Seguridad de Alimentos y Medicamentos de Corea del Sur ha otorgado la certificación de buenas prácticas de fabricación digital a Dongwoon Anatech."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esta certificación avala su sistema D-SaLife, un dispositivo en desarrollo desde 2017 que evalúa los niveles de glucosa mediante saliva en lugar de sangre. La empresa prevé obtener la aprobación surcoreana en 2027 y el registro de la FDA estadounidense en 2029."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos al sector del marketing. Según refleja el informe The Future of Strategy 2026 publicado por Marketing Directo a partir de un estudio de WARC a cuatrocientos ochenta y nueve estrategas, el optimismo ha regresado a la disciplina."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El documento señala que el sesenta y seis por ciento de los estrategas consultados ve motivos para el optimismo. La mitad considera que su influencia sobre los directores de marketing es sólida, frente al cuarenta y uno por ciento registrado en 2025."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sin embargo, el informe advierte sobre el impacto de la tecnología. El cincuenta y seis por ciento de estos profesionales teme que la inteligencia artificial acabe reemplazando su papel en el futuro, lo que supone un incremento de quince puntos respecto al año anterior."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además, según WARC, el cincuenta y siete por ciento cree que la estrategia necesita mejorar sus modelos de remuneración y cerca del ochenta por ciento reclama pruebas más sólidas que demuestren el impacto directo de su labor en los resultados del negocio."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos en Marketing Directo con un análisis de la plataforma Metricool sobre la campaña en Instagram para las elecciones generales del veintinueve de noviembre, realizado sobre mil trescientas setenta publicaciones de treinta y tres cuentas políticas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El estudio revela que siete de cada diez contenidos publicados son vídeos en formato reel. Vox lidera en número de seguidores con uno coma dos millones, mientras que en los perfiles de candidatos Pedro Sánchez encabeza la lista con dos coma cuatro millones."
+    },
+    {
+     "speaker": "Álex",
+     "text": "No obstante, Metricool indica que los seguidores no garantizan interacción. En partidos, Esquerra Republicana lidera el compromiso con un cuatro coma cincuenta y tres por ciento, mientras que entre candidatos Ada Colau encabeza la clasificación con un nueve coma veinticinco por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el terreno de la inteligencia artificial, según adelanta Financial Times, la adopción de agentes de inteligencia artificial en las grandes empresas está lista para intensificar la competencia dentro del sector corporativo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El periódico precisa que, pese al potencial de esta tecnología para transformar procesos de negocio, los usuarios y directivos mantienen cautela a la hora de ceder excesivo control o compartir información confidencial."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Sobre esta misma tecnología en la sanidad, Redacción Médica informa del XVIII Encuentro Global de Directivos de la Salud, donde intervino Carlos Blanco, consejero delegado de BioBrains y experto del comité ético del Hospital Clínico San Carlos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Blanco explicó que ChatGPT ha pasado de cuatrocientos millones de usuarios en febrero de 2025 a novecientos millones un año después. Destacó que ocho de cada diez médicos usan inteligencia artificial generativa y uno de cada seis lo hace de forma habitual."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El experto citó estudios publicados en JAMA que indican que el uso de escribas de inteligencia artificial ahorra dieciséis minutos diarios por clínico, y presentó soluciones desarrolladas en el Sermas que reducen dos minutos por consulta al procesar listas de fármacos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por su parte, un informe publicado por El País analiza cómo los sistemas de inteligencia artificial están acelerando los fallos tecnológicos en las infraestructuras de Estados Unidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El texto explica que la inteligencia artificial ayuda a detectar vulnerabilidades en el software a una velocidad que resulta difícil de gestionar para las infraestructuras actuales, provocando caídas del sistema en el intento de blindarlas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el plano internacional, según reporta TechCrunch, la firma japonesa Sakana AI comenzará este mes el desarrollo de su modelo fundacional denominado Sawara, con la meta de lanzar una versión reducida a principios de 2027."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El consejero delegado de la empresa, David Ha, ha afirmado que el objetivo es respaldar los sectores industrial y manufacturero de Japón, además de proveer soluciones de ciberseguridad locales ante la dependencia de modelos de Estados Unidos y China."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasando al análisis de mercado, un informe de la consultora Gartner señala que los grandes modelos cuantitativos están trasladando el uso de la inteligencia artificial desde la generación de respuestas hacia el análisis profundo de datos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En esta misma línea de análisis, una evaluación de la consultora Forrester sobre el congreso KubeCon reflexiona sobre cómo la inteligencia artificial nativa de la nube se ha consolidado como infraestructura clave."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Forrester indica que la demanda ejecutada por agentes ya supera a los procesos generados por humanos, lo que desplaza el foco del sector desde el entrenamiento de modelos hacia la gestión operativa de flotas de agentes."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Para terminar, según publica la firma de análisis Nicholas Hall, la compañía ha rendido tributo a su vicepresidenta ejecutiva Nina Stimson, fallecida a los setenta y nueve años tras casi cuatro décadas de labor en la investigación del mercado farmacéutico."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Gracias por su atención y les esperamos mañana en nuestra próxima edición de La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-11-27",
    "file": "2026-11-27.mp3",
    "title": "La Mañana del 27 de noviembre de 2026",
