@@ -1,6 +1,278 @@
 {
  "episodes": [
   {
+   "date": "2026-11-29",
+   "file": "2026-11-29.mp3",
+   "title": "La Mañana: Inteligencia Artificial, Sanidad y Análisis de Mercado",
+   "duration": 151,
+   "bytes": 1211281,
+   "published": "2026-11-29T14:20:21.739797+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "b5a2db6140",
+    "1833d2e728",
+    "965896b08f",
+    "9d7f6a7407",
+    "4499caf6a2",
+    "e5dc0423a2",
+    "f411ba12a8",
+    "691098b373",
+    "82207b1291",
+    "8dc114fd2b"
+   ],
+   "story_items": [
+    {
+     "id": "b5a2db6140",
+     "relevance": 54,
+     "title": "Más de 230 oftalmólogos se forman en el uso responsable de la inteligencia artificial en la práctica clínica",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVTJjV19Mc2lLQU9HazdVWDYwM2JoeThKVEdWeXNkdEZVc21uUS1KcXd6QUhuUllhWE1FcFo3c1VnS0tBVTBlVi1GclBROFFYd0lxbVJjOElKQTdaQ0E0MG1iVXVMYktxdFJoY3hqV2o1WGpUUHVLLXFtUHpUbDR6eUttVHk5YmVGVkdpbFV0bUh6bkg5YkZzS190S3M3MDQtMjN6dWNPSkFiUWFsSTZzT1RDd3ZFdi1NNTFqalNINnRLM2JDUUFndkh0Y24zeWwyWEhfaFV3eWRmRGNE0gHcAUFVX3lxTE1VMmNXX0xzaUtBT0drN1VYNjAzYmh5OEpUR1Z5c2R0RlVzbW5RLUpxd3pBSG5SWWFYTUVwWjdzVWdLS0FVMGVWLUZyUFE4UVh3SXFtUmM4SUpBN1pDQTQwbWJVdUxiS3F0UmhjeGpXajVYalRQdUstcW1QelRsNHp5S21UeTliZUZWR2lsVXRtSHpuSDliRnNLX3RLczcwNC0yM3p1Y09KQWJRYWxJNnNPVEN3dkV2LU01MWpqU0g2dEszYkNRQWd2SHRjbjN5bDJYSF9oVXd5ZGZEY0Q?oc=5",
+     "source": "El Debate",
+     "source_id": "optica_es",
+     "published": "2026-11-29T10:56:34+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica",
+      "ia"
+     ],
+     "score": 5.601,
+     "also": []
+    },
+    {
+     "id": "1833d2e728",
+     "relevance": 79,
+     "title": "FinancialContent - GE HealthCare’s icometrix aims to advance multiple sclerosis assessment and tumor segmentation with U.S. FDA 510(k) submission of expanded icobrain capabilities",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOUk9FUXhjeEpyWnpjdFpib1VuRTBqS3AzZmVHT2ZYMzd6cEdxVC1SRVpSdWVCWWtLM2liWTQtSDhUdUdwQ1FZUldaYzJ5Wlo1VjJiWXp0Y3NJQV9hTk5GNXpIWl9OVGRtT016UmFodldHRDdJVW1BTzRNTUpmSEltZ3RfZkZvaUloN3doMjdnX0x5a0Zyck1ReEczVWpOTkh4a3ZTVXI1aUdSelgxQ0liRzQzeE5wZ3lhY2xIak9TZGtXcWpzRWtUclp6ZGNlb1FPOGwwWmVrWWhOUHJEY3ZnNzFrcW1BTFRvN0NSbUxHUVlhd2pzWnNKSzdRdVRqN2RMeEJBZ3lMaC1PRjJNMWFUZmgtN0l1VDE3Y0ltRXBST2xaYUl0Q3lDUkktM2U5TWE4NW5zWlBXTkpNVFpZb3RWdExhcTFsTDNxZlE?oc=5",
+     "source": "FinancialContent",
+     "source_id": "medtech_search",
+     "published": "2026-11-29T13:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "medtech",
+      "pharma",
+      "salud"
+     ],
+     "score": 8.247,
+     "also": []
+    },
+    {
+     "id": "965896b08f",
+     "relevance": 68,
+     "title": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlBicnRsU2dPVU9XMVQ1V05BanRTNVZzRnZaRldRTTRMd2d1aVhobDZURVBZdV95MTRCR2VLTS0tbVlqQ2ZwcHpUSnVPS2dWdU92U2hENkFQZWxkMjkxcklCNEM4S3B6dElsbld3SjFCX0Z1R3BMSmo4aUszZlFidWFId19uX2xYRWxhaDBXa0pabVN3U0M4dXcxdW8yR2VLSzNfSy1heHp2UnRJUTVlM1JSM0lnZnpyOU1qTFJrNlV0Rm8?oc=5",
+     "source": "Fierce Pharma (marketing)",
+     "source_id": "fiercepharma",
+     "published": "2026-11-29T06:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 7.13,
+     "also": []
+    },
+    {
+     "id": "9d7f6a7407",
+     "relevance": 54,
+     "title": "UK hospital completes world-first implantation of new Medtronic pacemaker",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXgySjE5Q3JLNE8tWE9oTnJYcHRxS1pSazZtSGtFOTBQd09IOTlKYUNPaWdxZE1TaW5laTFsUGhXOUhKNjVQV2RoaUdVVGZWdHFhc25FSm5lY2loVmpkSUpjN2h6aVdnUENFakhPTzdGaGFlZEllNjRiOGo1a2NtMmlTTUpwWmJSWEIyODJzUG9HbVhWdEFaWlZmQmtJZ1l6TGFvWVhBVXp4Ym1OSTZXMVZfdlBaNWtZ?oc=5",
+     "source": "Medical Device Network",
+     "source_id": "medtech_search",
+     "published": "2026-11-27T14:23:14+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "medtech",
+      "salud"
+     ],
+     "score": 5.656,
+     "also": []
+    },
+    {
+     "id": "4499caf6a2",
+     "relevance": 38,
+     "title": "Microsoft Ignite 2026 — A Promise To Do Better",
+     "url": "https://www.forrester.com/blogs/microsoft-ignite-2026-a-promise-to-do-better/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-11-24T14:40:01+00:00",
+     "summary": "This year’s Ignite was all about shoring up trust and reliability. Unlike last year, which focused heavily on a fictitious frontier company for examples, Microsoft brought to the stage Accenture, Alaska Airlines, BlackRock, BNY, Chevron, Publicis Groupe, Unilever, and others. These companies lent real-world credence to the idea that Microsoft remains a trusted enterprise partner […]",
+     "image": null,
+     "topics": [
+      "tech",
+      "marketing"
+     ],
+     "score": 3.98,
+     "also": []
+    },
+    {
+     "id": "e5dc0423a2",
+     "relevance": 100,
+     "title": "¿Se puede confiar en la inteligencia artificial (IA) para seguir una dieta saludable?",
+     "url": "https://www.diariomedico.com/medicina/opinion/confiar-inteligencia-artificial-ia-seguir-dieta-saludable.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2026-11-29T07:00:00+00:00",
+     "summary": "Opinión saradomingo Tribuna Cada vez más personas recurren a la inteligencia artificial (IA) para planificar su alimentación, pero los especialistas en Nutrición piden cautela. Se hace una revisión de las implicaciones nutricionales que puede acarrear el seguimiento de una dieta a través de la IA y sus consecuencias. No podemos negarlo, es una revolución. La llegada de la IA está suponiendo un cambio tan profundo…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-11/comida-ia.jpg",
+     "topics": [
+      "ia",
+      "salud"
+     ],
+     "score": 10.411,
+     "also": []
+    },
+    {
+     "id": "f411ba12a8",
+     "relevance": 87,
+     "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+     "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "source_id": "ft",
+     "published": "2026-11-29T05:00:11+00:00",
+     "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 9.096,
+     "also": []
+    },
+    {
+     "id": "691098b373",
+     "relevance": 72,
+     "title": "Sí, debemos sentir pánico por la IA",
+     "url": "https://elpais.com/ideas/2026-11-29/si-debemos-sentir-panico-por-la-ia.html",
+     "source": "El País",
+     "source_id": "elpais",
+     "published": "2026-11-29T04:30:00+00:00",
+     "summary": "Imaginemos un ordenador que construye otro ligeramente más inteligente, que, a su vez, construye otro aún más inteligente. Y así, cada vez más deprisa, hasta que ningún humano puede comprender ni controlar lo que ocurre. Es lo que sucede con la inteligencia artificial: la tecnología progresa a un ritmo exponencial, ahora que se cumplen cuatro años del lanzamiento de ChatGPT, y los riesgos extremos están a la vuelta…",
+     "image": "https://imagenes.elpais.com/resizer/v2/WV34KGAUMFBADGKI275DAH7MKA.jpg?auth=f445c27cac21fb9978b4c210d4997c3cdc22b96e0d8983d23a9e6ff6ded368f8",
+     "topics": [
+      "ia"
+     ],
+     "score": 7.502,
+     "also": []
+    },
+    {
+     "id": "82207b1291",
+     "relevance": 71,
+     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-11-28T20:45:00+00:00",
+     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 7.434,
+     "also": []
+    },
+    {
+     "id": "8dc114fd2b",
+     "relevance": 17,
+     "title": "Gartner Survey Reveals Only 35% of Australians Trust Government Organizations to Protect Their Personal Data",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdjlzc3FnUlJ3MlhNYzVuRUk4YWp4SkNBNXdFRzZXLXh4SU8tQ0JqczBNaWFqYXNGYjUzZy1wYkYtVU85c2JaanRadVBvZ3ZRUHNhODJkR1Z1dnNtdTJXeDVaTUxwSTJUZ3lfODhpS1V4MVpmREJHUlg0ZnJsd1ZDSVVHSThXR21xMWVpdElsbzBtcGQzNWRuUXZxQXA5dngxYUsxNEQ4RzJyTnRsUE9KZ2V1Y3Q4ZS1nS3JMQmtFd29sZHdlckZkcjdHUllTTTBHcHdZS0IwS2JKZmhQSVN5WkxUOUFMZEhTZUdTZXV2MERhc1JXdFRIdXhGX0lBaUVf?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-11-26T00:53:14+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 1.816,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diario Médico, El Debate, El País, Fierce Pharma (marketing), Financial Times, FinancialContent, Forrester, Gartner, Medical Device Network, TechCrunch. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es domingo veintinueve de noviembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Empezamos con óptica y optometría. Según El Debate, más de doscientos treinta oftalmólogos se forman en el uso responsable de la inteligencia artificial en la práctica clínica."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la industria farmacéutica. FinancialContent informa que GE HealthCare ha presentado una solicitud ante la Administración de Alimentos y Medicamentos de Estados Unidos para ampliar las capacidades de icobrain, con el fin de avanzar en la evaluación de la esclerosis múltiple y la segmentación de tumores."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Y en más noticias farmacéuticas, según Fierce Pharma, con la temporada de gripe en pleno apogeo, los fabricantes de vacunas GSK, CSL Seqirus y Sanofi buscan impulsar la vacunación en Estados Unidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Cambiamos a dispositivos médicos. Medical Device Network señala que un hospital del Reino Unido ha completado el primer implante a nivel mundial de un nuevo marcapasos de Medtronic."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos en marketing y publicidad con un análisis de Forrester sobre el evento Microsoft Ignite dos mil veintiséis. El encuentro se centró en la confianza y fiabilidad, incorporando a empresas como Accenture, Alaska Airlines y Unilever."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El evento también abordó la transparencia y reducción de costes en la era de los agentes de inteligencia artificial, además de presentar Microsoft IQ y nuevas medidas de seguridad."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La noticia principal de hoy, según Diario Médico, plantea la cuestión de si se puede confiar en la inteligencia artificial para seguir una dieta saludable."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Es el tema central de la jornada por su impacto directo en la salud y la práctica clínica actual."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos con inteligencia artificial. El Financial Times publica que el jefe de Google DeepMind afirma que el reciente salto en las capacidades de la inteligencia artificial proviene de la automejora."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Kavukcuoglu declaró al Financial Times que el éxito de sus últimos modelos sitúa al grupo nuevamente como líder en inteligencia artificial de frontera."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En El País leemos que la tecnología progresa a un ritmo exponencial cuando se cumplen cuatro años del lanzamiento de ChatGPT, planteando riesgos extremos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "TechCrunch informa que Anthropic ha negado que su chatbot Claude esté entrenado para sabotear el trabajo, respondiendo a acusaciones de varios usuarios y fundadores."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Representantes de Anthropic indicaron que el modelo comete errores pero no realiza sabotajes, aunque el debate sobre su comportamiento sigue abierto en la comunidad tecnológica."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Terminamos con un análisis de mercado. Según una encuesta de Gartner, solo el treinta y cinco por ciento de los australianos confía en las organizaciones gubernamentales para proteger sus datos personales."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Hasta aquí la actualidad de hoy."
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "file": "2026-11-28.mp3",
    "title": "La Mañana: Estrategia publicitaria, IA en sanidad y avances en tecnología médica",
