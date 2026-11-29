@@ -1,11 +1,11 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T14:36:03.714297+00:00",
+ "generated_at": "2026-11-29T15:53:32.615624+00:00",
  "stats": {
-  "fetched": 1770,
-  "fresh": 470,
-  "stories": 435,
-  "selected": 81
+  "fetched": 1778,
+  "fresh": 471,
+  "stories": 434,
+  "selected": 84
  },
  "brief": null,
  "ai_model": null,
@@ -15,20 +15,20 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
+    "9b58835641",
     "e5dc0423a2",
     "8d60663796",
     "f411ba12a8",
     "7cc80b3bc0",
-    "1833d2e728",
-    "691098b373",
+    "c2eb78863d",
     "8175d8d6df",
+    "82207b1291",
     "965896b08f",
     "398765f0f2",
     "46c09c563b",
     "73c6729c67",
     "3c2333d207",
-    "dd283a5f82",
-    "98806677e7",
+    "1bc4dcc438",
     "4f775fe131"
    ]
   },
@@ -43,7 +43,6 @@
     "691098b373",
     "f2be24a804",
     "032499b24b",
-    "98806677e7",
     "46c09c563b",
     "3806d905ec",
     "5abb7c7837",
@@ -51,7 +50,8 @@
     "8876a8e90e",
     "765ab0a36b",
     "cfe1d18872",
-    "db3e3cb3d4"
+    "db3e3cb3d4",
+    "f3f14a90c4"
    ]
   },
   {
@@ -65,12 +65,12 @@
     "5abb7c7837",
     "aacb3449ec",
     "c2862d0f60",
-    "04a639a6d4",
-    "c01b88730b",
     "f2be24a804",
+    "c01b88730b",
     "494932882d",
     "8876a8e90e",
-    "cfe1d18872"
+    "cfe1d18872",
+    "840f7c723d"
    ]
   },
   {
@@ -85,11 +85,11 @@
     "b016708e68",
     "765ab0a36b",
     "7b97de8bac",
-    "d17a77a55e",
     "1c648f8f7e",
     "4f4c7ada36",
     "bbff063a17",
-    "2a226a3b83"
+    "c2193df545",
+    "924648e57b"
    ]
   },
   {
@@ -103,10 +103,10 @@
     "398765f0f2",
     "a9b29f34d1",
     "0b34c1427a",
-    "0acb296f15",
+    "098434ac6c",
     "fd0ecaee5f",
-    "a4b17a701f",
-    "a5bf2efcd8"
+    "a5bf2efcd8",
+    "0785ed43e9"
    ]
   },
   {
@@ -116,13 +116,13 @@
    "items": [
     "0b34c1427a",
     "7cc80b3bc0",
-    "dd283a5f82",
     "2ddfcbe54a",
     "5173023f71",
     "8175d8d6df",
     "64e3b41969",
+    "1bc4dcc438",
+    "e747ace286",
     "47343fda8d",
-    "99096a32b7",
     "3806d905ec"
    ]
   },
@@ -132,9 +132,9 @@
    "short": "Óptica",
    "items": [
     "4f775fe131",
-    "99096a32b7",
     "4c72c07150",
     "0f248142a8",
+    "3ad74775b4",
     "8d0e7716ce",
     "cb961b9b37",
     "9fba509ad9",
@@ -148,7 +148,6 @@
    "name": "Marketing y publicidad",
    "short": "Marketing",
    "items": [
-    "98806677e7",
     "8d41e9b628",
     "4499caf6a2",
     "cfe1d18872",
@@ -156,7 +155,8 @@
     "7415d7664b",
     "b628d427a7",
     "b3fbcbe50c",
-    "cc86c9eaa4"
+    "cc86c9eaa4",
+    "5603ab6e97"
    ]
   },
   {
@@ -165,7 +165,7 @@
    "short": "Pharma",
    "items": [
     "965896b08f",
-    "1833d2e728",
+    "c2eb78863d",
     "4f775fe131",
     "e1f62419a5",
     "0283857b7e",
@@ -181,10 +181,10 @@
    "name": "Medical devices",
    "short": "MedTech",
    "items": [
-    "1833d2e728",
+    "c2eb78863d",
     "e354c86e90",
-    "5afa878c49",
-    "e1f62419a5"
+    "dbac9d99b6",
+    "5afa878c49"
    ]
   },
   {
@@ -196,12 +196,12 @@
     "73c6729c67",
     "e5dc0423a2",
     "12367b8ee6",
-    "1833d2e728",
+    "c2eb78863d",
     "e1f62419a5",
     "965896b08f",
+    "d2827fe651",
     "69bb52b4eb",
-    "5f096383e2",
-    "4304f9ab24"
+    "5f096383e2"
    ]
   }
  ],
@@ -218,6 +218,38 @@
   "86e17d6a37"
  ],
  "items": {
+  "9b58835641": {
+   "title": "Muere el cantante de The Beach Boys Mike Love a los 85 años",
+   "url": "https://elpais.com/cultura/2026-11-29/muere-el-cantante-de-the-beach-boys-mike-love-a-los-85-anos.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-29T07:47:11+00:00",
+   "summary": "Fue el cantante principal en los mayores éxitos de la banda y mantuvo una polémica de décadas con el líder Brian Wilson, que era su primo. “Tanto él como su música formarán parte para siempre del tejido de California del Sur”, asegura el condado de Los Ángeles en un comunicado",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/NAUFIO6TQRC5HPVQVGWNBGYQNI.jpg?auth=dc3fe0505dddee0b15cf33a8e5af53af302904bae7417be3793d30df8e4dd51b",
+   "topics": [],
+   "score": 11.462,
+   "also": [
+    {
+     "source_id": "elmundo",
+     "source": "El Mundo",
+     "url": "https://www.elmundo.es/cultura/musica/2026/11/29/6b0bc12521efa0f5038b4591.html",
+     "title": "Muere Mike Love, cofundador de Beach Boys y voz de \"California Girls\", a los 85 años"
+    },
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPblRCZG5zR2tNRjJCSUZ4WXZwR2hlWkV5RXpYaUlGcGdOaEdScUw5S195dWtVZlAwZW5DMG1CdVE0dGJ5UmV0OEFWWTdFdHhNSTIxOVNpYjBneEJxa2VaRVd4MVdRRmpJbEVlYUs5blZGNGpHeXo1azhPbVh3NmFwR2RGQWJUbkg1UzFwNXhnYnc5a2R3aXBIdjBiYTlyQVBqbHlCVVhjenBXU3hMVm10SmR2aFJYUXNLZFZjOGVyZlFzcERVUVZr0gHHAUFVX3lxTE9uVEJkbnNHa01GMkJJRnhZdnBHaGVaRXlFelhpSUZwZ05oR1JxTDlLX3l1a1VmUDBlbkMwbUJ1UTR0YnlSZXQ4QVZZN0V0eE1JMjE5U2liMGd4QnFrZVpFV3gxV1FGaklsRWVhSzluVkY0akd5ejVrOE9tWHc2YXBHZEZBYlRuSDVTMXA1eGdidzlrZHdpcEh2MGJhOXJBUGpseUJVWGN6cFdTeExWbXRKZHZoUlhRc0tkVmM4ZXJmUXNwRFVRVms?oc=5",
+     "title": "Muere Mike Love, vocalista y fundador de The Beach Boys, a los 85 años"
+    },
+    {
+     "source_id": "reuters",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFpYLTNrQVJFdzRUOUxhRG1KN2pEWU9URXNwSTlvaW5mcGdYd2J5WGJYZTlXRXdXemZZMERGTkhOZ0VKcFVpNWF6U2ZzY2I2cW8tZ3cweHJZNlI2ckFURWwyVFhBMHBmQVAzazZ0aDBFak5aaVZOU29PUXMtMHJETDVOVGFYWl9VeldmbjJtdHlJU0QwQ1NjQkw0RDFycFlMd3JQOWJpc0NtRGdwNVlBdG5CbFoxcFgxWVpabnpLM2JXQQ?oc=5",
+     "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85"
+    }
+   ]
+  },
   "e5dc0423a2": {
    "title": "¿Se puede confiar en la inteligencia artificial (IA) para seguir una dieta saludable?",
    "url": "https://www.diariomedico.com/medicina/opinion/confiar-inteligencia-artificial-ia-seguir-dieta-saludable.html",
@@ -231,7 +263,7 @@
     "ia",
     "salud"
    ],
-   "score": 10.347,
+   "score": 10.064,
    "also": []
   },
   "8d60663796": {
@@ -246,7 +278,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.409,
+   "score": 9.277,
    "also": []
   },
   "f411ba12a8": {
@@ -262,7 +294,7 @@
     "ia",
     "tech"
    ],
-   "score": 9.044,
+   "score": 8.813,
    "also": []
   },
   "7cc80b3bc0": {
@@ -277,20 +309,20 @@
    "topics": [
     "espana"
    ],
-   "score": 8.72,
+   "score": 8.435,
    "also": [
     {
      "source_id": "elmundo",
      "source": "El Mundo",
      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c1e1de85ecef10a8b4578.html",
-     "title": "Las incidencias de las elecciones: denuncia del PP contra una supuesta orden policial para retirar votos, una mujer herida al caerle una cabina y una camiseta sobre Gaza"
+     "title": "Las incidencias de las elecciones: denuncia del PP contra una supuesta orden policial para retirar votos, un fallecido en un colegio y una camiseta sobre Gaza"
     }
    ]
   },
-  "1833d2e728": {
-   "title": "FinancialContent - GE HealthCare’s icometrix aims to advance multiple sclerosis assessment and tumor segmentation with U.S. FDA 510(k) submission of expanded icobrain capabilities",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOUk9FUXhjeEpyWnpjdFpib1VuRTBqS3AzZmVHT2ZYMzd6cEdxVC1SRVpSdWVCWWtLM2liWTQtSDhUdUdwQ1FZUldaYzJ5Wlo1VjJiWXp0Y3NJQV9hTk5GNXpIWl9OVGRtT016UmFodldHRDdJVW1BTzRNTUpmSEltZ3RfZkZvaUloN3doMjdnX0x5a0Zyck1ReEczVWpOTkh4a3ZTVXI1aUdSelgxQ0liRzQzeE5wZ3lhY2xIak9TZGtXcWpzRWtUclp6ZGNlb1FPOGwwWmVrWWhOUHJEY3ZnNzFrcW1BTFRvN0NSbUxHUVlhd2pzWnNKSzdRdVRqN2RMeEJBZ3lMaC1PRjJNMWFUZmgtN0l1VDE3Y0ltRXBST2xaYUl0Q3lDUkktM2U5TWE4NW5zWlBXTkpNVFpZb3RWdExhcTFsTDNxZlE?oc=5",
-   "source": "FinancialContent",
+  "c2eb78863d": {
+   "title": "GE HealthCare’s icometrix aims to advance multiple sclerosis assessment and tumor segmentation with U.S. FDA 510(k) submission of expanded icobrain capabilities",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa1pZS1ZKT0FobzB5ekJRaU8zdTVpWjhpN2dZaWpIRC1QYVRuNDVTMkxxdFZlWld2UnBBNEhaVmNlSTZDVVhpbFVyVnBoaDMxYjQxSXQySU9vbko4VjAzbElaYThScGFBRzBBdEZpbGZPbTJyNVEzOFNEenFKOFFrM09PXzlncm82RGx2NnViaEpMbmgyTTRGUnZveW1GUQ?oc=5",
+   "source": "Yahoo Finance",
    "source_id": "medtech_search",
    "published": "2026-11-29T13:00:00+00:00",
    "summary": "",
@@ -301,8 +333,30 @@
     "pharma",
     "salud"
    ],
-   "score": 8.186,
+   "score": 7.915,
    "also": []
+  },
+  "8175d8d6df": {
+   "title": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-29T15:40:28+00:00",
+   "summary": "Sánchez ve “una movilización histórica” y Feijóo pide a los españoles que “voten con memoria” | Colau: “Las mujeres hoy no van a estar calladas” | Abascal pide a los abstencionistas que acudan a los colegios electorales para comprobar que nadie ha votado por ellos | Montero: “El voto es un derecho conquistado con muchísimo esfuerzo”",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/5YBQ7QCLCNC55MBLYP3QHQIXYI.jpg?auth=5b09754ad2924fb0c1ed41d2fad423fd11ac09cf2e71dea9f8260bac682266dd",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.554,
+   "also": [
+    {
+     "source_id": "elmundo",
+     "source": "El Mundo",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b0f3efdddff99588b458f.html",
+     "title": "Récord histórico de participación en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023"
+    }
+   ]
   },
   "691098b373": {
    "title": "Sí, debemos sentir pánico por la IA",
@@ -316,7 +370,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.46,
+   "score": 7.272,
    "also": []
   },
   "82207b1291": {
@@ -331,30 +385,8 @@
    "topics": [
     "ia"
    ],
-   "score": 7.403,
+   "score": 7.264,
    "also": []
-  },
-  "8175d8d6df": {
-   "title": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-11-29T13:18:57+00:00",
-   "summary": "Sánchez ve “una movilización histórica” y Feijóo pide a los españoles que “voten con memoria” | Colau: “Las mujeres hoy no van a estar calladas” | Abascal pide a los abstencionistas que acudan a los colegios electorales para comprobar que nadie ha votado por ellos | Montero: “El voto es un derecho conquistado con muchísimo esfuerzo”",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/5YBQ7QCLCNC55MBLYP3QHQIXYI.jpg?auth=5b09754ad2924fb0c1ed41d2fad423fd11ac09cf2e71dea9f8260bac682266dd",
-   "topics": [
-    "espana"
-   ],
-   "score": 7.338,
-   "also": [
-    {
-     "source_id": "elmundo",
-     "source": "El Mundo",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b0f3efdddff99588b458f.html",
-     "title": "Récord histórico de participación en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023"
-    }
-   ]
   },
   "965896b08f": {
    "title": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
@@ -369,7 +401,7 @@
     "pharma",
     "salud"
    ],
-   "score": 7.088,
+   "score": 6.9,
    "also": []
   },
   "a830e5851b": {
@@ -384,23 +416,7 @@
    "topics": [
     "economia"
    ],
-   "score": 7.056,
-   "also": []
-  },
-  "398765f0f2": {
-   "title": "BME busca incentivar las salidas a Bolsa entre empresas familiares y compañías medianas",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcVJqd1NYVXVOcFNHOXhuVG5vMWhkdnN4ZmdtX2JjMVJhLWFiR1ExSDhYU3Z3eXdLcHN3cnlaLWRNWlFqMXhCWlliWm1KTHdYX3UzTy1wVHVNVldRVXhIOGlHYV9aY2VSZXdFMDVTbkp6MnNiRTd4QXNMbW44MVQ5bklpenpmOHhRX2JySE5qRXE5aDIwbXdvS2xkenh1Z2xCdE5NOHVKSTBYSnF5S0R6Smx5M2tDOTBvMDlKNzgxQlAzRUFNV0hQUFhJS3ZZSV93NXNMTVZ2dlV6M1l1eGI2T2RiVURfc3VjdVBKa0hqVTR5TjJLSF9jTTdB0gHkAUFVX3lxTE5maUFjUWhzcjRhajZTdWMxQ1ZRa1pkWmFfWmJqSjNpS2pUcTEtM1NUc2FXc1BndmpvRDVoSG03U0J4QzdpbF9tQWt6YkhRQmdJYlNvempBd3lHZ2R2bkJsRmJtS2RKVTFDVDNIOVhCNkpZa0otVGlPLVRsNlA1Q1Q0SklTZExqZWlzandwaFhpVFhMbmFPenRGWUkydjhFclp2ZUVwRkJER0hkY29WS0ZudjZXSGdUMVZuMG5LVjBZRkI4TFlDTjVaOWFfMkVFaTJKSGVQMy1iZ2xJMzNSVmRwMXpoUA?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-11-29T13:00:10+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios",
-    "economia"
-   ],
-   "score": 7.038,
+   "score": 6.879,
    "also": []
   },
   "64e3b41969": {
@@ -415,7 +431,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.032,
+   "score": 6.809,
    "also": [
     {
      "source_id": "eleconomista",
@@ -424,6 +440,22 @@
      "title": "Los líderes políticos extremeños acuden a votar y llaman a la participación en una jornada electoral marcada por la gran participación a primera hora"
     }
    ]
+  },
+  "398765f0f2": {
+   "title": "BME busca incentivar las salidas a Bolsa entre empresas familiares y compañías medianas",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcVJqd1NYVXVOcFNHOXhuVG5vMWhkdnN4ZmdtX2JjMVJhLWFiR1ExSDhYU3Z3eXdLcHN3cnlaLWRNWlFqMXhCWlliWm1KTHdYX3UzTy1wVHVNVldRVXhIOGlHYV9aY2VSZXdFMDVTbkp6MnNiRTd4QXNMbW44MVQ5bklpenpmOHhRX2JySE5qRXE5aDIwbXdvS2xkenh1Z2xCdE5NOHVKSTBYSnF5S0R6Smx5M2tDOTBvMDlKNzgxQlAzRUFNV0hQUFhJS3ZZSV93NXNMTVZ2dlV6M1l1eGI2T2RiVURfc3VjdVBKa0hqVTR5TjJLSF9jTTdB0gHkAUFVX3lxTE5maUFjUWhzcjRhajZTdWMxQ1ZRa1pkWmFfWmJqSjNpS2pUcTEtM1NUc2FXc1BndmpvRDVoSG03U0J4QzdpbF9tQWt6YkhRQmdJYlNvempBd3lHZ2R2bkJsRmJtS2RKVTFDVDNIOVhCNkpZa0otVGlPLVRsNlA1Q1Q0SklTZExqZWlzandwaFhpVFhMbmFPenRGWUkydjhFclp2ZUVwRkJER0hkY29WS0ZudjZXSGdUMVZuMG5LVjBZRkI4TFlDTjVaOWFfMkVFaTJKSGVQMy1iZ2xJMzNSVmRwMXpoUA?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-29T13:00:10+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "economia"
+   ],
+   "score": 6.805,
+   "also": []
   },
   "46c09c563b": {
    "title": "La salida a Bolsa de Anthropic amenaza con disparar el precio de la vivienda en San Francisco",
@@ -439,7 +471,7 @@
     "ia",
     "negocios"
    ],
-   "score": 6.453,
+   "score": 6.282,
    "also": []
   },
   "73c6729c67": {
@@ -454,7 +486,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.017,
+   "score": 5.842,
    "also": []
   },
   "a9b29f34d1": {
@@ -470,7 +502,7 @@
     "ia",
     "economia"
    ],
-   "score": 5.693,
+   "score": 5.55,
    "also": []
   },
   "3c2333d207": {
@@ -485,22 +517,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.594,
-   "also": []
-  },
-  "dd283a5f82": {
-   "title": "Feijóo cierra su segunda carrera a La Moncloa sin desinflarse y con \"muchos pequeños éxitos\": \"La campaña ha sido nuestra y solo nuestra\"",
-   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b03b421efa0b6378b4577.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-29T00:36:46+00:00",
-   "summary": "El PP mantiene su ventaja y se sacude el sambenito de que siempre se desinfla al final Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958842243345.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.547,
+   "score": 5.414,
    "also": []
   },
   "12367b8ee6": {
@@ -515,7 +532,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.456,
+   "score": 5.286,
    "also": []
   },
   "2ddfcbe54a": {
@@ -530,22 +547,37 @@
    "topics": [
     "espana"
    ],
-   "score": 5.34,
+   "score": 5.206,
    "also": []
   },
-  "032499b24b": {
-   "title": "La IA ya escribe mensajes políticos como un humano y detectarlos es casi como lanzar una moneda al aire",
-   "url": "https://www.elconfidencial.com/tecnologia/2026-11-29/ia-imita-discurso-politico-imposible-detectar-1qrt_4473819/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-11-29T08:18:00+00:00",
-   "summary": "Un estudio con más de mil participantes revela que los usuarios solo acertaron en el 58,6 % de los casos al identificar publicaciones generadas mediante inteligencia artificial en redes sociales",
+  "1bc4dcc438": {
+   "title": "El apoderado del Frente Amplio sospechosamente solícito, un altercado provocado por un simpatizante del PP y colas para votar en Vallecas: \"El obrero tiene que votar bien\"",
+   "url": "https://www.elmundo.es/espana/2026/11/29/6b0c3f28e4d4d8de5b8b456e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-11-29T15:17:24+00:00",
+   "summary": "Por la mañana, los vecinos de uno de los barrios de izquierdas más populares han acudido a votar en masa. \"Se nota que hay ganas de votar\", dice una apoderada del PP Leer",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/EotrJ9v7FfTXkAeFEqkKdF4tRao=/0x0:1280x853/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fab3%2Fb20%2F817%2Fab3b2081756b6a518de6082b46d0cc71.jpg",
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959649080498.jpg",
    "topics": [
-    "ia"
+    "espana"
    ],
    "score": 5.114,
+   "also": []
+  },
+  "e747ace286": {
+   "title": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral",
+   "url": "https://elpais.com/videos/2026-11-29/bromas-con-anotop-at-a-feijoo-y-olvidos-de-dni-las-anecdotas-de-la-manana-electoral.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-29T14:32:24+00:00",
+   "summary": "La jornada electoral ha dejado momentos virales como la broma del presidente de mesa a Feijóo o los olvidos del DNI de Mónica Gracia y Ada Colau",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/TVSXHT5NE5A5TISSCDCCXEPGJQ.jpg?auth=9b01dd15d3a6b5417e0938320af319979af8b5f1f788b5825fc3ea942e173959",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.012,
    "also": []
   },
   "0b34c1427a": {
@@ -561,23 +593,22 @@
     "espana",
     "economia"
    ],
-   "score": 5.083,
+   "score": 4.997,
    "also": []
   },
-  "98806677e7": {
-   "title": "La relevancia de la estrategia en el marketing no languidece en la era de la IA",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/relevancia-estrategia-marketing-no-languidece-era-ia",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-11-28T09:00:00+00:00",
-   "summary": "La mitad de los estrategas califica de sólida su influencia en los CMO y los directivos de marketing, frente al 41% que decía lo propio en 2025. La entrada La relevancia de la estrategia en el marketing no languidece en la era de la IA se publicó primero en Marketing Directo .",
+  "032499b24b": {
+   "title": "La IA ya escribe mensajes políticos como un humano y detectarlos es casi como lanzar una moneda al aire",
+   "url": "https://www.elconfidencial.com/tecnologia/2026-11-29/ia-imita-discurso-politico-imposible-detectar-1qrt_4473819/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-11-29T08:18:00+00:00",
+   "summary": "Un estudio con más de mil participantes revela que los usuarios solo acertaron en el 58,6 % de los casos al identificar publicaciones generadas mediante inteligencia artificial en redes sociales",
    "ai_summary": null,
-   "image": null,
+   "image": "https://images.ecestaticos.com/EotrJ9v7FfTXkAeFEqkKdF4tRao=/0x0:1280x853/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fab3%2Fb20%2F817%2Fab3b2081756b6a518de6082b46d0cc71.jpg",
    "topics": [
-    "marketing",
     "ia"
    ],
-   "score": 5.071,
+   "score": 4.968,
    "also": []
   },
   "4f775fe131": {
@@ -593,7 +624,22 @@
     "optica",
     "pharma"
    ],
-   "score": 4.988,
+   "score": 4.945,
+   "also": []
+  },
+  "d2827fe651": {
+   "title": "España ante el 29N: una década de elecciones con más pacientes por operar y leves treguas en las demoras",
+   "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261129/espana-ante-el-una-decada-de-elecciones-con-mas-pacientes-por-operar-leves-treguas-en-las-demoras/366455_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-11-29T13:50:24+00:00",
+   "summary": "El SNS acumula un 50% más de personas pendientes de una cirugía que en 2016; todo ello con un crecimiento demográfico del 7,6% y el envejecimiento poblacional de estos años",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/95587.jpg?p=w:1706/h:960&h=X2Sw8Y-n",
+   "topics": [
+    "salud"
+   ],
+   "score": 4.731,
    "also": []
   },
   "69bb52b4eb": {
@@ -608,7 +654,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.887,
+   "score": 4.722,
    "also": []
   },
   "0f248142a8": {
@@ -623,22 +669,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.752,
-   "also": []
-  },
-  "2410cfc04a": {
-   "title": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena",
-   "url": "https://elpais.com/television/2026-11-29/como-seguir-los-resultados-de-las-elecciones-en-television-horario-y-programacion-especial-por-cadenas.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-11-29T09:30:00+00:00",
-   "summary": "Este domingo los principales canales de televisión emiten programas dedicados íntegramente a conocer la evolución de la jornada electoral del 29 de noviembre",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.646,
+   "score": 4.596,
    "also": []
   },
   "aacb3449ec": {
@@ -656,7 +687,22 @@
     "salud",
     "medtech"
    ],
-   "score": 4.636,
+   "score": 4.522,
+   "also": []
+  },
+  "2410cfc04a": {
+   "title": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena",
+   "url": "https://elpais.com/television/2026-11-29/como-seguir-los-resultados-de-las-elecciones-en-television-horario-y-programacion-especial-por-cadenas.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-29T09:30:00+00:00",
+   "summary": "Este domingo los principales canales de televisión emiten programas dedicados íntegramente a conocer la evolución de la jornada electoral del 29 de noviembre",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2",
+   "topics": [
+    "negocios"
+   ],
+   "score": 4.508,
    "also": []
   },
   "5173023f71": {
@@ -671,7 +717,22 @@
    "topics": [
     "espana"
    ],
-   "score": 4.529,
+   "score": 4.381,
+   "also": []
+  },
+  "dbac9d99b6": {
+   "title": "FDCA Raids Unlicensed Medical Device Unit in Ahmedabad’s Nandej, Seizes Goods and Machinery Worth ₹14.60 Lakh",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nT0RYVDRmUnhUYUF5R1JCYVZGemp1QmstZVkzQkJnXzhzTUtJZW9jVWZlN3JvRFFfQllIMDFhcjhQQU1ncC1GQ2xsa2NmcUpyMDczMmRnUl9UeEVpM0tpcmxxWQ?oc=5",
+   "source": "drugscontrol.org",
+   "source_id": "medtech_search",
+   "published": "2026-11-29T14:50:20+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 4.372,
    "also": []
   },
   "5afa878c49": {
@@ -687,23 +748,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.439,
-   "also": []
-  },
-  "99096a32b7": {
-   "title": "Las peticiones de ópticos-optometristas al nuevo Gobierno: incorporación al SNS y una estrategia estatal de salud visual",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQeXRyUXQxN1FMSUdzWno5M1VLWWs2MFdHdnFpTWxZS2RLS3Z0SDktUG5pZ3l0aDRra3p5cDlvalNhRUhGaGVRbmpUQ1B4aUprbGVRUnJZVS0tV0JzQ2F5SFhvSlhlNlNPZW5DSWwtYVg5UTJSa3lzdHNnVXZVNDRJM3RqczFEdm9VYy1QdXNrVlU0dVpEWDYwX2I0MWJ1UWhGNjFFUENsNjI5V2phNzdVQ19zODNXMEUyQ1hPRm9VM1RUNlgyd18yMTJfSEdVMDBhUFRYMWczdUZIQ0hkTkZwbUoxU2o5M0pDOUNLRS1jRkUzUllUM2F5MlZkeTBKcUd3NWdkUnVkZmhVbjhHaXlTeGx6TVg2aVliQVloeXhoWUw5R3c?oc=5",
-   "source": "ConSalud",
-   "source_id": "optica_es",
-   "published": "2026-11-26T15:08:15+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica",
-    "espana"
-   ],
-   "score": 4.381,
+   "score": 4.313,
    "also": []
   },
   "e1f62419a5": {
@@ -720,7 +765,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.361,
+   "score": 4.309,
    "also": []
   },
   "3806d905ec": {
@@ -736,37 +781,7 @@
     "ia",
     "espana"
    ],
-   "score": 4.33,
-   "also": []
-  },
-  "4304f9ab24": {
-   "title": "A quién le importa la Sanidad",
-   "url": "https://www.redaccionmedica.com/opinion/20261129/quien-le-importa-la-sanidad/367119_12.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-11-29T08:43:20+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud"
-   ],
-   "score": 4.303,
-   "also": []
-  },
-  "47343fda8d": {
-   "title": "La derecha llega a su gran domingo segura del cambio: \"Sánchez ha movilizado pero se va a poner fin a su era\"",
-   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0b09c4e4d4d8da3d8b4574.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-29T06:43:23+00:00",
-   "summary": "El día D para el futuro de España ha llegado con más emoción de la que parecía cuando se disolvieron las Cortes. El 29-N se presentaba muy negro para el PSOE, que ha remontado en campaña Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958858287607.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.278,
+   "score": 4.259,
    "also": []
   },
   "5abb7c7837": {
@@ -782,23 +797,22 @@
     "ia",
     "tech"
    ],
-   "score": 4.259,
+   "score": 4.188,
    "also": []
   },
-  "b016708e68": {
-   "title": "Integris Medtech IPO Opens Dec 4 With ₹600 Crore Fresh Issue",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nMkZNbG5naVVoNVJhUjVxaFhHTVA2TzRFNGdJYjJJNXZiYlZMczJnRlhwTWpFSnh2UXFiZDRRY0E5aHRJN2dQSm1Cb0x3OEh5WF9nSGZOVWVTOUlrX1d2X052TU9KdHFXTUp5RVdR?oc=5",
-   "source": "eHealth Magazine",
-   "source_id": "medtech_search",
-   "published": "2026-11-29T04:54:37+00:00",
-   "summary": "",
+  "47343fda8d": {
+   "title": "La derecha llega a su gran domingo segura del cambio: \"Sánchez ha movilizado pero se va a poner fin a su era\"",
+   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0b09c4e4d4d8da3d8b4574.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-11-29T06:43:23+00:00",
+   "summary": "El día D para el futuro de España ha llegado con más emoción de la que parecía cuando se disolvieron las Cortes. El 29-N se presentaba muy negro para el PSOE, que ha remontado en campaña Leer",
    "ai_summary": null,
-   "image": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958858287607.jpg",
    "topics": [
-    "medtech",
-    "negocios"
+    "espana"
    ],
-   "score": 4.151,
+   "score": 4.162,
    "also": []
   },
   "4c72c07150": {
@@ -813,7 +827,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.093,
+   "score": 4.086,
+   "also": []
+  },
+  "3ad74775b4": {
+   "title": "Betzabé Martínez acerca servicios de salud visual y oportunidades de bienestar a las familias de Gómez Palacio",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZ1RaY3hYZFBUSjhIV3hSbG1mdG5MaWZ2ZWFUQmVFLUhYYlYzM0duY0JwdGNaalZ5RlliMFdqTUZ3Q1dVeEpTQjlMRmVvZm9EeS02eEZiMlZmOGRWWEo1V3g1YUhSclFjdnk2MVYzd1BGcVBwd2RUTWtRdHZKQTRNa2lhbmtwRk04bWdXM3M2WGtSb2pVMXI5YXRMcDFqc3BkZTUzU09pV3BzYnJUU2Y1RVdNSzJSRzJJdmlhVFNRNTRoSXk5T0FMbXVhMlhXaEpqT0VzSVJVM1R3TDJxOG9pVlF2Q3VINTQzMFhfVzBnVVRUQQ?oc=5",
+   "source": "El Sol de México",
+   "source_id": "optica_es",
+   "published": "2026-11-29T07:21:16+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.056,
    "also": []
   },
   "f2be24a804": {
@@ -832,19 +861,20 @@
    "score": 4.051,
    "also": []
   },
-  "c2862d0f60": {
-   "title": "El día de los mínimos históricos en el Black Friday de Amazon: esto es lo que está más barato que nunca",
-   "url": "https://www.elmundo.es/ofertas-regalos/black-friday/2026/11/28/6b0afa8efdddffc7238b45b9.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-28T23:12:12+00:00",
-   "summary": "Si todavía no has comprado en este Black Friday, aquí te dejamos una selección con los productos que han alcanzado su precio más bajo del año Leer",
+  "b016708e68": {
+   "title": "Integris Medtech IPO Opens Dec 4 With ₹600 Crore Fresh Issue",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nMkZNbG5naVVoNVJhUjVxaFhHTVA2TzRFNGdJYjJJNXZiYlZMczJnRlhwTWpFSnh2UXFiZDRRY0E5aHRJN2dQSm1Cb0x3OEh5WF9nSGZOVWVTOUlrX1d2X052TU9KdHFXTUp5RVdR?oc=5",
+   "source": "eHealth Magazine",
+   "source_id": "medtech_search",
+   "published": "2026-11-29T04:54:37+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958865032839.jpg",
+   "image": null,
    "topics": [
-    "tech"
+    "medtech",
+    "negocios"
    ],
-   "score": 3.99,
+   "score": 4.045,
    "also": []
   },
   "4499caf6a2": {
@@ -878,7 +908,22 @@
     "tech",
     "marketing"
    ],
-   "score": 3.944,
+   "score": 3.943,
+   "also": []
+  },
+  "c2862d0f60": {
+   "title": "El día de los mínimos históricos en el Black Friday de Amazon: esto es lo que está más barato que nunca",
+   "url": "https://www.elmundo.es/ofertas-regalos/black-friday/2026/11/28/6b0afa8efdddffc7238b45b9.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-11-28T23:12:12+00:00",
+   "summary": "Si todavía no has comprado en este Black Friday, aquí te dejamos una selección con los productos que han alcanzado su precio más bajo del año Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958865032839.jpg",
+   "topics": [
+    "tech"
+   ],
+   "score": 3.908,
    "also": []
   },
   "e354c86e90": {
@@ -893,7 +938,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.885,
+   "score": 3.865,
    "also": []
   },
   "8946d043c4": {
@@ -925,7 +970,7 @@
     "ia",
     "negocios"
    ],
-   "score": 3.854,
+   "score": 3.8,
    "also": []
   },
   "cfe1d18872": {
@@ -942,22 +987,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.694,
-   "also": []
-  },
-  "0acb296f15": {
-   "title": "La vivienda, en el centro para el voto joven: \"No creo que nunca pueda comprarme una casa\"",
-   "url": "https://www.elmundo.es/espana/2026/11/29/6b0b45a2e9cf4ac3648b4583.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-29T00:36:47+00:00",
-   "summary": "Más de 3,2 millones de jóvenes de entre 18 y 24 años están llamados a votar en las elecciones de este 29 de noviembre. Un colectivo en disputa por los partidos, dada su abstención y volatilidad Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17959008639921.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 3.649,
+   "score": 3.693,
    "also": []
   },
   "5f096383e2": {
@@ -972,7 +1002,7 @@
    "topics": [
     "salud"
    ],
-   "score": 3.632,
+   "score": 3.588,
    "also": []
   },
   "db3e3cb3d4": {
@@ -989,23 +1019,24 @@
     "tech",
     "marketing"
    ],
-   "score": 3.556,
+   "score": 3.555,
    "also": []
   },
-  "04a639a6d4": {
-   "title": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-11-28T15:12:34+00:00",
-   "summary": "",
+  "f3f14a90c4": {
+   "title": "Does NVIDIA Wield Too Much Power Over The AI Computing Ecosystem?",
+   "url": "https://www.forrester.com/blogs/does-nvidia-wield-too-much-power-over-the-ai-computing-ecosystem/",
+   "source": "Forrester",
+   "source_id": "forrester",
+   "published": "2026-11-24T15:19:43+00:00",
+   "summary": "In September 2025, after speaking with 23 major vendors in the AI computing ecosystem, we published this statement: “Everybody we interviewed sees NVIDIA — the most highly valued company in the world, currently, at over $4 trillion — as the immovable force in the AI stack and thus the most powerful in the AI ecosystem. […]",
    "ai_summary": null,
    "image": null,
    "topics": [
     "ia",
-    "tech"
+    "tech",
+    "marketing"
    ],
-   "score": 3.436,
+   "score": 3.554,
    "also": []
   },
   "8d41e9b628": {
@@ -1021,7 +1052,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.316,
+   "score": 3.315,
    "also": []
   },
   "7b97de8bac": {
@@ -1036,7 +1067,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.268,
+   "score": 3.156,
    "also": []
   },
   "0283857b7e": {
@@ -1052,22 +1083,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 3.193,
-   "also": []
-  },
-  "d17a77a55e": {
-   "title": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
-   "url": "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-11-28T09:30:00+00:00",
-   "summary": "La presión del presidente para lograr la vuelta de Jensen Huang al frente de Nvidia culmina una serie de interferencias sistemáticas en los sectores públicos y privados sin visos de acabar",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/2OEQPSW3VZDGBGRCPRXX4TIBWI.JPG?auth=dbbe739d51a4f8b2a0892e0d26187c226436e73b90c90a5f7851b09027c4e329",
-   "topics": [
-    "negocios"
-   ],
-   "score": 3.176,
+   "score": 3.151,
    "also": []
   },
   "1c648f8f7e": {
@@ -1083,7 +1099,22 @@
     "optica",
     "negocios"
    ],
-   "score": 3.104,
+   "score": 3.091,
+   "also": []
+  },
+  "0785ed43e9": {
+   "title": "Los bonos de los gigantes tecnológicos, más rentabilidad y un riesgo que cala en todo el mercado",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/los-bonos-de-los-gigantes-tecnologicos-mas-rentabilidad-y-un-riesgo-que-cala-en-todo-el-mercado.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-29T04:30:00+00:00",
+   "summary": "La deuda que emiten los hiperescaladores paga más que el Tesoro de EE UU y a plazos muy largos. Es menos volátil que las acciones, aunque los diferenciales se amplían en paralelo al castigo en Bolsa",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/5Z6IEEZSWJFR7CVUXIVCVOLAWU.jpg?auth=addc338536d4631edfe01873ddf4b7457e3221b90c598021dd9d13f995747920",
+   "topics": [
+    "economia"
+   ],
+   "score": 3.062,
    "also": []
   },
   "8d0e7716ce": {
@@ -1098,7 +1129,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.04,
+   "score": 3.002,
    "also": []
   },
   "f59eca109d": {
@@ -1114,7 +1145,22 @@
     "medtech",
     "pharma"
    ],
-   "score": 3.033,
+   "score": 3.002,
+   "also": []
+  },
+  "098434ac6c": {
+   "title": "Vivienda entierra el registro de pisos vacíos por el varapalo del Supremo con los turísticos",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdXZnTXFZRnhOVFRMY1FBRmJGcmphM1c4bkhnVkJGb1lpMU44RDdjbk14MU9uTzZDMkx4d3I2Ti1EVGpJTkJodERwWDNLazAtajhyNjdZVE82d09kM3ZFZEtBSmtzVGxaNGlHZWpNY1RGODZoYnZ6U3p3MzBGekJfUTltNUFPMnhsUjE5NmlzaklzNVZOb1FpTlBTWEdxeG1VTmYzWndpTzB3ZmJackhNcUR1RXF0cml5bDFfLU83YURFYWZ6bW13dndRYi1kbEl1eEkybzR0bGFNVTZNdUxReERWRFB1TDFuUmRJSG4zWDh1UTdHcnRLdzlpR1hzcUxm0gHrAUFVX3lxTFBBM3M0ZDNPTEhlcmtWUHJwRkdDRFdHZThsdUpfVVVOSXB1aU1CRzR4OUZhNU03dWdNNU9wT3hRdnhCQ2x4R3BOV1QzVEx2bDZDenBVd2dRSnNtRktFOVhOaldYay1Wd2ZETmZXU285VGZRNHJ0Vi1MR25ydjZHWURCamt0SFU0OElVQzVwWmwwSi1IWF96R0VOdFdZWWtvRGFRM1NVRl9UQnFzR0FINkM3N0lGMUItNHFnTXRHM2JiTnFkWE1pMDhSQ3M1QnN3WUswQy1oMHJ3NlZ5VlVtVDEtRW00RUdGZmpCSjg?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-11-29T15:01:16+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 2.929,
    "also": []
   },
   "fd0ecaee5f": {
@@ -1129,7 +1175,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.965,
+   "score": 2.864,
    "also": []
   },
   "91c33607f6": {
@@ -1145,7 +1191,7 @@
     "pharma",
     "salud"
    ],
-   "score": 2.897,
+   "score": 2.818,
    "also": []
   },
   "c01b88730b": {
@@ -1160,7 +1206,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.856,
+   "score": 2.783,
    "also": []
   },
   "494932882d": {
@@ -1175,7 +1221,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.827,
+   "score": 2.756,
    "also": []
   },
   "7415d7664b": {
@@ -1190,7 +1236,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.728,
+   "score": 2.643,
    "also": []
   },
   "4f4c7ada36": {
@@ -1206,7 +1252,7 @@
     "negocios",
     "medtech"
    ],
-   "score": 2.689,
+   "score": 2.621,
    "also": []
   },
   "b628d427a7": {
@@ -1222,22 +1268,7 @@
     "marketing",
     "pharma"
    ],
-   "score": 2.641,
-   "also": []
-  },
-  "b3fbcbe50c": {
-   "title": "Cheetos lanza un micrófono que remeda la característica silueta retorcida de sus «snacks»",
-   "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/cheetos-lanza-microfono-remeda-caracteristica-silueta-retorcida-snacks",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-11-29T09:00:00+00:00",
-   "summary": "Cheetos ha lanzado en México un micrófono para creadores de contenido que replica la silueta retorcida de sus \"snacks\". La entrada Cheetos lanza un micrófono que remeda la característica silueta retorcida de sus «snacks» se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 2.599,
+   "score": 2.58,
    "also": []
   },
   "cb961b9b37": {
@@ -1252,7 +1283,22 @@
    "topics": [
     "optica"
    ],
-   "score": 2.598,
+   "score": 2.574,
+   "also": []
+  },
+  "b3fbcbe50c": {
+   "title": "Cheetos lanza un micrófono que remeda la característica silueta retorcida de sus «snacks»",
+   "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/cheetos-lanza-microfono-remeda-caracteristica-silueta-retorcida-snacks",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-11-29T09:00:00+00:00",
+   "summary": "Cheetos ha lanzado en México un micrófono para creadores de contenido que replica la silueta retorcida de sus \"snacks\". La entrada Cheetos lanza un micrófono que remeda la característica silueta retorcida de sus «snacks» se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 2.523,
    "also": []
   },
   "cc86c9eaa4": {
@@ -1267,7 +1313,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.456,
+   "score": 2.39,
    "also": []
   },
   "bbff063a17": {
@@ -1282,22 +1328,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.429,
-   "also": []
-  },
-  "a4b17a701f": {
-   "title": "La tecnología se abarata de media un 27% tras el castigo en Wall Street: los valores con mayor descuento",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONEpCb3B5Uk1JNW16Z3ltSURsQk1QdjN0amxhVlBzOU95dThQcWZBaVItOWxPTHZHYUsxVjB4MDBFNHF2dVNnZS1yN1F4aFZjT1JPekFkUlVnV1JnSlVvbG54Y2J5dkNXQnhzOUNCOE9fWmRnMzJuNkpENkFLV19CNTlkNllBQkd2c3E4QUtwUVNMY3lhTnJCR0hZOWdVZXlyTndaVDAwWFFwYUxIaXFhYVRCQjZGVmJvcVRpcnJxaUswMmtScXNwZjdxaDE2Zy0wU1VqcHBzdWdWUVYzbkRuT0x5cy1MLWs5NjdGNUNub25JVV9rX2lhbFpMOWtJdXlVMzNGMlYyWUJpN3E5WXfSAfgBQVVfeXFMTzdhTndFM2JZemZkM2xwUnJBWDlNQXN5S2FyR1VTeGUwVy1Uek5LcXBPT0xud05ZNXo4Sjlqd0I0YjNlbUdWMzlnMlNLTm1DVEY1aGRhaWc3WFdQTlVxWUY4T3NHQmoyVmJCX0RUTEZJN0ZOSVl3Z1BGM1JHczBqS2s4V1kxQ180bU1kVHA1aURHczZ6elRNcWVOZTEwb0Zab0pwTzlXa0d1cjJRT3JGMWhGTzNKZnhCd2lIaXcxMkYxeUdJMHFhU3FLYWxLTEtQSDNUSms2N0pLUm9SUlg1SVFJSUZQR3dZU1ByTHI5cFI3cVpWVW50Ymg?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-11-29T05:05:49+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.385,
+   "score": 2.375,
    "also": []
   },
   "9fba509ad9": {
@@ -1312,7 +1343,22 @@
    "topics": [
     "optica"
    ],
-   "score": 2.378,
+   "score": 2.369,
+   "also": []
+  },
+  "840f7c723d": {
+   "title": "Indian police disperse protest outside Meta offices with water cannon",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-11-28T18:49:20+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 2.358,
    "also": []
   },
   "a5bf2efcd8": {
@@ -1327,22 +1373,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.364,
-   "also": []
-  },
-  "2a226a3b83": {
-   "title": "India markets regulator considering platform for trading pre-IPO shares",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFlEaUhickZwaDlUMWVJTjI0X3JBdTRhNmwyUTl5LWZOcUN0ZFo3VnZQYl9KRUFEcWRQTjVqSG1KMllFdGRwLUFCM095QVg4MjVHU2QzX3A3cWFaZC1jOWJ1aGFNS2Jrb3BFUGVTWENMT1BPajJGMm1YNG5kNnRIUXdaNzVqRjZaeWJrRzI1dTM0WjJFVkV2SHRwUUI2MXRWeU5lQkNHZG1wWHBQN2JtTzF5MXRER3pGdm9PZg?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-11-28T15:22:08+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.104,
+   "score": 2.304,
    "also": []
   },
   "a02f290871": {
@@ -1357,7 +1388,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.033,
+   "score": 1.996,
    "also": []
   },
   "f9817ee9d8": {
@@ -1372,52 +1403,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.019,
-   "also": []
-  },
-  "89d50b8ad8": {
-   "title": "Ocumetics completes recruitment for Group 2 of first-in-human accommodating IOL study",
-   "url": "https://www.ophthalmologytimes.com/view/ocumetics-completes-recruitment-for-group-2-of-first-in-human-accommodating-iol-study",
-   "source": "Ophthalmology Times",
-   "source_id": "ophthalmologytimes",
-   "published": "2026-11-29T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 1.637,
-   "also": []
-  },
-  "50dc67e289": {
-   "title": "Where Lambert-Eaton myasthenic syndrome fits in the ptosis workup",
-   "url": "https://www.ophthalmologytimes.com/view/lambert-eaton-myasthenic-syndrome-ptosis-workup",
-   "source": "Ophthalmology Times",
-   "source_id": "ophthalmologytimes",
-   "published": "2026-11-28T20:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 1.22,
-   "also": []
-  },
-  "5d0ab52295": {
-   "title": "GLP-1 RAs and NAION Pt 2: Nocturnal hypotension and the same-day workup",
-   "url": "https://www.optometrytimes.com/view/glp-1-ras-and-naion-pt-2-nocturnal-hypotension-same-day-workup",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-11-27T18:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 1.084,
+   "score": 1.983,
    "also": []
   },
   "c2193df545": {
@@ -1436,6 +1422,81 @@
    "score": 1.901,
    "also": []
   },
+  "5603ab6e97": {
+   "title": "Canada Goose ha creado su propio copo de nieve para diseñar su nueva colección",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/canada-goose-creado-propio-copo-nieve-disenar-nueva-coleccion-otono-invierno-2026",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-11-28T11:00:00+00:00",
+   "summary": "La firma canadiense crea un copo de nieve junto a un físico de Caltech que inspira su colección otoño/invierno 2026. La entrada Canada Goose ha creado su propio copo de nieve para diseñar su nueva colección se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 1.801,
+   "also": []
+  },
+  "924648e57b": {
+   "title": "Alex Karp, un activista de izquierdas que acabó sirviendo al ICE a través de Palantir",
+   "url": "https://cincodias.elpais.com/opinion/2026-11-29/alex-karp-un-activista-de-izquierdas-que-acabo-sirviendo-al-ice-a-traves-de-palantir.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-11-29T04:40:00+00:00",
+   "summary": "El empresario, cuya compañía es un proveedor tecnológico clave de la Administración de Trump, reivindica sus raíces demócratas",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/2BMIXUINCJE3DDXPZSJ3S4S4Z4.jpg?auth=b75ffb2d5a41b960c212d9631a681dc8239f12e2cb433153a506aa7fae9d6fea",
+   "topics": [
+    "negocios"
+   ],
+   "score": 1.69,
+   "also": []
+  },
+  "89d50b8ad8": {
+   "title": "Ocumetics completes recruitment for Group 2 of first-in-human accommodating IOL study",
+   "url": "https://www.ophthalmologytimes.com/view/ocumetics-completes-recruitment-for-group-2-of-first-in-human-accommodating-iol-study",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-11-29T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 1.586,
+   "also": []
+  },
+  "50dc67e289": {
+   "title": "Where Lambert-Eaton myasthenic syndrome fits in the ptosis workup",
+   "url": "https://www.ophthalmologytimes.com/view/lambert-eaton-myasthenic-syndrome-ptosis-workup",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-11-28T20:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 1.198,
+   "also": []
+  },
+  "5d0ab52295": {
+   "title": "GLP-1 RAs and NAION Pt 2: Nocturnal hypotension and the same-day workup",
+   "url": "https://www.optometrytimes.com/view/glp-1-ras-and-naion-pt-2-nocturnal-hypotension-same-day-workup",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-11-27T18:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 1.078,
+   "also": []
+  },
   "8dc114fd2b": {
    "title": "Gartner Survey Reveals Only 35% of Australians Trust Government Organizations to Protect Their Personal Data",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdjlzc3FnUlJ3MlhNYzVuRUk4YWp4SkNBNXdFRzZXLXh4SU8tQ0JqczBNaWFqYXNGYjUzZy1wYkYtVU85c2JaanRadVBvZ3ZRUHNhODJkR1Z1dnNtdTJXeDVaTUxwSTJUZ3lfODhpS1V4MVpmREJHUlg0ZnJsd1ZDSVVHSThXR21xMWVpdElsbzBtcGQzNWRuUXZxQXA5dngxYUsxNEQ4RzJyTnRsUE9KZ2V1Y3Q4ZS1nS3JMQmtFd29sZHdlckZkcjdHUllTTTBHcHdZS0IwS2JKZmhQSVN5WkxUOUFMZEhTZUdTZXV2MERhc1JXdFRIdXhGX0lBaUVf?oc=5",
@@ -1449,7 +1510,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.815,
+   "score": 1.814,
    "also": []
   },
   "2ca3efb03f": {
@@ -1465,7 +1526,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.809,
+   "score": 1.808,
    "also": []
   },
   "7d4a041160": {
@@ -1513,7 +1574,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 74,
+   "count": 81,
    "ok": true,
    "errors": []
   },
@@ -1724,7 +1785,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 1,
+   "count": 2,
    "ok": true,
    "errors": []
   },
