@@ -1,6 +1,436 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "file": "2026-11-30.mp3",
+   "title": "La Mañana: IA, farmacia y tecnología sanitaria",
+   "duration": 349,
+   "bytes": 2788926,
+   "published": "2026-11-30T17:05:55.655729+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "aea403f0e6",
+    "55ad3c7fd9",
+    "fd8105aeb6",
+    "f4899f44f3",
+    "9edbd68cd7",
+    "702bec8a02",
+    "f835f19ea2",
+    "82110fbe1c",
+    "bce8acca81",
+    "c83dc33d71",
+    "404c90b57d",
+    "e2f19dd1af"
+   ],
+   "story_items": [
+    {
+     "id": "aea403f0e6",
+     "relevance": 55,
+     "title": "El equipo de oftalmólogos de La Princesa realiza cuatro trasplantes de córnea en 24 horas",
+     "url": "https://www.consalud.es/autonomias/c-madrid/el-equipo-de-oftalmologos-de-la-princesa-realiza-cuatro-trasplantes-de-cornea-en-24-horas.html",
+     "source": "ConSalud",
+     "source_id": "consalud",
+     "published": "2026-11-30T13:28:46+00:00",
+     "summary": "Comunidad Madrid: El equipo de oftalmólogos de La Princesa realiza cuatro trasplantes de córnea en 24 horas",
+     "image": null,
+     "topics": [
+      "optica",
+      "salud"
+     ],
+     "score": 6.972,
+     "also": [
+      {
+       "source_id": "optica_es",
+       "source": "Comunidad de Madrid |",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNmlhMXc0TjQ1ZkhiR0VldS1yTWI4ZHZKdjRxb3VORldxc2VHYUNTRTNJU2FyLWJOV09mWnJqRXRLaUFWQUVPMnVBQVh1b1F1bGNjN2pGcnByVDlENHhxeUh1MHRGMFJZOXY2NVpSTWVwaVZncHV1WnFhdFVwQmdYVEVTLUZlMmpDYVB4YUQ4WFhJRF9fTXBWRnVVYWthdG5DckFMZmQzWmdSMjRSLTZVdFI4WVNPRXVmaGlySFdPN3BkWXB2MXNSVXNJbVlpZzY0bFFRQjZibTRCajg1WmU0aQ?oc=5",
+       "title": "El Servicio de Oftalmología del Hospital público de La Princesa realiza cuatro trasplantes de córnea en 24 horas"
+      }
+     ]
+    },
+    {
+     "id": "55ad3c7fd9",
+     "relevance": 76,
+     "title": "FDA grants EUA for Roche’s cobas liat lesion panel",
+     "url": "https://www.medicaldevice-network.com/news/fda-eua-roches-cobas-liat-lesion-panel/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-11-30T10:16:18+00:00",
+     "summary": "Roche has secured emergency use authorisation (EUA) from the US Food and Drug Administration (FDA) for its cobas liat Lesion panel. The post FDA grants EUA for Roche’s cobas liat lesion panel appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "pharma",
+      "medtech"
+     ],
+     "score": 9.687,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "insights.citeline.com",
+       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOY0NMOVZzOFhyWFEyZHFFYnpmaFg3RlJIZk9KM3FWS1daUzlTZlhmYzRzdGlHV1Atb0Nqc21uSjF1QjdNNWRvVFFHaTZGalRScUk4Rnpvck1weENvRi1fVWt2b2dScDhwZmxkZmhDOTNiM2FiMnB1eGNtbGVKUnlGOEh4OWp0Q3hpT3F1bWNuUFFGTk94ajZRYWhJSm1fT2tPek1HSHIwZ3NuS1pVZHFlOEU0aVZWc01IRWpDNUI0X2dHcl9LLVFVbk5RUzdRNERsUUFjVjkwQUQyaWFKMTA5WDctWGVqU25JX3NaMkR5VlIzeURyQ1FTLVA5Y0xvTTZFM3o2Q25sbTlzTG5UR21jaVdFSlotUFRzakYwVWI4TnBqd2hsTVVwdEFUMkticnIwOVExUm0ySHlFRlgt?oc=5",
+       "title": "Roche’s cobas liat Lesion Panel Lands FDA EUA, A First For Point-Of-Care Molecular Syphilis Testing"
+      }
+     ]
+    },
+    {
+     "id": "fd8105aeb6",
+     "relevance": 75,
+     "title": "Alerta de la AEMPS: posible riesgo neurológico con el uso de sevoflurano en personas con ascendencia venezolana",
+     "url": "https://www.diariomedico.com/medicina/genetica/alerta-aemps-posible-riesgo-neurologico-sevoflurano-personas-ascendencia-venezolana.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2026-11-30T10:14:56+00:00",
+     "summary": "Genética raquelserrano Por línea materna La Agencia Española del Medicamento y Productos Sanitarios (AEMPS) ha informado de un posible riesgo de complicaciones neurológicas graves asociado al uso del anestésico sevoflurano en pacientes con ascendencia venezolana por línea materna . Según informa el organismo dependiente de Sanidad, el Comité para la Evaluación de Riesgos en Farmacovigilancia ( PRAC , por sus siglas…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-11/anestesia_1.jpg",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 9.492,
+     "also": [
+      {
+       "source_id": "eleconomista",
+       "source": "elEconomista",
+       "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNNDNqNTN5aDBZcFh5ME03Yzd2SUpQeThqQ1ZzRmJXX2o0bXZyNEJQZU52aXpJUDNycGZ6eDdYUkQ0S1QtUUpUTGh1ZW1Hc0t3Slg5ZUxWQjROU2tSQ2tIdHItNmJWeE5KNXlyQzVQUU4xb19zN21ERnNGZGt6emxrdGhtZ2lJYkNtUDhRZnloZm5aR2pVNS16RTc0MTRWaGlyWVMyWGItUHVlQ2dhbHdPYkNyelRpeU0tbjJ0bkJDMjM3UlVnS2d1SkQtc1VlMDhETVlJOVdZRUZYekl6SUJPbnp3TnQ3VWJ1bU03WHBuZVQzY2RrdGpMWFcxNmJ6NEVYaE44QXAxamhwUjFyN1hUSmc1OXZoVWF6Tmw3VVdVU2ZRWkstdXNHejlodmRyN0x5cFpPLVppOVlvVTJiZnZoZXBaS3NWdlp0bXZJelY4NNIBugJBVV95cUxOeFlYWVY1UlE5eHB6QWtxOG5MMU5YQUJTN2Y2V3lsR1hvQk5EXy1FZ2xMZW9XaGVCTnRPenFxakQ0UG5INElSZFZLbms1aDQyS05DNE9DaGZLZE01Z2lCOGFKRHE0ajVLTlU3SWNaMUdXTnFDc0FNQi1qV3JjelQxT0lhQnRtb2lUUVhaUW9KdWlpSENMeWZWQ2lPSDl6RUhRNFl3Qm9sMENiWkpqWmNpOWdqSDcwazhKQkxSeGlpRGJzM2d2MHI3R0JPaG9OVWRqUFpmeWdKSW9EdkNhdTkwRk5ZU1hKN0NvM2VaT3ZXTVRZc19icXRCMTZLMHYyNmdaNDE0ME03RThCb3ptWHhRZ0NGUExaZHJVRjcyajVRQlpEN1RaR2FhcXB2bmotVFJNQTVJZHphRlRPZw?oc=5",
+       "title": "Alerta sanitaria en España: las personas con ascendencia venezolana podrían sufrir graves daños neurológicos con el anestésico general sevoflurano"
+      }
+     ]
+    },
+    {
+     "id": "f4899f44f3",
+     "relevance": 73,
+     "title": "La CIPM otorga financiación a Mounjaro (Lilly) y otros cinco medicamentos en su reunión de noviembre",
+     "url": "https://elglobalfarma.com/politica/cipm-financiacion-mounjaro-lilly-medicamentos-reunion-noviembre/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-11-30T10:09:35+00:00",
+     "summary": "Tal y como adelantó El GlobalFarma, Sanidad ha esperado al día después de las elecciones generales para hacer pública la difusión, en la que se incluye la financiación del fármaco para la piel de mariposa The post La CIPM otorga financiación a Mounjaro (Lilly) y otros cinco medicamentos en su reunión de noviembre appeared first on El Globalfarma .",
+     "image": null,
+     "topics": [
+      "pharma"
+     ],
+     "score": 9.263,
+     "also": []
+    },
+    {
+     "id": "9edbd68cd7",
+     "relevance": 82,
+     "title": "Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool",
+     "url": "https://www.medicaldevice-network.com/news/mediwhale-fda-clearance-ai-powered-cardiovascular-risk-assessment-tool/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-11-30T11:10:28+00:00",
+     "summary": "Mediwhale hopes to implement Dr Noon CVD into US primary care to progress the shift to preventative health. The post Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech",
+      "ia",
+      "pharma"
+     ],
+     "score": 10.472,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "BioPharma APAC",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcU9icHA0UjJDT1U5TFZRLUR5UVRpQzE4b0hGWkZodXN1eWVXOTdLQ2dReHY1d2Y5YjJISnAxN2kxVG82NHkxS3hrNVhWa0hPMEtfMHV1VHJvSVlTUjdYUTlyVUhVaFRuWkxqYzBETEdlbmRLQ1NhQ1NhRmNfQ1JGZVY2T0VxT0VwMHJYam4xRjRPdW9nMk5BcTBmRDJLOFZqXzZEcjJFdmozWUxkX1o0c1RVQXNSZ01rTWlTRjI0NTlOREJnRnlJ?oc=5",
+       "title": "Mediwhale Secures US FDA Clearance for Retinal AI Tool to Assess Cardiovascular Risk"
+      }
+     ]
+    },
+    {
+     "id": "702bec8a02",
+     "relevance": 88,
+     "title": "OpenAI presume de la portentosa imaginación de ChatGPT con asombrosos trampantojos",
+     "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/openai-presume-portentosa-imaginacion-chatgpt-asombrosos-trampantojos",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-11-30T11:42:34+00:00",
+     "summary": "OpenAI pone de relieve las múltiples posibilidades de ChatGPT Images apoyándose en elementos del mundo real: fachadas, azoteas y mobiliario urbano. La entrada OpenAI presume de la portentosa imaginación de ChatGPT con asombrosos trampantojos se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 11.129,
+     "also": []
+    },
+    {
+     "id": "f835f19ea2",
+     "relevance": 100,
+     "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-11-30T15:59:45+00:00",
+     "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 12.699,
+     "also": [
+      {
+       "source_id": "ft",
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
+       "title": "Anthropic delays next model launch to improve safety"
+      }
+     ]
+    },
+    {
+     "id": "82110fbe1c",
+     "relevance": 87,
+     "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+     "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-11-30T15:15:41+00:00",
+     "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 11.068,
+     "also": [
+      {
+       "source_id": "techcrunch",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+       "title": "Apple strikes deals with news publishers to make Siri AI more useful"
+      }
+     ]
+    },
+    {
+     "id": "bce8acca81",
+     "relevance": 79,
+     "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-11-30T15:10:04+00:00",
+     "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "negocios"
+     ],
+     "score": 9.975,
+     "also": []
+    },
+    {
+     "id": "c83dc33d71",
+     "relevance": 60,
+     "title": "Gartner Says Enterprises Risk Undermining AI Returns Through Early SG&A Cuts",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjZxZmNNWTRXN3RIMzBCSFhWTGxFb28zVmZTWEtYNXZfdWJNU3g2dGh4T082RE9TcTY0bWlUMmdkdURqbFRRY3c3andTRGdKYzBORS1wYlF4XzZGdENsb0J0NnZZSktfa2N0VzVJUjBBdDVjUDNDM2V4S3o5NWg5azFGR2Npc3plbFFmZWhjcUg4bnAzUHlmOTdCZHhCLUx2TjVSaFFn?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-11-30T14:34:16+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 7.59,
+     "also": []
+    },
+    {
+     "id": "404c90b57d",
+     "relevance": 31,
+     "title": "Tanium Converge 2026: The Endpoint Is No Longer Just A Device",
+     "url": "https://www.forrester.com/blogs/tanium-converge-2026-the-endpoint-is-no-longer-just-a-device/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-11-30T15:05:12+00:00",
+     "summary": "At Tanium Converge, PCs and mobile devices shared the stage with AI PCs, local AI infrastructure, AI agents, IoT devices, and operational technology (OT). Tanium used Atlas and agentic AI to make its case for managing this increasingly diverse estate. The biggest change we are seeing in 2026? The endpoint is no longer just a […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 3.894,
+     "also": []
+    },
+    {
+     "id": "e2f19dd1af",
+     "relevance": 13,
+     "title": "OPELLA: HEALTH INFORMATION IS EVERYWHERE. CLARITY IS NOT",
+     "url": "https://nicholashallcompany.wordpress.com/2026/11/30/opella-health-information-is-everywhere-clarity-is-not/",
+     "source": "Nicholas Hall",
+     "source_id": "nicholashall",
+     "published": "2026-11-30T10:18:06+00:00",
+     "summary": "Opella has launched Clarity is Care, a global health literacy programme designed to help people better understand their health, make informed self-care decisions and act with confidence. While trusted health information is widely available, people often struggle to understand it and manage their health confidently. To address this gap, Clarity is Care focuses on three interconnected pillars: Clarity […]",
+     "image": "https://1.gravatar.com/avatar/7a63ca6d19dc5f755f1ff0087d8b42384951a1e94b57dc962c06d84fc80e6559?s=96&d=identicon&r=G",
+     "topics": [
+      "pharma"
+     ],
+     "score": 1.69,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: ConSalud, Diario Médico, El Global, Forrester, Gartner, Marketing Directo, Medical Device Network, Nicholas Hall, TechCrunch, The Verge. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es lunes, treinta de noviembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en Madrid, donde el Hospital Universitario de La Princesa ha realizado cuatro trasplantes de córnea en menos de veinticuatro horas, tres de ellos en una sola mañana."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Con estas intervenciones ya son veintiún trasplantes en lo que va de año, superando la cifra de dos mil veinticinco."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Las cirugías fueron realizadas por el equipo de Córnea del Servicio de Oftalmología en el Centro de Especialidades Hermanos García Noblejas, un espacio con quirófanos domotizados para cirugía en tresD."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Tres de los procedimientos fueron queratoplastias lamelares, concretamente de tipo DMEK, que permiten sustituir solo la capa afectada con menor riesgo de rechazo y una recuperación visual más rápida."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según ConSalud, el servicio también realizó queratoplastias penetrantes para casos que afectan a todo el espesor corneal, contando con la colaboración de Anestesia, la Coordinación de Trasplantes y el Banco de Tejidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Cambiamos a Estados Unidos, donde la FDA ha concedido una autorización de uso de emergencia a Roche para su panel cobas liat de lesiones cutáneas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El sistema identifica y diferencia el ADN de cuatro patógenos a partir de una única muestra de hisopo, incluyendo el virus del herpes simple uno y dos, el virus de la viruela del mono y el Treponema pallidum."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Incluye además la primera prueba molecular para la sífilis autorizada bajo esta vía por la agencia estadounidense."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El test ofrece resultados en aproximadamente quince minutos operando en la plataforma cobas liat, y su desarrollo contó con la colaboración del programa ITAP, los Institutos Nacionales de Salud y RADx."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Matt Sause, consejero delegado de Roche Diagnostics, ha señalado que estas infecciones suponen una carga global importante que expone a poblaciones vulnerables a complicaciones graves."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La compañía espera comercializar el test en el mercado estadounidense en los próximos meses."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En España, la Agencia Española de Medicamentos y Productos Sanitarios ha emitido una alerta sobre un posible riesgo neurológico con el uso de sevoflurano en personas con ascendencia venezolana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según Diario Médico, la evaluación ha comenzado con este anestésico y se ampliará a otros halogenados, solicitando a este grupo poblacional que informe a los equipos médicos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por otro lado, el Ministerio de Sanidad ha publicado los acuerdos de la Comisión Interministerial de Precios de los Medicamentos celebrada en noviembre."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según El Global, la CIPM ha propuesto la financiación total o parcial de seis nuevos medicamentos, entre ellos tres huérfanos para enfermedades raras."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Entre ellos destaca Mounjaro, de la compañía Lilly, indicado para adultos, adolescentes y niños desde diez años con diabetes mellitus tipo dos no controlada."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También figuran el medicamento huérfano Vyjuvek de Krystal Biotech para la epidermólisis bullosa distrófica, y Vyloy de Astellas para el adenocarcinoma gástrico."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Se suma a la lista Truqap de AstraZeneca para cáncer de mama avanzado o metastásico con receptor de estrógeno positivo y HER2 negativo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito de los dispositivos médicos, la surcoreana Mediwhale ha obtenido la autorización quinientos diez k de la FDA para su software de evaluación de riesgo cardiovascular basado en inteligencia artificial y retina."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Bautizado como Dr Noon CVD, el sistema combina la edad y el sexo del paciente con el análisis de imágenes retínales no invasivas para determinar el riesgo a diez años."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El consejero delegado de Mediwhale, Kevin Taegeun Choi, ha destacado que las cámaras retínales ya se usan en clínicas de atención primaria para exámenes oculares de diabetes."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según GlobalData, el mercado de inteligencia artificial en salud alcanzará los cincuenta y siete mil cuatrocientos millones de dólares en dos mil veintinueve."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En marketing y publicidad, OpenAI ha lanzado una secuela de su campaña Reimagined with ChatGPT Images con dieciséis vallas publicitarias en ocho ciudades de Estados Unidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según Marketing Directo, la acción utiliza trampantojos adaptados a las fachadas y elementos urbanos locales en urbes como Boston, Dallas, Seattle, Chicago y Nueva York."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En inteligencia artificial, Dario Amodei, consejero delegado de Anthropic, ha anunciado que la compañía ha retrasado el entrenamiento previo de su próximo modelo en al menos seis semanas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según TechCrunch y Financial Times, el aplazamiento pasa de noviembre a enero para mejorar la seguridad de los pesos del modelo y la calidad de su alineación."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Más de cien empleados técnicos han sido reasignados desde equipos de vanguardia hacia proyectos centrados en alineación, seguridad y salvaguardas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Amodei también ha reiterado su propuesta de legislación para obligar a bloquear modelos que alcancen umbrales de capacidad sin mejoras equivalentes en seguridad."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Además, Apple ha anunciado asociaciones comerciales con varios medios de comunicación para expandir la capacidad de respuesta de Siri con información precisa y actualizada de la web."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según The Verge, los acuerdos incluyen a Associated Press, la BBC, CNN, The Washington Post y publicaciones locales, incorporando enlaces a las fuentes utilizadas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "The Verge también destaca que Amodei insiste en la necesidad de establecer un límite de velocidad en el uso de inteligencia artificial para prevenir la autorrecursividad descontrolada."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos al análisis de mercado. Gartner advierte en un análisis que las empresas corren el riesgo de socavar los retornos de la inteligencia artificial mediante recortes tempranos en gastos de ventas, generales y administrativos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por su parte, un análisis de Forrester sobre Tanium Converge señala que el punto final ya no es solo un dispositivo, integrando infraestructura de inteligencia artificial local y agentes."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Finalmente, un análisis de Nicholas Hall repasa el programa Clarity is Care de Opella para mejorar la alfabetización en salud, apoyado por una encuesta de Ipsos en diez países."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El estudio indica que solo el treinta y cinco por ciento de los consumidores pueden gestionar su autocuidado con confianza, y se proyecta un crecimiento compuesto anual de la industria del cuidado de la salud del consumidor del cinco con cuatro por ciento hasta dos mil treinta."
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "file": "2026-11-29.mp3",
    "title": "La Mañana: Inteligencia Artificial, Sanidad y Análisis de Mercado",
