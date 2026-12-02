@@ -1,11 +1,11 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T00:27:48.249678+00:00",
+ "generated_at": "2026-12-02T03:40:56.321224+00:00",
  "stats": {
-  "fetched": 1938,
-  "fresh": 904,
-  "stories": 789,
-  "selected": 100
+  "fetched": 1911,
+  "fresh": 869,
+  "stories": 754,
+  "selected": 97
  },
  "brief": null,
  "ai_model": null,
@@ -17,17 +17,17 @@
    "items": [
     "146d8d9434",
     "014c31aa95",
-    "791f633253",
     "01d12b6423",
+    "791f633253",
     "78696a9e44",
     "f92ebe7f4b",
-    "062e7d682d",
     "4a4983095f",
     "78d7224fb5",
     "61bf869189",
-    "bc3bc619ca",
     "9edbd68cd7",
+    "bc3bc619ca",
     "51f189a379",
+    "4258d8aa4b",
     "cfe557afc5",
     "e8326ec848"
    ]
@@ -38,20 +38,20 @@
    "short": "IA",
    "items": [
     "014c31aa95",
-    "2ba6e89eb1",
     "791f633253",
     "a628224de1",
     "78696a9e44",
-    "1b819ce6da",
     "a6365046a9",
     "8488b77bf1",
-    "99d97c3bc9",
     "6b4af87bf9",
-    "9a96ec1d45",
+    "99d97c3bc9",
     "aee7a0c119",
-    "bc3bc619ca",
+    "9a96ec1d45",
     "9edbd68cd7",
-    "6a967bfb8f"
+    "bc3bc619ca",
+    "6a967bfb8f",
+    "ccebeed6cb",
+    "f92ebe7f4b"
    ]
   },
   {
@@ -62,15 +62,15 @@
     "6cfad7ec61",
     "906917c239",
     "f92ebe7f4b",
-    "1b819ce6da",
     "a6365046a9",
     "58ae115bcd",
     "ec929b5976",
     "bc6ee406d0",
-    "ccebeed6cb",
     "10b1c8b2da",
+    "ccebeed6cb",
     "9504de5d2f",
-    "5ab1269c78"
+    "5ab1269c78",
+    "09bdecd697"
    ]
   },
   {
@@ -85,11 +85,11 @@
     "c5309b4e43",
     "6b4af87bf9",
     "2d66b9225f",
+    "f4b99da1b1",
     "89e7cfd719",
     "cbca29c2fe",
     "41202f3fc7",
-    "cce19e0c2e",
-    "b6f9f7b608"
+    "df23e496c2"
    ]
   },
   {
@@ -98,15 +98,15 @@
    "short": "Economía",
    "items": [
     "e54fc28c18",
-    "cc41ff6e42",
     "45fee7016f",
     "3e841a83bc",
     "5d87b806ce",
     "df23e496c2",
     "6ef7f70b13",
-    "2c8324f397",
     "652ef4be58",
-    "1b3710bfd8"
+    "2c8324f397",
+    "1b3710bfd8",
+    "86f6325647"
    ]
   },
   {
@@ -115,15 +115,15 @@
    "short": "España",
    "items": [
     "cda0e624f7",
-    "21df0861d5",
     "ab44ab20a2",
-    "c23672b49d",
     "527253468e",
     "7001c433fe",
     "fb7e6ff834",
     "e64487b7fb",
     "d2b1cdba1b",
-    "4e673ada2d"
+    "4e673ada2d",
+    "6443b3cca2",
+    "fd0675fff3"
    ]
   },
   {
@@ -132,15 +132,15 @@
    "short": "Óptica",
    "items": [
     "146d8d9434",
+    "4258d8aa4b",
     "cfe557afc5",
     "0c9f9df2b8",
-    "184992ec3e",
     "0a1df7cb66",
     "15f6862cdb",
     "4c72c07150",
+    "f42e0890c2",
     "9dfc928246",
-    "56a0986780",
-    "c319128bac"
+    "33abe381d7"
    ]
   },
   {
@@ -153,8 +153,8 @@
     "4833796f28",
     "06c736efd0",
     "8c8f8b01e4",
-    "1bd7e5a84f",
     "0672433678",
+    "1bd7e5a84f",
     "f4250239d4",
     "f2486b9cde",
     "f4c695777f"
@@ -167,13 +167,13 @@
    "items": [
     "146d8d9434",
     "51793beb86",
+    "55ad3c7fd9",
     "4a4983095f",
     "78696a9e44",
-    "55ad3c7fd9",
     "5a1c188feb",
     "8e3bf9026a",
-    "bc3bc619ca",
     "9edbd68cd7",
+    "bc3bc619ca",
     "6a967bfb8f"
    ]
   },
@@ -182,10 +182,10 @@
    "name": "Medical devices",
    "short": "MedTech",
    "items": [
-    "bc3bc619ca",
     "9edbd68cd7",
-    "cc568d6fe9",
+    "bc3bc619ca",
     "bc6ee406d0",
+    "cc568d6fe9",
     "14e42cf63f",
     "862b876a6b",
     "9befbb8a63",
@@ -237,7 +237,7 @@
     "pharma",
     "optica"
    ],
-   "score": 21.672,
+   "score": 20.223,
    "also": [
     {
      "source_id": "medtechdive",
@@ -289,22 +289,7 @@
    "topics": [
     "ia"
    ],
-   "score": 18.768,
-   "also": []
-  },
-  "791f633253": {
-   "title": "Cerebras shares surge on Nvidia tie-up to speed up AI agents",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWhTVndmN2t5SnRKeUtxTjd5SlVfbDFBMUZ6ejYyVjlYcUpZMnBqMnJzM0EwbF9fa2dCamt2NTY3ZXgxNFJHMk1HMjVlclBLeDR1MEhEMFlSSmFMSDdQVG5IYnN4eWs3aUNFQ3NlcVlJRng5U2hzZVVLMFVmcE9qc3BnRC04MndTNzlQRl9xdDR1Sm5qYjZfMi04bmdsTVU?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-01T16:09:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 11.003,
+   "score": 17.464,
    "also": []
   },
   "01d12b6423": {
@@ -320,7 +305,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 10.954,
+   "score": 10.315,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -329,6 +314,21 @@
      "title": "La inversión publicitaria crece un 0,4% en octubre, impulsada por Search y las redes sociales"
     }
    ]
+  },
+  "791f633253": {
+   "title": "Cerebras shares surge on Nvidia tie-up to speed up AI agents",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWhTVndmN2t5SnRKeUtxTjd5SlVfbDFBMUZ6ejYyVjlYcUpZMnBqMnJzM0EwbF9fa2dCamt2NTY3ZXgxNFJHMk1HMjVlclBLeDR1MEhEMFlSSmFMSDdQVG5IYnN4eWs3aUNFQ3NlcVlJRng5U2hzZVVLMFVmcE9qc3BnRC04MndTNzlQRl9xdDR1Sm5qYjZfMi04bmdsTVU?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-01T16:09:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 10.307,
+   "also": []
   },
   "78696a9e44": {
    "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
@@ -344,7 +344,7 @@
     "pharma",
     "salud"
    ],
-   "score": 10.614,
+   "score": 9.858,
    "also": []
   },
   "f92ebe7f4b": {
@@ -360,54 +360,13 @@
     "tech",
     "ia"
    ],
-   "score": 9.984,
+   "score": 9.325,
    "also": [
     {
      "source_id": "elconfidencial",
      "source": "El Confidencial",
      "url": "https://www.elconfidencial.com/tecnologia/2026-12-01/ciberataque-ia-gobierno-canada-1tps_4476105/",
      "title": "Canadá detecta un ciberataque con IA contra sus sistemas gubernamentales"
-    }
-   ]
-  },
-  "2ba6e89eb1": {
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-11-30T21:17:40+00:00",
-   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 9.89,
-   "also": []
-  },
-  "062e7d682d": {
-   "title": "Warren Buffett, el 'Oráculo de Omaha' de Berkshire Hathaway y multimillonario filántropo, muere a los 96 años",
-   "url": "https://www.elmundo.es/economia/2026/12/02/6b0f57e821efa061668b4594.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-01T23:50:08+00:00",
-   "summary": "Fue un icono de Wall Street, una de las personas más ricas del mundo y que además, instó a los más acaudalados a contribuir más a la sociedad mediante la filantropía y el pago de impuestos Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961677266273.jpg",
-   "topics": [],
-   "score": 9.829,
-   "also": [
-    {
-     "source_id": "elpais",
-     "source": "El País",
-     "url": "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
-     "title": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años"
-    },
-    {
-     "source_id": "eleconomista",
-     "source": "elEconomista",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnRMdzYzMUx1VHduaHphY21CNVdON0FZMThHblVDbTgwTkV0ZTctcVA1YjM4ZnVCaGJBSHVveXlHQUcxMnlCVHBvcDVuV01oVXhkanZNamIyclhjdTFNX20xRW9pcTVfaEFVeW10bmRXTlhLVVM5QlV1WUYtajRBUW5wV1JIdHdvcGdpcTk3RUw5Y280Y1ZBUEZYOXFjUlMxa2t6cTdjNGxFWWthb1BqY29taWxpbHFPbnQ1R3JGbkxfam9aLUpNeXpFZ3o2c1FxdG05MmJsbmltbXNpUUVkTEFXX29zYkXSAdIBQVVfeXFMTzdKMW43QnhCRERnakI0UW95MlRwLWg4LXRySjM0X3U2cVhNVHA3c1JmajVpSHNWTmRYVHBrOW9Bc3lpM1lydG1qRjFUNGg0UTdOeFlNdXF6V0tPSDBDaVVKWnpYbjZoVENhN2NJNTRFdEFpS3NWSUxJZld6YlBPLUdHSFVJemVQLURmRXlXTGFuN3NoV0tUV2hjWUxIa3V4UUVVRXNmXzBJY1BxNGlTXzNPLVpMRmZDTkUxTjZJSHVxX2VZYnJHd0k4T1QwNVdkVC1B?oc=5",
-     "title": "Muere Warren Buffett a los 96 años: el mundo de las finanzas se despide de su oráculo"
     }
    ]
   },
@@ -424,7 +383,7 @@
     "salud",
     "pharma"
    ],
-   "score": 9.786,
+   "score": 9.104,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -433,22 +392,6 @@
      "title": "Ferring Pharmaceuticals launches first DTC campaign for bladder cancer drug Adstiladrin"
     }
    ]
-  },
-  "a6365046a9": {
-   "title": "Parents sue Google to bar Gemini AI tools from classrooms",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2x2UzRVRXE1OVJ4ajg0dWZDdzI0UUsyVDVad2F2alItY3k5NlQ1aFRHSFNfeW9aeGIzQ2JXWEdVSWJDUDBMb1ZxRGY2YmVpUnViSkxuUEZ3YzlzSFdwVC1EZFE3Q3NTSnpLOWxRMm53T3o1OUZBYnNHZV81MklIbjg3dGZqZWtjTDZBTUhqUDZ3bmg5TXhSQzVn?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-01T22:29:15+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 9.385,
-   "also": []
   },
   "78d7224fb5": {
    "title": "Dentsu nombra a Antonio Arizón y Eduard Amiel nuevos CEO",
@@ -463,7 +406,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 9.319,
+   "score": 8.866,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -485,47 +428,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.182,
-   "also": []
-  },
-  "bc3bc619ca": {
-   "title": "Medica 2026: Precision medicine, medtech-pharma convergence and AI top agenda",
-   "url": "https://www.medicaldevice-network.com/features/medica-2026-precision-medicine-medtech-pharma-convergence-and-ai-top-agenda/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-01T11:24:16+00:00",
-   "summary": "Conversations during Medica 2026 revealed key themes surrounding patient care pathways, AI, and medtech’s intersection with pharma. The post Medica 2026: Precision medicine, medtech-pharma convergence and AI top agenda appeared first on Medical Device Network .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "ia",
-    "pharma"
-   ],
-   "score": 9.016,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "Medical Device and Diagnostic industry",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnpLcldZa29VU04tU0JseDliR3BpakdMZTlib2U2V2VYS29RY3ItTV9IczFlMlNPNTF1QWxqWlV6RVlseXZUNkp3RkNLOFJLSUdTQWNvbGJ0aGJrSmVpVEtxaWpJQjBsYjA0dE9KSl9Zb05odnd4elFERzlpUlBFcFVZaW44bW5WbG5xTlgxanlJeWI5TzdsUlZkWERrVDM1Uzl2LW1sRQ?oc=5",
-     "title": "How Cardiovascular Medtech's Top 5 Performed in 2026"
-    }
-   ]
-  },
-  "8488b77bf1": {
-   "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-01T21:02:11+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 8.973,
+   "score": 8.71,
    "also": []
   },
   "9edbd68cd7": {
@@ -542,7 +445,7 @@
     "ia",
     "pharma"
    ],
-   "score": 8.867,
+   "score": 8.705,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -558,27 +461,43 @@
     }
    ]
   },
-  "6a967bfb8f": {
-   "title": "Qure.ai lands FDA clearances for lung and coronary artery AI algorithms",
-   "url": "https://www.medicaldevice-network.com/news/qure-lands-fda-clearances-for-lung-and-coronary-artery-ai-algorithms/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-01T16:25:56+00:00",
-   "summary": "The latest FDA clearances for Qure.ai take it past 40 algorithm approvals with the agency. The post Qure.ai lands FDA clearances for lung and coronary artery AI algorithms appeared first on Medical Device Network .",
+  "a6365046a9": {
+   "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2x2UzRVRXE1OVJ4ajg0dWZDdzI0UUsyVDVad2F2alItY3k5NlQ1aFRHSFNfeW9aeGIzQ2JXWEdVSWJDUDBMb1ZxRGY2YmVpUnViSkxuUEZ3YzlzSFdwVC1EZFE3Q3NTSnpLOWxRMm53T3o1OUZBYnNHZV81MklIbjg3dGZqZWtjTDZBTUhqUDZ3bmg5TXhSQzVn?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-01T22:29:15+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "ia",
-    "pharma",
-    "medtech"
+    "tech"
    ],
-   "score": 8.672,
+   "score": 8.659,
+   "also": []
+  },
+  "bc3bc619ca": {
+   "title": "Medica 2026: Precision medicine, medtech-pharma convergence and AI top agenda",
+   "url": "https://www.medicaldevice-network.com/features/medica-2026-precision-medicine-medtech-pharma-convergence-and-ai-top-agenda/",
+   "source": "Medical Device Network",
+   "source_id": "mdnetwork",
+   "published": "2026-12-01T11:24:16+00:00",
+   "summary": "Conversations during Medica 2026 revealed key themes surrounding patient care pathways, AI, and medtech’s intersection with pharma. The post Medica 2026: Precision medicine, medtech-pharma convergence and AI top agenda appeared first on Medical Device Network .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "ia",
+    "pharma"
+   ],
+   "score": 8.534,
    "also": [
     {
      "source_id": "medtech_search",
-     "source": "Tech Times",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd1dxMmF1dGVuYXZydDdpWW1CMHA4dDZvOXBZWFRZZHVjNDJGNTdoa19OaFhad3VSa2xxdmdnZU04Uy1WNlRKNmZhaEFmd1E4c2c0NWJ6TkFWX0I5S18zcWw2XzB6X1ZpMVd2MzZvTWpjMzdBVXltTjlQbkp6MVdDd1E4NjVsRlZZelZkMldpeVJXTE04R1BzbHBfZFFkYkVPdnFUV3NseklubXVNSmlRa2g4b2RXdmtYYjFRdG4xVDRuazhxUGk4b3Y3Wkc3dE9KT3NHMUUwNGE?oc=5",
-     "title": "Qure.ai Wins FDA Clearance for Lung CT AI; Public Summary Reports No Sensitivity or Specificity"
+     "source": "Medical Device and Diagnostic industry",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnpLcldZa29VU04tU0JseDliR3BpakdMZTlib2U2V2VYS29RY3ItTV9IczFlMlNPNTF1QWxqWlV6RVlseXZUNkp3RkNLOFJLSUdTQWNvbGJ0aGJrSmVpVEtxaWpJQjBsYjA0dE9KSl9Zb05odnd4elFERzlpUlBFcFVZaW44bW5WbG5xTlgxanlJeWI5TzdsUlZkWERrVDM1Uzl2LW1sRQ?oc=5",
+     "title": "How Cardiovascular Medtech's Top 5 Performed in 2026"
     }
    ]
   },
@@ -594,13 +513,53 @@
    "topics": [
     "salud"
    ],
-   "score": 8.609,
+   "score": 8.346,
    "also": [
     {
      "source_id": "consalud",
      "source": "ConSalud",
      "url": "https://www.consalud.es/pacientes/pacientes-avances/los-farmacos-para-adelgazar-se-asocian-con-menor-riesgo-de-recaida-en-mujeres-con-obesidad-que-han-superado-el-cancer-de-mama.html",
      "title": "Los fármacos para adelgazar se asocian con menor riesgo de recaída en mujeres con obesidad que han superado el cáncer de mama"
+    }
+   ]
+  },
+  "8488b77bf1": {
+   "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-01T21:02:11+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "negocios"
+   ],
+   "score": 8.308,
+   "also": []
+  },
+  "6a967bfb8f": {
+   "title": "Qure.ai lands FDA clearances for lung and coronary artery AI algorithms",
+   "url": "https://www.medicaldevice-network.com/news/qure-lands-fda-clearances-for-lung-and-coronary-artery-ai-algorithms/",
+   "source": "Medical Device Network",
+   "source_id": "mdnetwork",
+   "published": "2026-12-01T16:25:56+00:00",
+   "summary": "The latest FDA clearances for Qure.ai take it past 40 algorithm approvals with the agency. The post Qure.ai lands FDA clearances for lung and coronary artery AI algorithms appeared first on Medical Device Network .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "pharma",
+    "medtech"
+   ],
+   "score": 8.118,
+   "also": [
+    {
+     "source_id": "medtech_search",
+     "source": "Tech Times",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd1dxMmF1dGVuYXZydDdpWW1CMHA4dDZvOXBZWFRZZHVjNDJGNTdoa19OaFhad3VSa2xxdmdnZU04Uy1WNlRKNmZhaEFmd1E4c2c0NWJ6TkFWX0I5S18zcWw2XzB6X1ZpMVd2MzZvTWpjMzdBVXltTjlQbkp6MVdDd1E4NjVsRlZZelZkMldpeVJXTE04R1BzbHBfZFFkYkVPdnFUV3NseklubXVNSmlRa2g4b2RXdmtYYjFRdG4xVDRuazhxUGk4b3Y3Wkc3dE9KT3NHMUUwNGE?oc=5",
+     "title": "Qure.ai Wins FDA Clearance for Lung CT AI; Public Summary Reports No Sensitivity or Specificity"
     }
    ]
   },
@@ -617,8 +576,30 @@
     "salud",
     "pharma"
    ],
-   "score": 8.601,
+   "score": 8.094,
    "also": []
+  },
+  "4258d8aa4b": {
+   "title": "Alcon Survey Finds Contact Lens Wearers Save Lenses for Special Occasions",
+   "url": "http://www.visionmonday.com/eyecare/article/alcon-survey-finds-contact-lens-wearers-save-lenses-for-special-occasions/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-11-30T05:18:00+00:00",
+   "summary": "GENEVA—According to recent survey data from global eyecare leader Alcon , nearly 75 percent of contact lens wearers reserve fresh or final pairs for special occasions, an announcement from the company said.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 8.07,
+   "also": [
+    {
+     "source_id": "optometrytimes",
+     "source": "Optometry Times",
+     "url": "https://www.optometrytimes.com/view/alcon-survey-finds-majority-of-contact-lens-wearers-save-lenses-for-key-events",
+     "title": "Alcon survey finds majority of contact lens wearers save lenses for key events"
+    }
+   ]
   },
   "a628224de1": {
    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
@@ -632,7 +613,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.579,
+   "score": 8.058,
    "also": []
   },
   "cfe557afc5": {
@@ -647,7 +628,7 @@
    "topics": [
     "optica"
    ],
-   "score": 8.488,
+   "score": 7.999,
    "also": []
   },
   "e8326ec848": {
@@ -660,7 +641,7 @@
    "ai_summary": null,
    "image": "https://imagenes.elpais.com/resizer/v2/4FGDT5T6SFFRDPN4KB3O7Y4JHA.jpg?auth=5ed9ea3f7b1763a4d0822d52d7dc6a886b139a3a14140cd7c865658914b50dd8",
    "topics": [],
-   "score": 8.191,
+   "score": 7.668,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -673,28 +654,6 @@
      "source": "Reason Why",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOS1hlRThVbGFXWjVKaXR0cDIwTW5La29FQmhTNFJHYXBGWnZqNWp2OWtHVjROazdudmVPbGxiRUMwajBvRjFFTVh5OGNMVV9tMHVjTUgtXzNzUVkyRFBobmVVRkxLRmlsblNHX1VaVDVSRGNweDNPYWlR?oc=5",
      "title": "Aqua Splash es el Color Pantone del Año 2027"
-    }
-   ]
-  },
-  "1bd7e5a84f": {
-   "title": "Borja Iglesias denuncia amenazas en sus redes sociales después de las elecciones",
-   "url": "https://elpais.com/deportes/futbol/2026-12-01/borja-iglesias-denuncia-amenazas-en-sus-redes-sociales-despues-de-las-elecciones.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-01T20:25:25+00:00",
-   "summary": "El delantero del Celta recibe una catarata de insultos después de compartir una reflexión sobre el fascismo que hizo el pensador italiano Umberto Eco",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/ETL3LZBGBBK57FRM5WEHRBQBNI.jpg?auth=37ed5238088b02eb11cbece707d73cf710d8c99b473a70d2d2edd3d540172cd1",
-   "topics": [
-    "marketing"
-   ],
-   "score": 8.095,
-   "also": [
-    {
-     "source_id": "eleconomista",
-     "source": "elEconomista",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQUF9XM3BZX2kxMjdWN180eTUyYzR4LWhidXJFbFVTUVRPc3F3SWlkNS05T2t6bXJjbWFLX25kQklua1RxWEQyOU9LYWUxRm83RUN6d0ZUbkZvcVFQR3NidUh6MnFvRUhyNURiVks5MG5JbHdCRTVaMlpULTc4MXRnb29tMjJqV0xzVlpXMUVXU3lydjVIeGltRjdsRm9uVkRXcHBRMm5oeFltU3BESlU5Y2xreTFsU3l5QjNGemZESXZJcXpwTjgzNFZzZzhtd1JZN1ZFeTJ0UXpkZnZObUhiRFhtd2tZWnBzcmJqcHU2U0RxVXdULThFX3pHUFNhYXJpR0QzdHNFRjZLTFkzSlFtV0tNc01VNG9IU0I0N2x0R3F2UdIBjAJBVV95cUxPZkM1b3VVbmRXaGZJQXQ5dWJ4Z1V2NFdPZU9scmdPcVpMVUdQQy1BaEViWU1ESzNfYjE1UDVmR2dEakR3ZFF0emctS1AzYWlEOTkwLUFmSmx1ZGNyZ0hEd1FOc1JRZE5JbjFTUFN1Y0RIanZ6VXBaZjNFY2c5cUdRZ1l6Q0J2NXFQWDZ2Ukp3TFF2UHFoTlY3OGRzRnM2aEJnRjZlc1FKUjZXc3FzUk5pQ1h6aW5BZFdfN0JjUV9EWDJGU05HUHFHOUZrSVJGQU9vYzlFWjVaeTJuTWllYUd4eXc2NEZnQ1pmb1ZBSm9LcmRYS3FvUmwtUFdpNEF3TGE2Y2xqMjYzQUZoRGRr?oc=5",
-     "title": "Borja Iglesias muestra las graves amenazas que recibe tras las elecciones del 29N y que también llegan a su novia"
     }
    ]
   },
@@ -711,7 +670,7 @@
     "ia",
     "marketing"
    ],
-   "score": 8.071,
+   "score": 7.63,
    "also": [
     {
      "source_id": "reasonwhy",
@@ -733,7 +692,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 7.947,
+   "score": 7.546,
    "also": [
     {
      "source_id": "diariofarma",
@@ -743,36 +702,27 @@
     }
    ]
   },
-  "6cfad7ec61": {
-   "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-01T22:30:46+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "ia"
-   ],
-   "score": 7.897,
-   "also": []
-  },
-  "cda0e624f7": {
-   "title": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/feijoo-defiende-ante-los-suyos-formar-un-gobierno-estable-cuyo-objetivo-sea-gobernar-y-no-aguantar-a-toda-costa.html",
+  "1bd7e5a84f": {
+   "title": "Borja Iglesias denuncia amenazas en sus redes sociales después de las elecciones",
+   "url": "https://elpais.com/deportes/futbol/2026-12-01/borja-iglesias-denuncia-amenazas-en-sus-redes-sociales-despues-de-las-elecciones.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-01T13:44:22+00:00",
-   "summary": "El líder del PP pone en valor que el PP aporta “el 72% de los diputados del cambio” ante la próxima negociación con Vox y pide “lealtad” al Gobierno en funciones de Pedro Sánchez",
+   "published": "2026-12-01T20:25:25+00:00",
+   "summary": "El delantero del Celta recibe una catarata de insultos después de compartir una reflexión sobre el fascismo que hizo el pensador italiano Umberto Eco",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/PVZSMOJ46VAH5IBDOLF3ITXBMA.jpg?auth=725536ceef7a1a69677e86efc58d1c26f4add109b8a9313bc51fabce8c9219b9",
+   "image": "https://imagenes.elpais.com/resizer/v2/ETL3LZBGBBK57FRM5WEHRBQBNI.jpg?auth=37ed5238088b02eb11cbece707d73cf710d8c99b473a70d2d2edd3d540172cd1",
    "topics": [
-    "espana"
+    "marketing"
    ],
-   "score": 7.756,
-   "also": []
+   "score": 7.507,
+   "also": [
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQUF9XM3BZX2kxMjdWN180eTUyYzR4LWhidXJFbFVTUVRPc3F3SWlkNS05T2t6bXJjbWFLX25kQklua1RxWEQyOU9LYWUxRm83RUN6d0ZUbkZvcVFQR3NidUh6MnFvRUhyNURiVks5MG5JbHdCRTVaMlpULTc4MXRnb29tMjJqV0xzVlpXMUVXU3lydjVIeGltRjdsRm9uVkRXcHBRMm5oeFltU3BESlU5Y2xreTFsU3l5QjNGemZESXZJcXpwTjgzNFZzZzhtd1JZN1ZFeTJ0UXpkZnZObUhiRFhtd2tZWnBzcmJqcHU2U0RxVXdULThFX3pHUFNhYXJpR0QzdHNFRjZLTFkzSlFtV0tNc01VNG9IU0I0N2x0R3F2UdIBjAJBVV95cUxPZkM1b3VVbmRXaGZJQXQ5dWJ4Z1V2NFdPZU9scmdPcVpMVUdQQy1BaEViWU1ESzNfYjE1UDVmR2dEakR3ZFF0emctS1AzYWlEOTkwLUFmSmx1ZGNyZ0hEd1FOc1JRZE5JbjFTUFN1Y0RIanZ6VXBaZjNFY2c5cUdRZ1l6Q0J2NXFQWDZ2Ukp3TFF2UHFoTlY3OGRzRnM2aEJnRjZlc1FKUjZXc3FzUk5pQ1h6aW5BZFdfN0JjUV9EWDJGU05HUHFHOUZrSVJGQU9vYzlFWjVaeTJuTWllYUd4eXc2NEZnQ1pmb1ZBSm9LcmRYS3FvUmwtUFdpNEF3TGE2Y2xqMjYzQUZoRGRr?oc=5",
+     "title": "Borja Iglesias muestra las graves amenazas que recibe tras las elecciones del 29N y que también llegan a su novia"
+    }
+   ]
   },
   "4e673ada2d": {
    "title": "Carta de la sanidad al futuro presidente Feijóo: estatuto médico, sueldo MIR, nuevas competencias enfermeras...",
@@ -787,30 +737,30 @@
     "salud",
     "espana"
    ],
-   "score": 7.661,
+   "score": 7.356,
    "also": []
   },
-  "99d97c3bc9": {
-   "title": "Bloom Energy zooms on report SpaceX to use fuel cells at Texas AI data center",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWk5rZ0RkMzdfX1dIYzY0YXFUZTlEZVFwUFQ1bGhaYTJ0WkdZMUdEMjU0d3hZOUdwMlZzWHItUmdYcmxMLXZURVhNXzVibXpDTjM5UkhRaGRiS3lVZ2twYjV4UVdqUDNvSkUyMlhKSU1BQmp4NWtBWTI2czUybVBMTFd0TVR2NnRXbmlPcUJYX3k2Yk1aRFZ1YnZqeFNPOWNRVGFlN1ZiWlZYYUV2RnZxZFdxVWU5bkRMWTBzbENmRk5Hd0lLclFZUlpyMjZpUQ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-01T17:58:08+00:00",
-   "summary": "",
+  "cda0e624f7": {
+   "title": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/feijoo-defiende-ante-los-suyos-formar-un-gobierno-estable-cuyo-objetivo-sea-gobernar-y-no-aguantar-a-toda-costa.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-01T13:44:22+00:00",
+   "summary": "El líder del PP pone en valor que el PP aporta “el 72% de los diputados del cambio” ante la próxima negociación con Vox y pide “lealtad” al Gobierno en funciones de Pedro Sánchez",
    "ai_summary": null,
-   "image": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/PVZSMOJ46VAH5IBDOLF3ITXBMA.jpg?auth=725536ceef7a1a69677e86efc58d1c26f4add109b8a9313bc51fabce8c9219b9",
    "topics": [
-    "ia"
+    "espana"
    ],
-   "score": 7.637,
+   "score": 7.304,
    "also": []
   },
-  "906917c239": {
-   "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+  "6cfad7ec61": {
+   "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5",
    "source": "Reuters",
    "source_id": "reuters",
-   "published": "2026-12-01T21:01:31+00:00",
+   "published": "2026-12-01T22:30:46+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
@@ -818,7 +768,7 @@
     "tech",
     "ia"
    ],
-   "score": 7.601,
+   "score": 7.286,
    "also": []
   },
   "6b4af87bf9": {
@@ -834,22 +784,38 @@
     "ia",
     "negocios"
    ],
-   "score": 7.579,
+   "score": 7.142,
    "also": []
   },
-  "ab44ab20a2": {
-   "title": "Vox estrena estrategia poselectoral para negociar si entra en Moncloa: deliberación \"profunda\" tras los órdagos autonómicos",
-   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b0f307dfc6c83261f8b457b.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-02T00:06:12+00:00",
-   "summary": "El anuncio de una \"reflexión interna\" que verbalizó ayer Garriga no se había visto en las negociaciones autonómicas que preceden a la de La Moncloa Leer",
+  "99d97c3bc9": {
+   "title": "Bloom Energy zooms on report SpaceX to use fuel cells at Texas AI data center",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWk5rZ0RkMzdfX1dIYzY0YXFUZTlEZVFwUFQ1bGhaYTJ0WkdZMUdEMjU0d3hZOUdwMlZzWHItUmdYcmxMLXZURVhNXzVibXpDTjM5UkhRaGRiS3lVZ2twYjV4UVdqUDNvSkUyMlhKSU1BQmp4NWtBWTI2czUybVBMTFd0TVR2NnRXbmlPcUJYX3k2Yk1aRFZ1YnZqeFNPOWNRVGFlN1ZiWlZYYUV2RnZxZFdxVWU5bkRMWTBzbENmRk5Hd0lLclFZUlpyMjZpUQ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-01T17:58:08+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961573944372.jpg",
+   "image": null,
    "topics": [
-    "espana"
+    "ia"
    ],
-   "score": 7.525,
+   "score": 7.123,
+   "also": []
+  },
+  "906917c239": {
+   "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-01T21:01:31+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech",
+    "ia"
+   ],
+   "score": 7.038,
    "also": []
   },
   "8e3bf9026a": {
@@ -864,7 +830,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 7.429,
+   "score": 7.032,
    "also": [
     {
      "source_id": "diariofarma",
@@ -886,7 +852,7 @@
    "topics": [
     "economia"
    ],
-   "score": 7.416,
+   "score": 7.02,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -908,75 +874,37 @@
    "topics": [
     "salud"
    ],
-   "score": 7.265,
+   "score": 6.976,
    "also": []
   },
-  "184992ec3e": {
-   "title": "Alcon survey finds majority of contact lens wearers save lenses for key events",
-   "url": "https://www.optometrytimes.com/view/alcon-survey-finds-majority-of-contact-lens-wearers-save-lenses-for-key-events",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-11-30T20:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 7.234,
-   "also": [
-    {
-     "source_id": "visionmonday",
-     "source": "Vision Monday",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSDFtM2VtSUxpeEM5QXF1dVB3X193djVuTUxqbXlaY1R0cGl5cW9ZOVRvMFZkZlREMmZYaXA5X1YtQS1nUFgzblItbVdLY3hKRG81b3ZzNWs1NmFXbnBKaDZLbEFyY1lZVGlMemdNMXE4LXJiYnJqWmpBZ1VWeHJ5dFRpZWE4TDZaQWhjNU5VTUlGcXdzRVVmYU1QVXY2M1ZfbTZBMDBBSnJpeUxyVzZ5T3U2b1ZoMEw1Sk1F?oc=5",
-     "title": "Alcon Survey Finds Contact Lens Wearers Save Lenses for Special Occasions"
-    }
-   ]
-  },
-  "527253468e": {
-   "title": "¿Quién liderará al PSOE en el Congreso? 20 vips y 86 anónimos sanchistas... en un partido sin mando",
-   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f1dadfc6c834f7e8b4577.html",
+  "ab44ab20a2": {
+   "title": "Vox estrena estrategia poselectoral para negociar si entra en Moncloa: deliberación \"profunda\" tras los órdagos autonómicos",
+   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b0f307dfc6c83261f8b457b.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-01T21:52:45+00:00",
-   "summary": "Diez ministros, dos presidentes parlamentarios, tres delegados del Gobierno, una secretaria de Organización y dos secretarios de Estado buscan acomodo en el Grupo Leer",
+   "published": "2026-12-02T00:06:12+00:00",
+   "summary": "El anuncio de una \"reflexión interna\" que verbalizó ayer Garriga no se había visto en las negociaciones autonómicas que preceden a la de La Moncloa Leer",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961528932633.jpg",
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961573944372.jpg",
    "topics": [
     "espana"
    ],
-   "score": 7.092,
+   "score": 6.915,
    "also": []
   },
-  "7001c433fe": {
-   "title": "Feijóo fija las expectativas sobre Vox en privado con los barones: \"Fiaros sólo de lo que yo os diga\"",
-   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f2db9fdddff57698b45a9.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-01T21:51:32+00:00",
-   "summary": "En la comida a puerta cerrada con los jefes territoriales de su partido, el líder del PP avisa de que pilotará él en solitario las negociaciones con Abascal Leer",
+  "f82f23ea0f": {
+   "title": "Cataluña 'saca' la PrEP del hospital: qué opinan médicos y farmacéuticos",
+   "url": "https://www.diariomedico.com/farmacia/comunitaria/cataluna-saca-prep-hospital-opinan-medicos-farmaceuticos.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-01T07:00:00+00:00",
+   "summary": "Farmacia Comunitaria Lucía de Mingo Día Mundial del Sida La prevención del VIH busca ampliar sus puertas de entrada en Cataluña. El sistema sanitario trabaja en un nuevo modelo asistencial para acercar la profilaxis preexposición (PrEP) a la población, incorporando a la atención primaria en la prescripción y el seguimiento del tratamiento y a las farmacias comunitarias en su dispensación. El proyecto piloto está…",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961602634538.jpg",
+   "image": "https://statics-diariomedico.uecdn.es/cms/2024-11/prueba_deteccion_vih.jpg",
    "topics": [
-    "espana"
+    "salud"
    ],
-   "score": 7.088,
-   "also": []
-  },
-  "b3837f0bad": {
-   "title": "José Elías, empresario: “La IA les ha dado a las pymes una gran ventaja. Ahora pueden hacer cosas que a una multinacional le lleva meses”",
-   "url": "https://www.elconfidencial.com/economia/2026-12-02/jose-elias-empresario_4474832/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-01T23:00:00+00:00",
-   "summary": "El empresario destaca que la inteligencia artificial permite a los pequeños negocios competir con compañías de mayor tamaño",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/OQH8gG8nF3Rps6w8PwYeTEeESr8=/0x0:1000x750/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd63%2Fd00%2Ff68%2Fd63d00f683fc65a7d81122b85ba9fda3.jpg",
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 7.087,
+   "score": 6.585,
    "also": []
   },
   "ccebeed6cb": {
@@ -993,22 +921,53 @@
     "tech",
     "marketing"
    ],
-   "score": 7.006,
+   "score": 6.563,
    "also": []
   },
-  "f82f23ea0f": {
-   "title": "Cataluña 'saca' la PrEP del hospital: qué opinan médicos y farmacéuticos",
-   "url": "https://www.diariomedico.com/farmacia/comunitaria/cataluna-saca-prep-hospital-opinan-medicos-farmaceuticos.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-01T07:00:00+00:00",
-   "summary": "Farmacia Comunitaria Lucía de Mingo Día Mundial del Sida La prevención del VIH busca ampliar sus puertas de entrada en Cataluña. El sistema sanitario trabaja en un nuevo modelo asistencial para acercar la profilaxis preexposición (PrEP) a la población, incorporando a la atención primaria en la prescripción y el seguimiento del tratamiento y a las farmacias comunitarias en su dispensación. El proyecto piloto está…",
+  "527253468e": {
+   "title": "¿Quién liderará al PSOE en el Congreso? 20 vips y 86 anónimos sanchistas... en un partido sin mando",
+   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f1dadfc6c834f7e8b4577.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T21:52:45+00:00",
+   "summary": "Diez ministros, dos presidentes parlamentarios, tres delegados del Gobierno, una secretaria de Organización y dos secretarios de Estado buscan acomodo en el Grupo Leer",
    "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2024-11/prueba_deteccion_vih.jpg",
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961528932633.jpg",
    "topics": [
-    "salud"
+    "espana"
    ],
-   "score": 6.895,
+   "score": 6.553,
+   "also": []
+  },
+  "7001c433fe": {
+   "title": "Feijóo fija las expectativas sobre Vox en privado con los barones: \"Fiaros sólo de lo que yo os diga\"",
+   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f2db9fdddff57698b45a9.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T21:51:32+00:00",
+   "summary": "En la comida a puerta cerrada con los jefes territoriales de su partido, el líder del PP avisa de que pilotará él en solitario las negociaciones con Abascal Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961602634538.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 6.55,
+   "also": []
+  },
+  "b3837f0bad": {
+   "title": "José Elías, empresario: “La IA les ha dado a las pymes una gran ventaja. Ahora pueden hacer cosas que a una multinacional le lleva meses”",
+   "url": "https://www.elconfidencial.com/economia/2026-12-02/jose-elias-empresario_4474832/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-01T23:00:00+00:00",
+   "summary": "El empresario destaca que la inteligencia artificial permite a los pequeños negocios competir con compañías de mayor tamaño",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/OQH8gG8nF3Rps6w8PwYeTEeESr8=/0x0:1000x750/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd63%2Fd00%2Ff68%2Fd63d00f683fc65a7d81122b85ba9fda3.jpg",
+   "topics": [
+    "ia",
+    "negocios"
+   ],
+   "score": 6.53,
    "also": []
   },
   "9a96ec1d45": {
@@ -1023,70 +982,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.752,
-   "also": []
-  },
-  "0a1df7cb66": {
-   "title": "Paul Glaucoma Implant effective across secondary glaucoma subtypes",
-   "url": "https://www.healio.com/news/optometry/20261201/paul-glaucoma-implant-effective-across-secondary-glaucoma-subtypes",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-01T21:47:21+00:00",
-   "summary": "Across various types of secondary glaucoma, the Paul Glaucoma Implant led to significant decreases in IOP sustained for up to 3 years, according to data published in Acta Ophthalmologica. “In contrast to established implants such as the Baerveldt and Ahmed models, the [Paul Glaucoma Implant] consists of a substantially thinner silicone tube ... which is designed to allow improved regulation of aqueous flow and…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/stock-images/old-man-eye-3.jpg?w=300",
-   "topics": [
-    "optica",
-    "medtech"
-   ],
-   "score": 6.703,
-   "also": []
-  },
-  "5ab1269c78": {
-   "title": "Gartner Survey Finds Cost Is Where AI Delivers the Least Value for Chief Procurement Officers",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVZSc3VrN3BWZGhKMklyWHhtNnhmN0RnT3RKYy1kaUw4a25SQlQ5TkU5ODlyV1dWVmFxVVNtR3FCUUpDTU9wQV9aSkhmVHh4cnZDdTkwTWY3dUI3ZWlTU2gybjFtM09HNGZHTUY4dDMxUm5hM1pHMS1kV1Y2bEhJcjQyM0ozaEI3ZWY5V253bXFpWE1xTGRBOTFyN2tmM0lXaHJkeU1OcE5KVk9BYzZ1dVZGdS1ZSWZHMDduSWdfbWhuam5iREpCUExIb1dSdVZFSjVrdG1nYURNaXRMbklaV2ZHaG1IMHdHQ29R?oc=5",
-   "source": "Gartner",
-   "source_id": "gartner",
-   "published": "2026-12-01T16:40:46+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 6.678,
-   "also": []
-  },
-  "1b819ce6da": {
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "source": "Ars Technica",
-   "source_id": "arstechnica",
-   "published": "2026-11-30T20:13:36+00:00",
-   "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-   "ai_summary": null,
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 6.67,
-   "also": []
-  },
-  "6422b6debe": {
-   "title": "Un estudio madrileño identifica cambios moleculares asociados a la coexistencia de VIH y cáncer",
-   "url": "https://www.consalud.es/pacientes/pacientes-avances/un-estudio-madrileno-identifica-cambios-moleculares-asociados-a-la-coexistencia-de-vih-y-cancer.html",
-   "source": "ConSalud",
-   "source_id": "consalud",
-   "published": "2026-12-01T10:54:03+00:00",
-   "summary": "avances: Un estudio madrileño identifica cambios moleculares asociados a la coexistencia de VIH y cáncer",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud"
-   ],
-   "score": 6.618,
+   "score": 6.383,
    "also": []
   },
   "55ad3c7fd9": {
@@ -1102,7 +998,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 6.425,
+   "score": 6.312,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1112,51 +1008,51 @@
     }
    ]
   },
-  "d2b1cdba1b": {
-   "title": "Sánchez encargó a la AIReF un nuevo examen del gasto público a cinco días del 29N y a las puertas de la auditoría de Feijóo",
-   "url": "https://www.elmundo.es/economia/2026/12/01/6b0ec700fdddffac348b458e.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-01T21:48:47+00:00",
-   "summary": "La Autoridad Fiscal recibe el encargo del 'spending review' para el ciclo 2027-2031. El líder 'popular' heredará un compromiso con la UE de reformas y ajustes Leer",
+  "6422b6debe": {
+   "title": "Un estudio madrileño identifica cambios moleculares asociados a la coexistencia de VIH y cáncer",
+   "url": "https://www.consalud.es/pacientes/pacientes-avances/un-estudio-madrileno-identifica-cambios-moleculares-asociados-a-la-coexistencia-de-vih-y-cancer.html",
+   "source": "ConSalud",
+   "source_id": "consalud",
+   "published": "2026-12-01T10:54:03+00:00",
+   "summary": "avances: Un estudio madrileño identifica cambios moleculares asociados a la coexistencia de VIH y cáncer",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/07/15/17841225451006.jpg",
+   "image": null,
    "topics": [
-    "espana"
+    "salud"
    ],
-   "score": 6.334,
+   "score": 6.271,
    "also": []
   },
-  "58ae115bcd": {
-   "title": "You can now use Claude by talking to your Apple Watch",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-01T23:25:16+00:00",
-   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+  "5ab1269c78": {
+   "title": "Gartner Survey Finds Cost Is Where AI Delivers the Least Value for Chief Procurement Officers",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVZSc3VrN3BWZGhKMklyWHhtNnhmN0RnT3RKYy1kaUw4a25SQlQ5TkU5ODlyV1dWVmFxVVNtR3FCUUpDTU9wQV9aSkhmVHh4cnZDdTkwTWY3dUI3ZWlTU2gybjFtM09HNGZHTUY4dDMxUm5hM1pHMS1kV1Y2bEhJcjQyM0ozaEI3ZWY5V253bXFpWE1xTGRBOTFyN2tmM0lXaHJkeU1OcE5KVk9BYzZ1dVZGdS1ZSWZHMDduSWdfbWhuam5iREpCUExIb1dSdVZFSjVrdG1nYURNaXRMbklaV2ZHaG1IMHdHQ29R?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-01T16:40:46+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "ia",
     "tech"
    ],
-   "score": 6.298,
+   "score": 6.248,
    "also": []
   },
-  "cc568d6fe9": {
-   "title": "Abbott wins FDA clearance for its Amulet 360 cardiac device",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ2hqWEZDS1dRc1MtRWttVUZIRURiVTl2ZW5ZMF91aTJPbC1Nb1N2Y1d1cEUteTlMSklLcWxjb0hKSkpRUzNkakdWWUN5bmxMQkZmRVNPSnVFZWEtX0NNdG1KYk1rMzRmd0FQUDN1eHBIbm5lT2tIZEo1V0NiTWJEanQyX05tcTgzM1lXM0NQRXdfcUVZQVR4aXhXT0RFUmozeUxLNEc1cXJORHJOcENiRUNXRjk0YXZnTmNyUnB2SkI1QVZETjF4WkNzcm1WUDJhdUVvanlLOXFFV28?oc=5",
-   "source": "marketscreener.com",
-   "source_id": "medtech_search",
-   "published": "2026-12-01T15:01:06+00:00",
-   "summary": "",
+  "0a1df7cb66": {
+   "title": "Paul Glaucoma Implant effective across secondary glaucoma subtypes",
+   "url": "https://www.healio.com/news/optometry/20261201/paul-glaucoma-implant-effective-across-secondary-glaucoma-subtypes",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-01T21:47:21+00:00",
+   "summary": "Across various types of secondary glaucoma, the Paul Glaucoma Implant led to significant decreases in IOP sustained for up to 3 years, according to data published in Acta Ophthalmologica. “In contrast to established implants such as the Baerveldt and Ahmed models, the [Paul Glaucoma Implant] consists of a substantially thinner silicone tube ... which is designed to allow improved regulation of aqueous flow and…",
    "ai_summary": null,
-   "image": null,
+   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/stock-images/old-man-eye-3.jpg?w=300",
    "topics": [
-    "medtech",
-    "pharma"
+    "optica",
+    "medtech"
    ],
-   "score": 6.267,
+   "score": 6.195,
    "also": []
   },
   "0c9f9df2b8": {
@@ -1171,7 +1067,7 @@
    "topics": [
     "optica"
    ],
-   "score": 6.254,
+   "score": 6.13,
    "also": []
   },
   "bc6ee406d0": {
@@ -1190,22 +1086,54 @@
     "pharma",
     "salud"
    ],
-   "score": 6.12,
+   "score": 5.967,
    "also": []
   },
-  "4833796f28": {
-   "title": "La falta de medición complica la eficacia de la publicidad programática",
-   "url": "https://ipmark.com/falta-de-medicion-complica-eficacia-de-publicidad-programatica/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-01T12:46:43+00:00",
-   "summary": "Según advierte en un estudio la Asociación Estadounidense de Anunciantes (ANA), el inventario que no se pudo medir de forma fiable representó el 19,1% de la inversión del tercer trimestre, por encima de los anuncios no visibles y los MFA. La entrada La falta de medición complica la eficacia de la publicidad programática se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y…",
+  "6443b3cca2": {
+   "title": "Podemos duda del refuerzo de médicos de Primaria del PP: \"Que no sea con profesionales indebidamente formados\"",
+   "url": "https://www.redaccionmedica.com/politica/20261201/podemos-duda-del-refuerzo-de-medicos-primaria-pp-que-no-sea-con-profesionales-indebidamente-formados/367269_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-01T16:09:02+00:00",
+   "summary": "Amparo Botejara advierte que su formación seguirá defendiendo \"las mismas líneas políticas en sanidad\" Y además: La sanidad será \"prioridad política\" para el PP: \"España necesita reconocer el talento de nuestros médicos\"",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/159063.jpg?p=g:fp:0.48:0.26/w:1706/h:960&h=xUI5NlJp",
+   "topics": [
+    "salud",
+    "espana"
+   ],
+   "score": 5.955,
+   "also": []
+  },
+  "cc568d6fe9": {
+   "title": "Abbott wins FDA clearance for its Amulet 360 cardiac device",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ2hqWEZDS1dRc1MtRWttVUZIRURiVTl2ZW5ZMF91aTJPbC1Nb1N2Y1d1cEUteTlMSklLcWxjb0hKSkpRUzNkakdWWUN5bmxMQkZmRVNPSnVFZWEtX0NNdG1KYk1rMzRmd0FQUDN1eHBIbm5lT2tIZEo1V0NiTWJEanQyX05tcTgzM1lXM0NQRXdfcUVZQVR4aXhXT0RFUmozeUxLNEc1cXJORHJOcENiRUNXRjk0YXZnTmNyUnB2SkI1QVZETjF4WkNzcm1WUDJhdUVvanlLOXFFV28?oc=5",
+   "source": "marketscreener.com",
+   "source_id": "medtech_search",
+   "published": "2026-12-01T15:01:06+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "marketing"
+    "medtech",
+    "pharma"
    ],
-   "score": 6.09,
+   "score": 5.886,
+   "also": []
+  },
+  "d2b1cdba1b": {
+   "title": "Sánchez encargó a la AIReF un nuevo examen del gasto público a cinco días del 29N y a las puertas de la auditoría de Feijóo",
+   "url": "https://www.elmundo.es/economia/2026/12/01/6b0ec700fdddffac348b458e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T21:48:47+00:00",
+   "summary": "La Autoridad Fiscal recibe el encargo del 'spending review' para el ciclo 2027-2031. El líder 'popular' heredará un compromiso con la UE de reformas y ajustes Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/07/15/17841225451006.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.854,
    "also": []
   },
   "5a1c188feb": {
@@ -1222,7 +1150,38 @@
     "ia",
     "marketing"
    ],
-   "score": 6.012,
+   "score": 5.836,
+   "also": []
+  },
+  "58ae115bcd": {
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-01T23:25:16+00:00",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 5.797,
+   "also": []
+  },
+  "4833796f28": {
+   "title": "La falta de medición complica la eficacia de la publicidad programática",
+   "url": "https://ipmark.com/falta-de-medicion-complica-eficacia-de-publicidad-programatica/",
+   "source": "IPMARK",
+   "source_id": "ipmark",
+   "published": "2026-12-01T12:46:43+00:00",
+   "summary": "Según advierte en un estudio la Asociación Estadounidense de Anunciantes (ANA), el inventario que no se pudo medir de forma fiable representó el 19,1% de la inversión del tercer trimestre, por encima de los anuncios no visibles y los MFA. La entrada La falta de medición complica la eficacia de la publicidad programática se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 5.748,
    "also": []
   },
   "e64487b7fb": {
@@ -1237,7 +1196,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.949,
+   "score": 5.597,
    "also": []
   },
   "69a08f6a13": {
@@ -1252,7 +1211,23 @@
    "topics": [
     "salud"
    ],
-   "score": 5.873,
+   "score": 5.566,
+   "also": []
+  },
+  "a5093fd211": {
+   "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+   "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
+   "source": "STAT",
+   "source_id": "statnews",
+   "published": "2026-11-30T22:55:00+00:00",
+   "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago.",
+   "ai_summary": null,
+   "image": "https://www.statnews.com/wp-content/uploads/2026/11/IMG_7488-1024x576.jpg",
+   "topics": [
+    "salud",
+    "ia"
+   ],
+   "score": 5.485,
    "also": []
   },
   "96f4419b43": {
@@ -1269,7 +1244,7 @@
     "medtech",
     "optica"
    ],
-   "score": 5.832,
+   "score": 5.485,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1279,20 +1254,20 @@
     }
    ]
   },
-  "a5093fd211": {
-   "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
-   "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
-   "source": "STAT",
-   "source_id": "statnews",
-   "published": "2026-11-30T22:55:00+00:00",
-   "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago.",
+  "f4b99da1b1": {
+   "title": "Spanish pharma company Grifols says it won't renew CEO's term next year",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVnZuSjc2dzNXVHRYSzdjaU51NUhSaWNlYnBfS2FNRmU5bGhGX3JDTkgyd3BYTzlUMC0zNDRFX2lOaWFONXJsQmxlX1dsNUY3OG5KdGprckFPYkZ4YURJaXNwYmQxdld4dGdlbHYzaUhxVDlRUl81SWlfZUdvODM3N0NQRVptZHN2ckxaWnNCUi1TUjBCTGVwQktjdEU3V2Q5cUd1Z0NuRmxwUTJFRlBHeC1VYk9CdTUtVFBhek1BLW9aT3ptbHllVmVEell0ZkNabWtLd21KMV8?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-01T18:33:43+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://www.statnews.com/wp-content/uploads/2026/11/IMG_7488-1024x576.jpg",
+   "image": null,
    "topics": [
-    "salud",
-    "ia"
+    "pharma",
+    "negocios"
    ],
-   "score": 5.666,
+   "score": 5.468,
    "also": []
   },
   "45fee7016f": {
@@ -1307,22 +1282,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.587,
-   "also": []
-  },
-  "21df0861d5": {
-   "title": "Qué pasará con el Ingreso Mínimo Vital tras la victoria del PP: lo que propone Feijóo y lo que pide Vox",
-   "url": "https://www.elconfidencial.com/economia/2026-12-01/1qrt-que-pasara-ingreso-minimo-vital-victoria-pp-feijo-que-propone-vox_4476126/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-01T07:17:00+00:00",
-   "summary": "Las condiciones de acceso a la prestación y su vinculación con la búsqueda activa de empleo podrían cambiar con la llegada del nuevo Gobierno.",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/Jke73QcjUuWKkLAHi2JeK6kE5cs=/0x0:697x392/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc32%2F1dc%2F1d0%2Fc321dc1d038163c9bd720cbac092e6db.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.54,
+   "score": 5.163,
    "also": []
   },
   "3e841a83bc": {
@@ -1338,22 +1298,22 @@
     "economia",
     "espana"
    ],
-   "score": 5.525,
+   "score": 5.079,
    "also": []
   },
-  "c23672b49d": {
-   "title": "Ibarra reclama acuerdos entre PSOE y PP para que \"Vox se quede en un rincón\" y no entre en un gobierno",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQblIwbjRxaEl4ampDV1lUa1FJcEhycGVsaGxyRGZDanp0Qmg4T25MOGIyYS1EMm45dGozRnBveU55V3BSN0pUakJNSWtmX01iZzNvcGtMczFHYy1oZS1URDVMRUNxZDVHNG80Y0pQd0xXTEZOdnFLbTdObVg5SVI0dkVGOWQxOUxEc0hrXzRXbGNkejVFWHFPNVVHNXIxcHBsV1dPd2lNOE5VLWJIdm05YThZTzUzWGt0YzF6UWlaakFFajN2enc4NW5HYlhTbWdhWU1YbmZmTHREcmhBTUNpeDFuazN6MzBQQjVkOF93WEJTajg1eE9LT0dtS27SAecBQVVfeXFMUFFDeEtxQ3RYcHdneXY5Umo1bmhNNFptR1djNzFBQkhTd1h5VE53YkNFLWRPOE9CMUdxeC1BY0tRZVBhQXNZYlhwSHN5d1lSVm1KTlNTMEROVlNqREFJa0lkbjVjVUtTb2JPQWlxSnFaUnFLaGhMal8xMko0SnFMa0MtNW9LMkc3clJsNUpOLWdNVFJ0WEJVemM1TTNPcS1pS3RoeHozQ0k2OHRuODI4QVRpcFl2TjZXTERXSEVXcWhUa3YxQUxFMmxJRm93TjV4VWN0S19tOHVrY1ltOWtxZ3dyWDY4Slln?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-01T12:55:54+00:00",
-   "summary": "",
+  "aee7a0c119": {
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-11-30T23:06:28+00:00",
+   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "espana"
+    "ia"
    ],
-   "score": 5.497,
+   "score": 5.059,
    "also": []
   },
   "ec929b5976": {
@@ -1369,38 +1329,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.428,
-   "also": []
-  },
-  "aee7a0c119": {
-   "title": "Anthropic says its AI hasn’t broken current encryption standards",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-11-30T23:06:28+00:00",
-   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 5.227,
-   "also": []
-  },
-  "89e7cfd719": {
-   "title": "El Santander plantea 2.308 salidas en el ERE de sus filiales tecnológicas",
-   "url": "https://cincodias.elpais.com/companias/2026-12-01/el-santander-plantea-2308-despidos-en-el-ere-de-sus-filiales-tecnologicas.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-01T15:23:59+00:00",
-   "summary": "El banco emplaza a los sindicatos a una reunión la próxima semana para desvelar su propuesta económica",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/QGA5K4KMDNA4DAPJ5BCC5VYH2A.jpg?auth=6b19b4c5ca3f3223d63cf3e0ae9797ef6d7f6b34b9a7217f072311684d75e291",
-   "topics": [
-    "tech",
-    "negocios"
-   ],
-   "score": 5.154,
+   "score": 5.011,
    "also": []
   },
   "9befbb8a63": {
@@ -1416,7 +1345,23 @@
     "medtech",
     "pharma"
    ],
-   "score": 5.145,
+   "score": 4.892,
+   "also": []
+  },
+  "89e7cfd719": {
+   "title": "El Santander plantea 2.308 salidas en el ERE de sus filiales tecnológicas",
+   "url": "https://cincodias.elpais.com/companias/2026-12-01/el-santander-plantea-2308-despidos-en-el-ere-de-sus-filiales-tecnologicas.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-01T15:23:59+00:00",
+   "summary": "El banco emplaza a los sindicatos a una reunión la próxima semana para desvelar su propuesta económica",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/QGA5K4KMDNA4DAPJ5BCC5VYH2A.jpg?auth=6b19b4c5ca3f3223d63cf3e0ae9797ef6d7f6b34b9a7217f072311684d75e291",
+   "topics": [
+    "tech",
+    "negocios"
+   ],
+   "score": 4.836,
    "also": []
   },
   "2d66b9225f": {
@@ -1432,7 +1377,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 5.021,
+   "score": 4.71,
    "also": []
   },
   "06c736efd0": {
@@ -1447,7 +1392,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.998,
+   "score": 4.696,
    "also": []
   },
   "8c8f8b01e4": {
@@ -1462,7 +1407,68 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.915,
+   "score": 4.683,
+   "also": []
+  },
+  "14e42cf63f": {
+   "title": "Medtech company Medtronic invested $700 million in Hong Kong robot developer — Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2oyR0JQekYtRlVxeDZiNE92YmJ4djZQcWVPQ18yUVBDZTVCTHAtZnBEMTd4NE9pcDZldFRDYlVnVkJMbWsxN2hjNGpTTGxXQkZHUWd5SU9PTGNIUDJZcVF6VlZQb0ZONFhHTzVFbUZaNTNkZ3p6RjhZTm1kNXpvSFdvWWNkUlc3MXRrYnhscFpyT2xPSTJrcU13VzdlZE9pRDFkNm8zbFA1YkkxeHlUaUxlaE9QVE9xakR3?oc=5",
+   "source": "UA.NEWS",
+   "source_id": "medtech_search",
+   "published": "2026-12-01T05:56:06+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 4.675,
+   "also": []
+  },
+  "c5309b4e43": {
+   "title": "Integris Medtech IPO: ₹2,578 Cr FY26 revenue; Everstone exits via OFS",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDluVnFZaHd1U0Ewb1ZBRHNxNzBONU9FRl90UnIzX0xSWjg2QzRLZjRuT1ItTWRGSVhPR2RHYWRDbm9mZzktSFUwTFFZR25NWDFCdEg5OGlVaG9ZVFIxMUROSVlwWV96WmRqeERKaGtfRW9xZnFJcVdQRGo1bG5NcGUwSHN5aVYwUmhSeDhaNXFNOC00cmlwWXlHS1NPMC1vbzhxbnZMdno2SGVMWTZZODdjZ0EtZ2FvTXpkQWZHR1ZTUUpVOXF6Q25UZ29WelFlRWpHektPaDE?oc=5",
+   "source": "scanx.trade",
+   "source_id": "medtech_search",
+   "published": "2026-12-01T06:58:24+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "medtech"
+   ],
+   "score": 4.65,
+   "also": []
+  },
+  "15f6862cdb": {
+   "title": "Exitosa Noticias. . 🔴🔵 #PrimeroTuSalud🚑🚑 | En diálogo con Exitosa, el director del Instituto Nacional de Oftalmología (INO), doctor Félix Torres, advirtió sobre los riesgos que el fenómeno El Niño puede generar para la salud visual. Asimismo, brindó recomendaciones para prevenir enfermedades…",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ2FDZDFWdDlFemRsOG90RktsX2VqLUMtRk5ZWnpOaUFDTlhicXc0Y1VjRThJbnNvcUtRQXhiaXI0MVYyZVh0c1o5TXc5VHVuNTgzbnk5cGxGRHFLdnVvM3NHTmxkclhjeTAzZi1NaVExWlRXa01oZVBNRkVWQTNMcHc4NkpLc1hsRXNmY1FLUTdtX1FhdmdPSDdxQ0tzYzZfWTYzaHlTV3M0anZIbjZfcmN6VDhvUVBjdnNjZG8xTnh6R1cwYjdwNHF4NEV6U0FsX3VHV18wZ0E3eWlSZ1lXS3NNazdPZw?oc=5",
+   "source": "Facebook",
+   "source_id": "optica_es",
+   "published": "2026-11-30T18:41:17+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.64,
+   "also": []
+  },
+  "fb7e6ff834": {
+   "title": "Feijóo aprobará Presupuestos, auditará el gasto y bajará el IRPF al llegar a Moncloa",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTk9mN29YX0VzclFyd09BY2ZwdldERVdNYk5US3Z4YnhIdndxWllKUWI4Si1RUTNVOGxSSmMybFB5WFRFOGRtMmRxMmpfbFhTM3B3Nm5zS1RGc0xfc0lmLW1Ybkd6QUNNbGEwZFkyN0poSGJWcG5QakRWdXE3ZDc0bUpzNEMzdW5ZQkZObjlqUXhzcHA0dzJYdExZU3htZEplMzlHRTdELTJ3ak1wdXhQZlhpR2FJMzkzU2otdFlDQm1qc2tiSXFDZ0FpRWtFUDV4SS1CM2s1bWNmQTJieFg0a2pNRQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-01T05:00:44+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 4.622,
    "also": []
   },
   "cbca29c2fe": {
@@ -1479,53 +1485,22 @@
     "negocios",
     "pharma"
    ],
-   "score": 4.897,
+   "score": 4.58,
    "also": []
   },
-  "14e42cf63f": {
-   "title": "Medtech company Medtronic invested $700 million in Hong Kong robot developer — Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2oyR0JQekYtRlVxeDZiNE92YmJ4djZQcWVPQ18yUVBDZTVCTHAtZnBEMTd4NE9pcDZldFRDYlVnVkJMbWsxN2hjNGpTTGxXQkZHUWd5SU9PTGNIUDJZcVF6VlZQb0ZONFhHTzVFbUZaNTNkZ3p6RjhZTm1kNXpvSFdvWWNkUlc3MXRrYnhscFpyT2xPSTJrcU13VzdlZE9pRDFkNm8zbFA1YkkxeHlUaUxlaE9QVE9xakR3?oc=5",
-   "source": "UA.NEWS",
+  "862b876a6b": {
+   "title": "Morepen Laboratories to transfer medical devices business to Morepen Medtech",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbk15VW5abHhacVdoelpSakdXQUxxbWlUd294ZC01YkZ3SVRaTXlRUTNRU3NEMlJnRVc1ZUV3b3paWFBiY1FkZ1EzYmFvZVBfZVM5SlpLUFVGRE0yTGcyaFM1RzlQV0J5dWpZX0RoMEs3eExDUGRTN1J5MlRwY1E2TVd0YURzUFpxRFAwTlZBYWNJTEF2RFZoR0pHb2IwbXNiVW50Vm5QVQ?oc=5",
+   "source": "Medical Buyer",
    "source_id": "medtech_search",
-   "published": "2026-12-01T05:56:06+00:00",
+   "published": "2026-12-01T02:32:49+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "medtech"
    ],
-   "score": 4.886,
-   "also": []
-  },
-  "c5309b4e43": {
-   "title": "Integris Medtech IPO: ₹2,578 Cr FY26 revenue; Everstone exits via OFS",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDluVnFZaHd1U0Ewb1ZBRHNxNzBONU9FRl90UnIzX0xSWjg2QzRLZjRuT1ItTWRGSVhPR2RHYWRDbm9mZzktSFUwTFFZR25NWDFCdEg5OGlVaG9ZVFIxMUROSVlwWV96WmRqeERKaGtfRW9xZnFJcVdQRGo1bG5NcGUwSHN5aVYwUmhSeDhaNXFNOC00cmlwWXlHS1NPMC1vbzhxbnZMdno2SGVMWTZZODdjZ0EtZ2FvTXpkQWZHR1ZTUUpVOXF6Q25UZ29WelFlRWpHektPaDE?oc=5",
-   "source": "scanx.trade",
-   "source_id": "medtech_search",
-   "published": "2026-12-01T06:58:24+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios",
-    "medtech"
-   ],
-   "score": 4.869,
-   "also": []
-  },
-  "fb7e6ff834": {
-   "title": "Feijóo aprobará Presupuestos, auditará el gasto y bajará el IRPF al llegar a Moncloa",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTk9mN29YX0VzclFyd09BY2ZwdldERVdNYk5US3Z4YnhIdndxWllKUWI4Si1RUTNVOGxSSmMybFB5WFRFOGRtMmRxMmpfbFhTM3B3Nm5zS1RGc0xfc0lmLW1Ybkd6QUNNbGEwZFkyN0poSGJWcG5QakRWdXE3ZDc0bUpzNEMzdW5ZQkZObjlqUXhzcHA0dzJYdExZU3htZEplMzlHRTdELTJ3ak1wdXhQZlhpR2FJMzkzU2otdFlDQm1qc2tiSXFDZ0FpRWtFUDV4SS1CM2s1bWNmQTJieFg0a2pNRQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-01T05:00:44+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "espana"
-   ],
-   "score": 4.822,
+   "score": 4.491,
    "also": []
   },
   "5d87b806ce": {
@@ -1541,22 +1516,7 @@
     "economia",
     "espana"
    ],
-   "score": 4.795,
-   "also": []
-  },
-  "15f6862cdb": {
-   "title": "Exitosa Noticias. . 🔴🔵 #PrimeroTuSalud🚑🚑 | En diálogo con Exitosa, el director del Instituto Nacional de Oftalmología (INO), doctor Félix Torres, advirtió sobre los riesgos que el fenómeno El Niño puede generar para la salud visual. Asimismo, brindó recomen",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ2FDZDFWdDlFemRsOG90RktsX2VqLUMtRk5ZWnpOaUFDTlhicXc0Y1VjRThJbnNvcUtRQXhiaXI0MVYyZVh0c1o5TXc5VHVuNTgzbnk5cGxGRHFLdnVvM3NHTmxkclhjeTAzZi1NaVExWlRXa01oZVBNRkVWQTNMcHc4NkpLc1hsRXNmY1FLUTdtX1FhdmdPSDdxQ0tzYzZfWTYzaHlTV3M0anZIbjZfcmN6VDhvUVBjdnNjZG8xTnh6R1cwYjdwNHF4NEV6U0FsX3VHV18wZ0E3eWlSZ1lXS3NNazdPZw?oc=5",
-   "source": "Facebook",
-   "source_id": "optica_es",
-   "published": "2026-11-30T18:41:17+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.765,
+   "score": 4.468,
    "also": []
   },
   "41202f3fc7": {
@@ -1572,84 +1532,7 @@
     "ia",
     "negocios"
    ],
-   "score": 4.759,
-   "also": []
-  },
-  "cce19e0c2e": {
-   "title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPal84dXhDRnJpMndkVldUMzl4ck5RS01tSTJKOVFrVWtWbUhUSG1fVFRDSmVKVDdZYTlqQ0FqNlI3MXNMSEFxblNCX1ZKdmVOQWxBV2RWeG5ZOEhkV3V0dnR2V1VDaDdtLWFNbXFubkhxelRUSUxEY211QWZ5eHRVd0lDdEhwWDdkeDVnTVRNUGV4dGRIZ3NqZUZyY19CNUR6RjVUa0tkcWIzY090R2lxaW5Ia0plcno3RnAwMW1hQ0dJaUU?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-01T19:29:23+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 4.682,
-   "also": []
-  },
-  "862b876a6b": {
-   "title": "Morepen Laboratories to transfer medical devices business to Morepen Medtech",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbk15VW5abHhacVdoelpSakdXQUxxbWlUd294ZC01YkZ3SVRaTXlRUTNRU3NEMlJnRVc1ZUV3b3paWFBiY1FkZ1EzYmFvZVBfZVM5SlpLUFVGRE0yTGcyaFM1RzlQV0J5dWpZX0RoMEs3eExDUGRTN1J5MlRwY1E2TVd0YURzUFpxRFAwTlZBYWNJTEF2RFZoR0pHb2IwbXNiVW50Vm5QVQ?oc=5",
-   "source": "Medical Buyer",
-   "source_id": "medtech_search",
-   "published": "2026-12-01T02:32:49+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 4.665,
-   "also": []
-  },
-  "b6f9f7b608": {
-   "title": "Las repercusiones del testimonio de Ximena Santaolalla acorralan al empresario Francisco Aguirre",
-   "url": "https://elpais.com/mexico/2026-12-01/las-repercusiones-del-testimonio-de-ximena-santaolalla-acorralan-al-empresario-francisco-aguirre.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-01T18:29:39+00:00",
-   "summary": "La Fiscalía inicia una investigación de oficio por abuso sexual infantil, mientras la Cámara de la Industria de Radio y Televisión, el Club de Industriales o la revista Líderes México expulsan al que fue 30 años presidente de Grupo Radio Centro",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/BFARP2W2PZB7BAXLPXEMLUNAKU.jpg?auth=37ada9cc4d4db9b484034e9ef0d857500b5c2be787f293dc26a882a30560d85e",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.552,
-   "also": []
-  },
-  "10b1c8b2da": {
-   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 4.538,
-   "also": []
-  },
-  "cc41ff6e42": {
-   "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzhJdzhfNm5yMnlwNXd5UjA4TkpYSEtzX2d3YkxDdkgxaGRjdjkwLVRDejdkc3JEOTFQRHBSWHJHa1NVWkY1V1pRVVNGZUcxMWowUnJGT2tmenRxdG5GdzFmYm1JM2pSc2h5N0dnX0lIejBTdWNyOUY0cUFUczRnWFo0UG9Rbnd6VFBBaUZqU2tyRE4xTnlRX0dkY19GbDBlX2hoRTV5N2tkTktFNEV3Qk8zT1FHNzViWkE?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-01T12:22:11+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 4.532,
+   "score": 4.415,
    "also": []
   },
   "df23e496c2": {
@@ -1666,7 +1549,39 @@
     "negocios",
     "economia"
    ],
-   "score": 4.507,
+   "score": 4.356,
+   "also": []
+  },
+  "10b1c8b2da": {
+   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-01T08:00:00+00:00",
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 4.326,
+   "also": []
+  },
+  "fd0675fff3": {
+   "title": "RTVE después de las elecciones: los cambios que puede hacer el nuevo Gobierno y los que no",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/medios/rtve-despues-elecciones-cambios-puede-hacer-nuevo-gobierno-que-no",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-01T16:57:25+00:00",
+   "summary": "La llegada del PP y Vox abre interrogantes sobre RTVE, aunque los mandatos y acuerdos vigentes limitan los cambios en la televisión pública. La entrada RTVE después de las elecciones: los cambios que puede hacer el nuevo Gobierno y los que no se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana",
+    "marketing"
+   ],
+   "score": 4.304,
    "also": []
   },
   "6ef7f70b13": {
@@ -1682,22 +1597,22 @@
     "espana",
     "economia"
    ],
-   "score": 4.473,
+   "score": 4.293,
    "also": []
   },
-  "f4250239d4": {
-   "title": "Branding y performance: por qué nos hemos pasado de frenada",
-   "url": "https://ipmark.com/branding-y-performance-por-que-nos-hemos-pasado-de-frenada/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-01T10:40:38+00:00",
-   "summary": "El equilibrio entre branding y performance es clave para crecer de forma rentable y sostenible. Mientras el performance captura demanda existente y genera resultados a corto plazo, el branding construye recuerdo, confianza y preferencia. En este artículo analizamos cómo combinar ambos enfoques y medir su impacto más allá del ROAS o el último clic. La entrada Branding y performance: por qué nos hemos pasado de…",
+  "4c72c07150": {
+   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
+   "source": "PuroMarketing",
+   "source_id": "optica_es",
+   "published": "2026-11-30T00:25:07+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "marketing"
+    "optica"
    ],
-   "score": 4.395,
+   "score": 4.232,
    "also": []
   },
   "652ef4be58": {
@@ -1713,7 +1628,7 @@
     "economia",
     "medtech"
    ],
-   "score": 4.319,
+   "score": 4.226,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1722,6 +1637,21 @@
      "title": "US readies tariffs over manufacturing capacity, production concerns"
     }
    ]
+  },
+  "f4250239d4": {
+   "title": "Branding y performance: por qué nos hemos pasado de frenada",
+   "url": "https://ipmark.com/branding-y-performance-por-que-nos-hemos-pasado-de-frenada/",
+   "source": "IPMARK",
+   "source_id": "ipmark",
+   "published": "2026-12-01T10:40:38+00:00",
+   "summary": "El equilibrio entre branding y performance es clave para crecer de forma rentable y sostenible. Mientras el performance captura demanda existente y genera resultados a corto plazo, el branding construye recuerdo, confianza y preferencia. En este artículo analizamos cómo combinar ambos enfoques y medir su impacto más allá del ROAS o el último clic. La entrada Branding y performance: por qué nos hemos pasado de…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 4.166,
+   "also": []
   },
   "9504de5d2f": {
    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
@@ -1736,22 +1666,7 @@
     "tech",
     "ia"
    ],
-   "score": 4.299,
-   "also": []
-  },
-  "4c72c07150": {
-   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
-   "source": "PuroMarketing",
-   "source_id": "optica_es",
-   "published": "2026-11-30T00:25:07+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.277,
+   "score": 3.983,
    "also": []
   },
   "9dfc928246": {
@@ -1766,22 +1681,54 @@
    "topics": [
     "optica"
    ],
-   "score": 4.246,
+   "score": 3.96,
    "also": []
   },
-  "56a0986780": {
-   "title": "Innovative Eyewear Partners With Euro Vision for Latin American Expansion",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnJVRnJ5RGpVeFlHREZrMUZXdG9wT09nX2MxZGthOW5HaGk5S2lyVzNJc0Q5OG1vRzIwdmRrYk0yU0ZwdHZMUVR2ekpGYm9iOVNrd1k2cV9ER00xWDNYNlpFOXNhVjlVOUZNTGk4ZlRmZ2lkUzFRTDdIQlNhaGJLcjNtb2lXelEwVm1rN0F1RHVKdXd2ald4NVZ3UkplMll2QjFsTzBuZ1B2WGxpZVVseDhVVldMYUNfcTFTS1lsWjdfejFyU0pKcGdKNFl0TDl1NEo1SG1R?oc=5",
+  "f42e0890c2": {
+   "title": "Altair Eyewear, Inc. and Anne Klein Eyewear Renew Global Licensing Agreement",
+   "url": "http://www.visionmonday.com/business/article/altair-eyewear-inc-and-anne-klein-eyewear-renew-global-licensing-agreement/",
    "source": "Vision Monday",
    "source_id": "visionmonday",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "",
+   "published": "2026-12-01T05:24:00+00:00",
+   "summary": "NEW YORK— Altair Eyewear, Inc. , a division of Marchon Eyewear and a subsidiary of VSP Vision , today announces a multi-year renewal of its global eyewear licensing agreement with WHP Global for the Anne Klein brand.",
    "ai_summary": null,
    "image": null,
    "topics": [
     "optica"
    ],
-   "score": 4.062,
+   "score": 3.87,
+   "also": []
+  },
+  "09bdecd697": {
+   "title": "Meta se pliega a las órdenes de la UE y simplifica las denuncias de contenidos ilegales en Instagram y Facebook",
+   "url": "https://www.marketingdirecto.com/digital-general/social-media-marketing/meta-pliega-ordenes-ue-simplifica-denuncias-contenidos-ilegales-instagram-facebook",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-01T10:08:40+00:00",
+   "summary": "Los usuarios de Instagram y Facebook se toparán de bruces con menos dificultades a la hora de denunciar contenidos susceptibles de ser de naturaleza ilegal. La entrada Meta se pliega a las órdenes de la UE y simplifica las denuncias de contenidos ilegales en Instagram y Facebook se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech",
+    "marketing"
+   ],
+   "score": 3.822,
+   "also": []
+  },
+  "33abe381d7": {
+   "title": "VisionSpring CEO and Founder Discuss Five-Year Commitment to Correcting the Vision of 20 Million People in VM Interview",
+   "url": "http://www.visionmonday.com/business/retailers/article/visionspring-ceo-and-founder-discuss-fiveyear-commitment-to-correcting-the-vision-of-20-million-people-in-vm-interview/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-01T05:27:00+00:00",
+   "summary": "NEWARK, N.J.—This year, VisionSpring marks its 25th anniversary, celebrating over two decades of delivering eyewear and eyecare to more than 20 million people around the world who are vulnerable to poverty. The organization recently marked this milestone at the first-ever Global Summit for Eye Health , where it unveiled its commitment to correct the vision of 20 million more people by 2030. Ahead of the Summit,…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica",
+    "negocios"
+   ],
+   "score": 3.759,
    "also": []
   },
   "1b3710bfd8": {
@@ -1797,22 +1744,23 @@
     "espana",
     "economia"
    ],
-   "score": 3.682,
+   "score": 3.533,
    "also": []
   },
-  "c319128bac": {
-   "title": "Sequencing dry eye treatment around cataract and refractive surgery",
-   "url": "https://www.ophthalmologytimes.com/view/sequencing-dry-eye-treatment-around-cataract-and-refractive-surgery",
-   "source": "Ophthalmology Times",
-   "source_id": "ophthalmologytimes",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "",
+  "86f6325647": {
+   "title": "Gonzalo Bernardos, economista: \"El nuevo Gobierno debe eliminar la Ley de Vivienda de 2023, una norma que jamás debió ver la luz\"",
+   "url": "https://www.elconfidencial.com/economia/2026-12-02/gonzalo-bernardos-nuevo-gobierno-eliminar-ley-vivienda-2023-1qrt_4476319/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-02T02:00:00+00:00",
+   "summary": "El acceso a un hogar, con un mercado de alquiler muy tensionado, será una de los grandes retos del próximo Ejecutivo",
    "ai_summary": null,
-   "image": null,
+   "image": "https://images.ecestaticos.com/Zwxw_bQI-IBWThM4dOXOUzYbGBQ=/0x0:1000x750/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F26b%2F5b5%2F906%2F26b5b59064447f5538e0c842870ca99a.jpg",
    "topics": [
-    "optica"
+    "economia",
+    "espana"
    ],
-   "score": 3.656,
+   "score": 3.439,
    "also": []
   },
   "2c8324f397": {
@@ -1827,7 +1775,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.397,
+   "score": 3.168,
    "also": []
   },
   "f2486b9cde": {
@@ -1842,7 +1790,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.121,
+   "score": 3.052,
    "also": []
   },
   "f4c695777f": {
@@ -1857,7 +1805,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.098,
+   "score": 3.033,
    "also": []
   },
   "002d3993d7": {
@@ -1874,7 +1822,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.465,
+   "score": 5.987,
    "also": []
   },
   "c56096fb82": {
@@ -1891,7 +1839,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.038,
+   "score": 5.63,
    "also": []
   },
   "bdfeffcd2a": {
@@ -1908,7 +1856,7 @@
     "tech",
     "marketing"
    ],
-   "score": 5.837,
+   "score": 5.463,
    "also": []
   },
   "c83dc33d71": {
@@ -1924,7 +1872,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.666,
+   "score": 4.565,
    "also": []
   },
   "46ce0ad9f5": {
@@ -1941,7 +1889,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.624,
+   "score": 3.387,
    "also": []
   },
   "0a13318b75": {
@@ -1957,7 +1905,7 @@
     "ia",
     "tech"
    ],
-   "score": 3.134,
+   "score": 2.915,
    "also": []
   },
   "e2f19dd1af": {
@@ -1972,7 +1920,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.12,
+   "score": 1.1,
    "also": []
   }
  },
@@ -1989,7 +1937,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 82,
+   "count": 83,
    "ok": true,
    "errors": []
   },
@@ -2079,12 +2027,10 @@
   {
    "id": "visionmonday",
    "name": "Vision Monday",
-   "via": "google-news",
-   "count": 26,
+   "via": "rss",
+   "count": 10,
    "ok": true,
-   "errors": [
-    "https://www.visionmonday.com/rss/latest-news/: TimeoutError: The read operation timed out"
-   ]
+   "errors": []
   },
   {
    "id": "healio_eye",
@@ -2106,7 +2052,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 45,
+   "count": 35,
    "ok": true,
    "errors": []
   },
@@ -2202,7 +2148,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 23,
+   "count": 21,
    "ok": true,
    "errors": []
   },
