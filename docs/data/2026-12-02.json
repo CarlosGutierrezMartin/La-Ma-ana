@@ -1,11 +1,11 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-01T23:57:03.979789+00:00",
+ "generated_at": "2026-12-02T00:27:48.249678+00:00",
  "stats": {
-  "fetched": 1927,
-  "fresh": 901,
-  "stories": 784,
-  "selected": 97
+  "fetched": 1938,
+  "fresh": 904,
+  "stories": 789,
+  "selected": 100
  },
  "brief": null,
  "ai_model": null,
@@ -21,15 +21,15 @@
     "01d12b6423",
     "78696a9e44",
     "f92ebe7f4b",
+    "062e7d682d",
     "4a4983095f",
-    "29194dc21f",
     "78d7224fb5",
     "61bf869189",
     "bc3bc619ca",
     "9edbd68cd7",
-    "9915684ee8",
+    "51f189a379",
     "cfe557afc5",
-    "51793beb86"
+    "e8326ec848"
    ]
   },
   {
@@ -59,6 +59,7 @@
    "name": "Tecnología y big tech",
    "short": "Tech",
    "items": [
+    "6cfad7ec61",
     "906917c239",
     "f92ebe7f4b",
     "1b819ce6da",
@@ -69,8 +70,7 @@
     "ccebeed6cb",
     "10b1c8b2da",
     "9504de5d2f",
-    "5ab1269c78",
-    "374dcb223c"
+    "5ab1269c78"
    ]
   },
   {
@@ -99,14 +99,14 @@
    "items": [
     "e54fc28c18",
     "cc41ff6e42",
-    "5d87b806ce",
     "45fee7016f",
+    "3e841a83bc",
+    "5d87b806ce",
     "df23e496c2",
     "6ef7f70b13",
     "2c8324f397",
     "652ef4be58",
-    "1b3710bfd8",
-    "62bd304aac"
+    "1b3710bfd8"
    ]
   },
   {
@@ -116,13 +116,13 @@
    "items": [
     "cda0e624f7",
     "21df0861d5",
-    "29194dc21f",
+    "ab44ab20a2",
+    "c23672b49d",
+    "527253468e",
+    "7001c433fe",
     "fb7e6ff834",
     "e64487b7fb",
-    "0b0e2f1e8b",
-    "90b7dee563",
-    "19cbfaa6c5",
-    "df23e496c2",
+    "d2b1cdba1b",
     "4e673ada2d"
    ]
   },
@@ -184,11 +184,11 @@
    "items": [
     "bc3bc619ca",
     "9edbd68cd7",
-    "9befbb8a63",
     "cc568d6fe9",
     "bc6ee406d0",
     "14e42cf63f",
     "862b876a6b",
+    "9befbb8a63",
     "6a967bfb8f",
     "0a1df7cb66",
     "96f4419b43"
@@ -201,8 +201,8 @@
    "items": [
     "61bf869189",
     "4e673ada2d",
-    "9915684ee8",
     "51f189a379",
+    "9915684ee8",
     "7ec0d0dd85",
     "f82f23ea0f",
     "6422b6debe",
@@ -237,7 +237,7 @@
     "pharma",
     "optica"
    ],
-   "score": 25.005,
+   "score": 21.672,
    "also": [
     {
      "source_id": "medtechdive",
@@ -256,12 +256,6 @@
      "source": "STAT",
      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
      "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA"
-    },
-    {
-     "source_id": "reuters",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGNKOWFPSFotVGNpQ0pSZ3ZUSjFWNnZzNVFRMnFOUmFpaHJsTEJCV24tcEJHNjNBdHVTamZJRURsTUNxWFZDN1dRNlVPRVdwdXl3b3N4RnpOX2M2NzgwMjltLWVHbUx2NXhaRmwtUnJMbUF2UV9qM2pZQVdxcGs3d2I3Z3dBYkI5T21MZ3FiX0lEWlJYQ1h3TU9wYy00UGFSRVZfajEwTWxKS3VVZW82Ny1DNlcyWkozM3EwbWNDT25rWkVD?oc=5",
-     "title": "Sara Brenner to take over as acting FDA commissioner, RFK Jr. says"
     },
     {
      "source_id": "fiercepharma",
@@ -295,7 +289,7 @@
    "topics": [
     "ia"
    ],
-   "score": 18.998,
+   "score": 18.768,
    "also": []
   },
   "791f633253": {
@@ -310,7 +304,7 @@
    "topics": [
     "ia"
    ],
-   "score": 11.126,
+   "score": 11.003,
    "also": []
   },
   "01d12b6423": {
@@ -326,7 +320,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 11.067,
+   "score": 10.954,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -350,7 +344,7 @@
     "pharma",
     "salud"
    ],
-   "score": 10.747,
+   "score": 10.614,
    "also": []
   },
   "f92ebe7f4b": {
@@ -366,7 +360,7 @@
     "tech",
     "ia"
    ],
-   "score": 10.1,
+   "score": 9.984,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -388,8 +382,34 @@
    "topics": [
     "ia"
    ],
-   "score": 9.942,
+   "score": 9.89,
    "also": []
+  },
+  "062e7d682d": {
+   "title": "Warren Buffett, el 'Oráculo de Omaha' de Berkshire Hathaway y multimillonario filántropo, muere a los 96 años",
+   "url": "https://www.elmundo.es/economia/2026/12/02/6b0f57e821efa061668b4594.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T23:50:08+00:00",
+   "summary": "Fue un icono de Wall Street, una de las personas más ricas del mundo y que además, instó a los más acaudalados a contribuir más a la sociedad mediante la filantropía y el pago de impuestos Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961677266273.jpg",
+   "topics": [],
+   "score": 9.829,
+   "also": [
+    {
+     "source_id": "elpais",
+     "source": "El País",
+     "url": "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
+     "title": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años"
+    },
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnRMdzYzMUx1VHduaHphY21CNVdON0FZMThHblVDbTgwTkV0ZTctcVA1YjM4ZnVCaGJBSHVveXlHQUcxMnlCVHBvcDVuV01oVXhkanZNamIyclhjdTFNX20xRW9pcTVfaEFVeW10bmRXTlhLVVM5QlV1WUYtajRBUW5wV1JIdHdvcGdpcTk3RUw5Y280Y1ZBUEZYOXFjUlMxa2t6cTdjNGxFWWthb1BqY29taWxpbHFPbnQ1R3JGbkxfam9aLUpNeXpFZ3o2c1FxdG05MmJsbmltbXNpUUVkTEFXX29zYkXSAdIBQVVfeXFMTzdKMW43QnhCRERnakI0UW95MlRwLWg4LXRySjM0X3U2cVhNVHA3c1JmajVpSHNWTmRYVHBrOW9Bc3lpM1lydG1qRjFUNGg0UTdOeFlNdXF6V0tPSDBDaVVKWnpYbjZoVENhN2NJNTRFdEFpS3NWSUxJZld6YlBPLUdHSFVJemVQLURmRXlXTGFuN3NoV0tUV2hjWUxIa3V4UUVVRXNmXzBJY1BxNGlTXzNPLVpMRmZDTkUxTjZJSHVxX2VZYnJHd0k4T1QwNVdkVC1B?oc=5",
+     "title": "Muere Warren Buffett a los 96 años: el mundo de las finanzas se despide de su oráculo"
+    }
+   ]
   },
   "4a4983095f": {
    "title": "Ferring on designing its first DTC bladder cancer ad in the age of regulatory scrutiny",
@@ -404,41 +424,13 @@
     "salud",
     "pharma"
    ],
-   "score": 9.906,
+   "score": 9.786,
    "also": [
     {
      "source_id": "fiercepharma",
      "source": "Fierce Pharma (marketing)",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelVDSkFnYkFGQnRqRjAyaWVXMzU5TzhvZnNSZXFLaW4xZlhwR0tlUjBseWoxUFQ3eDdqc0ZraU9CU3pVMHdDa2xmdnZWaW54b0JoRExTZ1JpcmtVVENWa0M1S3liaGRYemhPeENYQUFSTllJbFlPQUxxVkhLSEVLaGNLSmJuUExKR2tmMGZMalhQTkhZUUkydjlhU2RzYS1TRTc1eEx1d0szMzJJLTJYeDkzNE9NVEVu?oc=5",
      "title": "Ferring Pharmaceuticals launches first DTC campaign for bladder cancer drug Adstiladrin"
-    }
-   ]
-  },
-  "29194dc21f": {
-   "title": "Jensen Huang declara al Congreso que nunca consideró que Alice Huang fuera “una espía”",
-   "url": "https://elpais.com/us/2026-12-01/jensen-huang-llega-al-congreso-entre-criticas-democratas-por-su-ausencia-frente-al-comite-de-inteligencia.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-01T14:14:49+00:00",
-   "summary": "El consejero delegado de Nvidia responde ante dos comités de la Cámara de Representantes a puerta cerrada. “No creo haber proporcionado nunca información sensible”, declara",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/LOAJN6C2HNPZLC34FNE6XGOAWU.jpg?auth=20417ccbaeca49ab775ec41ec8c9cf456554c02cbba73eca5bc986be280b5beb",
-   "topics": [
-    "espana"
-   ],
-   "score": 9.816,
-   "also": [
-    {
-     "source_id": "elconfidencial",
-     "source": "El Confidencial",
-     "url": "https://www.elconfidencial.com/tecnologia/2026-12-01/jensen-huang-alice-huang-espia-relacion_4476538/",
-     "title": "Jensen Huang, consejero delegado de Nvidia, dice que no creía que Alice Huang fuera una espía china"
-    },
-    {
-     "source_id": "elmundo",
-     "source": "El Mundo",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/01/6b0eda4ee9cf4a9a218b45c4.html",
-     "title": "Jensen Huang ante el Congreso de EEUU: \"Nunca pensé que Alice Huang fuera un agente de los servicios de inteligencia chinos ni una espía ni le proporcioné información confidencial\""
     }
    ]
   },
@@ -455,7 +447,7 @@
     "ia",
     "tech"
    ],
-   "score": 9.513,
+   "score": 9.385,
    "also": []
   },
   "78d7224fb5": {
@@ -471,7 +463,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 9.399,
+   "score": 9.319,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -493,7 +485,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.265,
+   "score": 9.182,
    "also": []
   },
   "bc3bc619ca": {
@@ -510,7 +502,7 @@
     "ia",
     "pharma"
    ],
-   "score": 9.101,
+   "score": 9.016,
    "also": [
     {
      "source_id": "medtech_search",
@@ -533,7 +525,7 @@
     "ia",
     "negocios"
    ],
-   "score": 9.091,
+   "score": 8.973,
    "also": []
   },
   "9edbd68cd7": {
@@ -550,7 +542,7 @@
     "ia",
     "pharma"
    ],
-   "score": 8.896,
+   "score": 8.867,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -580,13 +572,35 @@
     "pharma",
     "medtech"
    ],
-   "score": 8.77,
+   "score": 8.672,
    "also": [
     {
      "source_id": "medtech_search",
      "source": "Tech Times",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd1dxMmF1dGVuYXZydDdpWW1CMHA4dDZvOXBZWFRZZHVjNDJGNTdoa19OaFhad3VSa2xxdmdnZU04Uy1WNlRKNmZhaEFmd1E4c2c0NWJ6TkFWX0I5S18zcWw2XzB6X1ZpMVd2MzZvTWpjMzdBVXltTjlQbkp6MVdDd1E4NjVsRlZZelZkMldpeVJXTE04R1BzbHBfZFFkYkVPdnFUV3NseklubXVNSmlRa2g4b2RXdmtYYjFRdG4xVDRuazhxUGk4b3Y3Wkc3dE9KT3NHMUUwNGE?oc=5",
      "title": "Qure.ai Wins FDA Clearance for Lung CT AI; Public Summary Reports No Sensitivity or Specificity"
+    }
+   ]
+  },
+  "51f189a379": {
+   "title": "Los GLP-1 se asocian con menor riesgo de recurrencia y mortalidad por cáncer de mama",
+   "url": "https://www.diariomedico.com/medicina/endocrinologia/glp-1-asocian-menor-riesgo-recurrencia-mortalidad-cancer-mama.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-11-30T22:00:00+00:00",
+   "summary": "Endocrinología naiarabrocal En 'JACC: CardioOncology' En mujeres con obesidad que han superado un cáncer de mama, el tratamiento con agonistas del GLP-1 se asocia con un menor riesgo de recurrencia y mortalidad según un nuevo estudio dirigido por investigadores de NYU Langone Health y su Centro Oncológico Perlmutter en Nueva York (Estados Unidos). Los resultados, publicados en JACC: CardioOncology , revista…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-05/cancer-mama.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 8.609,
+   "also": [
+    {
+     "source_id": "consalud",
+     "source": "ConSalud",
+     "url": "https://www.consalud.es/pacientes/pacientes-avances/los-farmacos-para-adelgazar-se-asocian-con-menor-riesgo-de-recaida-en-mujeres-con-obesidad-que-han-superado-el-cancer-de-mama.html",
+     "title": "Los fármacos para adelgazar se asocian con menor riesgo de recaída en mujeres con obesidad que han superado el cáncer de mama"
     }
    ]
   },
@@ -603,7 +617,7 @@
     "salud",
     "pharma"
    ],
-   "score": 8.691,
+   "score": 8.601,
    "also": []
   },
   "a628224de1": {
@@ -618,30 +632,8 @@
    "topics": [
     "ia"
    ],
-   "score": 8.671,
+   "score": 8.579,
    "also": []
-  },
-  "51f189a379": {
-   "title": "Los GLP-1 se asocian con menor riesgo de recurrencia y mortalidad por cáncer de mama",
-   "url": "https://www.diariomedico.com/medicina/endocrinologia/glp-1-asocian-menor-riesgo-recurrencia-mortalidad-cancer-mama.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-11-30T22:00:00+00:00",
-   "summary": "Endocrinología naiarabrocal En 'JACC: CardioOncology' En mujeres con obesidad que han superado un cáncer de mama, el tratamiento con agonistas del GLP-1 se asocia con un menor riesgo de recurrencia y mortalidad según un nuevo estudio dirigido por investigadores de NYU Langone Health y su Centro Oncológico Perlmutter en Nueva York (Estados Unidos). Los resultados, publicados en JACC: CardioOncology , revista…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-05/cancer-mama.jpg",
-   "topics": [
-    "salud"
-   ],
-   "score": 8.656,
-   "also": [
-    {
-     "source_id": "consalud",
-     "source": "ConSalud",
-     "url": "https://www.consalud.es/pacientes/pacientes-avances/los-farmacos-para-adelgazar-se-asocian-con-menor-riesgo-de-recaida-en-mujeres-con-obesidad-que-han-superado-el-cancer-de-mama.html",
-     "title": "Los fármacos para adelgazar se asocian con menor riesgo de recaída en mujeres con obesidad que han superado el cáncer de mama"
-    }
-   ]
   },
   "cfe557afc5": {
    "title": "Oftalmólogos alertan por proyecto de ley de optometría y advierten sobre una posible \"mercantilización de la salud visual\"",
@@ -655,8 +647,34 @@
    "topics": [
     "optica"
    ],
-   "score": 8.575,
+   "score": 8.488,
    "also": []
+  },
+  "e8326ec848": {
+   "title": "‘Aqua Splash’, el color optimista y equilibrado que Pantone ha elegido para 2027",
+   "url": "https://elpais.com/estilo-de-vida/2026-12-01/aqua-splash-el-color-optimista-y-equilibrado-que-pantone-ha-elegido-para-2027.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-01T16:22:46+00:00",
+   "summary": "Este azul acuático, con toques verdosos, sustituye al sutil y un tanto plomizo ‘Cloud Dancer’ que ha teñido 2026, literal y metafóricamente, con esperanza y aires de cambio.",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/4FGDT5T6SFFRDPN4KB3O7Y4JHA.jpg?auth=5ed9ea3f7b1763a4d0822d52d7dc6a886b139a3a14140cd7c865658914b50dd8",
+   "topics": [],
+   "score": 8.191,
+   "also": [
+    {
+     "source_id": "marketingdirecto",
+     "source": "Marketing Directo",
+     "url": "https://www.marketingdirecto.com/actualidad/pantone-zambulle-aguas-mar-aqua-splash-es-color-ano-2027",
+     "title": "Pantone se zambulle en las aguas del mar: «Aqua Splash» es el color del año 2027"
+    },
+    {
+     "source_id": "reasonwhy",
+     "source": "Reason Why",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOS1hlRThVbGFXWjVKaXR0cDIwTW5La29FQmhTNFJHYXBGWnZqNWp2OWtHVjROazdudmVPbGxiRUMwajBvRjFFTVh5OGNMVV9tMHVjTUgtXzNzUVkyRFBobmVVRkxLRmlsblNHX1VaVDVSRGNweDNPYWlR?oc=5",
+     "title": "Aqua Splash es el Color Pantone del Año 2027"
+    }
+   ]
   },
   "1bd7e5a84f": {
    "title": "Borja Iglesias denuncia amenazas en sus redes sociales después de las elecciones",
@@ -670,7 +688,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 8.199,
+   "score": 8.095,
    "also": [
     {
      "source_id": "eleconomista",
@@ -693,7 +711,7 @@
     "ia",
     "marketing"
    ],
-   "score": 8.149,
+   "score": 8.071,
    "also": [
     {
      "source_id": "reasonwhy",
@@ -715,7 +733,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 8.018,
+   "score": 7.947,
    "also": [
     {
      "source_id": "diariofarma",
@@ -724,6 +742,22 @@
      "title": "La Aemps publica cuatro nuevos informes de posicionamiento para fármacos oncohematológicos"
     }
    ]
+  },
+  "6cfad7ec61": {
+   "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-01T22:30:46+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech",
+    "ia"
+   ],
+   "score": 7.897,
+   "also": []
   },
   "cda0e624f7": {
    "title": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
@@ -737,45 +771,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.835,
-   "also": []
-  },
-  "9befbb8a63": {
-   "title": "FDA approves Medtronic’s hypertension catheter",
-   "url": "https://www.medicaldevice-network.com/news/fda-approves-medtronics-catheter-hypertension/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-01T09:14:23+00:00",
-   "summary": "The US FDA has approved Medtronic's Symplicity Spyral+ renal denervation (RDN) catheter for patients with uncontrolled hypertension. The post FDA approves Medtronic’s hypertension catheter appeared first on Medical Device Network .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "pharma"
-   ],
-   "score": 7.785,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFFvQnJNQkZ2ZVpqRVNDUTR3czh2MnVHWlFkd0lJNnd5UGtiN21LaVVtTGwxM0lXN3BxTS1RTFJxOFlOQzQ1QkVXeTQ1UWZqclN1dTFmRFlZYUZtUVczTFRHRVRuRXhRekUwakllZXJCRmdCSTI5ellPYXBwRFdZQktOdW9GY2NzeHF4a096T0lMd2I5UlNHWkpHd0lIcnp3MTQ5dmRGT0NXRTRWTHc1UHJleWZEQQ?oc=5",
-     "title": "Medtronic (MDT) Gets FDA Clearance for Radial-Access Renal Denervation Catheter"
-    }
-   ]
-  },
-  "99d97c3bc9": {
-   "title": "Bloom Energy zooms on report SpaceX to use fuel cells at Texas AI data center",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWk5rZ0RkMzdfX1dIYzY0YXFUZTlEZVFwUFQ1bGhaYTJ0WkdZMUdEMjU0d3hZOUdwMlZzWHItUmdYcmxMLXZURVhNXzVibXpDTjM5UkhRaGRiS3lVZ2twYjV4UVdqUDNvSkUyMlhKSU1BQmp4NWtBWTI2czUybVBMTFd0TVR2NnRXbmlPcUJYX3k2Yk1aRFZ1YnZqeFNPOWNRVGFlN1ZiWlZYYUV2RnZxZFdxVWU5bkRMWTBzbENmRk5Hd0lLclFZUlpyMjZpUQ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-01T17:58:08+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 7.728,
+   "score": 7.756,
    "also": []
   },
   "4e673ada2d": {
@@ -791,7 +787,22 @@
     "salud",
     "espana"
    ],
-   "score": 7.715,
+   "score": 7.661,
+   "also": []
+  },
+  "99d97c3bc9": {
+   "title": "Bloom Energy zooms on report SpaceX to use fuel cells at Texas AI data center",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWk5rZ0RkMzdfX1dIYzY0YXFUZTlEZVFwUFQ1bGhaYTJ0WkdZMUdEMjU0d3hZOUdwMlZzWHItUmdYcmxMLXZURVhNXzVibXpDTjM5UkhRaGRiS3lVZ2twYjV4UVdqUDNvSkUyMlhKSU1BQmp4NWtBWTI2czUybVBMTFd0TVR2NnRXbmlPcUJYX3k2Yk1aRFZ1YnZqeFNPOWNRVGFlN1ZiWlZYYUV2RnZxZFdxVWU5bkRMWTBzbENmRk5Hd0lLclFZUlpyMjZpUQ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-01T17:58:08+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 7.637,
    "also": []
   },
   "906917c239": {
@@ -807,7 +818,7 @@
     "tech",
     "ia"
    ],
-   "score": 7.701,
+   "score": 7.601,
    "also": []
   },
   "6b4af87bf9": {
@@ -823,7 +834,22 @@
     "ia",
     "negocios"
    ],
-   "score": 7.655,
+   "score": 7.579,
+   "also": []
+  },
+  "ab44ab20a2": {
+   "title": "Vox estrena estrategia poselectoral para negociar si entra en Moncloa: deliberación \"profunda\" tras los órdagos autonómicos",
+   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b0f307dfc6c83261f8b457b.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-02T00:06:12+00:00",
+   "summary": "El anuncio de una \"reflexión interna\" que verbalizó ayer Garriga no se había visto en las negociaciones autonómicas que preceden a la de La Moncloa Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961573944372.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.525,
    "also": []
   },
   "8e3bf9026a": {
@@ -838,7 +864,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 7.5,
+   "score": 7.429,
    "also": [
     {
      "source_id": "diariofarma",
@@ -860,7 +886,7 @@
    "topics": [
     "economia"
    ],
-   "score": 7.486,
+   "score": 7.416,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -882,7 +908,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.315,
+   "score": 7.265,
    "also": []
   },
   "184992ec3e": {
@@ -897,7 +923,7 @@
    "topics": [
     "optica"
    ],
-   "score": 7.27,
+   "score": 7.234,
    "also": [
     {
      "source_id": "visionmonday",
@@ -906,6 +932,36 @@
      "title": "Alcon Survey Finds Contact Lens Wearers Save Lenses for Special Occasions"
     }
    ]
+  },
+  "527253468e": {
+   "title": "¿Quién liderará al PSOE en el Congreso? 20 vips y 86 anónimos sanchistas... en un partido sin mando",
+   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f1dadfc6c834f7e8b4577.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T21:52:45+00:00",
+   "summary": "Diez ministros, dos presidentes parlamentarios, tres delegados del Gobierno, una secretaria de Organización y dos secretarios de Estado buscan acomodo en el Grupo Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961528932633.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.092,
+   "also": []
+  },
+  "7001c433fe": {
+   "title": "Feijóo fija las expectativas sobre Vox en privado con los barones: \"Fiaros sólo de lo que yo os diga\"",
+   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f2db9fdddff57698b45a9.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T21:51:32+00:00",
+   "summary": "En la comida a puerta cerrada con los jefes territoriales de su partido, el líder del PP avisa de que pilotará él en solitario las negociaciones con Abascal Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961602634538.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.088,
+   "also": []
   },
   "b3837f0bad": {
    "title": "José Elías, empresario: “La IA les ha dado a las pymes una gran ventaja. Ahora pueden hacer cosas que a una multinacional le lleva meses”",
@@ -920,7 +976,7 @@
     "ia",
     "negocios"
    ],
-   "score": 7.185,
+   "score": 7.087,
    "also": []
   },
   "ccebeed6cb": {
@@ -937,7 +993,7 @@
     "tech",
     "marketing"
    ],
-   "score": 7.084,
+   "score": 7.006,
    "also": []
   },
   "f82f23ea0f": {
@@ -952,7 +1008,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.95,
+   "score": 6.895,
    "also": []
   },
   "9a96ec1d45": {
@@ -967,7 +1023,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.817,
+   "score": 6.752,
    "also": []
   },
   "0a1df7cb66": {
@@ -983,7 +1039,7 @@
     "optica",
     "medtech"
    ],
-   "score": 6.793,
+   "score": 6.703,
    "also": []
   },
   "5ab1269c78": {
@@ -999,7 +1055,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.754,
+   "score": 6.678,
    "also": []
   },
   "1b819ce6da": {
@@ -1015,7 +1071,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.703,
+   "score": 6.67,
    "also": []
   },
   "6422b6debe": {
@@ -1030,7 +1086,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.679,
+   "score": 6.618,
    "also": []
   },
   "55ad3c7fd9": {
@@ -1046,7 +1102,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 6.445,
+   "score": 6.425,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1055,6 +1111,21 @@
      "title": "Roche’s cobas liat Lesion Panel Lands FDA EUA, A First For Point-Of-Care Molecular Syphilis Testing"
     }
    ]
+  },
+  "d2b1cdba1b": {
+   "title": "Sánchez encargó a la AIReF un nuevo examen del gasto público a cinco días del 29N y a las puertas de la auditoría de Feijóo",
+   "url": "https://www.elmundo.es/economia/2026/12/01/6b0ec700fdddffac348b458e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T21:48:47+00:00",
+   "summary": "La Autoridad Fiscal recibe el encargo del 'spending review' para el ciclo 2027-2031. El líder 'popular' heredará un compromiso con la UE de reformas y ajustes Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/07/15/17841225451006.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 6.334,
+   "also": []
   },
   "58ae115bcd": {
    "title": "You can now use Claude by talking to your Apple Watch",
@@ -1069,22 +1140,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.386,
-   "also": []
-  },
-  "90b7dee563": {
-   "title": "El PSOE ofrece a Francina Armengol presidir la gestora que pilotará la sucesión de Sánchez",
-   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f3cf1fc6c83790f8b457b.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-01T21:36:29+00:00",
-   "summary": "La secretaria de Organización habría desistido de encabezar este órgano transitorio ante la reticencia de varias federaciones del partido Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961608430571.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 6.385,
+   "score": 6.298,
    "also": []
   },
   "cc568d6fe9": {
@@ -1100,7 +1156,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 6.335,
+   "score": 6.267,
    "also": []
   },
   "0c9f9df2b8": {
@@ -1115,22 +1171,7 @@
    "topics": [
     "optica"
    ],
-   "score": 6.276,
-   "also": []
-  },
-  "4833796f28": {
-   "title": "La falta de medición complica la eficacia de la publicidad programática",
-   "url": "https://ipmark.com/falta-de-medicion-complica-eficacia-de-publicidad-programatica/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-01T12:46:43+00:00",
-   "summary": "Según advierte en un estudio la Asociación Estadounidense de Anunciantes (ANA), el inventario que no se pudo medir de forma fiable representó el 19,1% de la inversión del tercer trimestre, por encima de los anuncios no visibles y los MFA. La entrada La falta de medición complica la eficacia de la publicidad programática se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 6.15,
+   "score": 6.254,
    "also": []
   },
   "bc6ee406d0": {
@@ -1149,7 +1190,22 @@
     "pharma",
     "salud"
    ],
-   "score": 6.147,
+   "score": 6.12,
+   "also": []
+  },
+  "4833796f28": {
+   "title": "La falta de medición complica la eficacia de la publicidad programática",
+   "url": "https://ipmark.com/falta-de-medicion-complica-eficacia-de-publicidad-programatica/",
+   "source": "IPMARK",
+   "source_id": "ipmark",
+   "published": "2026-12-01T12:46:43+00:00",
+   "summary": "Según advierte en un estudio la Asociación Estadounidense de Anunciantes (ANA), el inventario que no se pudo medir de forma fiable representó el 19,1% de la inversión del tercer trimestre, por encima de los anuncios no visibles y los MFA. La entrada La falta de medición complica la eficacia de la publicidad programática se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 6.09,
    "also": []
   },
   "5a1c188feb": {
@@ -1166,7 +1222,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.043,
+   "score": 6.012,
    "also": []
   },
   "e64487b7fb": {
@@ -1181,7 +1237,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.011,
+   "score": 5.949,
    "also": []
   },
   "69a08f6a13": {
@@ -1196,7 +1252,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.927,
+   "score": 5.873,
    "also": []
   },
   "96f4419b43": {
@@ -1213,7 +1269,7 @@
     "medtech",
     "optica"
    ],
-   "score": 5.894,
+   "score": 5.832,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1222,21 +1278,6 @@
      "title": "FDA 510(k) Clears Mediwhale Dr. Noon CVD AI"
     }
    ]
-  },
-  "0b0e2f1e8b": {
-   "title": "Feijóo promete un \"Gobierno estable\" que borre los \"años oscuros\" del 'sanchismo' y pide \"lealtad\" al Ejecutivo en funciones",
-   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0ea62bfdddff2b5b8b458f.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-01T12:47:12+00:00",
-   "summary": "\"No voy a perder la memoria de lo que ha ocurrido\", asegura el candidato ganador, mientras los barones apuestan por un pacto rápido con Vox Leer",
-   "ai_summary": null,
-   "image": "http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-elmundo&amp;ci=es-widgetueditorial&amp;si=http://www.elmundo.es/rss/index.xml",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.844,
-   "also": []
   },
   "a5093fd211": {
    "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
@@ -1251,7 +1292,22 @@
     "salud",
     "ia"
    ],
-   "score": 5.698,
+   "score": 5.666,
+   "also": []
+  },
+  "45fee7016f": {
+   "title": "¿Se pueden construir 250.000 viviendas al año? El espejo de Australia en el que España puede mirarse ante su crisis de vivienda",
+   "url": "https://www.elmundo.es/economia/vivienda/2026/12/01/6b0eb4f5e9cf4ae3388b45a4.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T21:47:54+00:00",
+   "summary": "El país atraviesa también su mayor crisis de la vivienda en décadas, con precios de compra que ya empiezan a bajar ante un alquiler que no deja de subir. Su gobierno prometió desarrollar 1,2 millones de casas en 5 años, ¿les suena? Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961374867980.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 5.587,
    "also": []
   },
   "21df0861d5": {
@@ -1266,7 +1322,38 @@
    "topics": [
     "espana"
    ],
-   "score": 5.585,
+   "score": 5.54,
+   "also": []
+  },
+  "3e841a83bc": {
+   "title": "Estados Unidos ya pone deberes a Feijóo y le exige que eleve el gasto militar al 5% del PIB: \"Espero que España se sume a la senda de La Haya\"",
+   "url": "https://www.elmundo.es/internacional/2026/12/02/6b0ed3a221efa0c9708b458d.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-01T23:58:30+00:00",
+   "summary": "\"Todos somos más fuertes juntos en la OTAN, y una OTAN que incluya a una España fuerte y capacitada es, sin duda, beneficiosa para todos\", añade un alto funcionario de la Administración estadounidense Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961364782142.jpg",
+   "topics": [
+    "economia",
+    "espana"
+   ],
+   "score": 5.525,
+   "also": []
+  },
+  "c23672b49d": {
+   "title": "Ibarra reclama acuerdos entre PSOE y PP para que \"Vox se quede en un rincón\" y no entre en un gobierno",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQblIwbjRxaEl4ampDV1lUa1FJcEhycGVsaGxyRGZDanp0Qmg4T25MOGIyYS1EMm45dGozRnBveU55V3BSN0pUakJNSWtmX01iZzNvcGtMczFHYy1oZS1URDVMRUNxZDVHNG80Y0pQd0xXTEZOdnFLbTdObVg5SVI0dkVGOWQxOUxEc0hrXzRXbGNkejVFWHFPNVVHNXIxcHBsV1dPd2lNOE5VLWJIdm05YThZTzUzWGt0YzF6UWlaakFFajN2enc4NW5HYlhTbWdhWU1YbmZmTHREcmhBTUNpeDFuazN6MzBQQjVkOF93WEJTajg1eE9LT0dtS27SAecBQVVfeXFMUFFDeEtxQ3RYcHdneXY5Umo1bmhNNFptR1djNzFBQkhTd1h5VE53YkNFLWRPOE9CMUdxeC1BY0tRZVBhQXNZYlhwSHN5d1lSVm1KTlNTMEROVlNqREFJa0lkbjVjVUtTb2JPQWlxSnFaUnFLaGhMal8xMko0SnFMa0MtNW9LMkc3clJsNUpOLWdNVFJ0WEJVemM1TTNPcS1pS3RoeHozQ0k2OHRuODI4QVRpcFl2TjZXTERXSEVXcWhUa3YxQUxFMmxJRm93TjV4VWN0S19tOHVrY1ltOWtxZ3dyWDY4Slln?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-01T12:55:54+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 5.497,
    "also": []
   },
   "ec929b5976": {
@@ -1282,7 +1369,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.502,
+   "score": 5.428,
    "also": []
   },
   "aee7a0c119": {
@@ -1297,7 +1384,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.256,
+   "score": 5.227,
    "also": []
   },
   "89e7cfd719": {
@@ -1313,7 +1400,23 @@
     "tech",
     "negocios"
    ],
-   "score": 5.21,
+   "score": 5.154,
+   "also": []
+  },
+  "9befbb8a63": {
+   "title": "FDA approves Medtronic’s hypertension catheter",
+   "url": "https://www.medicaldevice-network.com/news/fda-approves-medtronics-catheter-hypertension/",
+   "source": "Medical Device Network",
+   "source_id": "mdnetwork",
+   "published": "2026-12-01T09:14:23+00:00",
+   "summary": "The US FDA has approved Medtronic's Symplicity Spyral+ renal denervation (RDN) catheter for patients with uncontrolled hypertension. The post FDA approves Medtronic’s hypertension catheter appeared first on Medical Device Network .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "pharma"
+   ],
+   "score": 5.145,
    "also": []
   },
   "2d66b9225f": {
@@ -1329,7 +1432,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 5.076,
+   "score": 5.021,
    "also": []
   },
   "06c736efd0": {
@@ -1344,7 +1447,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.052,
+   "score": 4.998,
    "also": []
   },
   "8c8f8b01e4": {
@@ -1359,7 +1462,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.956,
+   "score": 4.915,
    "also": []
   },
   "cbca29c2fe": {
@@ -1376,7 +1479,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 4.953,
+   "score": 4.897,
    "also": []
   },
   "14e42cf63f": {
@@ -1391,7 +1494,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.923,
+   "score": 4.886,
    "also": []
   },
   "c5309b4e43": {
@@ -1407,7 +1510,7 @@
     "negocios",
     "medtech"
    ],
-   "score": 4.908,
+   "score": 4.869,
    "also": []
   },
   "fb7e6ff834": {
@@ -1422,7 +1525,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.857,
+   "score": 4.822,
    "also": []
   },
   "5d87b806ce": {
@@ -1438,7 +1541,22 @@
     "economia",
     "espana"
    ],
-   "score": 4.853,
+   "score": 4.795,
+   "also": []
+  },
+  "15f6862cdb": {
+   "title": "Exitosa Noticias. . 🔴🔵 #PrimeroTuSalud🚑🚑 | En diálogo con Exitosa, el director del Instituto Nacional de Oftalmología (INO), doctor Félix Torres, advirtió sobre los riesgos que el fenómeno El Niño puede generar para la salud visual. Asimismo, brindó recomen",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ2FDZDFWdDlFemRsOG90RktsX2VqLUMtRk5ZWnpOaUFDTlhicXc0Y1VjRThJbnNvcUtRQXhiaXI0MVYyZVh0c1o5TXc5VHVuNTgzbnk5cGxGRHFLdnVvM3NHTmxkclhjeTAzZi1NaVExWlRXa01oZVBNRkVWQTNMcHc4NkpLc1hsRXNmY1FLUTdtX1FhdmdPSDdxQ0tzYzZfWTYzaHlTV3M0anZIbjZfcmN6VDhvUVBjdnNjZG8xTnh6R1cwYjdwNHF4NEV6U0FsX3VHV18wZ0E3eWlSZ1lXS3NNazdPZw?oc=5",
+   "source": "Facebook",
+   "source_id": "optica_es",
+   "published": "2026-11-30T18:41:17+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.765,
    "also": []
   },
   "41202f3fc7": {
@@ -1454,37 +1572,7 @@
     "ia",
     "negocios"
    ],
-   "score": 4.819,
-   "also": []
-  },
-  "15f6862cdb": {
-   "title": "Exitosa Noticias. . 🔴🔵 #PrimeroTuSalud🚑🚑 | En diálogo con Exitosa, el director del Instituto Nacional de Oftalmología (INO), doctor Félix Torres, advirtió sobre los riesgos que el fenómeno El Niño puede generar para la salud visual. Asimismo, brindó recomendaciones para prevenir enfermedades…",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ2FDZDFWdDlFemRsOG90RktsX2VqLUMtRk5ZWnpOaUFDTlhicXc0Y1VjRThJbnNvcUtRQXhiaXI0MVYyZVh0c1o5TXc5VHVuNTgzbnk5cGxGRHFLdnVvM3NHTmxkclhjeTAzZi1NaVExWlRXa01oZVBNRkVWQTNMcHc4NkpLc1hsRXNmY1FLUTdtX1FhdmdPSDdxQ0tzYzZfWTYzaHlTV3M0anZIbjZfcmN6VDhvUVBjdnNjZG8xTnh6R1cwYjdwNHF4NEV6U0FsX3VHV18wZ0E3eWlSZ1lXS3NNazdPZw?oc=5",
-   "source": "Facebook",
-   "source_id": "optica_es",
-   "published": "2026-11-30T18:41:17+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.787,
-   "also": []
-  },
-  "19cbfaa6c5": {
-   "title": "De las cenas de grupo a un país convertido en \"basural\": así resquebrajó Sánchez la gran familia felipista del PSOE",
-   "url": "https://www.elmundo.es/cronica/2026/12/01/6b09be82fdddff4a178b459d.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-30T23:02:43+00:00",
-   "summary": "Varios documentos han salido esta campaña. Uno firmado por ministros de González a favor de Sánchez y otro auspiciado por Ferraz, mientras Bono le llamaba \"tonto\" y Loles León le acusaba de delinquir en un mitin Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/27/17958007649013.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.753,
+   "score": 4.759,
    "also": []
   },
   "cce19e0c2e": {
@@ -1500,7 +1588,7 @@
     "ia",
     "negocios"
    ],
-   "score": 4.741,
+   "score": 4.682,
    "also": []
   },
   "862b876a6b": {
@@ -1515,7 +1603,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.696,
+   "score": 4.665,
    "also": []
   },
   "b6f9f7b608": {
@@ -1530,7 +1618,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.607,
+   "score": 4.552,
    "also": []
   },
   "10b1c8b2da": {
@@ -1546,7 +1634,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.576,
+   "score": 4.538,
    "also": []
   },
   "cc41ff6e42": {
@@ -1561,7 +1649,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.576,
+   "score": 4.532,
    "also": []
   },
   "df23e496c2": {
@@ -1578,7 +1666,7 @@
     "negocios",
     "economia"
    ],
-   "score": 4.533,
+   "score": 4.507,
    "also": []
   },
   "6ef7f70b13": {
@@ -1594,7 +1682,7 @@
     "espana",
     "economia"
    ],
-   "score": 4.505,
+   "score": 4.473,
    "also": []
   },
   "f4250239d4": {
@@ -1609,23 +1697,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.435,
-   "also": []
-  },
-  "9504de5d2f": {
-   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-01T20:45:10+00:00",
-   "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "ia"
-   ],
-   "score": 4.354,
+   "score": 4.395,
    "also": []
   },
   "652ef4be58": {
@@ -1641,7 +1713,7 @@
     "economia",
     "medtech"
    ],
-   "score": 4.336,
+   "score": 4.319,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1651,19 +1723,20 @@
     }
    ]
   },
-  "9dfc928246": {
-   "title": "Press Record Episode 1: Building an audit-ready optometry chart",
-   "url": "https://www.optometrytimes.com/view/press-record-episode-1-building-an-audit-ready-optometry-chart",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-01T18:00:00+00:00",
-   "summary": "",
+  "9504de5d2f": {
+   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-01T20:45:10+00:00",
+   "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "optica"
+    "tech",
+    "ia"
    ],
-   "score": 4.296,
+   "score": 4.299,
    "also": []
   },
   "4c72c07150": {
@@ -1678,23 +1751,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.285,
+   "score": 4.277,
    "also": []
   },
-  "374dcb223c": {
-   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-11-30T19:14:07+00:00",
-   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+  "9dfc928246": {
+   "title": "Press Record Episode 1: Building an audit-ready optometry chart",
+   "url": "https://www.optometrytimes.com/view/press-record-episode-1-building-an-audit-ready-optometry-chart",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-01T18:00:00+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia",
-    "tech"
+    "optica"
    ],
-   "score": 4.186,
+   "score": 4.246,
    "also": []
   },
   "56a0986780": {
@@ -1709,22 +1781,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.107,
-   "also": []
-  },
-  "45fee7016f": {
-   "title": "¿Se pueden construir 250.000 viviendas al año? El espejo de Australia en el que España puede mirarse ante su crisis de vivienda",
-   "url": "https://www.elmundo.es/economia/vivienda/2026/12/01/6b0eb4f5e9cf4ae3388b45a4.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-01T21:47:54+00:00",
-   "summary": "El país atraviesa también su mayor crisis de la vivienda en décadas, con precios de compra que ya empiezan a bajar ante un alquiler que no deja de subir. Su gobierno prometió desarrollar 1,2 millones de casas en 5 años, ¿les suena? Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961374867980.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 3.775,
+   "score": 4.062,
    "also": []
   },
   "1b3710bfd8": {
@@ -1740,7 +1797,7 @@
     "espana",
     "economia"
    ],
-   "score": 3.708,
+   "score": 3.682,
    "also": []
   },
   "c319128bac": {
@@ -1755,7 +1812,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.697,
+   "score": 3.656,
    "also": []
   },
   "2c8324f397": {
@@ -1770,7 +1827,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.437,
+   "score": 3.397,
    "also": []
   },
   "f2486b9cde": {
@@ -1785,7 +1842,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.133,
+   "score": 3.121,
    "also": []
   },
   "f4c695777f": {
@@ -1800,22 +1857,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.109,
-   "also": []
-  },
-  "62bd304aac": {
-   "title": "La brecha entre Madrid y Barcelona para comprar una vivienda usada: 95.000 euros más por una casa de segunda mano",
-   "url": "https://www.elmundo.es/economia/vivienda/2026/12/01/6b0d605221efa0455a8b458a.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-11-30T23:49:18+00:00",
-   "summary": "Una vivienda tipo de 80 metros cuadrados cuesta en la capital, de media, 518.362 euros frente a los 423.687 euros de la Ciudad Condal Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960522046082.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 2.523,
+   "score": 3.098,
    "also": []
   },
   "002d3993d7": {
@@ -1832,7 +1874,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.549,
+   "score": 6.465,
    "also": []
   },
   "c56096fb82": {
@@ -1849,7 +1891,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.11,
+   "score": 6.038,
    "also": []
   },
   "bdfeffcd2a": {
@@ -1866,7 +1908,7 @@
     "tech",
     "marketing"
    ],
-   "score": 5.903,
+   "score": 5.837,
    "also": []
   },
   "c83dc33d71": {
@@ -1882,7 +1924,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.684,
+   "score": 4.666,
    "also": []
   },
   "46ce0ad9f5": {
@@ -1899,7 +1941,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.666,
+   "score": 3.624,
    "also": []
   },
   "0a13318b75": {
@@ -1915,7 +1957,7 @@
     "ia",
     "tech"
    ],
-   "score": 3.172,
+   "score": 3.134,
    "also": []
   },
   "e2f19dd1af": {
@@ -1930,7 +1972,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.123,
+   "score": 1.12,
    "also": []
   }
  },
@@ -2064,7 +2106,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 34,
+   "count": 45,
    "ok": true,
    "errors": []
   },
