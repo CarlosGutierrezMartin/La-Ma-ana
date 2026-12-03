@@ -1,6 +1,371 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "file": "2026-12-03.mp3",
+   "title": "La Mañana: Actualidad de IA, Farma y Tecnología del 3 de diciembre",
+   "duration": 339,
+   "bytes": 2709266,
+   "published": "2026-12-03T05:10:17.364787+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "2b7dd648b9",
+    "c006f7937a",
+    "be8a99dfe4",
+    "9631fd654e",
+    "44c7a3d7cf",
+    "cff5305d20",
+    "b8d920698c",
+    "e16714a289",
+    "073df83ef7",
+    "9a9d875319",
+    "5c241d6719"
+   ],
+   "story_items": [
+    {
+     "id": "2b7dd648b9",
+     "relevance": 69,
+     "title": "Myopia, glaucoma may have genetic connection",
+     "url": "https://www.healio.com/news/optometry/20261202/myopia-primary-openangle-glaucoma-may-have-genetic-connection",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-02T18:23:34+00:00",
+     "summary": "Myopia and primary open-angle glaucoma show significant genetic overlap, pointing to the possibility that they share developmental pathways, according to data published in Investigative Ophthalmology & Visual Science. “Numerous observational studies and meta-analyses have suggested a positive association between myopia and [primary open-angle glaucoma],” Zuyi Yang, of the department of ophthalmology at Peking Union…",
+     "image": "https://www.healio.com/~/media/slack-news/optometry/misc/stock-images/womans-eyes.jpg?w=300",
+     "topics": [
+      "optica"
+     ],
+     "score": 7.675,
+     "also": []
+    },
+    {
+     "id": "c006f7937a",
+     "relevance": 100,
+     "title": "Disponible el ADC trastuzumab deruxtecan para cáncer de estómago HER2 positivo",
+     "url": "https://www.diariomedico.com/farmacia/industria/disponible-adc-trastuzumab-deruxtecan-cancer-estomago-her2-positivo.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2026-12-02T12:04:22+00:00",
+     "summary": "Industria Farmacéutica naiarabrocal De Daiichi Sankyo y AstraZeneca Las compañías Daiichi Sankyo y AstraZeneca anuncian la disponibilidad en España del anticuerpo conjugado a un fármaco (ADC) Enhertu (trastuzumab deruxtecán) para el tratamiento del cáncer de estómago y de la unión gastroesofágica avanzado HER2 positivo. La indicación contempla su uso en monoterapia en pacientes adultos con adenocarcinoma gástrico o…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/cancer-de-estomago.-cordon-press.jpg",
+     "topics": [
+      "salud",
+      "pharma"
+     ],
+     "score": 11.1,
+     "also": [
+      {
+       "source_id": "elglobal",
+       "source": "El Global",
+       "url": "https://elglobalfarma.com/industria/trastuzumab-deruxtecan-espana-adenocarcinoma-gastrico-union-gastroesofagica-her2-positivo-avanzado/",
+       "title": "Trastuzumab deruxtecán, disponible en España para pacientes con adenocarcinoma gástrico o de la unión gastroesofágica HER2-positivo avanzado"
+      }
+     ]
+    },
+    {
+     "id": "be8a99dfe4",
+     "relevance": 98,
+     "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+     "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-02T20:23:44+00:00",
+     "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
+     "image": "https://www.statnews.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.36.09-PM-1024x576.jpg",
+     "topics": [
+      "ia",
+      "pharma",
+      "salud"
+     ],
+     "score": 10.904,
+     "also": []
+    },
+    {
+     "id": "9631fd654e",
+     "relevance": 86,
+     "title": "Abbott’s Amulet 360 occluder secures FDA approval for AFib",
+     "url": "https://www.medicaldevice-network.com/news/abbotts-amulet-360-occluder-fda-approval-afib/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-02T09:14:34+00:00",
+     "summary": "The US FDA has approved Abbott's Amulet 360 Left Atrial Appendage Occluder for patients with AFib not caused by heart valve disease. The post Abbott’s Amulet 360 occluder secures FDA approval for AFib appeared first on Medical Device Network .",
+     "image": "https://imgproxy.divecdn.com/otXKWk5IW410v1ZEZBVedv94wFthlU3Q4SfgVjYEJaQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XQkE4ODEuanBn.webp",
+     "topics": [
+      "medtech",
+      "pharma"
+     ],
+     "score": 9.584,
+     "also": [
+      {
+       "source_id": "medtechdive",
+       "source": "MedTech Dive",
+       "url": "https://www.medtechdive.com/news/abbott-wins-fda-approval-for-next-generation-laa-occluder/876098/",
+       "title": "Abbott wins FDA approval for next-generation LAA occluder"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "marketscreener.com",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ2hqWEZDS1dRc1MtRWttVUZIRURiVTl2ZW5ZMF91aTJPbC1Nb1N2Y1d1cEUteTlMSklLcWxjb0hKSkpRUzNkakdWWUN5bmxMQkZmRVNPSnVFZWEtX0NNdG1KYk1rMzRmd0FQUDN1eHBIbm5lT2tIZEo1V0NiTWJEanQyX05tcTgzM1lXM0NQRXdfcUVZQVR4aXhXT0RFUmozeUxLNEc1cXJORHJOcENiRUNXRjk0YXZnTmNyUnB2SkI1QVZETjF4WkNzcm1WUDJhdUVvanlLOXFFV28?oc=5",
+       "title": "Abbott wins FDA clearance for its Amulet 360 cardiac device"
+      }
+     ]
+    },
+    {
+     "id": "44c7a3d7cf",
+     "relevance": 83,
+     "title": "J&J taps California, Puerto Rico for $850m medtech manufacturing sites",
+     "url": "https://www.medicaldevice-network.com/news/jandj-medtech-us-manufactruing-expansion-califonia-puerto-rico/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-02T11:21:21+00:00",
+     "summary": "This expansion will see J&J MedTech expand its electrophysiology production capacity, which is one of the key tenets of its future growth. The post J&J taps California, Puerto Rico for $850m medtech manufacturing sites appeared first on Medical Device Network .",
+     "image": "https://imgproxy.divecdn.com/J5XqUPeKPTs-cv2Im0FNfrrQqpfanG5ifH9qys6N-9Y/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9KbkpfSXJ2aW5lLkpQRw==.webp",
+     "topics": [
+      "medtech"
+     ],
+     "score": 9.264,
+     "also": [
+      {
+       "source_id": "medtechdive",
+       "source": "MedTech Dive",
+       "url": "https://www.medtechdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876193/",
+       "title": "J&J invests $850M to expand manufacturing in California, Puerto Rico"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYktaanZ1bjdHTE8yOVI2VkdrTjVic0s0Zmp5cnFHTXRRYnFxb3hMZUFLWXUwNGd6cC0wMTNsUC1hbm5yZXhHRmxSMXJyTVg5TVZYdWJzdWZUcTVtWjZySnVwakdYeE1zNk4za3pmT1NQMXBZTlFFSDhjTEw3TXltS1BEZ1czZDRnZUVqMC0zZ29JX3YyMFJ4LVVaemlHVmFWRTRhV2N4UHlBUQ?oc=5",
+       "title": "J&J invests $850M to expand manufacturing in California, Puerto Rico"
+      }
+     ]
+    },
+    {
+     "id": "cff5305d20",
+     "relevance": 70,
+     "title": "Enlazator destaca que más del 84% de las citas analizadas en respuestas de IA procede de fuentes de terceros",
+     "url": "https://www.marketingdirecto.com/digital-general/digital/enlazator-destaca-mas-84-citas-analizadas-respuestas-ia-procede-fuentes-terceros",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-02T12:02:56+00:00",
+     "summary": "La agencia de link building, destaca que más del 84% de las citas analizadas en respuestas de ChatGPT, Claude, Gemini y Perplexity procedió de fuentes de terceros La entrada Enlazator destaca que más del 84% de las citas analizadas en respuestas de IA procede de fuentes de terceros se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 7.802,
+     "also": []
+    },
+    {
+     "id": "b8d920698c",
+     "relevance": 87,
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-02T14:00:00+00:00",
+     "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 9.662,
+     "also": []
+    },
+    {
+     "id": "e16714a289",
+     "relevance": 86,
+     "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+     "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-02T13:00:00+00:00",
+     "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 9.504,
+     "also": []
+    },
+    {
+     "id": "073df83ef7",
+     "relevance": 70,
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-02T14:35:00+00:00",
+     "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 7.806,
+     "also": []
+    },
+    {
+     "id": "9a9d875319",
+     "relevance": 59,
+     "title": "CIO Priorities: Scale AI Beyond the Pilot",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0ZFhkSm12OTlidkdlWmVoRmlaYkoyMjFCMVdnTVZZbWdqNG92VGUxQ041dHprcklYY3JRSEdObk9QM0ZhckRtZHVvekRwNHFWSkpzN2d4SEtfd01obF9xSGxiaVliTDlBQ1JFRHF3?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-02T20:41:38+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 6.584,
+     "also": []
+    },
+    {
+     "id": "5c241d6719",
+     "relevance": 46,
+     "title": "You Can See Everything … And Still Understand Nothing: Why Visibility In AI Governance Is Not Control",
+     "url": "https://www.forrester.com/blogs/you-can-see-everything-and-still-understand-nothing-why-visibility-in-ai-governance-is-not-control/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-02T14:08:25+00:00",
+     "summary": "AI governance dashboards can provide comprehensive visibility while revealing surprisingly little about whether governance is working. Effective governance metrics should inform decisions, escalation, control adjustments, or intervention, not merely report activity.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 5.093,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diario Médico, Forrester, Gartner, Healio (ojos), Marketing Directo, Medical Device Network, STAT, TechCrunch. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Álex",
+     "text": "Buenos días, hoy es tres de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Comenzamos en óptica y optometría. Según Healio, un estudio publicado en Investigative Ophthalmology and Visual Science apunta a que la miopía y el glaucoma primario de ángulo abierto podrían tener una conexión genética."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El trabajo analizó datos de ascendencia europea y halló que ambas enfermedades comparten cuatrocientas tres variantes que influyen en los rasgos y treinta y uno Loci. Los investigadores destacan que la comorbilidad surge de un desequilibrio sistémico en la homeostasis biomecánica ocular."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además, identificaron cuatro genes clave que conectan ambas patologías: BICC1, TFAP2B, AFAP1 y LOXL1. Para el sector, esto sienta una base fundamental para futuros estudios mecanicistas y la estratificación del riesgo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En industria farmacéutica, según Diario Médico y El Global, ya está disponible el anticuerpo conjugado trastuzumab deruxtecan para el cáncer de estómago HER2 positivo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Este fármaco está indicado en segunda línea y ha demostrado mejorar la supervivencia frente a las opciones de ramucirumab y paclitaxel, un avance clave para los especialistas en oncología."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en farma y tecnología. STAT informa sobre la conferencia RSNA dos mil veintiséis, destacando debates sobre la inteligencia artificial generativa en radiología, sus riesgos legales y la ansiedad en resonancias magnéticas de cuerpo entero."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a dispositivos médicos. Según Medical Device Network, MedTech Dive y MarketScreener, la Administración de Alimentos y Medicamentos de Estados Unidos ha aprobado el oclusor Amulet 360 de Abbott para pacientes con fibrilación auricular no valvular."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El dispositivo se entrega a través de una vena en la pierna para sellar la orejuela auricular izquierda. Los datos del ensayo clínico pivotal VERITAS, con más de cuatrocientos cincuenta pacientes, mostraron un cierre sin fugas en el noventa y seis coma tres por ciento de los casos al año."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además, más del noventa y ocho por ciento de los pacientes se mantuvieron libres de ictus isquémico y eventos tromboembólicos durante doce meses. Esto importa porque ofrece una alternativa no farmacológica al uso prolongado de anticoagulantes."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En más noticias de dispositivos, Johnson y Johnson invertirá ochocientos cincuenta millones de dólares para ampliar su capacidad de fabricación de tecnología médica en California y Puerto Rico."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La inversión incluye la construcción de tres nuevas instalaciones y la ampliación de cinco existentes, creando más de dos mil puestos de trabajo altamente cualificados. En California destinarán cien millones a I+D en electrofisiología."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Y en Puerto Rico invertirán casi setecientos cincuenta millones para levantar tres plantas en Añasco, Gurabo y San Lorenzo. Todo esto se enmarca en su plan de expansión en Estados Unidos de cincuenta y cinco mil millones hasta dos mil veintinueve."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En marketing y publicidad, Marketing Directo señala que, según un informe de Muck Rack y Generative Pulse de octubre de dos mil veintiséis, más del ochenta y cuatro por ciento de las citas analizadas en respuestas de ChatGPT, Claude, Gemini y Perplexity procedió de fuentes de terceros."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El informe, basado en cuarenta millones de respuestas, detalla que los contenidos corporativos de terceros supusieron el veinticinco coma uno por ciento de las citas y el periodismo el veintidós por ciento, mientras que los contenidos propios se quedaron en el quince coma dos por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Un estudio complementario de Ahrefs con diez mil marcas estadounidense examinó una asociación similar, encontrando que las marcas mencionadas en más páginas externas tienden a aparecer con mayor frecuencia en las respuestas de la inteligencia artificial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En inteligencia artificial, Amazon Web Services y Anthropic anunciaron en la conferencia AWS re:Invent que los clientes empresariales podrán ejecutar Claude en sus propios centros de datos por primera vez."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esto será posible mediante el servicio AI Factories y Amazon Bedrock, utilizando infraestructura gestionada de AWS con chips Trainium o GPU de Nvidia. Además, el servicio Claude Managed Agents empleará un nuevo hardware llamado Nitro v7 para aislar los datos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esto garantiza que ni Amazon ni Anthropic puedan acceder a los datos corporativos, como prompts o archivos, para entrenar nuevos modelos. Para Anthropic, supone llevar su modelo propietario a los centros de datos de organizaciones muy reguladas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "También en IA, la startup Ora ha emergido con setenta y cinco millones de dólares en financiación, liderada por inversores como Sequoia Capital, Index Ventures y Bessemer Venture Partners, alcanzando una valoración de cuatrocientos treinta y cinco millones."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La empresa busca solucionar el llamado impuesto a los agentes, ya que los agentes de IA que navegan por webs diseñadas para humanos pueden consumir hasta cuarenta y cinco veces más tokens. Su herramienta permite a las empresas optimizar sus webs para agentes sin necesidad de reconstruirlas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, OpenAI ha desplegado su agente Dots para los suscriptores de ChatGPT Plus, incluyendo el Espacio Económico Europeo, Reino Unido y Suiza."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Dots cuenta con un ordenador virtual propio para ejecutar tareas, utiliza más de diez mil complementos como Slack o Google Drive, y pronto tendrá direcciones de correo electrónico propias y asistencia en directo en reuniones."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En análisis de mercado, un titular de Gartner destaca las prioridades de los directores de sistemas de información para escalar la inteligencia artificial más allá del proyecto piloto."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Y para terminar con los análisis, un informe de Forrester titulado sobre la visibilidad en el gobierno de la inteligencia artificial advierte que la visibilidad no equivale a control."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La consultora señala que muchas métricas de los paneles de control miden la finalización de procesos pero no conectan claramente con cambios reales en los riesgos, comportamientos o resultados de negocio."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Hasta aquí la actualidad del sector de hoy."
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "file": "2026-12-02.mp3",
    "title": "La Mañana: Relevo en la FDA, evaluación de agentes de IA e inversión en medios",
