@@ -1,6 +1,409 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "file": "2026-12-04.mp3",
+   "title": "La Mañana: Criptografía postcuántica, reforma farmacéutica e IA en las empresas",
+   "duration": 565,
+   "bytes": 4520993,
+   "published": "2026-12-04T06:06:11.151896+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "c514659e19",
+    "fa82eb0b8d",
+    "cae2e77342",
+    "054947b3dd",
+    "538621ea74",
+    "74c872658e",
+    "ec9688b35b",
+    "593b8fb8a1",
+    "8bf746c01f",
+    "016489a39a",
+    "b4be6a1cdb",
+    "ae11c998fb"
+   ],
+   "story_items": [
+    {
+     "id": "c514659e19",
+     "relevance": 43,
+     "title": "Custom compounded medications ease glaucoma drop burden",
+     "url": "https://www.healio.com/news/ophthalmology/20261203/custom-compounded-medications-ease-glaucoma-drop-burden",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-03T16:51:02+00:00",
+     "summary": "Welcome to another edition of CEDARS/ASPENS Debates. CEDARS/ASPENS is a society of cornea, cataract and refractive surgery specialists, here to discuss some of the latest hot topics in ophthalmology. Compliance is a known major problem in the treatment of glaucoma. When more than one medication is needed to keep IOP under control, patients struggle with multiple drops, forget to use them at the right time, do not…",
+     "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1026cedars_sarkisian_infographic.jpg?w=300",
+     "topics": [
+      "optica"
+     ],
+     "score": 5.334,
+     "also": []
+    },
+    {
+     "id": "fa82eb0b8d",
+     "relevance": 79,
+     "title": "La industria farmacéutica cambia su modelo de I+D para acelerar el desarrollo de nuevos fármacos: así está trabajando",
+     "url": "https://elglobalfarma.com/industria/industria-farmaceutica-modelo-id-acelerar-desarrollo-nuevos-farmacos/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-03T08:28:55+00:00",
+     "summary": "Un análisis de Evaluate Pharma examina los cambios en el modelo de I+D de la industria farmacéutica The post La industria farmacéutica cambia su modelo de I+D para acelerar el desarrollo de nuevos fármacos: así está trabajando appeared first on El Globalfarma .",
+     "image": null,
+     "topics": [
+      "pharma"
+     ],
+     "score": 9.77,
+     "also": []
+    },
+    {
+     "id": "cae2e77342",
+     "relevance": 66,
+     "title": "Cooke: «La EMA está trabajando para transformar las ambiciones de la nueva legislación farmacéutica europea en beneficios tangibles»",
+     "url": "https://elglobalfarma.com/industria/cooke-ema-ambiciones-legislacion-farmaceutica-europea/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-03T11:13:00+00:00",
+     "summary": "La directora ejecutiva de la EMA defiende que la reforma supone el inicio de \"un nuevo capítulo apasionante para la regulación de medicamentos en Europa\" The post Cooke: «La EMA está trabajando para transformar las ambiciones de la nueva legislación farmacéutica europea en beneficios tangibles» appeared first on El Globalfarma .",
+     "image": null,
+     "topics": [
+      "pharma",
+      "negocios"
+     ],
+     "score": 8.181,
+     "also": []
+    },
+    {
+     "id": "054947b3dd",
+     "relevance": 69,
+     "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
+     "url": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+     "source": "MedTech Dive",
+     "source_id": "medtechdive",
+     "published": "2026-12-03T21:00:33+00:00",
+     "summary": "The continuous glucose monitor coverage proposal is more restrictive than investors had hoped, analysts wrote, leading to a selloff of Dexcom and Abbott stocks.",
+     "image": "https://imgproxy.divecdn.com/BmE9ItavOTNSO-kMd9Dg7VvyW5oJlTnTvFTTtUz7yks/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUFA4MEVNLmpwZw==.webp",
+     "topics": [
+      "medtech",
+      "salud"
+     ],
+     "score": 8.637,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXppZmRUVjJSWkQxQlhVQmV3SkQ3anRJb0FwTm5rOGRkS0tGaGpqYnJfd2MtQ1pUR3NUTFI3U2J6ZHNpYTFZWWRxU21UVUtha05MR01fSWQyeDZwU1lHSERFc1hON25hLTkzLVlzaUlrM19vdnNLOWJ5Z20xdkNlUmpwcjU3TnlFUVZ1LURTdS1LV1B6VGY2T081NlMtT0JIVS1kMGF0ZFJZN0wzRVl3?oc=5",
+       "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion"
+      }
+     ]
+    },
+    {
+     "id": "538621ea74",
+     "relevance": 75,
+     "title": "El marketing encara 2027 sin recuperar la inversión y con el ROI bajo presión",
+     "url": "https://ipmark.com/el-marketing-encara-2027-sin-recuperar-la-inversion-y-con-el-roi-bajo-presion/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-03T14:45:38+00:00",
+     "summary": "El 51% de los anunciantes prevé mantener sus presupuestos el próximo año, aunque las perspectivas generales apuntan a una evolución negativa de la inversión, según la última edición de Trend Score (Scopen). La entrada El marketing encara 2027 sin recuperar la inversión y con el ROI bajo presión se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "negocios"
+     ],
+     "score": 9.36,
+     "also": [
+      {
+       "source_id": "marketingdirecto",
+       "source": "Marketing Directo",
+       "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inversion-marketing-caida-2026-pronosticos-recuperacion-2027",
+       "title": "La inversión en marketing cierra 2026 a la baja (y no hay pronósticos de recuperación en 2027)"
+      }
+     ]
+    },
+    {
+     "id": "74c872658e",
+     "relevance": 68,
+     "title": "IA en marketing y publicidad: el 63% la considera una oportunidad y solo el 7% un riesgo",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ia-marketing-publicidad-oportunidad-riesgo",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-03T16:41:31+00:00",
+     "summary": "El primer Monitor de AIDVERTISING y Silicon HR revela que el 90% de los profesionales utiliza IA, aunque su adopción avanza más rápido que la formación y las medidas de seguridad empresarial. La entrada IA en marketing y publicidad: el 63% la considera una oportunidad y solo el 7% un riesgo se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia"
+     ],
+     "score": 8.496,
+     "also": []
+    },
+    {
+     "id": "ec9688b35b",
+     "relevance": 100,
+     "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle coinciden: hay que acelerar el salto a la criptografía postcuántica",
+     "url": "https://www.elconfidencial.com/tecnologia/2026-12-03/industria-tecnologica-urge-criptografia-postcuantica_4477942/",
+     "source": "El Confidencial",
+     "source_id": "elconfidencial",
+     "published": "2026-12-03T11:52:00+00:00",
+     "summary": "Las ocho tecnológicas respaldan las directrices de Estados Unidos para renovar los sistemas de cifrado ante los avances de la inteligencia artificial y la computación cuántica",
+     "image": "https://images.ecestaticos.com/KcdeiHVcuoAMio2HBJ1OKWjesF0=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffe2%2Fad9%2F9b7%2Ffe2ad99b709f060a42c331251c53bb77.jpg",
+     "topics": [
+      "tech",
+      "ia"
+     ],
+     "score": 12.441,
+     "also": []
+    },
+    {
+     "id": "593b8fb8a1",
+     "relevance": 89,
+     "title": "STAT+: Hospital use of generative AI explodes, data show",
+     "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-03T16:25:47+00:00",
+     "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+     "image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
+     "topics": [
+      "ia",
+      "salud"
+     ],
+     "score": 11.03,
+     "also": []
+    },
+    {
+     "id": "8bf746c01f",
+     "relevance": 63,
+     "title": "Dew’s new web browser is an Arc alternative with AI agents",
+     "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-03T15:17:42+00:00",
+     "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 7.786,
+     "also": []
+    },
+    {
+     "id": "016489a39a",
+     "relevance": 48,
+     "title": "My AI shopping agent failed me on Black Friday",
+     "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-03T17:42:52+00:00",
+     "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 6.022,
+     "also": [
+      {
+       "source_id": "forrester",
+       "source": "Forrester",
+       "url": "https://www.forrester.com/blogs/no-agentic-commerce-did-not-dominate-black-friday-weekend/",
+       "title": "No, Agentic Commerce Did Not Dominate Black Friday Weekend"
+      }
+     ]
+    },
+    {
+     "id": "b4be6a1cdb",
+     "relevance": 46,
+     "title": "Agentic AI Needs An Operating Model, Not Another Stack Diagram",
+     "url": "https://www.forrester.com/blogs/agentic-ai-needs-an-operating-model-not-another-stack-diagram/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-03T21:30:59+00:00",
+     "summary": "The agentic AI architecture diagrams are multiplying. There are approximately a million of them by now. Most are useful. They map the models, retrieval-augmented generation, memory, context, model gateways, tool calling, orchestration, observability, and other components used to build agentic systems. In other words: How does an agentic solution work? But they do not […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 5.766,
+     "also": []
+    },
+    {
+     "id": "ae11c998fb",
+     "relevance": 38,
+     "title": "The New AI Cost Challenge: Proving Real Value",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WT25NR2dMZkNOU0JNN3paM3phLWVPby1MSThzbDRNT1h1OGR4NkhKTURfemR1OUFCTkMtWlJYUDJfNXB5SnQwNmFadnRYaHNQY1pmVElWb3JhUkVpYUgyUw?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-02T20:37:57+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 4.685,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Confidencial, El Global, Forrester, Gartner, Healio (ojos), IPMARK, Marketing Directo, MedTech Dive, STAT, TechCrunch, The Verge. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es viernes, cuatro de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el ámbito de la oftalmología. Según recoge el medio Healio en los debates de la sociedad médica Cedars Aspens, la falta de adherencia al tratamiento sigue siendo un grave obstáculo en el control del glaucoma cuando los pacientes deben administrarse varios colirios diarios."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El doctor Steven Sarkisian detalla que el ojo humano solo puede retener entre siete y diez microlitros de líquido, mientras que una gota estándar contiene unos treinta. Al aplicar varios medicamentos, la mayor parte se desperdicia y la acumulación de conservantes genera toxicidad en la superficie ocular y los párpados."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Para evitarlo, este especialista utiliza desde hace ocho años fórmulas magistrales combinadas de la compañía OSRX Pharmaceuticals, que aúnan varios principios activos en un solo frasco. Explica que simplificar la pauta no solo mejora el cumplimiento y la eficacia por sinergia, sino que ha evitado intervenciones quirúrgicas a pacientes que no toleraban los tratamientos convencionales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la industria farmacéutica. El Global analiza un informe de Evaluate Pharma sobre cómo la inteligencia artificial, la secuenciación de ARN de célula única, la proteómica y la transcriptómica espacial están transformando el modelo tradicional de investigación y desarrollo de medicamentos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El modelo avanza desde el clásico ensayo y error hacia una ingeniería de precisión que optimiza moléculas y agiliza el diseño de ensayos clínicos. Tony Wood, responsable de investigación y desarrollo en GSK, destaca que su compañía está alcanzando plazos de dos años desde la generación de una idea hasta el candidato clínico, igualando el ritmo de los centros más avanzados de China."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Desde la biotecnológica Argenx, su director científico Peter Ulrichts apunta que estas herramientas permiten comprender con exactitud los mecanismos biológicos subyacentes. Con todo, Evaluate Pharma recuerda que la presión sobre los precios exige abaratar procesos, aunque los costes y los tiempos globales de desarrollo han continuado subiendo en los últimos ejercicios."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en el sector farmacéutico con otra información de El Global. La Unión Europea ha publicado en su Diario Oficial la reforma de su marco regulador de medicamentos mediante el Reglamento 2026/2648 y la Directiva 2026/2649, tras más de tres años de tramitación legislativa."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La normativa entrará en vigor el veintitrés de diciembre de dos mil veintiséis y se aplicará progresivamente hasta diciembre de dos mil veintiocho. La directora ejecutiva de la Agencia Europea de Medicamentos, Emer Cooke, señala que el nuevo marco busca acelerar el acceso a terapias innovadoras y solucionar los problemas de suministro en la Unión."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entre las medidas prácticas figura la reducción del plazo de evaluación científica de nuevos fármacos, que baja de doscientos diez a ciento ochenta días. Asimismo, los comités científicos de la Agencia para medicamentos de uso humano se reorganizan y pasan de cinco a dos: el comité de medicamentos humanos y el comité de farmacovigilancia."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector de los dispositivos médicos, MedTech Dive informa de una jornada de caídas bursátiles para las compañías Abbott y Dexcom."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El retroceso se debe a la publicación de una propuesta para ampliar la cobertura de monitores continuos de glucosa en el programa estadounidense Medicare. Según los analistas financieros, las condiciones planteadas resultan notablemente más restrictivas de lo que anticipaban los inversores."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En marketing y publicidad, las previsiones de inversión para el próximo año no invitan al optimismo. Según recoge IPMARK a partir del barómetro Trend Score de la Asociación Española de Anunciantes y la consultora Scopen, los presupuestos publicitarios registrarán una evolución media estimada del menos cero coma siete por ciento en dos mil veintisiete."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El cincuenta y uno por ciento de las empresas encuestadas prevé mantener congelada su inversión, mientras que un veintiocho por ciento contempla recortes y solo un veintiuno por ciento espera incrementarla. De hecho, un trece por ciento de los anunciantes calcula caídas presupuestarias superiores al diez por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Este escenario prolonga la debilidad observada en dos mil veintiséis. Durante el primer semestre, la inversión global retrocedió un cero coma dos por ciento y la previsión para la segunda mitad del año apunta a una caída media del uno coma dos por ciento, el peor registro desde finales de dos mil veinte."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También en el sector publicitario, Marketing Directo difunde los resultados del estudio elaborado por Aidvertising y Silicon HR sobre la integración de la inteligencia artificial, basado en más de mil doscientas respuestas de profesionales en España."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El dato de penetración es masivo: nueve de cada diez profesionales la utilizan de forma habitual. El principal beneficio declarado es el ahorro de tiempo para el setenta y dos por ciento, seguido de la redacción de contenidos y la generación de ideas. Además, un sesenta y tres por ciento la percibe como una oportunidad profesional y solo un siete por ciento como una amenaza."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sin embargo, el informe alerta sobre importantes riesgos de seguridad. El setenta y dos por ciento de los empleados utiliza cuentas personales de inteligencia artificial para cometidos laborales, y un veintiocho por ciento lo hace de forma exclusiva, lo que compromete la confidencialidad corporativa. Además, un treinta y nueve por ciento no ha recibido formación de ningún tipo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Llegamos al asunto central de la jornada en el ámbito tecnológico, cubierto por El Confidencial y también por The Verge. Ocho de las mayores corporaciones tecnológicas mundiales han emitido un comunicado conjunto para reclamar una transición inmediata hacia la criptografía postcuántica."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Las compañías firmantes son Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle. Todas respaldan formalmente las directrices del Gobierno de Estados Unidos para adoptar los estándares matemáticos fijados por el Instituto Nacional de Estándares y Tecnología, conocido como NIST."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El origen de esta movilización se encuentra en recientes investigaciones sobre criptografía difundidas por OpenAI y Anthropic. A raíz de esos hallazgos, la Agencia de Seguridad Nacional estadounidense, la NSA, ha advertido formalmente de que demorar la actualización de los sistemas de cifrado pondrá en riesgo infraestructuras y servicios esenciales."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La seguridad de servicios cotidianos como la mensajería instantánea o las transacciones bancarias descansa sobre algoritmos que los futuros ordenadores cuánticos podrán descifrar. El temor inmediato de los expertos es la estrategia de almacenar hoy ingentes volúmenes de datos encriptados para romperlos en cuanto la tecnología cuántica esté operativa."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En cuanto a los calendarios de implantación, Google y Cloudflare se han fijado el año dos mil veintinueve como fecha límite para completar la migración de sus sistemas, mientras que Amazon ya ha adaptado gran parte de las conexiones de sus servicios en la nube. Por su parte, el NIST planea retirar los estándares antiguos y vulnerables hacia dos mil treinta y cinco."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el terreno de la sanidad digital, el medio especializado STAT destaca en su boletín tecnológico una aceleración sin precedentes en el despliegue hospitalario de inteligencia artificial generativa."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según los datos que expone esta publicación, los dos grandes vectores que están impulsando esta adopción masiva en los centros médicos son las herramientas de transcripción automática de historiales clínicos y los sistemas de automatización de facturación sanitaria."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Volvemos al software de consumo de la mano de TechCrunch, que analiza el lanzamiento de Dew, un nuevo navegador web diseñado para cubrir el hueco que deja Arc tras anunciar The Browser Company su cierre definitivo este mismo mes."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Dew ha sido desarrollado por Mahyad Ghassemibouyaghchi, fundador del proyecto SigmaOS. La aplicación recupera elementos característicos de Arc como la barra lateral, la vista dividida y los espacios de trabajo, combinando internamente los motores de renderizado WebKit y Chromium."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La gran novedad de Dew reside en la integración de agentes de inteligencia artificial capaces de navegar de forma autónoma, recopilar información y organizar pestañas o descargas. El navegador ofrece una modalidad básica con quinientos créditos mensuales y planes de pago a partir de veinte dólares, además de permitir que los usuarios conecten sus propios modelos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el análisis del comercio electrónico, The Verge examina el discreto papel desempeñado por los agentes de compra basados en inteligencia artificial durante la reciente campaña comercial del Black Friday y el Cyber Monday."
+    },
+    {
+     "speaker": "Álex",
+     "text": "A pesar de las expectativas generadas por la industria, los datos de la plataforma de pagos Stripe indican que las compras cursadas a través de su billetera Link por agentes apenas alcanzaron veinte millones de dólares. Una cifra marginal si se compara con los cuarenta y ocho mil seiscientos millones de dólares de gasto digital total estimados por Adobe en esas jornadas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Las pruebas realizadas ponen de manifiesto la inmadurez técnica de estos asistentes autónomos. En una experiencia de compra real utilizando el agente Muse de Meta en la plataforma de Walmart, el sistema tardó dieciséis minutos en completar los pasos de navegación requeridos para tramitar el pedido."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sobre esta misma cuestión organizativa gira un nuevo análisis publicado por la consultora Forrester, titulado Gestionar y gobernar la IA agéntica. La firma sostiene que las corporaciones no necesitan multiplicar los esquemas técnicos, sino establecer modelos operativos reales de gestión."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según el informe de Forrester, la capacidad de los agentes para comprometer gastos o acceder a datos corporativos exige evolucionar áreas consolidadas como la gestión de incidentes, la gobernanza de accesos y la gestión de riesgos, en lugar de intentar construir marcos de control aislados desde cero."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Cerramos este bloque de análisis empresarial con la firma Gartner, que destaca en una reciente publicación el nuevo reto de costes asociado a la inteligencia artificial: la necesidad ineludible de que las organizaciones demuestren un valor financiero tangible ante el encarecimiento de estas tecnologías."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esto ha sido todo por hoy en La Mañana, que tengan una excelente jornada."
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "file": "2026-12-03.mp3",
    "title": "La Mañana: Actualidad de IA, Farma y Tecnología del 3 de diciembre",
