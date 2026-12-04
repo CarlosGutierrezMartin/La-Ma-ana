@@ -1,11 +1,11 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T05:59:46.971365+00:00",
+ "generated_at": "2026-12-04T06:23:43.691432+00:00",
  "stats": {
   "fetched": 1970,
-  "fresh": 984,
-  "stories": 881,
-  "selected": 103
+  "fresh": 982,
+  "stories": 880,
+  "selected": 102
  },
  "brief": null,
  "ai_model": null,
@@ -81,15 +81,15 @@
     "8b6fa013ca",
     "538621ea74",
     "cae2e77342",
+    "8a60025c5f",
     "9b03c084a2",
     "a9ddf9c74a",
+    "1cf6b7c1e0",
     "7553fcfcb8",
     "ba807e6228",
     "dcd2e5c73f",
     "9b72f24960",
-    "dc1a763bc2",
-    "aa57ecb29a",
-    "1cf6b7c1e0"
+    "dc1a763bc2"
    ]
   },
   {
@@ -105,8 +105,8 @@
     "3bdb028123",
     "bba608a65a",
     "d4425edb11",
-    "aa0346a3d1",
-    "0a8416a133"
+    "0a8416a133",
+    "c9d3071e80"
    ]
   },
   {
@@ -187,11 +187,11 @@
     "054947b3dd",
     "44c7a3d7cf",
     "3030232d75",
-    "413b0b37b1",
     "ce33ba6aed",
     "92b9b5890f",
     "d51a6ff194",
-    "9b72f24960"
+    "9b72f24960",
+    "dc1a763bc2"
    ]
   },
   {
@@ -240,7 +240,7 @@
     "tech",
     "ia"
    ],
-   "score": 12.441,
+   "score": 12.368,
    "also": []
   },
   "9e05735498": {
@@ -256,7 +256,7 @@
     "tech",
     "ia"
    ],
-   "score": 12.244,
+   "score": 12.15,
    "also": [
     {
      "source_id": "elmundo",
@@ -285,7 +285,7 @@
     "ia",
     "negocios"
    ],
-   "score": 11.829,
+   "score": 11.719,
    "also": [
     {
      "source_id": "ft",
@@ -314,7 +314,7 @@
     "ia",
     "salud"
    ],
-   "score": 11.03,
+   "score": 10.952,
    "also": []
   },
   "79ba6ee54a": {
@@ -330,7 +330,7 @@
     "ia",
     "tech"
    ],
-   "score": 10.493,
+   "score": 10.422,
    "also": [
     {
      "source_id": "ft",
@@ -359,7 +359,7 @@
     "ia",
     "tech"
    ],
-   "score": 10.009,
+   "score": 9.953,
    "also": [
     {
      "source_id": "ft",
@@ -381,7 +381,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 9.77,
+   "score": 9.72,
    "also": []
   },
   "538621ea74": {
@@ -397,7 +397,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 9.36,
+   "score": 9.298,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -420,7 +420,7 @@
     "pharma",
     "salud"
    ],
-   "score": 8.891,
+   "score": 8.836,
    "also": [
     {
      "source_id": "pharmaphorum",
@@ -449,7 +449,7 @@
     "medtech",
     "salud"
    ],
-   "score": 8.637,
+   "score": 8.566,
    "also": [
     {
      "source_id": "medtech_search",
@@ -472,7 +472,7 @@
     "marketing",
     "ia"
    ],
-   "score": 8.496,
+   "score": 8.436,
    "also": []
   },
   "d192789dc8": {
@@ -488,7 +488,7 @@
     "ia",
     "salud"
    ],
-   "score": 8.48,
+   "score": 8.422,
    "also": []
   },
   "e4c6db0213": {
@@ -503,7 +503,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.273,
+   "score": 8.201,
    "also": []
   },
   "cae2e77342": {
@@ -519,7 +519,7 @@
     "pharma",
     "negocios"
    ],
-   "score": 8.181,
+   "score": 8.135,
    "also": []
   },
   "9631fd654e": {
@@ -535,7 +535,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 7.799,
+   "score": 7.786,
    "also": [
     {
      "source_id": "medtechdive",
@@ -563,7 +563,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.786,
+   "score": 7.734,
    "also": []
   },
   "9b03c084a2": {
@@ -579,22 +579,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 7.535,
-   "also": []
-  },
-  "f13ce89664": {
-   "title": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
-   "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-03T21:42:28+00:00",
-   "summary": "Las bases selladas por los dos líderes y los precedentes de los pactos autonómicos permiten entrever el rumbo que tomarán las conversaciones para el nuevo gobierno Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963259619960.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 7.503,
+   "score": 7.456,
    "also": []
   },
   "4d92b349a4": {
@@ -610,7 +595,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.494,
+   "score": 7.455,
    "also": [
     {
      "source_id": "eleconomista",
@@ -619,6 +604,21 @@
      "title": "\"No lo ignoren\": las grandes tecnológicas urgen a blindar el Internet ante la IA"
     }
    ]
+  },
+  "f13ce89664": {
+   "title": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
+   "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-03T21:42:28+00:00",
+   "summary": "Las bases selladas por los dos líderes y los precedentes de los pactos autonómicos permiten entrever el rumbo que tomarán las conversaciones para el nuevo gobierno Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963259619960.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.439,
+   "also": []
   },
   "44c7a3d7cf": {
    "title": "J&J taps California, Puerto Rico for $850m medtech manufacturing sites",
@@ -632,7 +632,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 7.382,
+   "score": 7.368,
    "also": [
     {
      "source_id": "medtechdive",
@@ -660,7 +660,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.297,
+   "score": 7.22,
    "also": []
   },
   "d813f2abf0": {
@@ -675,7 +675,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.297,
+   "score": 7.22,
    "also": []
   },
   "751b8c8fa3": {
@@ -692,7 +692,7 @@
     "tech",
     "medtech"
    ],
-   "score": 7.218,
+   "score": 7.177,
    "also": [
     {
      "source_id": "medtech_search",
@@ -714,7 +714,23 @@
    "topics": [
     "economia"
    ],
-   "score": 6.895,
+   "score": 6.832,
+   "also": []
+  },
+  "f80a28ec74": {
+   "title": "Wall Street set to open lower after new AI fears spook investors",
+   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-04T06:19:18+00:00",
+   "summary": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "economia"
+   ],
+   "score": 6.736,
    "also": []
   },
   "8f3ced88d1": {
@@ -730,7 +746,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.714,
+   "score": 6.668,
    "also": []
   },
   "a9ddf9c74a": {
@@ -746,23 +762,7 @@
     "optica",
     "negocios"
    ],
-   "score": 6.695,
-   "also": []
-  },
-  "f80a28ec74": {
-   "title": "Wall Street set to open lower after new AI fears spook investors",
-   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-04T05:35:18+00:00",
-   "summary": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "economia"
-   ],
-   "score": 6.674,
+   "score": 6.624,
    "also": []
   },
   "19620e4b1f": {
@@ -777,7 +777,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.656,
+   "score": 6.587,
    "also": []
   },
   "18f2656f76": {
@@ -792,7 +792,7 @@
    "topics": [
     "tech"
    ],
-   "score": 6.535,
+   "score": 6.475,
    "also": [
     {
      "source_id": "reuters",
@@ -815,7 +815,7 @@
     "economia",
     "espana"
    ],
-   "score": 6.529,
+   "score": 6.46,
    "also": []
   },
   "b1cffeb638": {
@@ -830,7 +830,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.529,
+   "score": 6.46,
    "also": []
   },
   "af209294da": {
@@ -845,7 +845,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.529,
+   "score": 6.46,
    "also": []
   },
   "90605269fd": {
@@ -860,7 +860,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.442,
+   "score": 6.399,
    "also": []
   },
   "6083fd5773": {
@@ -875,7 +875,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.439,
+   "score": 6.396,
    "also": []
   },
   "fb733a414a": {
@@ -890,7 +890,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.366,
+   "score": 6.325,
    "also": []
   },
   "18bdbb89a4": {
@@ -905,7 +905,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.364,
+   "score": 6.324,
    "also": []
   },
   "9b198b03f9": {
@@ -920,7 +920,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.36,
+   "score": 6.319,
    "also": []
   },
   "86765cb5c3": {
@@ -935,7 +935,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.358,
+   "score": 6.318,
    "also": []
   },
   "f87e4b7932": {
@@ -950,7 +950,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.982,
+   "score": 5.939,
    "also": []
   },
   "e9fc4e4794": {
@@ -965,7 +965,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.948,
+   "score": 5.905,
    "also": []
   },
   "7b3f4e6407": {
@@ -981,7 +981,7 @@
     "tech",
     "marketing"
    ],
-   "score": 5.92,
+   "score": 5.869,
    "also": []
   },
   "d2c0144fde": {
@@ -996,7 +996,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.902,
+   "score": 5.839,
    "also": []
   },
   "d3c0e2c3bf": {
@@ -1011,22 +1011,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.894,
-   "also": []
-  },
-  "3d8aab94d2": {
-   "title": "Southern College of Optometry Renames Eye Center Following $3 Million Gift From Hayes Family",
-   "url": "http://www.visionmonday.com/scene-and-heard/article/southern-college-of-optometry-renames-eye-center-following-3-million-gift-from-hayes-family/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-04T05:15:00+00:00",
-   "summary": "MEMPHIS, Tenn.— Southern College of Optometry (SCO) has announced that 1973 alumnus Jerry Hayes, OD, and his wife, Cris, have pledged $3 million to the college’s Greater Vision Campaign. The gift is the largest philanthropic contribution in the college’s 94-year history. In recognition of their contribution, SCO will rename its neighboring patient care facility, The Eye Center, to the Hayes Family Eye Center, the…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 5.878,
+   "score": 5.831,
    "also": []
   },
   "50be6c87a2": {
@@ -1042,7 +1027,22 @@
     "pharma",
     "salud"
    ],
-   "score": 5.861,
+   "score": 5.826,
+   "also": []
+  },
+  "3d8aab94d2": {
+   "title": "Southern College of Optometry Renames Eye Center Following $3 Million Gift From Hayes Family",
+   "url": "http://www.visionmonday.com/scene-and-heard/article/southern-college-of-optometry-renames-eye-center-following-3-million-gift-from-hayes-family/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-04T05:15:00+00:00",
+   "summary": "MEMPHIS, Tenn.— Southern College of Optometry (SCO) has announced that 1973 alumnus Jerry Hayes, OD, and his wife, Cris, have pledged $3 million to the college’s Greater Vision Campaign. The gift is the largest philanthropic contribution in the college’s 94-year history. In recognition of their contribution, SCO will rename its neighboring patient care facility, The Eye Center, to the Hayes Family Eye Center, the…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 5.815,
    "also": []
   },
   "b6fd8eefa2": {
@@ -1058,7 +1058,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.85,
+   "score": 5.815,
    "also": []
   },
   "b60671fea2": {
@@ -1074,22 +1074,7 @@
     "salud",
     "pharma"
    ],
-   "score": 5.808,
-   "also": []
-  },
-  "f6e312e551": {
-   "title": "Feijóo dormirá sobre un cocodrilo",
-   "url": "https://www.elmundo.es/espana/2026/12/04/6b11a58ae9cf4a30388b456d.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-03T23:02:25+00:00",
-   "summary": "Vox somete al PP a su primer test de estrés: remigración o nada. Pedro Sánchez no tendrá paz y la Navidad será un belén intrigas Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963189967450.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.71,
+   "score": 5.777,
    "also": []
   },
   "868471174b": {
@@ -1104,7 +1089,22 @@
    "topics": [
     "ia"
    ],
-   "score": 5.71,
+   "score": 5.664,
+   "also": []
+  },
+  "f6e312e551": {
+   "title": "Feijóo dormirá sobre un cocodrilo",
+   "url": "https://www.elmundo.es/espana/2026/12/04/6b11a58ae9cf4a30388b456d.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-03T23:02:25+00:00",
+   "summary": "Vox somete al PP a su primer test de estrés: remigración o nada. Pedro Sánchez no tendrá paz y la Navidad será un belén intrigas Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963189967450.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.66,
    "also": []
   },
   "d305516e29": {
@@ -1119,7 +1119,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.688,
+   "score": 5.651,
    "also": []
   },
   "cfe557afc5": {
@@ -1134,7 +1134,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.653,
+   "score": 5.649,
    "also": []
   },
   "2b7dd648b9": {
@@ -1149,7 +1149,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.635,
+   "score": 5.62,
    "also": []
   },
   "3030232d75": {
@@ -1166,7 +1166,7 @@
     "tech",
     "salud"
    ],
-   "score": 5.634,
+   "score": 5.606,
    "also": []
   },
   "e19aeff2e7": {
@@ -1181,7 +1181,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.632,
+   "score": 5.596,
    "also": [
     {
      "source_id": "mmm",
@@ -1204,23 +1204,7 @@
     "marketing",
     "ia"
    ],
-   "score": 5.601,
-   "also": []
-  },
-  "d51a6ff194": {
-   "title": "Francisco González, nuevo miembro de la Real Academia de Medicina: “El futuro de la oftalmología está en los implantes”",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeHpPTldselYwZWFrU05sSl9Wa3R5LTEtNjZVdTl0UGwwVHhTZ2NuZmQxVXFKZVlaTWlqTHlDcFNXOWpOcWFjNUJyQVhNQ3RJZnVHMTdzRnljNjJ3TGRndmt0bEJubGJ5VG9JY0NCSHE1d3hMOFFiRjdyVVJXNl91bmtYYzdTRkg5bkJtS2pXOXhYcmFPZ2hfTmNfYUpPUVd5QURYZzlVeldfWTFpdllPQXYtXzEwSGZSNWw3VWx2RE00Mk0wUlJWRkZhR2Z5bzk5T1kzM0laR1RhN0VyYlIxOU9NQngzNmtGRWtuWjh4OTVuMWhNUE9vc0hSbkZqTG9rbHBQWWZDQmIyQQ?oc=5",
-   "source": "El Ideal Gallego",
-   "source_id": "optica_es",
-   "published": "2026-12-03T19:03:08+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "optica"
-   ],
-   "score": 5.599,
+   "score": 5.571,
    "also": []
   },
   "ce33ba6aed": {
@@ -1235,7 +1219,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.58,
+   "score": 5.566,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1244,6 +1228,22 @@
      "title": "Medtronic’s $38m Berlin Heals Stake Buys An Early Look At A Heart Failure Implant"
     }
    ]
+  },
+  "d51a6ff194": {
+   "title": "Francisco González, nuevo miembro de la Real Academia de Medicina: “El futuro de la oftalmología está en los implantes”",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeHpPTldselYwZWFrU05sSl9Wa3R5LTEtNjZVdTl0UGwwVHhTZ2NuZmQxVXFKZVlaTWlqTHlDcFNXOWpOcWFjNUJyQVhNQ3RJZnVHMTdzRnljNjJ3TGRndmt0bEJubGJ5VG9JY0NCSHE1d3hMOFFiRjdyVVJXNl91bmtYYzdTRkg5bkJtS2pXOXhYcmFPZ2hfTmNfYUpPUVd5QURYZzlVeldfWTFpdllPQXYtXzEwSGZSNWw3VWx2RE00Mk0wUlJWRkZhR2Z5bzk5T1kzM0laR1RhN0VyYlIxOU9NQngzNmtGRWtuWjh4OTVuMWhNUE9vc0hSbkZqTG9rbHBQWWZDQmIyQQ?oc=5",
+   "source": "El Ideal Gallego",
+   "source_id": "optica_es",
+   "published": "2026-12-03T19:03:08+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "optica"
+   ],
+   "score": 5.555,
+   "also": []
   },
   "9149339637": {
    "title": "Profesionalizar la gestión sanitaria sin dejar fuera a las enfermeras",
@@ -1257,7 +1257,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.562,
+   "score": 5.538,
    "also": []
   },
   "894468445c": {
@@ -1272,7 +1272,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.545,
+   "score": 5.498,
    "also": []
   },
   "13f5519068": {
@@ -1288,7 +1288,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.433,
+   "score": 5.393,
    "also": []
   },
   "8d701ddc65": {
@@ -1303,7 +1303,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.403,
+   "score": 5.372,
    "also": []
   },
   "8a25f6bf7e": {
@@ -1320,7 +1320,7 @@
     "marketing",
     "tech"
    ],
-   "score": 5.367,
+   "score": 5.335,
    "also": []
   },
   "ec0f0e8fef": {
@@ -1335,7 +1335,23 @@
    "topics": [
     "optica"
    ],
-   "score": 5.357,
+   "score": 5.327,
+   "also": []
+  },
+  "1cf6b7c1e0": {
+   "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-04T06:16:54+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "negocios"
+   ],
+   "score": 5.308,
    "also": []
   },
   "c514659e19": {
@@ -1350,7 +1366,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.334,
+   "score": 5.296,
    "also": []
   },
   "fedddc2226": {
@@ -1366,7 +1382,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.267,
+   "score": 5.228,
    "also": []
   },
   "1522b854c2": {
@@ -1383,7 +1399,7 @@
     "tech",
     "salud"
    ],
-   "score": 5.251,
+   "score": 5.212,
    "also": []
   },
   "7553fcfcb8": {
@@ -1399,7 +1415,7 @@
     "ia",
     "negocios"
    ],
-   "score": 5.249,
+   "score": 5.192,
    "also": []
   },
   "ba807e6228": {
@@ -1416,7 +1432,7 @@
     "negocios",
     "economia"
    ],
-   "score": 5.23,
+   "score": 5.182,
    "also": []
   },
   "01aa8f6a97": {
@@ -1432,7 +1448,22 @@
     "salud",
     "espana"
    ],
-   "score": 5.123,
+   "score": 5.096,
+   "also": []
+  },
+  "07f6af0e83": {
+   "title": "El déficit de vivienda frena el crecimiento de la economía hasta el 2% en 2028: solo 145.000 pisos al año para 215.000 nuevos hogares",
+   "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b1192d121efa0ad5b8b45b2.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-03T23:02:56+00:00",
+   "summary": "La brecha acumulada de 70.000 casas al año y la subida de los precios actúan como un cuello de botella para la movilidad laboral y drenan la capacidad de consumo de las familias Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963135261062.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.995,
    "also": []
   },
   "dcd2e5c73f": {
@@ -1448,22 +1479,7 @@
     "ia",
     "negocios"
    ],
-   "score": 5.047,
-   "also": []
-  },
-  "07f6af0e83": {
-   "title": "El déficit de vivienda frena el crecimiento de la economía hasta el 2% en 2028: solo 145.000 pisos al año para 215.000 nuevos hogares",
-   "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b1192d121efa0ad5b8b45b2.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-03T23:02:56+00:00",
-   "summary": "La brecha acumulada de 70.000 casas al año y la subida de los precios actúan como un cuello de botella para la movilidad laboral y drenan la capacidad de consumo de las familias Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963135261062.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 5.039,
+   "score": 4.994,
    "also": []
   },
   "9b72f24960": {
@@ -1479,7 +1495,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 5.032,
+   "score": 4.98,
    "also": []
   },
   "dc1a763bc2": {
@@ -1495,40 +1511,23 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.969,
+   "score": 4.918,
    "also": []
   },
-  "aa57ecb29a": {
-   "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-03T20:13:43+00:00",
+  "8a60025c5f": {
+   "title": "Integris Medtech Limited IPO valuation hinges on adjusted earnings",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaHk5ZmRjZmVRX3J0NnpwdDQ4cm53Um5XcVVEck9lQTRvaGFmUTlaeEZlRVp2UV82MXpBY21mTlNIVTByTUJtc3FXUEJ5QjYwTVJsbW1ENU4yajFaR2VYLUNCenZnYy12aGdoRzhOcEh1QndBSzNhM0RfLTA1VE9HSG1YQ0RHR1ZjUFFhSGhjbVViWmxZaXBqQUxHVzBkTDZCTmlPUUdn?oc=5",
+   "source": "Multibagg AI",
+   "source_id": "medtech_search",
+   "published": "2026-12-03T12:00:44+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia",
-    "tech",
-    "negocios"
+    "negocios",
+    "medtech"
    ],
-   "score": 4.921,
-   "also": []
-  },
-  "1cf6b7c1e0": {
-   "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-04T02:18:27+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 4.832,
+   "score": 4.805,
    "also": []
   },
   "92b9b5890f": {
@@ -1544,7 +1543,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.793,
+   "score": 4.767,
    "also": []
   },
   "3bdb028123": {
@@ -1559,7 +1558,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.789,
+   "score": 4.761,
    "also": [
     {
      "source_id": "elmundo",
@@ -1581,24 +1580,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.768,
-   "also": []
-  },
-  "413b0b37b1": {
-   "title": "GE HealthCare looks to expand Icobrain MR’s capabilities across MS and brain tumour evaluation with new US FDA 510(k) submissions",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRXdCZDgtV3hmV3FFVUtnYW5CWnVFZTVQUEFxQjBHSmNwdVVmTDJNdmV5c0VRcVp2MEdyeGk5VG5tYVIwODViZ3hJYVpVNVhFWHNrQ3pkQVNzc1FWT2dlVXBmTGU5YW9zZGZiZUFpUlZ4XzRyZF84MHNaTVhuc1VlN2c4WWhvaHpob1Y4OXp1aGJmUE1MR25RRmR3ZzFRUllydE8wNFFTYWFfQ3FDRTA4NTB1Zmg4RmlUYkFTZmltbmt2SkJ2akZXWURHMmVZR0R0VERSOEM1bnpLTDJSYzNfMWtMYUpiOWxadGdWOUpsNktBNXpQ?oc=5",
-   "source": "NeuroNews International",
-   "source_id": "medtech_search",
-   "published": "2026-12-02T09:21:04+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "pharma",
-    "salud"
-   ],
-   "score": 4.633,
+   "score": 4.734,
    "also": []
   },
   "df76f9422e": {
@@ -1613,7 +1595,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.582,
+   "score": 4.558,
    "also": []
   },
   "059d21e7ed": {
@@ -1628,7 +1610,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.43,
+   "score": 4.421,
    "also": []
   },
   "668bfa82ae": {
@@ -1643,7 +1625,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.41,
+   "score": 4.401,
    "also": []
   },
   "3ec53e1be7": {
@@ -1659,7 +1641,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.408,
+   "score": 4.383,
    "also": []
   },
   "e388e9f56c": {
@@ -1674,7 +1656,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.391,
+   "score": 4.382,
    "also": []
   },
   "d4425edb11": {
@@ -1689,7 +1671,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.205,
+   "score": 4.168,
    "also": []
   },
   "e26cccb4a1": {
@@ -1704,7 +1686,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.169,
+   "score": 4.126,
    "also": []
   },
   "aa5dc5430e": {
@@ -1720,7 +1702,7 @@
     "marketing",
     "ia"
    ],
-   "score": 4.055,
+   "score": 4.026,
    "also": []
   },
   "a8aa066589": {
@@ -1729,13 +1711,13 @@
    "source": "Marketing Dive",
    "source_id": "marketingdive",
    "published": "2026-12-02T13:00:00+00:00",
-   "summary": "A recent activation around the NWSL championship shows how the digital-only bank is engaging with customers around women’s sports.",
+   "summary": "A recent activation around the NWSL championship shows hows experiential can drive content for both social and AI-powered channels.",
    "ai_summary": null,
    "image": "https://imgproxy.divecdn.com/15rbRaL1QHE6FB6gBXMStwrzyxcOYkf05HJKdl_lKBo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yNjExMjBfVE1MX1RNTF9OV1NMQUxMWUhPVVNFXzA0MjFfTE8uanBn.webp",
    "topics": [
     "marketing"
    ],
-   "score": 3.969,
+   "score": 3.961,
    "also": []
   },
   "bba608a65a": {
@@ -1750,22 +1732,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.602,
-   "also": []
-  },
-  "aa0346a3d1": {
-   "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-04T04:54:20+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.912,
+   "score": 3.567,
    "also": []
   },
   "0a8416a133": {
@@ -1781,7 +1748,23 @@
     "economia",
     "espana"
    ],
-   "score": 2.837,
+   "score": 2.815,
+   "also": []
+  },
+  "c9d3071e80": {
+   "title": "BBVA Research mantiene el crecimiento de España en el 2,6% para 2026 pero alerta de la falta de vivienda y el fin de los fondos europeos: \"Pueden frenar la expansión\"",
+   "url": "https://www.elmundo.es/economia/2026/12/03/6b1087c421efa0c8588b4571.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-03T11:00:04+00:00",
+   "summary": "Cambia es su proyección para los próximos dos años, con un avance del 2,2% en 2027 -una décima más de lo calculado previamente- y del 2,0% en 2028 Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962453665597.jpg",
+   "topics": [
+    "negocios",
+    "economia"
+   ],
+   "score": 2.714,
    "also": []
   },
   "016489a39a": {
@@ -1796,7 +1779,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.022,
+   "score": 5.977,
    "also": [
     {
      "source_id": "forrester",
@@ -1820,7 +1803,7 @@
     "tech",
     "marketing"
    ],
-   "score": 5.766,
+   "score": 5.718,
    "also": []
   },
   "ae11c998fb": {
@@ -1836,7 +1819,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.685,
+   "score": 4.671,
    "also": []
   },
   "408e276831": {
@@ -1852,7 +1835,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.677,
+   "score": 4.664,
    "also": []
   },
   "5ab1269c78": {
@@ -1868,7 +1851,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.184,
+   "score": 4.181,
    "also": []
   },
   "c83dc33d71": {
@@ -1901,7 +1884,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.118,
+   "score": 3.111,
    "also": []
   },
   "a9b20dd785": {
@@ -1917,7 +1900,7 @@
     "tech",
     "marketing"
    ],
-   "score": 2.486,
+   "score": 2.463,
    "also": []
   },
   "a44c6215ac": {
@@ -1932,7 +1915,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.336,
+   "score": 1.329,
    "also": []
   },
   "63ae5d7b03": {
@@ -1947,7 +1930,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.033,
+   "score": 1.032,
    "also": []
   },
   "e2f19dd1af": {
@@ -1986,7 +1969,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 209,
+   "count": 210,
    "ok": true,
    "errors": []
   },
@@ -2109,7 +2092,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 52,
+   "count": 51,
    "ok": true,
    "errors": []
   },
