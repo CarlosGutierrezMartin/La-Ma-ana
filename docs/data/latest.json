@@ -1,11 +1,11 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T14:26:02.029673+00:00",
+ "generated_at": "2026-12-05T14:44:20.812772+00:00",
  "stats": {
-  "fetched": 1902,
-  "fresh": 823,
-  "stories": 737,
-  "selected": 98
+  "fetched": 1871,
+  "fresh": 806,
+  "stories": 722,
+  "selected": 97
  },
  "brief": null,
  "ai_model": null,
@@ -15,20 +15,20 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
-    "d5cd4bb0b7",
-    "563c512a3b",
     "d3b17fdb41",
+    "563c512a3b",
     "21fd9f03e0",
     "4c0f409a51",
     "e47fc2cfae",
     "0e8759300a",
+    "d5cd4bb0b7",
     "93ec68486b",
     "457a41e35e",
     "5aa6a1e3d3",
     "6fab155cb0",
     "4053e32988",
     "bcc4c26ab5",
-    "4c72c07150",
+    "c21b3fc6a9",
     "a06bcdc076"
    ]
   },
@@ -101,12 +101,12 @@
     "2068d07d44",
     "4b8f947e03",
     "182a4049ee",
-    "c502e705bc",
-    "8c04398ac1",
     "167a0aaa27",
     "386e5526b7",
     "60f7ee1091",
-    "f88f6c9dc1"
+    "f88f6c9dc1",
+    "aa1a2008ff",
+    "5fa9f3956c"
    ]
   },
   {
@@ -114,9 +114,9 @@
    "name": "España",
    "short": "España",
    "items": [
-    "d5cd4bb0b7",
     "95045b6199",
     "4c0f409a51",
+    "d5cd4bb0b7",
     "e47fc2cfae",
     "7192400b9f",
     "8ba18a8597",
@@ -132,15 +132,15 @@
    "short": "Óptica",
    "items": [
     "c21b3fc6a9",
-    "2b7dd648b9",
     "bcc4c26ab5",
-    "4c72c07150",
     "ec0f0e8fef",
     "c514659e19",
     "d3c0e2c3bf",
     "7c317707b3",
     "0e2f42f8cf",
-    "a9ddf9c74a"
+    "a9ddf9c74a",
+    "457a41e35e",
+    "41effacb74"
    ]
   },
   {
@@ -227,25 +227,32 @@
   "348b213c11"
  ],
  "items": {
-  "d5cd4bb0b7": {
-   "title": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-05T14:22:35+00:00",
-   "summary": "El PSOE respalda a Armengol y reivindica a Sánchez: “Os necesito en pie y luchando, la calle nos espera” | El comité federal socialista aprueba por unanimidad la comisión gestora que pilotará el partido | Insisten en que no es el día para poner fecha al congreso",
+  "d3b17fdb41": {
+   "title": "La ruta clandestina de los chips de Nvidia que acaban en China",
+   "url": "https://www.elmundo.es/internacional/2026/12/04/6b1144e7fc6c83c4748b45a2.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-04T21:44:50+00:00",
+   "summary": "Una red de centros de datos repartidos por el Sudeste Asiático ha permitido a las empresas chinas acceder a los semiconductores más avanzados de la empresa de Jensen Huang. Las investigaciones sobre su amante, Alice Huang, han destapado parte de este entramado empresarial Leer",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/4QVPCFSQ35B2PL2H6BYKBREEFM.jpg?auth=44b9d105b6b42c471e937ce331b7d45f154d6a22350ec10b1fca36c49c9d22f6",
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962931011346.jpg",
    "topics": [
-    "espana"
+    "tech",
+    "ia"
    ],
-   "score": 12.38,
+   "score": 11.06,
    "also": [
     {
-     "source_id": "elconfidencial",
-     "source": "El Confidencial",
-     "url": "https://www.elconfidencial.com/espana/2026-12-05/pp-pide-neutralidad-gobierno-transicion-1tps_4479465/",
-     "title": "El PP pide \"neutralidad institucional\" al Gobierno en funciones en su primer contacto para el traspaso de poderes"
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWXdza2VaVEZpRWhmUnFULWs2NDFYWGRNc0R5cmhfY1RGaWpsdjFfVFZHZG9CdDl4V3dmVlRMXzIwZ3ZXQ3JSTVZzSkNFVWFUVF9LN2w1bV91MFlUdmdNWlk4bUJjOV9xVGJiWjBzeFBVdzM5dkJqejhqQ0szNDI3MlVzQzh0SFREeUVRcWp0RHU3RjNienViY0xfcGZUWW1VLU5pM3p4M0pfUnJYTEZaUEl4WGMxUXRrVnQ1MEd0OWZJVF9OQjRnSHlSSnEtazFRMTVOYkUwUVAxeGpiQWF1LWt5YmEwaW1wVG5taEF4UWlSSmtWRGR1TUtJbDNrYnJ1Y1duc19NTExPLVFhdFhIa255Y0dpQ0VHWU91MVBvRQ?oc=5",
+     "title": "El escándalo de contrabando de chips de Nvidia crece con la aparición de un nuevo socio asiático vinculado al Ejército de China"
+    },
+    {
+     "source_id": "reuters",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZE92NkhuNmtEY0Ryc0Rjd1lXbmhvTlpGRXRfdmEyWXhPaGVJcWJZUUZtY3JKTTNmcG9jbzNfSG5VcWQ4eXlNR2FwelJjLVR1OVI4SzRhMjZYWHVGTk9MOHdCOFdDY2Z2WXloeUc0YUhWdmNlbVRLam1hSnlldVZ1QmNtSTNpaTl5YkdVSks5S0pBS2UzVHJUTlR2clZlaGVrWklWVFpjc050UWVleGljNXZ3?oc=5",
+     "title": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips"
     }
    ]
   },
@@ -262,37 +269,8 @@
     "ia",
     "salud"
    ],
-   "score": 11.136,
+   "score": 11.049,
    "also": []
-  },
-  "d3b17fdb41": {
-   "title": "La ruta clandestina de los chips de Nvidia que acaban en China",
-   "url": "https://www.elmundo.es/internacional/2026/12/04/6b1144e7fc6c83c4748b45a2.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-04T21:44:50+00:00",
-   "summary": "Una red de centros de datos repartidos por el Sudeste Asiático ha permitido a las empresas chinas acceder a los semiconductores más avanzados de la empresa de Jensen Huang. Las investigaciones sobre su amante, Alice Huang, han destapado parte de este entramado empresarial Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962931011346.jpg",
-   "topics": [
-    "tech",
-    "ia"
-   ],
-   "score": 11.113,
-   "also": [
-    {
-     "source_id": "eleconomista",
-     "source": "elEconomista",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWXdza2VaVEZpRWhmUnFULWs2NDFYWGRNc0R5cmhfY1RGaWpsdjFfVFZHZG9CdDl4V3dmVlRMXzIwZ3ZXQ3JSTVZzSkNFVWFUVF9LN2w1bV91MFlUdmdNWlk4bUJjOV9xVGJiWjBzeFBVdzM5dkJqejhqQ0szNDI3MlVzQzh0SFREeUVRcWp0RHU3RjNienViY0xfcGZUWW1VLU5pM3p4M0pfUnJYTEZaUEl4WGMxUXRrVnQ1MEd0OWZJVF9OQjRnSHlSSnEtazFRMTVOYkUwUVAxeGpiQWF1LWt5YmEwaW1wVG5taEF4UWlSSmtWRGR1TUtJbDNrYnJ1Y1duc19NTExPLVFhdFhIa255Y0dpQ0VHWU91MVBvRQ?oc=5",
-     "title": "El escándalo de contrabando de chips de Nvidia crece con la aparición de un nuevo socio asiático vinculado al Ejército de China"
-    },
-    {
-     "source_id": "reuters",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZE92NkhuNmtEY0Ryc0Rjd1lXbmhvTlpGRXRfdmEyWXhPaGVJcWJZUUZtY3JKTTNmcG9jbzNfSG5VcWQ4eXlNR2FwelJjLVR1OVI4SzRhMjZYWHVGTk9MOHdCOFdDY2Z2WXloeUc0YUhWdmNlbVRLam1hSnlldVZ1QmNtSTNpaTl5YkdVSks5S0pBS2UzVHJUTlR2clZlaGVrWklWVFpjc050UWVleGljNXZ3?oc=5",
-     "title": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips"
-    }
-   ]
   },
   "21fd9f03e0": {
    "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
@@ -307,7 +285,7 @@
     "pharma",
     "salud"
    ],
-   "score": 8.824,
+   "score": 8.789,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -329,7 +307,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.762,
+   "score": 8.692,
    "also": []
   },
   "e47fc2cfae": {
@@ -344,7 +322,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.697,
+   "score": 8.628,
    "also": [
     {
      "source_id": "eleconomista",
@@ -366,7 +344,7 @@
    "topics": [
     "tech"
    ],
-   "score": 8.593,
+   "score": 8.552,
    "also": [
     {
      "source_id": "reuters",
@@ -375,6 +353,21 @@
      "title": "TSMC says it has not increased investment in Arizona factory"
     }
    ]
+  },
+  "d5cd4bb0b7": {
+   "title": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-05T14:42:35+00:00",
+   "summary": "El PSOE respalda a Armengol y reivindica a Sánchez: “Os necesito en pie y luchando, la calle nos espera” | El comité federal socialista aprueba por unanimidad la comisión gestora que pilotará el partido | Insisten en que no es el día para poner fecha al congreso",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/QMZ6AYY5URCHJCMROUNUZP3BNQ.jpg?auth=53331757cd8589c43aa20c895893d15e5a74b5c13e55e5a5cc9f139f81905b74",
+   "topics": [
+    "espana"
+   ],
+   "score": 8.393,
+   "also": []
   },
   "93ec68486b": {
    "title": "¿Qué ha pasado con los inmigrantes en la sanidad española en los últimos 30 años?",
@@ -388,7 +381,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.677,
+   "score": 7.615,
    "also": []
   },
   "457a41e35e": {
@@ -404,7 +397,7 @@
     "pharma",
     "optica"
    ],
-   "score": 7.598,
+   "score": 7.567,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -420,28 +413,6 @@
     }
    ]
   },
-  "5aa6a1e3d3": {
-   "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-   "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-05T09:50:43+00:00",
-   "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 7.544,
-   "also": [
-    {
-     "source_id": "reuters",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-     "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'"
-    }
-   ]
-  },
   "95045b6199": {
    "title": "Anatomía del 29-N: El PSOE es el partido que más municipios pierde, el PP lidera en más de la mitad y Vox se cuela entre los dos primeros en casi 1.150 localidades",
    "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/04/6b12bd7de4d4d88c348b4587.html",
@@ -454,8 +425,30 @@
    "topics": [
     "espana"
    ],
-   "score": 7.537,
+   "score": 7.501,
    "also": []
+  },
+  "5aa6a1e3d3": {
+   "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+   "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-05T09:50:43+00:00",
+   "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 7.488,
+   "also": [
+    {
+     "source_id": "reuters",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+     "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'"
+    }
+   ]
   },
   "23f66ab69d": {
    "title": "Cómo evitar que la inteligencia artificial piense por nuestros hijos",
@@ -469,7 +462,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.485,
+   "score": 7.439,
    "also": []
   },
   "6fab155cb0": {
@@ -486,7 +479,7 @@
     "ia",
     "salud"
    ],
-   "score": 7.363,
+   "score": 7.337,
    "also": []
   },
   "4053e32988": {
@@ -502,7 +495,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.168,
+   "score": 7.127,
    "also": [
     {
      "source_id": "reuters",
@@ -524,22 +517,7 @@
    "topics": [
     "optica"
    ],
-   "score": 7.136,
-   "also": []
-  },
-  "4c72c07150": {
-   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
-   "source": "PuroMarketing",
-   "source_id": "optica_es",
-   "published": "2026-12-05T09:31:45+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 7.046,
+   "score": 7.083,
    "also": []
   },
   "9baa6e25ab": {
@@ -557,7 +535,7 @@
     "salud",
     "medtech"
    ],
-   "score": 7.006,
+   "score": 6.984,
    "also": [
     {
      "source_id": "medtech_search",
@@ -579,7 +557,7 @@
    "topics": [
     "optica"
    ],
-   "score": 6.962,
+   "score": 6.937,
    "also": []
   },
   "a06bcdc076": {
@@ -595,7 +573,7 @@
     "medtech",
     "ia"
    ],
-   "score": 6.836,
+   "score": 6.816,
    "also": [
     {
      "source_id": "medtech_search",
@@ -617,7 +595,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.813,
+   "score": 6.79,
    "also": []
   },
   "40ba68b32c": {
@@ -633,7 +611,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.784,
+   "score": 6.765,
    "also": []
   },
   "167a0aaa27": {
@@ -649,7 +627,7 @@
     "ia",
     "economia"
    ],
-   "score": 6.784,
+   "score": 6.752,
    "also": []
   },
   "7192400b9f": {
@@ -664,7 +642,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.527,
+   "score": 6.474,
    "also": []
   },
   "a03dd2d1cc": {
@@ -680,7 +658,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 6.459,
+   "score": 6.441,
    "also": [
     {
      "source_id": "medtech_search",
@@ -703,7 +681,7 @@
     "ia",
     "negocios"
    ],
-   "score": 6.429,
+   "score": 6.403,
    "also": []
   },
   "0ff3a10710": {
@@ -718,37 +696,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.392,
-   "also": []
-  },
-  "8fb62318b7": {
-   "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-   "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-04T21:53:10+00:00",
-   "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 6.295,
-   "also": []
-  },
-  "f80a28ec74": {
-   "title": "Nvidia stock tumbles as new AI concerns spook investors",
-   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-04T21:51:25+00:00",
-   "summary": "Two-year Treasuries rally following weak US payrolls data",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 6.292,
+   "score": 6.343,
    "also": []
   },
   "d192789dc8": {
@@ -764,7 +712,37 @@
     "ia",
     "salud"
    ],
-   "score": 6.284,
+   "score": 6.277,
+   "also": []
+  },
+  "8fb62318b7": {
+   "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+   "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-04T21:53:10+00:00",
+   "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 6.264,
+   "also": []
+  },
+  "f80a28ec74": {
+   "title": "Nvidia stock tumbles as new AI concerns spook investors",
+   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-04T21:51:25+00:00",
+   "summary": "Two-year Treasuries rally following weak US payrolls data",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 6.262,
    "also": []
   },
   "7575c96041": {
@@ -781,23 +759,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.182,
-   "also": []
-  },
-  "182a4049ee": {
-   "title": "El bitcóin acumula una caída del entorno al 40 % en el año afectado por la Fed y la IA",
-   "url": "https://www.elconfidencial.com/economia/2026-12-05/bitcoin-caida-computacion-cuantica-1tps_4479368/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-05T08:59:00+00:00",
-   "summary": "La principal criptomoneda afronta un año negro, lastrada por los tipos de interés, las dudas sobre la inteligencia artificial y las alertas de seguridad cuántica",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/YLfpnZCL6P8IVoqOF5Crv4GM-Xg=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F923%2F5b0%2Ffaf%2F9235b0faf7a29e8546b05accb3d9928c.jpg",
-   "topics": [
-    "ia",
-    "economia"
-   ],
-   "score": 6.086,
+   "score": 6.16,
    "also": []
   },
   "f7cf3eac4d": {
@@ -813,7 +775,23 @@
     "ia",
     "marketing"
    ],
-   "score": 6.062,
+   "score": 6.043,
+   "also": []
+  },
+  "182a4049ee": {
+   "title": "El bitcóin acumula una caída del entorno al 40 % en el año afectado por la Fed y la IA",
+   "url": "https://www.elconfidencial.com/economia/2026-12-05/bitcoin-caida-computacion-cuantica-1tps_4479368/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-05T08:59:00+00:00",
+   "summary": "La principal criptomoneda afronta un año negro, lastrada por los tipos de interés, las dudas sobre la inteligencia artificial y las alertas de seguridad cuántica",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/YLfpnZCL6P8IVoqOF5Crv4GM-Xg=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F923%2F5b0%2Ffaf%2F9235b0faf7a29e8546b05accb3d9928c.jpg",
+   "topics": [
+    "ia",
+    "economia"
+   ],
+   "score": 6.042,
    "also": []
   },
   "c3911c13a2": {
@@ -828,7 +806,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.025,
+   "score": 6.007,
    "also": []
   },
   "d0d25c5da4": {
@@ -843,24 +821,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.005,
-   "also": []
-  },
-  "3781a3a11e": {
-   "title": "La industria farmacéutica española se lanza a por el talento joven con un triple plan más allá del sueldo",
-   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/la-industria-farmaceutica-espanola-se-lanza-por-el-talento-joven-con-un-triple-plan-mas-alla-del-sueldo/367751_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-04T17:14:36+00:00",
-   "summary": "El 98% de las compañías ofrece beneficios sociales y medidas de flexibilidad horaria Mientras, el 89% permite el teletrabajo y el 37,6% de las nuevas contrataciones corresponde a menores de 30 años Y además : La industria farmacéutica catalana planta cara a la burocracia en plena batalla europea por el talento",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161085.jpg?p=c:2081:1171:nowe:404:145/w:1706/h:960&h=S8UtO9Kk",
-   "topics": [
-    "pharma",
-    "negocios",
-    "salud"
-   ],
-   "score": 5.919,
+   "score": 5.98,
    "also": []
   },
   "054947b3dd": {
@@ -876,7 +837,7 @@
     "medtech",
     "salud"
    ],
-   "score": 5.913,
+   "score": 5.904,
    "also": [
     {
      "source_id": "medtech_search",
@@ -886,19 +847,21 @@
     }
    ]
   },
-  "c502e705bc": {
-   "title": "Tres hombres asaltan de madrugada una vivienda del barrio España de Valladolid y agreden a su propietario",
-   "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-05/detenidos-robo-violencia-vivienda-valladolid-1tna-1tps_4479451/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-05T13:18:00+00:00",
-   "summary": "El asalto se produjo de madrugada en una vivienda del barrio España, donde la víctima sorprendió a los intrusos y terminó herida tras un forcejeo",
+  "3781a3a11e": {
+   "title": "La industria farmacéutica española se lanza a por el talento joven con un triple plan más allá del sueldo",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/la-industria-farmaceutica-espanola-se-lanza-por-el-talento-joven-con-un-triple-plan-mas-alla-del-sueldo/367751_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-04T17:14:36+00:00",
+   "summary": "El 98% de las compañías ofrece beneficios sociales y medidas de flexibilidad horaria Mientras, el 89% permite el teletrabajo y el 37,6% de las nuevas contrataciones corresponde a menores de 30 años Y además : La industria farmacéutica catalana planta cara a la burocracia en plena batalla europea por el talento",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/jcfyEl_r5jqF5I7LqAbZD9jAuYg=/0x0:1920x1440/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe36%2F915%2Fd62%2Fe36915d6231dcc5bcbd816e31058050c.jpg",
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161085.jpg?p=c:2081:1171:nowe:404:145/w:1706/h:960&h=S8UtO9Kk",
    "topics": [
-    "economia"
+    "pharma",
+    "negocios",
+    "salud"
    ],
-   "score": 5.817,
+   "score": 5.896,
    "also": []
   },
   "d3c0e2c3bf": {
@@ -913,7 +876,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.796,
+   "score": 5.782,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -935,7 +898,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.771,
+   "score": 5.725,
    "also": []
   },
   "eda1c0521d": {
@@ -951,7 +914,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 5.608,
+   "score": 5.59,
    "also": []
   },
   "2068d07d44": {
@@ -966,7 +929,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.562,
+   "score": 5.519,
    "also": []
   },
   "a52f1e6c79": {
@@ -982,7 +945,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.547,
+   "score": 5.51,
    "also": []
   },
   "5b6fc16ffc": {
@@ -997,7 +960,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.466,
+   "score": 5.45,
    "also": []
   },
   "55ae92225f": {
@@ -1012,7 +975,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.46,
+   "score": 5.427,
    "also": []
   },
   "4ab270266e": {
@@ -1029,7 +992,7 @@
     "tech",
     "marketing"
    ],
-   "score": 5.426,
+   "score": 5.407,
    "also": []
   },
   "8ba18a8597": {
@@ -1044,7 +1007,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.358,
+   "score": 5.325,
    "also": []
   },
   "5a83c80da1": {
@@ -1059,7 +1022,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.358,
+   "score": 5.325,
    "also": []
   },
   "100b5f9f21": {
@@ -1075,7 +1038,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.219,
+   "score": 5.2,
    "also": []
   },
   "31e84cd309": {
@@ -1090,7 +1053,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.172,
+   "score": 5.153,
    "also": []
   },
   "cfc11ce4d9": {
@@ -1106,22 +1069,7 @@
     "salud",
     "negocios"
    ],
-   "score": 5.076,
-   "also": []
-  },
-  "2b7dd648b9": {
-   "title": "Myopia, glaucoma may have genetic connection",
-   "url": "https://www.healio.com/news/optometry/20261202/myopia-primary-openangle-glaucoma-may-have-genetic-connection",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-02T18:23:34+00:00",
-   "summary": "Myopia and primary open-angle glaucoma show significant genetic overlap, pointing to the possibility that they share developmental pathways, according to data published in Investigative Ophthalmology & Visual Science. “Numerous observational studies and meta-analyses have suggested a positive association between myopia and [primary open-angle glaucoma],” Zuyi Yang, of the department of ophthalmology at Peking Union…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/stock-images/womans-eyes.jpg?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 5.063,
+   "score": 5.058,
    "also": []
   },
   "a0637724c8": {
@@ -1136,7 +1084,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.05,
+   "score": 5.032,
    "also": []
   },
   "a61b1ab15d": {
@@ -1153,7 +1101,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 5.042,
+   "score": 5.007,
    "also": []
   },
   "7c7ede5336": {
@@ -1168,7 +1116,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.987,
+   "score": 4.96,
    "also": []
   },
   "8f3ced88d1": {
@@ -1184,7 +1132,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.959,
+   "score": 4.953,
    "also": []
   },
   "3dd1399f95": {
@@ -1200,7 +1148,7 @@
     "marketing",
     "tech"
    ],
-   "score": 4.922,
+   "score": 4.908,
    "also": []
   },
   "84742cc100": {
@@ -1216,7 +1164,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.916,
+   "score": 4.878,
    "also": []
   },
   "da40c444d0": {
@@ -1232,7 +1180,7 @@
     "salud",
     "espana"
    ],
-   "score": 4.84,
+   "score": 4.821,
    "also": []
   },
   "4b8f947e03": {
@@ -1247,7 +1195,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.794,
+   "score": 4.764,
    "also": []
   },
   "386e5526b7": {
@@ -1262,7 +1210,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.752,
+   "score": 4.722,
    "also": []
   },
   "7516080e38": {
@@ -1279,7 +1227,7 @@
     "negocios",
     "espana"
    ],
-   "score": 4.71,
+   "score": 4.695,
    "also": []
   },
   "50b1445434": {
@@ -1296,7 +1244,7 @@
     "tech",
     "pharma"
    ],
-   "score": 4.632,
+   "score": 4.605,
    "also": []
   },
   "1543c34ce2": {
@@ -1312,7 +1260,7 @@
     "salud",
     "pharma"
    ],
-   "score": 4.598,
+   "score": 4.582,
    "also": []
   },
   "9b03c084a2": {
@@ -1328,7 +1276,22 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.559,
+   "score": 4.549,
+   "also": []
+  },
+  "41effacb74": {
+   "title": "Takeaways from this week in optometry: November 30-December 4",
+   "url": "https://www.optometrytimes.com/view/takeaways-from-this-week-in-optometry-nov-30-dec-4",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-05T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.531,
    "also": []
   },
   "f7a106b0d8": {
@@ -1344,7 +1307,7 @@
     "negocios",
     "espana"
    ],
-   "score": 4.491,
+   "score": 4.464,
    "also": []
   },
   "a9be49d971": {
@@ -1359,7 +1322,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.388,
+   "score": 4.375,
    "also": []
   },
   "f4da2344cc": {
@@ -1375,7 +1338,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.278,
+   "score": 4.265,
    "also": []
   },
   "7c317707b3": {
@@ -1390,7 +1353,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.256,
+   "score": 4.238,
    "also": []
   },
   "6da8df1d5b": {
@@ -1405,7 +1368,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.25,
+   "score": 4.238,
    "also": []
   },
   "b3cad434d3": {
@@ -1421,7 +1384,7 @@
     "salud",
     "espana"
    ],
-   "score": 4.241,
+   "score": 4.229,
    "also": []
   },
   "ec0f0e8fef": {
@@ -1436,7 +1399,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.224,
+   "score": 4.22,
    "also": []
   },
   "f40a2e7965": {
@@ -1452,7 +1415,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 4.218,
+   "score": 4.213,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1474,7 +1437,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.176,
+   "score": 4.15,
    "also": []
   },
   "a9ddf9c74a": {
@@ -1490,7 +1453,7 @@
     "optica",
     "negocios"
    ],
-   "score": 4.113,
+   "score": 4.104,
    "also": []
   },
   "734550fc5a": {
@@ -1505,7 +1468,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.009,
+   "score": 3.994,
    "also": []
   },
   "d51a6ff194": {
@@ -1521,7 +1484,7 @@
     "medtech",
     "optica"
    ],
-   "score": 3.951,
+   "score": 3.945,
    "also": []
   },
   "60f7ee1091": {
@@ -1536,7 +1499,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.94,
+   "score": 3.915,
    "also": []
   },
   "c514659e19": {
@@ -1551,22 +1514,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.886,
-   "also": []
-  },
-  "8c04398ac1": {
-   "title": "Alemania y Francia frenan las subidas de tipos del BCE ante la aparición de las primeras grietas en sus mercados laborales",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNcDFHdktZUDUxaGJhMlZoRFNTM2w0S09TaV9wTXo2R0lzVTFzdHdhUGtvTzNvdWhPdnhNV2FMY25UNVcxRHU0eEZOcmpRVzBLRGRXWW12bTJjUlBpeENCeWkxeFRCSXRJTF9RNkoxZ1NPbnZRc0lLblBlOGh2ZHVRTE5yeFRvay0zMWNsemNWRFZyRFJFNTFtU2JzT3NDVmJfY2JoWlduUm15YS1ZYk9tYXFWWVFsV2hZWGpCa25ZSE1yN3ItekV2MUcxN29tcDVBUlE1S2NwUUlaVUpXZnBVcEpzTXBicmZqSmJMMFFNbGtnQnB2ZGtJYlZybEpkM1F0X1FoTGhuZnpjaDJnUWVsanN2cTBuQXY0TDM0Z2R6cEExUHV2MEJMeNIBkwJBVV95cUxQX0N3MlpSTlJJeXpEMHFCalFnZ2NxQndvOU8ydDhWR2lZWUpmMFNsT3JYZzNGYTRORlgzb3RBRkp4dnlNRHNVTjUteVZIZnNyV3dEbTRyMFRlMUFvMjVocUpERFhodV9GWmxPTG1ldnQtekpMb1FpeW9fQkN2dndTZmFqbFBQQTJZRXppa0VPOTJleDBqUGlfUHVYMnBYMW0tZ082ajVSbkd3bWZFQUJNWFV4Mm1waWxtUWgtQWg5U24wbF9yUnF1eTc0cFN6NnpNb2RkcTZYSk1kdXBJZ3BVS0VtZXBlNmRKdVhMcEtoa3BvNW8yYzhCN2FJbjhtUmtwYXhqeVBYbDNiR3dMTjBtY0hUQQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-04T14:34:06+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 3.797,
+   "score": 3.881,
    "also": []
   },
   "1522b854c2": {
@@ -1583,7 +1531,7 @@
     "tech",
     "salud"
    ],
-   "score": 3.76,
+   "score": 3.755,
    "also": []
   },
   "e70e0cdf8f": {
@@ -1598,7 +1546,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.713,
+   "score": 3.701,
    "also": []
   },
   "f88f6c9dc1": {
@@ -1614,7 +1562,7 @@
     "ia",
     "economia"
    ],
-   "score": 3.687,
+   "score": 3.669,
    "also": []
   },
   "dde2fffd59": {
@@ -1630,7 +1578,7 @@
     "ia",
     "negocios"
    ],
-   "score": 3.666,
+   "score": 3.646,
    "also": []
   },
   "fb0056a12a": {
@@ -1646,7 +1594,7 @@
     "ia",
     "tech"
    ],
-   "score": 3.62,
+   "score": 3.604,
    "also": []
   },
   "185d93f4f1": {
@@ -1662,7 +1610,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.481,
+   "score": 3.471,
    "also": []
   },
   "122795d85a": {
@@ -1677,7 +1625,7 @@
    "topics": [
     "tech"
    ],
-   "score": 3.423,
+   "score": 3.396,
    "also": []
   },
   "0e2f42f8cf": {
@@ -1692,7 +1640,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.369,
+   "score": 3.365,
    "also": []
   },
   "1a3afc6824": {
@@ -1707,7 +1655,38 @@
    "topics": [
     "tech"
    ],
-   "score": 3.348,
+   "score": 3.322,
+   "also": []
+  },
+  "aa1a2008ff": {
+   "title": "El vicepresidente del BCE pronostica que la IA puede añadir 0,4 puntos a la productividad",
+   "url": "https://www.elconfidencial.com/economia/2026-12-04/europa-adopta-inteligencia-artificial-1tps_4478669/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-04T09:04:00+00:00",
+   "summary": "El croata Boris Vujcic advierte de que retrasar su implantación reduciría a la mitad el impulso económico previsto durante la próxima década",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/LTO5RbHXGe6G9cfdJAwjx06u7o0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb64%2Faf1%2F26c%2Fb64af126c4b8416dfa712b6b41915757.jpg",
+   "topics": [
+    "ia",
+    "economia"
+   ],
+   "score": 3.13,
+   "also": []
+  },
+  "5fa9f3956c": {
+   "title": "Expertos explican cómo una bolsa de sílice de los complementos pueden transformar un espacio con humedades y evitar malos olores",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQUkpkei1NcnBvUUtvekFwTEs5UnVmdWRKNHVtWXU4QThsRU9HSUt2N3RhWU8zVXRteV82RHQwX01IOXZ0eU1JV2RWUDdOMUxSZlJKdVZOTjFVXzlhT0sxdzRYLW9XSEtpdUc4RnNZc2Q2UlZsTWFmazF4eUxKR0c3SzFUdmlJUWg2R2ZZamk5NW1kT09RUTNMOUgtLWNXblB4WXA5eHEtLTRzc2o0V2xHMm1QcnV1YVY0SDNBRWliWkJ3UnZVSFRNcVpRTlphd2pyN2N3RWR1VE42UGNjNkZ4enNIbGw4dWZsS2wwdVRXLXcxaFJndkxaU21sV0hnQ3hZVHBLWnhVZ1M3aFBIX0dPeElxang5VG9RbS1kbFBQblduQdIBjAJBVV95cUxPel9pQ3NsUjlXY29nNzVENFN2TjIyMEhnUG1IV0ZzekM0ZGRZOGdsQVh5VW56R3VCTzVnWU1zeEJZVmExM2NBVHdHVE1fSEphVjlJcEFnMHJyTXphWUNfTmhfVmdsS3Q5TlJCeTU3MHdVVV95Z0hXb1RfOElvN1JkNE9pWGNsbnFGSk9PeHpxUUdWa2JhQXppSFdPTzNzbkNIWmluSzF6eTNHNC1pOWtERDMxVDU5WTFNWnVCMzBCS0lGSGU2eXJDVmFlSWFSZEd5ZzdfeGpFT1o0OUwzc3MycUMxWEtSbExBdWVUbDV2TlBDbEdhbnFFLWNNSUVKeWRDNmd3Rnpmd3RCTkE4?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-05T13:20:11+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 2.888,
    "also": []
   },
   "5ab1269c78": {
@@ -1756,7 +1735,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.916,
+   "score": 3.909,
    "also": []
   },
   "fddc7115a4": {
@@ -1773,7 +1752,7 @@
     "marketing",
     "tech"
    ],
-   "score": 2.232,
+   "score": 2.231,
    "also": []
   },
   "ed604da8e3": {
@@ -1789,7 +1768,7 @@
     "tech",
     "marketing"
    ],
-   "score": 1.957,
+   "score": 1.948,
    "also": []
   },
   "5a929669b0": {
@@ -1805,7 +1784,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.847,
+   "score": 1.846,
    "also": []
   },
   "a44c6215ac": {
@@ -1820,7 +1799,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.055,
+   "score": 1.054,
    "also": []
   },
   "63ae5d7b03": {
@@ -1890,7 +1869,7 @@
    "id": "elconfidencial",
    "name": "El Confidencial",
    "via": "rss",
-   "count": 45,
+   "count": 36,
    "ok": true,
    "errors": []
   },
@@ -1981,9 +1960,11 @@
    "id": "healio_eye",
    "name": "Healio (ojos)",
    "via": "rss",
-   "count": 40,
+   "count": 20,
    "ok": true,
-   "errors": []
+   "errors": [
+    "https://www.healio.com/sws/feed/news/optometry: TimeoutError: The read operation timed out"
+   ]
   },
   {
    "id": "ophthalmologytimes",
@@ -1997,7 +1978,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 44,
+   "count": 42,
    "ok": true,
    "errors": []
   },
