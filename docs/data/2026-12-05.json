@@ -1,11 +1,11 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T14:44:20.812772+00:00",
+ "generated_at": "2026-12-05T15:57:36.858722+00:00",
  "stats": {
-  "fetched": 1871,
-  "fresh": 806,
-  "stories": 722,
-  "selected": 97
+  "fetched": 1897,
+  "fresh": 783,
+  "stories": 693,
+  "selected": 98
  },
  "brief": null,
  "ai_model": null,
@@ -15,20 +15,20 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
+    "d5cd4bb0b7",
     "d3b17fdb41",
     "563c512a3b",
+    "c634f8b373",
+    "5af228b164",
     "21fd9f03e0",
     "4c0f409a51",
-    "e47fc2cfae",
     "0e8759300a",
-    "d5cd4bb0b7",
-    "93ec68486b",
+    "47584e8bd6",
     "457a41e35e",
     "5aa6a1e3d3",
     "6fab155cb0",
     "4053e32988",
     "bcc4c26ab5",
-    "c21b3fc6a9",
     "a06bcdc076"
    ]
   },
@@ -39,7 +39,6 @@
    "items": [
     "563c512a3b",
     "40ba68b32c",
-    "d192789dc8",
     "f7cf3eac4d",
     "167a0aaa27",
     "d3b17fdb41",
@@ -48,10 +47,11 @@
     "f80a28ec74",
     "d0d25c5da4",
     "23f66ab69d",
-    "8f3ced88d1",
     "7575c96041",
     "9baa6e25ab",
-    "4ab270266e"
+    "4ab270266e",
+    "a06bcdc076",
+    "66e831584c"
    ]
   },
   {
@@ -63,14 +63,14 @@
     "d3b17fdb41",
     "7575c96041",
     "4053e32988",
-    "3dd1399f95",
     "1522b854c2",
-    "185d93f4f1",
     "50b1445434",
     "4ab270266e",
     "fb0056a12a",
+    "1a3afc6824",
     "122795d85a",
-    "1a3afc6824"
+    "fc44c7d233",
+    "5ab1269c78"
    ]
   },
   {
@@ -83,13 +83,13 @@
     "cfc11ce4d9",
     "7516080e38",
     "a9ddf9c74a",
+    "861be4ff5c",
     "a61b1ab15d",
     "84742cc100",
     "3781a3a11e",
     "dde2fffd59",
-    "9b03c084a2",
-    "f7a106b0d8",
-    "181e851777"
+    "84099a80f3",
+    "9b03c084a2"
    ]
   },
   {
@@ -102,10 +102,10 @@
     "4b8f947e03",
     "182a4049ee",
     "167a0aaa27",
+    "c502e705bc",
     "386e5526b7",
     "60f7ee1091",
     "f88f6c9dc1",
-    "aa1a2008ff",
     "5fa9f3956c"
    ]
   },
@@ -114,16 +114,16 @@
    "name": "España",
    "short": "España",
    "items": [
+    "d5cd4bb0b7",
     "95045b6199",
     "4c0f409a51",
-    "d5cd4bb0b7",
-    "e47fc2cfae",
+    "c634f8b373",
+    "9aeb780c37",
     "7192400b9f",
     "8ba18a8597",
     "5a83c80da1",
     "7c7ede5336",
-    "b3cad434d3",
-    "da40c444d0"
+    "b3cad434d3"
    ]
   },
   {
@@ -132,15 +132,15 @@
    "short": "Óptica",
    "items": [
     "c21b3fc6a9",
+    "2b7dd648b9",
+    "47584e8bd6",
     "bcc4c26ab5",
-    "ec0f0e8fef",
+    "4c72c07150",
     "c514659e19",
     "d3c0e2c3bf",
     "7c317707b3",
     "0e2f42f8cf",
-    "a9ddf9c74a",
-    "457a41e35e",
-    "41effacb74"
+    "a9ddf9c74a"
    ]
   },
   {
@@ -152,12 +152,12 @@
     "5b6fc16ffc",
     "eda1c0521d",
     "0ff3a10710",
-    "3dd1399f95",
     "6da8df1d5b",
-    "8f3ced88d1",
     "40ba68b32c",
     "a52f1e6c79",
-    "7575c96041"
+    "7575c96041",
+    "f7cf3eac4d",
+    "aa5dc5430e"
    ]
   },
   {
@@ -188,10 +188,10 @@
     "a03dd2d1cc",
     "a9be49d971",
     "054947b3dd",
-    "9baa6e25ab",
     "d51a6ff194",
+    "9baa6e25ab",
     "84742cc100",
-    "f40a2e7965"
+    "9b651590a4"
    ]
   },
   {
@@ -199,16 +199,16 @@
    "name": "Salud y healthcare",
    "short": "Salud",
    "items": [
-    "563c512a3b",
+    "5af228b164",
     "c3911c13a2",
-    "d192789dc8",
+    "563c512a3b",
     "93ec68486b",
     "55ae92225f",
     "cfc11ce4d9",
-    "da40c444d0",
     "b3cad434d3",
     "734550fc5a",
-    "9baa6e25ab"
+    "9baa6e25ab",
+    "21fd9f03e0"
    ]
   }
  ],
@@ -227,6 +227,28 @@
   "348b213c11"
  ],
  "items": {
+  "d5cd4bb0b7": {
+   "title": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-05T15:47:05+00:00",
+   "summary": "El PSOE respalda a Armengol y reivindica a Sánchez: “Os necesito en pie y luchando, la calle nos espera” | El comité federal socialista aprueba por unanimidad la comisión gestora que pilotará el partido | Insisten en que no es el día para poner fecha al congreso",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/QMZ6AYY5URCHJCMROUNUZP3BNQ.jpg?auth=53331757cd8589c43aa20c895893d15e5a74b5c13e55e5a5cc9f139f81905b74",
+   "topics": [
+    "espana"
+   ],
+   "score": 12.34,
+   "also": [
+    {
+     "source_id": "elconfidencial",
+     "source": "El Confidencial",
+     "url": "https://www.elconfidencial.com/espana/2026-12-05/pp-pide-neutralidad-gobierno-transicion-1tps_4479465/",
+     "title": "El PP pide \"neutralidad institucional\" al Gobierno en funciones en su primer contacto para el traspaso de poderes"
+    }
+   ]
+  },
   "d3b17fdb41": {
    "title": "La ruta clandestina de los chips de Nvidia que acaban en China",
    "url": "https://www.elmundo.es/internacional/2026/12/04/6b1144e7fc6c83c4748b45a2.html",
@@ -240,7 +262,7 @@
     "tech",
     "ia"
    ],
-   "score": 11.06,
+   "score": 10.857,
    "also": [
     {
      "source_id": "eleconomista",
@@ -269,7 +291,44 @@
     "ia",
     "salud"
    ],
-   "score": 11.049,
+   "score": 10.718,
+   "also": []
+  },
+  "c634f8b373": {
+   "title": "El primer discurso de Francina Armengol como presidenta de la comisión gestora del PSOE, en siete titulares",
+   "url": "https://elpais.com/videos/2026-12-05/el-primer-discurso-de-francina-armengol-como-presidenta-de-la-comision-gestora-del-psoe-en-siete-titulares.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-05T14:22:29+00:00",
+   "summary": "La presidenta de la gestora socialista ha advertido de que harán una oposición “útil” al previsible Gobierno de PP y Vox y ha destacado la unidad de la dirección provisional y su predisposición a “trabajar desde los consensos y el diálogo”",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/MZDMZCOCMRAVZGQXORKYCNR4HM.jpg?auth=8ad65ba3267266ca4ed151022415869b9d7ef8217dd2c1e58e3e0322859efe78",
+   "topics": [
+    "espana"
+   ],
+   "score": 10.345,
+   "also": [
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV21HTmVvVmVNMjdTbE1aQ1cwU2x0U0kxbFIxdmJJek5nZFdhd1RNV1duU1ptOFN1akd2cDltUlg0WGNxM3VwMGNVU3RWV3lsWlNiYkxyaGIzSjNWWmVCcFdSUWFnQzlndlZkb1M2Z0NzOFlMTFpRSzRVQ3NGT3NSR2hacGlpbm9MX3M5dnVSV3Mxbmh1dnY3Ykk0TVQ4QnZDSHNNWkhLa2g2a0xPaG0xX1laUmZLNm54WlBEcGIwLWFTYm12SzNzNnhwS3NiOE9nbVdKWlQ2eWs4QXB5RTJIZnhCcDA5cGIta19ZTkJaS01pZ9IB3AFBVV95cUxOSjdsNFFJVG1sMGlIbWlZXzByeVNXdlNHQTJuMzBjMV9BZzJIeU91X0RtbVNjLVVOb29zTmt6d0E0b3NhMmR3TzBWc01SMnZhelJkQ1RuX1ZXYzdfQW5KVzJ4SFJlcm9ZU3BMM1RKcXROcFBfWWJha2lHY0tXQlVmTDdQVk56RldDYWFGVVk0bjJGM243WldUSHZ4ZkhoVGtndFlvTVJ6V1hERE9sZng2a2NwZFdKdjVaU3d1cjA0ZjNQWEtOUi15VXhlLWx2ajUwYURoUXJuSlJEelM5?oc=5",
+     "title": "El Comité Federal del PSOE aprueba por unanimidad la comisión gestora presidida por Armengol"
+    }
+   ]
+  },
+  "5af228b164": {
+   "title": "Los médicos canarios aplazan su huelga tras desbloquearse la negociación con Sanidad",
+   "url": "https://www.redaccionmedica.com/autonomias/20261205/los-medicos-canarios-aplazan-su-huelga-tras-desbloquearse-la-negociacion-con-sanidad/367817_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-05T14:45:25+00:00",
+   "summary": "CESM Canarias y SEMCA suspenden el paro previsto para el 7 de diciembre tras recibir garantías de que los 180 millones pactados se destinarán a las mejoras reclamadas por los facultativos Y además : Los médicos canarios levantan su huelga tras garantizarse una inversión de 180 millones",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/147802.jpg?p=w:1706/h:960&h=DV4nypEw",
+   "topics": [
+    "salud"
+   ],
+   "score": 8.709,
    "also": []
   },
   "21fd9f03e0": {
@@ -285,7 +344,7 @@
     "pharma",
     "salud"
    ],
-   "score": 8.789,
+   "score": 8.656,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -307,30 +366,8 @@
    "topics": [
     "espana"
    ],
-   "score": 8.692,
+   "score": 8.424,
    "also": []
-  },
-  "e47fc2cfae": {
-   "title": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-05T12:20:53+00:00",
-   "summary": "La presidenta de la dirección interina reivindica el legado de Sánchez y destaca su “dignidad enorme” en un cónclave que ha ovacionado al exsecretario general",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/PWU2UUKZDBHYDMAKPA66H7GM2M.jpg?auth=a8313fdc44a57cd29a69a7b8f4e1e8f2fb720b5b9a3c17db51a7fd7ea5a07add",
-   "topics": [
-    "espana"
-   ],
-   "score": 8.628,
-   "also": [
-    {
-     "source_id": "eleconomista",
-     "source": "elEconomista",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV21HTmVvVmVNMjdTbE1aQ1cwU2x0U0kxbFIxdmJJek5nZFdhd1RNV1duU1ptOFN1akd2cDltUlg0WGNxM3VwMGNVU3RWV3lsWlNiYkxyaGIzSjNWWmVCcFdSUWFnQzlndlZkb1M2Z0NzOFlMTFpRSzRVQ3NGT3NSR2hacGlpbm9MX3M5dnVSV3Mxbmh1dnY3Ykk0TVQ4QnZDSHNNWkhLa2g2a0xPaG0xX1laUmZLNm54WlBEcGIwLWFTYm12SzNzNnhwS3NiOE9nbVdKWlQ2eWs4QXB5RTJIZnhCcDA5cGIta19ZTkJaS01pZ9IB3AFBVV95cUxOSjdsNFFJVG1sMGlIbWlZXzByeVNXdlNHQTJuMzBjMV9BZzJIeU91X0RtbVNjLVVOb29zTmt6d0E0b3NhMmR3TzBWc01SMnZhelJkQ1RuX1ZXYzdfQW5KVzJ4SFJlcm9ZU3BMM1RKcXROcFBfWWJha2lHY0tXQlVmTDdQVk56RldDYWFGVVk0bjJGM243WldUSHZ4ZkhoVGtndFlvTVJ6V1hERE9sZng2a2NwZFdKdjVaU3d1cjA0ZjNQWEtOUi15VXhlLWx2ajUwYURoUXJuSlJEelM5?oc=5",
-     "title": "El Comité Federal del PSOE aprueba por unanimidad la comisión gestora presidida por Armengol"
-    }
-   ]
   },
   "0e8759300a": {
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -344,7 +381,7 @@
    "topics": [
     "tech"
    ],
-   "score": 8.552,
+   "score": 8.392,
    "also": [
     {
      "source_id": "reuters",
@@ -354,34 +391,19 @@
     }
    ]
   },
-  "d5cd4bb0b7": {
-   "title": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-05T14:42:35+00:00",
-   "summary": "El PSOE respalda a Armengol y reivindica a Sánchez: “Os necesito en pie y luchando, la calle nos espera” | El comité federal socialista aprueba por unanimidad la comisión gestora que pilotará el partido | Insisten en que no es el día para poner fecha al congreso",
+  "47584e8bd6": {
+   "title": "Luis Gallo dijo que los oftalmólogos contrarios al proyecto de ley de optometría “quieren confundir a la población”",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZzRFS3daZlpFZVlGNFpCMWhEdS1kbVpYTFQwU0FjWFJrTGxrSEduQ3lEdG1ENm1ocFdWU1F0ZVpEb0FVTU14NEhCdW9rSXNTR2hGR1dLNmdGdG1wQjI2WnIzWDJzVHIxWFY2bTBYcjllYlZlaDRUS25LeGZ1SUdFS0tkQ3lDT2VEY2lnOFRnVXpfSlZXZk00NlNDemVaTkN5Z0JyVW9PUVNkb0dCNHdKOTZJcDQzR01VdTdzNG1VTG1TenJHQzFTNVVVWlZ5OW92OENGZ3loRVZhM1VRbmZQY3NKMUdUelNWNkxleWxWcDl3aEF1c2JmOHFXdWgydGcy?oc=5",
+   "source": "Radio Monte Carlo CX20 AM930",
+   "source_id": "optica_es",
+   "published": "2026-12-05T14:49:39+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/QMZ6AYY5URCHJCMROUNUZP3BNQ.jpg?auth=53331757cd8589c43aa20c895893d15e5a74b5c13e55e5a5cc9f139f81905b74",
+   "image": null,
    "topics": [
-    "espana"
+    "optica"
    ],
-   "score": 8.393,
-   "also": []
-  },
-  "93ec68486b": {
-   "title": "¿Qué ha pasado con los inmigrantes en la sanidad española en los últimos 30 años?",
-   "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261205/que-ha-pasado-con-los-inmigrantes-en-la-sanidad-espanola-ultimos-anos/367707_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-05T12:55:10+00:00",
-   "summary": "Una revisión de 115 estudios científicos analiza el impacto de las reformas legislativas y las trabas administrativas en el acceso al SNS Los prejuicios profesionales, las diferencias culturales y la presión asistencial han condicionado la relación entre sanitarios y pacientes extranjeros Y además: Canarias logra una mejora de la financiación estatal para atender la sanidad de los migrantes",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/43192.jpg?p=w:1706/h:960&h=Xlo_whMF",
-   "topics": [
-    "salud"
-   ],
-   "score": 7.615,
+   "score": 7.756,
    "also": []
   },
   "457a41e35e": {
@@ -397,7 +419,7 @@
     "pharma",
     "optica"
    ],
-   "score": 7.567,
+   "score": 7.448,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -413,6 +435,36 @@
     }
    ]
   },
+  "9aeb780c37": {
+   "title": "Moncloa avisa al PP de que desvelará a los españoles toda la información que comparta en el traspaso de poderes",
+   "url": "https://www.elconfidencial.com/espana/2026-12-05/moncloa-pp-traspaso-poderes-transparencia-1hms_4479476/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-05T14:55:00+00:00",
+   "summary": "El indulto al fiscal general se mantiene sobre la mesa del Gobierno en funciones pero se descarta que va a ir al próximo Consejo de Ministros",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/Am813yYPOD1-pJ_WpPcmE7veuXc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcbe%2Ff77%2Fc3b%2Fcbef77c3b1441d2e08c63296bcb17854.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.386,
+   "also": []
+  },
+  "93ec68486b": {
+   "title": "¿Qué ha pasado con los inmigrantes en la sanidad española en los últimos 30 años?",
+   "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261205/que-ha-pasado-con-los-inmigrantes-en-la-sanidad-espanola-ultimos-anos/367707_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-05T12:55:10+00:00",
+   "summary": "Una revisión de 115 estudios científicos analiza el impacto de las reformas legislativas y las trabas administrativas en el acceso al SNS Los prejuicios profesionales, las diferencias culturales y la presión asistencial han condicionado la relación entre sanitarios y pacientes extranjeros Y además: Canarias logra una mejora de la financiación estatal para atender la sanidad de los migrantes",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/43192.jpg?p=w:1706/h:960&h=Xlo_whMF",
+   "topics": [
+    "salud"
+   ],
+   "score": 7.378,
+   "also": []
+  },
   "95045b6199": {
    "title": "Anatomía del 29-N: El PSOE es el partido que más municipios pierde, el PP lidera en más de la mitad y Vox se cuela entre los dos primeros en casi 1.150 localidades",
    "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/04/6b12bd7de4d4d88c348b4587.html",
@@ -425,7 +477,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.501,
+   "score": 7.363,
    "also": []
   },
   "5aa6a1e3d3": {
@@ -440,7 +492,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.488,
+   "score": 7.276,
    "also": [
     {
      "source_id": "reuters",
@@ -462,7 +514,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.439,
+   "score": 7.263,
    "also": []
   },
   "6fab155cb0": {
@@ -479,7 +531,7 @@
     "ia",
     "salud"
    ],
-   "score": 7.337,
+   "score": 7.236,
    "also": []
   },
   "4053e32988": {
@@ -495,7 +547,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.127,
+   "score": 6.967,
    "also": [
     {
      "source_id": "reuters",
@@ -504,21 +556,6 @@
      "title": "Stocks slip on Nvidia filing delay"
     }
    ]
-  },
-  "bcc4c26ab5": {
-   "title": "Transforma DIF-Reynosa la salud visual de 250 personas con cirugías oftalmológicas durante 2026",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5LXFjc282bFgyS2ozWlZDYXYteFN5RTlnTGlOUW9ZWXg3a3JBbkk4X1NBb1VTTFdyYkRKTDRleExXMHpBeEh5Y1JyRjFfdW02dkIwTE1R?oc=5",
-   "source": "La Prensa.mx",
-   "source_id": "optica_es",
-   "published": "2026-12-05T10:03:13+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 7.083,
-   "also": []
   },
   "9baa6e25ab": {
    "title": "ECRI awarded FDA contract to develop AI surveillance system for hospitals",
@@ -535,7 +572,7 @@
     "salud",
     "medtech"
    ],
-   "score": 6.984,
+   "score": 6.902,
    "also": [
     {
      "source_id": "medtech_search",
@@ -544,6 +581,21 @@
      "title": "ECRI awarded FDA contract to develop AI surveillance system for hospitals"
     }
    ]
+  },
+  "bcc4c26ab5": {
+   "title": "Transforma DIF-Reynosa la salud visual de 250 personas con cirugías oftalmológicas durante 2026",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5LXFjc282bFgyS2ozWlZDYXYteFN5RTlnTGlOUW9ZWXg3a3JBbkk4X1NBb1VTTFdyYkRKTDRleExXMHpBeEh5Y1JyRjFfdW02dkIwTE1R?oc=5",
+   "source": "La Prensa.mx",
+   "source_id": "optica_es",
+   "published": "2026-12-05T10:03:13+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 6.881,
+   "also": []
   },
   "c21b3fc6a9": {
    "title": "La Fundación Alain Afflelou dona más de 2.600 gafas en su 27ª Campaña de Salud Visual Infantil",
@@ -557,7 +609,22 @@
    "topics": [
     "optica"
    ],
-   "score": 6.937,
+   "score": 6.843,
+   "also": []
+  },
+  "4c72c07150": {
+   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
+   "source": "PuroMarketing",
+   "source_id": "optica_es",
+   "published": "2026-12-05T09:31:45+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 6.798,
    "also": []
   },
   "a06bcdc076": {
@@ -573,7 +640,7 @@
     "medtech",
     "ia"
    ],
-   "score": 6.816,
+   "score": 6.738,
    "also": [
     {
      "source_id": "medtech_search",
@@ -595,7 +662,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.79,
+   "score": 6.698,
    "also": []
   },
   "40ba68b32c": {
@@ -611,7 +678,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.765,
+   "score": 6.69,
    "also": []
   },
   "167a0aaa27": {
@@ -627,22 +694,7 @@
     "ia",
     "economia"
    ],
-   "score": 6.752,
-   "also": []
-  },
-  "7192400b9f": {
-   "title": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
-   "url": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-05T12:55:39+00:00",
-   "summary": "La derrota del 29-N ha sumido al partido en la \"tristeza\". \"La gente está muy jodida\", reconoce un cargo destacado Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964026779830.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 6.474,
+   "score": 6.629,
    "also": []
   },
   "a03dd2d1cc": {
@@ -658,7 +710,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 6.441,
+   "score": 6.371,
    "also": [
     {
      "source_id": "medtech_search",
@@ -681,7 +733,22 @@
     "ia",
     "negocios"
    ],
-   "score": 6.403,
+   "score": 6.305,
+   "also": []
+  },
+  "7192400b9f": {
+   "title": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
+   "url": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-05T12:55:39+00:00",
+   "summary": "La derrota del 29-N ha sumido al partido en la \"tristeza\". \"La gente está muy jodida\", reconoce un cargo destacado Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964026779830.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 6.273,
    "also": []
   },
   "0ff3a10710": {
@@ -696,23 +763,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.343,
-   "also": []
-  },
-  "d192789dc8": {
-   "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
-   "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
-   "source": "Healthcare Dive",
-   "source_id": "healthcaredive",
-   "published": "2026-12-03T15:36:20+00:00",
-   "summary": "The cancer center is scaling an AI voice agent to all eight of its North Carolina locations, after a pilot cut the share of calls routed directly to triage nurses by nearly two-thirds.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "salud"
-   ],
-   "score": 6.277,
+   "score": 6.157,
    "also": []
   },
   "8fb62318b7": {
@@ -727,7 +778,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.264,
+   "score": 6.149,
    "also": []
   },
   "f80a28ec74": {
@@ -742,7 +793,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.262,
+   "score": 6.146,
    "also": []
   },
   "7575c96041": {
@@ -759,7 +810,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.16,
+   "score": 6.078,
    "also": []
   },
   "f7cf3eac4d": {
@@ -775,7 +826,37 @@
     "ia",
     "marketing"
    ],
-   "score": 6.043,
+   "score": 5.971,
+   "also": []
+  },
+  "c3911c13a2": {
+   "title": "Los parches de estrógenos para el cáncer de próstata podrían agravar la escasez de tratamientos para la menopausia",
+   "url": "https://www.consalud.es/pacientes/los-parches-de-estrogenos-para-el-cancer-de-prostata-podrian-agravar-la-escasez-de-tratamientos-para-la-menopausia.html",
+   "source": "ConSalud",
+   "source_id": "consalud",
+   "published": "2026-12-04T10:57:11+00:00",
+   "summary": "pacientes: Los parches de estrógenos para el cáncer de próstata podrían agravar la escasez de tratamientos para la menopausia",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "salud"
+   ],
+   "score": 5.938,
+   "also": []
+  },
+  "d0d25c5da4": {
+   "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlktYWt4S2x5M3MzZm1WZXYzeUVSa2ctM1F3cGhIZE8tTVdUVHJnczlXY1RBSEVDZk41S1RWSnJULXBoeDZncDcxbEN3UHBYeDZ3dFRZYmpSMF9WTF90SVV4ekt2X2Vqd1NJQ2p6eUhDUWhuNGd0RlFtcmZRTmhfNTdGdVE4em9hV01nYXUyQXBod05XanR3QkNYRHl5WEJwUnhfZVQyZkswQ0s3YUFCLTdHRFM2VWtTTW1EdTNyVWRJNDQ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-04T18:43:28+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 5.883,
    "also": []
   },
   "182a4049ee": {
@@ -791,37 +872,7 @@
     "ia",
     "economia"
    ],
-   "score": 6.042,
-   "also": []
-  },
-  "c3911c13a2": {
-   "title": "Los parches de estrógenos para el cáncer de próstata podrían agravar la escasez de tratamientos para la menopausia",
-   "url": "https://www.consalud.es/pacientes/los-parches-de-estrogenos-para-el-cancer-de-prostata-podrian-agravar-la-escasez-de-tratamientos-para-la-menopausia.html",
-   "source": "ConSalud",
-   "source_id": "consalud",
-   "published": "2026-12-04T10:57:11+00:00",
-   "summary": "pacientes: Los parches de estrógenos para el cáncer de próstata podrían agravar la escasez de tratamientos para la menopausia",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud"
-   ],
-   "score": 6.007,
-   "also": []
-  },
-  "d0d25c5da4": {
-   "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlktYWt4S2x5M3MzZm1WZXYzeUVSa2ctM1F3cGhIZE8tTVdUVHJnczlXY1RBSEVDZk41S1RWSnJULXBoeDZncDcxbEN3UHBYeDZ3dFRZYmpSMF9WTF90SVV4ekt2X2Vqd1NJQ2p6eUhDUWhuNGd0RlFtcmZRTmhfNTdGdVE4em9hV01nYXUyQXBod05XanR3QkNYRHl5WEJwUnhfZVQyZkswQ0s3YUFCLTdHRFM2VWtTTW1EdTNyVWRJNDQ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-04T18:43:28+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 5.98,
+   "score": 5.875,
    "also": []
   },
   "054947b3dd": {
@@ -837,7 +888,7 @@
     "medtech",
     "salud"
    ],
-   "score": 5.904,
+   "score": 5.869,
    "also": [
     {
      "source_id": "medtech_search",
@@ -861,7 +912,7 @@
     "negocios",
     "salud"
    ],
-   "score": 5.896,
+   "score": 5.806,
    "also": []
   },
   "d3c0e2c3bf": {
@@ -876,7 +927,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.782,
+   "score": 5.731,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -885,6 +936,21 @@
      "title": "Apotex to commercialize Yuvezzi presbyopia drop in Canada"
     }
    ]
+  },
+  "c502e705bc": {
+   "title": "Tres hombres asaltan de madrugada una vivienda del barrio España de Valladolid y agreden a su propietario",
+   "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-05/detenidos-robo-violencia-vivienda-valladolid-1tna-1tps_4479451/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-05T13:18:00+00:00",
+   "summary": "El asalto se produjo de madrugada en una vivienda del barrio España, donde la víctima sorprendió a los intrusos y terminó herida tras un forcejeo",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/jcfyEl_r5jqF5I7LqAbZD9jAuYg=/0x0:1920x1440/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe36%2F915%2Fd62%2Fe36915d6231dcc5bcbd816e31058050c.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 5.588,
+   "also": []
   },
   "c62475a797": {
    "title": "Cinco fondos españoles de bolsa europea baten con claridad a Wall Street al ganar más de un 15%",
@@ -898,7 +964,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.725,
+   "score": 5.546,
    "also": []
   },
   "eda1c0521d": {
@@ -914,22 +980,22 @@
     "marketing",
     "negocios"
    ],
-   "score": 5.59,
+   "score": 5.522,
    "also": []
   },
-  "2068d07d44": {
-   "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-05T11:35:43+00:00",
-   "summary": "",
+  "5b6fc16ffc": {
+   "title": "Maria José González, ‘client services director’ de WPP Media",
+   "url": "https://ipmark.com/maria-jose-gonzalez-client-services-director-de-wpp-media/",
+   "source": "IPMARK",
+   "source_id": "ipmark",
+   "published": "2026-12-04T10:44:23+00:00",
+   "summary": "Procedente de Havas, reportará a Alberto Merino, ‘client managing director’ de WPP Media. La entrada Maria José González, ‘client services director’ de WPP Media se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "economia"
+    "marketing"
    ],
-   "score": 5.519,
+   "score": 5.388,
    "also": []
   },
   "a52f1e6c79": {
@@ -945,37 +1011,22 @@
     "ia",
     "marketing"
    ],
-   "score": 5.51,
+   "score": 5.37,
    "also": []
   },
-  "5b6fc16ffc": {
-   "title": "Maria José González, ‘client services director’ de WPP Media",
-   "url": "https://ipmark.com/maria-jose-gonzalez-client-services-director-de-wpp-media/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-04T10:44:23+00:00",
-   "summary": "Procedente de Havas, reportará a Alberto Merino, ‘client managing director’ de WPP Media. La entrada Maria José González, ‘client services director’ de WPP Media se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+  "2068d07d44": {
+   "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-05T11:35:43+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "marketing"
+    "economia"
    ],
-   "score": 5.45,
-   "also": []
-  },
-  "55ae92225f": {
-   "title": "De niñera a enfermera donde se paga bien: \"Cobro más a media jornada que en España a completa\"",
-   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261205/de-ninera-enfermera-donde-se-paga-bien-cobro-mas-media-jornada-que-en-espana-completa/366696_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-05T04:00:00+00:00",
-   "summary": "Tras pasar un año compaginando turnos en Madrid con un empleo de niñera, esta profesional ha logrado un contrato en Neonatología donde ha encontrado mejores salarios, menos ratios y una formación continúa fomentada desde el propio hospital. \"Aquí me siento liberada\", asegura. Y además: De cobrar 1.400 euros como enfermera en Barcelona a ahorrar 2.000 al mes: \"Ahora siento que tengo muchísimo prestigio social\"",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/160679.jpg?p=c:1537:865:nowe:0:382/w:1706/h:960&h=pxPP78DZ",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.427,
+   "score": 5.354,
    "also": []
   },
   "4ab270266e": {
@@ -992,7 +1043,22 @@
     "tech",
     "marketing"
    ],
-   "score": 5.407,
+   "score": 5.334,
+   "also": []
+  },
+  "55ae92225f": {
+   "title": "De niñera a enfermera donde se paga bien: \"Cobro más a media jornada que en España a completa\"",
+   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261205/de-ninera-enfermera-donde-se-paga-bien-cobro-mas-media-jornada-que-en-espana-completa/366696_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-05T04:00:00+00:00",
+   "summary": "Tras pasar un año compaginando turnos en Madrid con un empleo de niñera, esta profesional ha logrado un contrato en Neonatología donde ha encontrado mejores salarios, menos ratios y una formación continúa fomentada desde el propio hospital. \"Aquí me siento liberada\", asegura. Y además: De cobrar 1.400 euros como enfermera en Barcelona a ahorrar 2.000 al mes: \"Ahora siento que tengo muchísimo prestigio social\"",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/160679.jpg?p=c:1537:865:nowe:0:382/w:1706/h:960&h=pxPP78DZ",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.301,
    "also": []
   },
   "8ba18a8597": {
@@ -1007,7 +1073,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.325,
+   "score": 5.199,
    "also": []
   },
   "5a83c80da1": {
@@ -1022,7 +1088,23 @@
    "topics": [
     "espana"
    ],
-   "score": 5.325,
+   "score": 5.199,
+   "also": []
+  },
+  "861be4ff5c": {
+   "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-05T14:35:46+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "negocios"
+   ],
+   "score": 5.131,
    "also": []
   },
   "100b5f9f21": {
@@ -1038,7 +1120,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.2,
+   "score": 5.13,
    "also": []
   },
   "31e84cd309": {
@@ -1053,7 +1135,22 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.153,
+   "score": 5.077,
+   "also": []
+  },
+  "2b7dd648b9": {
+   "title": "Myopia, glaucoma may have genetic connection",
+   "url": "https://www.healio.com/news/optometry/20261202/myopia-primary-openangle-glaucoma-may-have-genetic-connection",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-02T18:23:34+00:00",
+   "summary": "Myopia and primary open-angle glaucoma show significant genetic overlap, pointing to the possibility that they share developmental pathways, according to data published in Investigative Ophthalmology & Visual Science. “Numerous observational studies and meta-analyses have suggested a positive association between myopia and [primary open-angle glaucoma],” Zuyi Yang, of the department of ophthalmology at Peking Union…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/stock-images/womans-eyes.jpg?w=300",
+   "topics": [
+    "optica"
+   ],
+   "score": 5.054,
    "also": []
   },
   "cfc11ce4d9": {
@@ -1069,7 +1166,7 @@
     "salud",
     "negocios"
    ],
-   "score": 5.058,
+   "score": 4.992,
    "also": []
   },
   "a0637724c8": {
@@ -1084,7 +1181,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.032,
+   "score": 4.964,
    "also": []
   },
   "a61b1ab15d": {
@@ -1101,7 +1198,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 5.007,
+   "score": 4.869,
    "also": []
   },
   "7c7ede5336": {
@@ -1116,39 +1213,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.96,
-   "also": []
-  },
-  "8f3ced88d1": {
-   "title": "AI agents obscure advertisers’ view into customer journey data: report",
-   "url": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
-   "source": "Marketing Dive",
-   "source_id": "marketingdive",
-   "published": "2026-12-03T15:51:00+00:00",
-   "summary": "The window into sales data has been resilient, but everything between first interaction and conversion is growing murkier, the IAB found.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/i5FO3FnhotGABiZd4nIjbQ7f9q5vD0vtAQIq7Ce6wWU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk2ODE1MjU4LmpwZw==.webp",
-   "topics": [
-    "ia",
-    "marketing"
-   ],
-   "score": 4.953,
-   "also": []
-  },
-  "3dd1399f95": {
-   "title": "El marketing de performance se encarece en Meta",
-   "url": "https://ipmark.com/marketing-de-performance-se-encarece-en-meta/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-04T09:29:53+00:00",
-   "summary": "El CPM observado en las fases media y baja del embudo en Meta está aumentando su precio a un mayor ritmo que el de las campañas lanzadas con un objetivo de notoriedad, lo que está encareciendo las estrategias de performance. La entrada El marketing de performance se encarece en Meta se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing",
-    "tech"
-   ],
-   "score": 4.908,
+   "score": 4.858,
    "also": []
   },
   "84742cc100": {
@@ -1164,23 +1229,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.878,
-   "also": []
-  },
-  "da40c444d0": {
-   "title": "La falta de un Consejo Rector retrasa el despliegue de la Agencia de Salud Pública",
-   "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261204/la-falta-de-un-consejo-rector-retrasa-el-despliegue-la-agencia-salud-publica/367807_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-04T17:14:42+00:00",
-   "summary": "Las comunidades del PP faltan a las dos últimas citas de Sanidad para poner en marcha el organismo y deja la puesta en marcha en manos del nuevo Gobierno Aragón considera que el ministerio, en funciones, no debe adoptar estas decisiones y cuestiona que se hayan planteado ahora y no antes de las elecciones Y además: Estatuto de la Agencia Estatal de Salud Pública: estructura, plazos y futuros pasos a seguir",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/104682.jpg?p=c:845:477:nowe:50:67/w:1706/h:960&h=ZdwUBMBT",
-   "topics": [
-    "salud",
-    "espana"
-   ],
-   "score": 4.821,
+   "score": 4.73,
    "also": []
   },
   "4b8f947e03": {
@@ -1195,22 +1244,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.764,
-   "also": []
-  },
-  "386e5526b7": {
-   "title": "Wall Street se prepara para trasnochar",
-   "url": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-05T04:45:01+00:00",
-   "summary": "El Nasdaq, el NYSE Arca y otros tres mercados estadounidenses de valores amplían su horario de negociación hasta 23 horas diarias durante cinco días a la semana",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.722,
+   "score": 4.648,
    "also": []
   },
   "7516080e38": {
@@ -1227,7 +1261,92 @@
     "negocios",
     "espana"
    ],
-   "score": 4.695,
+   "score": 4.64,
+   "also": []
+  },
+  "9b651590a4": {
+   "title": "FDA must keep pace with ‘revolutionary’ robotic tech, CDRH director says",
+   "url": "https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/",
+   "source": "MedTech Dive",
+   "source_id": "medtechdive",
+   "published": "2026-12-03T20:27:41+00:00",
+   "summary": "Autonomous and remotely operated robots could bring surgical expertise to rural and underserved U.S. communities, Dr. Michelle Tarver said at an FDA workshop on the risks and benefits of the devices.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma",
+    "medtech"
+   ],
+   "score": 4.629,
+   "also": [
+    {
+     "source_id": "medtech_search",
+     "source": "MedTech Dive",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemJSRzdtMEZSWjU5SHhfNVhwWWtKdzY2NjJqNlkzTWR4NUsyZ0pvT1lZS19za2hrNGFQOHFXOE9lSnBIRnNfZUJYcmFKQnU1V3NEYXpWYUI0M29QaThjeDBaX0NkeDB2OVUtMkJWRUY2cTZsTlM3cVZUY2gyVlBFNWFJdjZtYUFPRTcycDhrYml0bXR6NXRMQXhTdkhrZDFjUF9QZFVtbDcxQzQ0SGF3?oc=5",
+     "title": "FDA must keep pace with ‘revolutionary’ robotic tech, CDRH director says"
+    }
+   ]
+  },
+  "386e5526b7": {
+   "title": "Wall Street se prepara para trasnochar",
+   "url": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-05T04:45:01+00:00",
+   "summary": "El Nasdaq, el NYSE Arca y otros tres mercados estadounidenses de valores amplían su horario de negociación hasta 23 horas diarias durante cinco días a la semana",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.609,
+   "also": []
+  },
+  "66e831584c": {
+   "title": "FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’",
+   "url": "https://www.ft.com/content/9789cfbe-a418-41cb-bdc4-80fffb5ab9e4?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-04T12:32:47+00:00",
+   "summary": "Author of ‘The Infinity Machine’ says book on DeepMind co-founder will ‘live on’ as he turns attention to Anthropic’s Amodei",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 4.568,
+   "also": []
+  },
+  "1543c34ce2": {
+   "title": "Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX01RZVk5M0tVNXpZSXBWUHJyekh5c0s0ZXlWakN2WXJCWkRiUlZUejBEd0VDQTNJWHlQNFVxMW11dVo0QTRMZ2N5bzlmb0c2dnhKZE5lX2l5d2ZPUVhwdmRYZHZJVmRfWWNaZVVWekljdFRkY1BOblRJVWs1MWhQUTRGVFVzWjN2ZmRmOFlvdEQ5ZlN3VGdadFRQSExiUXZscFNRY0g5VXFzUmFFNlgzX2NR?oc=5",
+   "source": "Fierce Pharma (marketing)",
+   "source_id": "fiercepharma",
+   "published": "2026-12-04T14:45:44+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "salud",
+    "pharma"
+   ],
+   "score": 4.519,
+   "also": []
+  },
+  "9b03c084a2": {
+   "title": "Integris Medtech IPO: A play on India's evolving medical devices ecosystem",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYU5LdHI0Z3hlOEdoSWIyZkFhbV8wekRHTFVuYjZmU3F4czZmZGFLbFRmbzJTQmRXVllJYUppV0FXTGVuOW4xa3NrdkZUc2RRSk8tbTRzRHhvYVZOUU5vcFlncVFjMWhIdjJ3US1leVlqS0o0OF9fQkYzU210dkF6eHFvcnlFT1BlYXhTbWhXWXNWQjdPTGJXM25OZmxMOWVRUWhwemh4UnBhSWRvYThGRDg1T3dBUXlIa3FNeEpjd2ZBOHJlWE1rcEt5VXo2aXg4MG9ITUpnR2VXUjVncVVpQmVQM3k2Z03SAewBQVVfeXFMT0V5TGFSYkRJZUNaR1hJWUpQc3BNaEFWbWx2S1NKZVBDcTloV3BjZGNJM1JHYjFvNmFQMkJnSmZEbzFuTDM5VUEtTTc5ZnlSTm9rdm0tdm9VVC1UVVNCbnc1WkVhUHVCalppX3lOZVpKRXpOZkVnYzBCSzQ3S1BxdXBVZlN6YnFaVV85N2NIRzdmZDRoSGd1b3k5cXdlbTlwOEZwYVJjQ3ZERncySFYxeUpFUkVDdzAzOHI0d1d6ZVBYN3NmQVdhRzNXYkN6anIwWWYyWWVLZVl5LTZtX091R0VUU0JDcXZ1Nm0wMHo?oc=5",
+   "source": "Moneycontrol.com",
+   "source_id": "medtech_search",
+   "published": "2026-12-04T04:02:44+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "negocios"
+   ],
+   "score": 4.511,
    "also": []
   },
   "50b1445434": {
@@ -1244,70 +1363,7 @@
     "tech",
     "pharma"
    ],
-   "score": 4.605,
-   "also": []
-  },
-  "1543c34ce2": {
-   "title": "Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX01RZVk5M0tVNXpZSXBWUHJyekh5c0s0ZXlWakN2WXJCWkRiUlZUejBEd0VDQTNJWHlQNFVxMW11dVo0QTRMZ2N5bzlmb0c2dnhKZE5lX2l5d2ZPUVhwdmRYZHZJVmRfWWNaZVVWekljdFRkY1BOblRJVWs1MWhQUTRGVFVzWjN2ZmRmOFlvdEQ5ZlN3VGdadFRQSExiUXZscFNRY0g5VXFzUmFFNlgzX2NR?oc=5",
-   "source": "Fierce Pharma (marketing)",
-   "source_id": "fiercepharma",
-   "published": "2026-12-04T14:45:44+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "pharma"
-   ],
-   "score": 4.582,
-   "also": []
-  },
-  "9b03c084a2": {
-   "title": "Integris Medtech IPO: A play on India's evolving medical devices ecosystem",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYU5LdHI0Z3hlOEdoSWIyZkFhbV8wekRHTFVuYjZmU3F4czZmZGFLbFRmbzJTQmRXVllJYUppV0FXTGVuOW4xa3NrdkZUc2RRSk8tbTRzRHhvYVZOUU5vcFlncVFjMWhIdjJ3US1leVlqS0o0OF9fQkYzU210dkF6eHFvcnlFT1BlYXhTbWhXWXNWQjdPTGJXM25OZmxMOWVRUWhwemh4UnBhSWRvYThGRDg1T3dBUXlIa3FNeEpjd2ZBOHJlWE1rcEt5VXo2aXg4MG9ITUpnR2VXUjVncVVpQmVQM3k2Z03SAewBQVVfeXFMT0V5TGFSYkRJZUNaR1hJWUpQc3BNaEFWbWx2S1NKZVBDcTloV3BjZGNJM1JHYjFvNmFQMkJnSmZEbzFuTDM5VUEtTTc5ZnlSTm9rdm0tdm9VVC1UVVNCbnc1WkVhUHVCalppX3lOZVpKRXpOZkVnYzBCSzQ3S1BxdXBVZlN6YnFaVV85N2NIRzdmZDRoSGd1b3k5cXdlbTlwOEZwYVJjQ3ZERncySFYxeUpFUkVDdzAzOHI0d1d6ZVBYN3NmQVdhRzNXYkN6anIwWWYyWWVLZVl5LTZtX091R0VUU0JDcXZ1Nm0wMHo?oc=5",
-   "source": "Moneycontrol.com",
-   "source_id": "medtech_search",
-   "published": "2026-12-04T04:02:44+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "negocios"
-   ],
-   "score": 4.549,
-   "also": []
-  },
-  "41effacb74": {
-   "title": "Takeaways from this week in optometry: November 30-December 4",
-   "url": "https://www.optometrytimes.com/view/takeaways-from-this-week-in-optometry-nov-30-dec-4",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-05T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.531,
-   "also": []
-  },
-  "f7a106b0d8": {
-   "title": "Cómo se gestiona una coalición de gobierno: lo que la política tiene que aprender de la empresa a la hora de negociar",
-   "url": "https://elpais.com/economia/negocios/2026-12-05/como-se-gestiona-una-coalicion-de-gobierno-lo-que-la-politica-tiene-que-aprender-de-la-empresa-a-la-hora-de-negociar.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-05T04:30:00+00:00",
-   "summary": "La búsqueda de acuerdos corporativos puede servir de referencia para el pacto de investidura que pretenden alcanzar PP y Vox. En toda alianza el nudo gordiano es el reparto del poder",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/ISWQISRSQNBP3M7IDQ2XJ6U6W4.jpg?auth=92cf3ae3b51fc95aa64dc4617b0aef698d72e8e9b208478acc54c80eefcc130a",
-   "topics": [
-    "negocios",
-    "espana"
-   ],
-   "score": 4.464,
+   "score": 4.499,
    "also": []
   },
   "a9be49d971": {
@@ -1322,7 +1378,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.375,
+   "score": 4.324,
    "also": []
   },
   "f4da2344cc": {
@@ -1338,22 +1394,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.265,
-   "also": []
-  },
-  "7c317707b3": {
-   "title": "Saliva test for glaucoma risk shows promise across ethnicities",
-   "url": "https://www.healio.com/news/optometry/20261204/saliva-test-predicts-odds-of-glaucoma-across-diverse-ancestries",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-04T19:35:59+00:00",
-   "summary": "SightScore, a saliva-based test for glaucoma risk, correlated with the odds of glaucoma across diverse ancestries and showed promise for predicting treatment escalation and surgery, according to data published in Ophthalmology. “These are important findings, representing a step change in polygenic risk score performance,” Nick Haan, PhD, CEO of Seonix Bio, told Healio. “SightScore is strongly predictive of glaucoma…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/infographics/2026/pcon1226seonix_graphic.jpg?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 4.238,
+   "score": 4.215,
    "also": []
   },
   "6da8df1d5b": {
@@ -1368,7 +1409,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.238,
+   "score": 4.189,
    "also": []
   },
   "b3cad434d3": {
@@ -1384,60 +1425,38 @@
     "salud",
     "espana"
    ],
-   "score": 4.229,
+   "score": 4.182,
    "also": []
   },
-  "ec0f0e8fef": {
-   "title": "Los ópticos-optometristas gallegos alertan del impacto de los excesos navideños en la salud visual",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeUpqdWxiVFlPWTh0WXFlSGJMUUVoQUJXME0yaVVnR1VCNy1OR3hVSzVTb3pZQnFNTmtHSGY5Z05aa2xvdVJkM05YYWZCMmZNTlpLZ05BWm5aNU9MeHV5REFjdzdjMzNVV3UtLWNZNlF5MUV5amRYRXg3OGdoaDN5R0puZXliSGc1WUdNQi0tTVVyRDZrUDFheThOdkozNEVKLUxPZExxY09XcThub1ZiZjNhZ004REROZFlWc0ZMaw?oc=5",
-   "source": "Modaengafas.com",
-   "source_id": "optica_es",
-   "published": "2026-12-03T10:32:06+00:00",
+  "7c317707b3": {
+   "title": "Saliva test for glaucoma risk shows promise across ethnicities",
+   "url": "https://www.healio.com/news/optometry/20261204/saliva-test-predicts-odds-of-glaucoma-across-diverse-ancestries",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-04T19:35:59+00:00",
+   "summary": "SightScore, a saliva-based test for glaucoma risk, correlated with the odds of glaucoma across diverse ancestries and showed promise for predicting treatment escalation and surgery, according to data published in Ophthalmology. “These are important findings, representing a step change in polygenic risk score performance,” Nick Haan, PhD, CEO of Seonix Bio, told Healio. “SightScore is strongly predictive of glaucoma…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/infographics/2026/pcon1226seonix_graphic.jpg?w=300",
+   "topics": [
+    "optica"
+   ],
+   "score": 4.166,
+   "also": []
+  },
+  "5ab1269c78": {
+   "title": "Gartner Survey Finds Cost Is Where AI Delivers the Least Value for Chief Procurement Officers",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVZSc3VrN3BWZGhKMklyWHhtNnhmN0RnT3RKYy1kaUw4a25SQlQ5TkU5ODlyV1dWVmFxVVNtR3FCUUpDTU9wQV9aSkhmVHh4cnZDdTkwTWY3dUI3ZWlTU2gybjFtM09HNGZHTUY4dDMxUm5hM1pHMS1kV1Y2bEhJcjQyM0ozaEI3ZWY5V253bXFpWE1xTGRBOTFyN2tmM0lXaHJkeU1OcE5KVk9BYzZ1dVZGdS1ZSWZHMDduSWdfbWhuam5iREpCUExIb1dSdVZFSjVrdG1nYURNaXRMbklaV2ZHaG1IMHdHQ29R?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-01T16:40:46+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "optica"
+    "ia",
+    "tech"
    ],
-   "score": 4.22,
-   "also": []
-  },
-  "f40a2e7965": {
-   "title": "FDA clears Diatiro’s kidney temperature management system",
-   "url": "https://www.medicaldevice-network.com/news/fda-clears-diatiros-kidney-temperature-management-system/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-03T14:52:20+00:00",
-   "summary": "Designed to keep donor kidneys cool while being transplanted into recipients, Diatiro’s KidneyPod previously secured FDA breakthrough designation in 2022. The post FDA clears Diatiro’s kidney temperature management system appeared first on Medical Device Network .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma",
-    "medtech"
-   ],
-   "score": 4.213,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "Medical Device Network",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmtWVGJDWXk4VXlDdW1HWGV0a0Q3Ulc5WGVpLXNhdjR0amN1U2pWQmJVYm51NXk2ZWxHQlE1TWxKTU84bVhXNDF4RzZkTHhTc2RXb3U5Ul9NYXBUQ04zbXFmbTRHdEtlcUVJZndRR0tId3FoVVJBYVk5VDZJMVNqaDJkSFNlZU13SFJGNldfMnNEYm9lY1o0UlYtQno2MUZvUHc?oc=5",
-     "title": "FDA clears Diatiro’s kidney temperature management system"
-    }
-   ]
-  },
-  "181e851777": {
-   "title": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-05T04:30:01+00:00",
-   "summary": "Los datos por sección censal muestran que la participación creció incluso donde ya era alta y que la derecha aprovechó mejor ese aumento",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.15,
+   "score": 4.07,
    "also": []
   },
   "a9ddf9c74a": {
@@ -1453,7 +1472,7 @@
     "optica",
     "negocios"
    ],
-   "score": 4.104,
+   "score": 4.068,
    "also": []
   },
   "734550fc5a": {
@@ -1468,7 +1487,7 @@
    "topics": [
     "salud"
    ],
-   "score": 3.994,
+   "score": 3.939,
    "also": []
   },
   "d51a6ff194": {
@@ -1484,22 +1503,7 @@
     "medtech",
     "optica"
    ],
-   "score": 3.945,
-   "also": []
-  },
-  "60f7ee1091": {
-   "title": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
-   "url": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-05T04:30:00+00:00",
-   "summary": "La petición de un fiador es hoy más común en el alquiler que en las hipotecas, pero en ambos casos quien firma puede acabar respondiendo con todo su patrimonio",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/EHVKLY4IFBCXJHGZ4MUBCMQTY4.jpg?auth=8a160d551c29dd4b997e4e73736e8efb09c948f0087417f71665518cf26d7897",
-   "topics": [
-    "economia"
-   ],
-   "score": 3.915,
+   "score": 3.924,
    "also": []
   },
   "c514659e19": {
@@ -1514,7 +1518,22 @@
    "topics": [
     "optica"
    ],
-   "score": 3.881,
+   "score": 3.863,
+   "also": []
+  },
+  "60f7ee1091": {
+   "title": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
+   "url": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-05T04:30:00+00:00",
+   "summary": "La petición de un fiador es hoy más común en el alquiler que en las hipotecas, pero en ambos casos quien firma puede acabar respondiendo con todo su patrimonio",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/EHVKLY4IFBCXJHGZ4MUBCMQTY4.jpg?auth=8a160d551c29dd4b997e4e73736e8efb09c948f0087417f71665518cf26d7897",
+   "topics": [
+    "economia"
+   ],
+   "score": 3.823,
    "also": []
   },
   "1522b854c2": {
@@ -1531,7 +1550,7 @@
     "tech",
     "salud"
    ],
-   "score": 3.755,
+   "score": 3.736,
    "also": []
   },
   "e70e0cdf8f": {
@@ -1546,7 +1565,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.701,
+   "score": 3.655,
    "also": []
   },
   "f88f6c9dc1": {
@@ -1562,7 +1581,7 @@
     "ia",
     "economia"
    ],
-   "score": 3.669,
+   "score": 3.601,
    "also": []
   },
   "dde2fffd59": {
@@ -1578,7 +1597,7 @@
     "ia",
     "negocios"
    ],
-   "score": 3.646,
+   "score": 3.573,
    "also": []
   },
   "fb0056a12a": {
@@ -1594,38 +1613,37 @@
     "ia",
     "tech"
    ],
-   "score": 3.604,
+   "score": 3.545,
    "also": []
   },
-  "185d93f4f1": {
-   "title": "Anker. De la ‘ansiedad por la batería’ a la innovación tecnológica",
-   "url": "https://ipmark.com/anker-one-anker-estrategia-marketing-espana/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-04T09:29:41+00:00",
-   "summary": "Casi quince años después de iniciar su actividad con dispositivos de carga, Anker afronta una nueva etapa: reunir bajo una misma identidad cinco marcas que han crecido en categorías como audio, hogar inteligente y energía. La entrada Anker. De la ‘ansiedad por la batería’ a la innovación tecnológica se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "marketing"
-   ],
-   "score": 3.471,
-   "also": []
-  },
-  "122795d85a": {
-   "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+  "1a3afc6824": {
+   "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
    "source": "Reuters",
    "source_id": "reuters",
-   "published": "2026-12-05T12:34:09+00:00",
+   "published": "2026-12-05T14:34:28+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "tech"
    ],
-   "score": 3.396,
+   "score": 3.467,
+   "also": []
+  },
+  "84099a80f3": {
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-05T15:00:00+00:00",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 3.429,
    "also": []
   },
   "0e2f42f8cf": {
@@ -1640,38 +1658,53 @@
    "topics": [
     "optica"
    ],
-   "score": 3.365,
+   "score": 3.351,
    "also": []
   },
-  "1a3afc6824": {
-   "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
+  "122795d85a": {
+   "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
    "source": "Reuters",
    "source_id": "reuters",
-   "published": "2026-12-05T11:43:08+00:00",
+   "published": "2026-12-05T12:34:09+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "tech"
    ],
-   "score": 3.322,
+   "score": 3.291,
    "also": []
   },
-  "aa1a2008ff": {
-   "title": "El vicepresidente del BCE pronostica que la IA puede añadir 0,4 puntos a la productividad",
-   "url": "https://www.elconfidencial.com/economia/2026-12-04/europa-adopta-inteligencia-artificial-1tps_4478669/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-04T09:04:00+00:00",
-   "summary": "El croata Boris Vujcic advierte de que retrasar su implantación reduciría a la mitad el impulso económico previsto durante la próxima década",
+  "fc44c7d233": {
+   "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-05T11:42:15+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/LTO5RbHXGe6G9cfdJAwjx06u7o0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb64%2Faf1%2F26c%2Fb64af126c4b8416dfa712b6b41915757.jpg",
+   "image": null,
    "topics": [
-    "ia",
-    "economia"
+    "tech"
    ],
-   "score": 3.13,
+   "score": 3.221,
+   "also": []
+  },
+  "aa5dc5430e": {
+   "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
+   "url": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
+   "source": "Marketing Dive",
+   "source_id": "marketingdive",
+   "published": "2026-12-03T16:27:00+00:00",
+   "summary": "The tool, located in Snapchat Ads Manager, is designed to offer guidance on campaign set-up and streamline ad creation.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing",
+    "ia"
+   ],
+   "score": 2.953,
    "also": []
   },
   "5fa9f3956c": {
@@ -1686,23 +1719,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.888,
-   "also": []
-  },
-  "5ab1269c78": {
-   "title": "Gartner Survey Finds Cost Is Where AI Delivers the Least Value for Chief Procurement Officers",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVZSc3VrN3BWZGhKMklyWHhtNnhmN0RnT3RKYy1kaUw4a25SQlQ5TkU5ODlyV1dWVmFxVVNtR3FCUUpDTU9wQV9aSkhmVHh4cnZDdTkwTWY3dUI3ZWlTU2gybjFtM09HNGZHTUY4dDMxUm5hM1pHMS1kV1Y2bEhJcjQyM0ozaEI3ZWY5V253bXFpWE1xTGRBOTFyN2tmM0lXaHJkeU1OcE5KVk9BYzZ1dVZGdS1ZSWZHMDduSWdfbWhuam5iREpCUExIb1dSdVZFSjVrdG1nYURNaXRMbklaV2ZHaG1IMHdHQ29R?oc=5",
-   "source": "Gartner",
-   "source_id": "gartner",
-   "published": "2026-12-01T16:40:46+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 4.072,
+   "score": 2.797,
    "also": []
   },
   "c83dc33d71": {
@@ -1735,7 +1752,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.909,
+   "score": 3.886,
    "also": []
   },
   "fddc7115a4": {
@@ -1752,7 +1769,7 @@
     "marketing",
     "tech"
    ],
-   "score": 2.231,
+   "score": 2.228,
    "also": []
   },
   "ed604da8e3": {
@@ -1768,7 +1785,7 @@
     "tech",
     "marketing"
    ],
-   "score": 1.948,
+   "score": 1.916,
    "also": []
   },
   "5a929669b0": {
@@ -1784,7 +1801,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.846,
+   "score": 1.843,
    "also": []
   },
   "a44c6215ac": {
@@ -1799,7 +1816,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.054,
+   "score": 1.051,
    "also": []
   },
   "63ae5d7b03": {
@@ -1853,7 +1870,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 210,
+   "count": 208,
    "ok": true,
    "errors": []
   },
@@ -1869,7 +1886,7 @@
    "id": "elconfidencial",
    "name": "El Confidencial",
    "via": "rss",
-   "count": 36,
+   "count": 45,
    "ok": true,
    "errors": []
   },
@@ -1960,11 +1977,9 @@
    "id": "healio_eye",
    "name": "Healio (ojos)",
    "via": "rss",
-   "count": 20,
+   "count": 40,
    "ok": true,
-   "errors": [
-    "https://www.healio.com/sws/feed/news/optometry: TimeoutError: The read operation timed out"
-   ]
+   "errors": []
   },
   {
    "id": "ophthalmologytimes",
@@ -1978,7 +1993,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 42,
+   "count": 43,
    "ok": true,
    "errors": []
   },
@@ -2074,7 +2089,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 16,
+   "count": 13,
    "ok": true,
    "errors": []
   },
@@ -2154,7 +2169,7 @@
    "id": "gartner",
    "name": "Gartner",
    "via": "google-news",
-   "count": 12,
+   "count": 13,
    "ok": true,
    "errors": []
   },
