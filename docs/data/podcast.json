@@ -1,6 +1,377 @@
 {
  "episodes": [
   {
+   "date": "2026-12-05",
+   "file": "2026-12-05.mp3",
+   "title": "La Mañana - 05/12/2026",
+   "duration": 487,
+   "bytes": 3899429,
+   "published": "2026-12-05T14:29:50.232494+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "bcc4c26ab5",
+    "21fd9f03e0",
+    "3781a3a11e",
+    "a06bcdc076",
+    "0ff3a10710",
+    "eda1c0521d",
+    "563c512a3b",
+    "40ba68b32c",
+    "f7cf3eac4d",
+    "7575c96041",
+    "fddc7115a4",
+    "a44c6215ac"
+   ],
+   "story_items": [
+    {
+     "id": "bcc4c26ab5",
+     "relevance": 64,
+     "title": "Transforma DIF-Reynosa la salud visual de 250 personas con cirugías oftalmológicas durante 2026",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5LXFjc282bFgyS2ozWlZDYXYteFN5RTlnTGlOUW9ZWXg3a3JBbkk4X1NBb1VTTFdyYkRKTDRleExXMHpBeEh5Y1JyRjFfdW02dkIwTE1R?oc=5",
+     "source": "La Prensa.mx",
+     "source_id": "optica_es",
+     "published": "2026-12-05T10:03:13+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 7.136,
+     "also": []
+    },
+    {
+     "id": "21fd9f03e0",
+     "relevance": 79,
+     "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+     "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-04T17:11:38+00:00",
+     "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
+     "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_422228499_Editorial_Use_Only-1024x576.jpeg",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 8.824,
+     "also": [
+      {
+       "source_id": "fiercepharma",
+       "source": "Fierce Pharma (marketing)",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5",
+       "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus"
+      }
+     ]
+    },
+    {
+     "id": "3781a3a11e",
+     "relevance": 53,
+     "title": "La industria farmacéutica española se lanza a por el talento joven con un triple plan más allá del sueldo",
+     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/la-industria-farmaceutica-espanola-se-lanza-por-el-talento-joven-con-un-triple-plan-mas-alla-del-sueldo/367751_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-04T17:14:36+00:00",
+     "summary": "El 98% de las compañías ofrece beneficios sociales y medidas de flexibilidad horaria Mientras, el 89% permite el teletrabajo y el 37,6% de las nuevas contrataciones corresponde a menores de 30 años Y además : La industria farmacéutica catalana planta cara a la burocracia en plena batalla europea por el talento",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161085.jpg?p=c:2081:1171:nowe:404:145/w:1706/h:960&h=S8UtO9Kk",
+     "topics": [
+      "pharma",
+      "negocios",
+      "salud"
+     ],
+     "score": 5.919,
+     "also": []
+    },
+    {
+     "id": "a06bcdc076",
+     "relevance": 61,
+     "title": "Greenlight Guru introduces AI tool for medtech teams",
+     "url": "https://www.medicaldevice-network.com/news/greenlight-guru-ai-tool-medtech/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-04T10:47:30+00:00",
+     "summary": "Greenlight Guru has released Compliance Guru, an AI-powered regulatory tool built for medtech teams, which can be integrated directly into the QMS. The post Greenlight Guru introduces AI tool for medtech teams appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech",
+      "ia"
+     ],
+     "score": 6.836,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "Medical Device Network",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWGRoVm42MU5wZ004aDJXa1FVRzV2ZnNXeEYzT2FqWmVWdGxFQ2d3NkhWSmFXVUpHVjBPZ1hNaHJjMGxWeEJrZ0RxbHQ2bXFRNHFRTVFJRjJjM2ZScG1jRGVWM25UTjZ5bG1nUllvOWJkMXljR2tTZ1VPSDVpM0lmTQ?oc=5",
+       "title": "Greenlight Guru introduces AI tool for medtech teams"
+      }
+     ]
+    },
+    {
+     "id": "0ff3a10710",
+     "relevance": 57,
+     "title": "No es una caída de influencers, sino una transformación del sector: nuevos retos y tendencias",
+     "url": "https://www.marketingdirecto.com/especiales/enamorando-al-consumidor/influencer-marketing-creadores-contenido-autenticidad",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-05T11:00:00+00:00",
+     "summary": "En Enamorando al Consumidor 2026 debaten expertos en influencer marketing de FiftyKey, Leroy Merlin, Bifrutas, Kolsquare, Somos Experiences y Miniso. La entrada No es una caída de influencers, sino una transformación del sector: nuevos retos y tendencias se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 6.392,
+     "also": []
+    },
+    {
+     "id": "eda1c0521d",
+     "relevance": 50,
+     "title": "La inversión publicitaria global se zafa de los vientos huracanados en contra y crece un 6,5% en 2026",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inversion-publicitaria-global-zafa-huracanados-vientos-contra-crece",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-04T12:10:39+00:00",
+     "summary": "Dentsu anticipa que el gasto publicitario global crecerá un 6,3% hasta los 1,16 billones de dólares durante el año que viene. La entrada La inversión publicitaria global se zafa de los vientos huracanados en contra y crece un 6,5% en 2026 se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "negocios"
+     ],
+     "score": 5.608,
+     "also": []
+    },
+    {
+     "id": "563c512a3b",
+     "relevance": 100,
+     "title": "El problema de la IA generativa para formar enfermeras: \"No se deben pasar por alto los matices humanos\"",
+     "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261205/el-problema-de-la-ia-generativa-para-formar-enfermeras-no-se-deben-pasar-por-alto-los-matices-humanos/367814_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-05T11:38:02+00:00",
+     "summary": "Un estudio que revisa 43 investigaciones advierte de los riesgos éticos de la inteligencia artificial generativa en la enseñanza enfermera También reclama preservar la interacción humana y el papel de los docentes Y además : Por qué los estudiantes de Medicina tendrán que estudiar Inteligencia Artificial para el MIR",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/97263.jpg?p=w:1706/h:960&h=UF6f-sgF",
+     "topics": [
+      "ia",
+      "salud"
+     ],
+     "score": 11.136,
+     "also": []
+    },
+    {
+     "id": "40ba68b32c",
+     "relevance": 61,
+     "title": "Qué hace reconocible a una marca en la era de la IA generativa",
+     "url": "https://ipmark.com/que-hace-reconocible-marca-era-la-ia-generativa/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-04T10:00:00+00:00",
+     "summary": "La inteligencia artificial generativa ha transformado la forma de crear publicidad. Hoy es posible producir imágenes, explorar estilos y adaptar una campaña a diferentes formatos en mucho menos tiempo. Sin embargo, esta facilidad plantea un nuevo reto: si todas las empresas pueden generar contenidos visualmente atractivos, ¿qué hace que una marca destaque entre las demás? […] La entrada Qué hace reconocible a una…",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 6.784,
+     "also": []
+    },
+    {
+     "id": "f7cf3eac4d",
+     "relevance": 54,
+     "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI’s Growth Stalls",
+     "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+     "source": "Adweek",
+     "source_id": "adweek",
+     "published": "2026-12-04T11:33:05+00:00",
+     "summary": "OpenAI's ad business has tripled since August, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 6.062,
+     "also": []
+    },
+    {
+     "id": "7575c96041",
+     "relevance": 56,
+     "title": "Q3 AI Bubble Update: The AI Build-Out Has Started Running On Borrowed Money",
+     "url": "https://www.forrester.com/blogs/q3-ai-bubble-update-the-ai-build-out-has-started-running-on-borrowed-money/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-04T14:17:58+00:00",
+     "summary": "A year ago, Alphabet, Amazon, Meta, and Microsoft paid out $40 billion more than they raised. Last quarter, they raised $55 billion to keep building AI data centers. Our Q3 AI Bubble Model reading has build-out health down to 79, and Oracle and CoreWeave have $335 billion in unstarted data center leases that aren’t on the books yet.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 6.182,
+     "also": []
+    },
+    {
+     "id": "fddc7115a4",
+     "relevance": 20,
+     "title": "Marketing Tools for Vendors",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3lOZGdhRlhPZG9yd2hjUk5GU3lkTG05dUZJU2xWSXBUcTMxWGtrRWtxbUR4Qmt2YzFNYVFBOVZlRWFieW5fMEFrX2wyWGItMkxBcDRaS19Sa3p6dHdrMS1XY1plY3R1UXZBOTU2WWxzckNpWHFOQ2FrSHFNSHI3SkFyajJhX2h1QTM4am5aUQ?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-02T20:56:22+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing",
+      "tech"
+     ],
+     "score": 2.232,
+     "also": []
+    },
+    {
+     "id": "a44c6215ac",
+     "relevance": 9,
+     "title": "Illicit Nicotine In Latin America: Third Of Market In 2025",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUZHV1FCWTBNMnV5ZVRETW4yUGpKeGtqcnlfOExkZk5GR2NBd1BVY3V4eUJpVWFrMEp0Q0RYeVN2NDJPVmtHVXM3RTNWUkw3Y0RkQmtNa0FaYlktd2NZZTZzZEJlRjNYdjBlbWJ0MldqUFVlQUwyd05XSTlmRzFaTnNLUnpadDV2U1RLUFNyb3B4ZmZYTVhvVw?oc=5",
+     "source": "Euromonitor",
+     "source_id": "euromonitor",
+     "published": "2026-12-03T10:21:54+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 1.055,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Adweek, Euromonitor, Forrester, Gartner, IPMARK, La Prensa, Marketing Directo, Medical Device Network, Redacción Médica, STAT. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, les damos la bienvenida al podcast La Mañana hoy, sábado cinco de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Arrancamos en el sector de la óptica con una noticia publicada por La Prensa. Según este periódico, la organización DIF Reynosa ha transformado la salud visual de doscientas cincuenta personas mediante cirugías oftalmológicas a lo largo del año dos mil veintiséis."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la industria farmacéutica. Según publica STAT, información de la que también se hace eco Fierce Pharma, la Agencia Americana del Medicamento, la FDA, ha aprobado el fármaco Gazyva de la compañía Roche para pacientes adultos con lupus eritematoso sistémico de moderado a grave que reciben tratamiento estándar."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Los resultados del ensayo clínico en fase avanzada muestran que el setenta y siete por ciento de los pacientes tratados con este anticuerpo logró una mejora mínima de cuatro puntos en un índice compuesto de actividad de la enfermedad, frecuencia de brotes y evaluación médica. En el grupo placebo la mejora fue del cincuenta y cuatro por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los efectos adversos graves afectaron al dieciséis por ciento de los pacientes con Gazyva frente al doce por ciento con placebo, sin que se registraran interrupciones del tratamiento por efectos secundarios. Los eventos más comunes fueron infecciones y reacciones en la zona de inyección."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos en la industria farmacéutica española. Redacción Médica analiza la estrategia del sector para incorporar talento joven. Según datos de Farmaindustria, el noventa y ocho por ciento de las empresas ofrece beneficios sociales y flexibilidad horaria, mientras que el ochenta y nueve por ciento permite el teletrabajo. Además, el noventa y seis con dos por ciento de los empleados cuenta con contrato indefinido."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Ana Bosch, responsable de Recursos Humanos de Farmaindustria, señala al medio que el reto no es solo atraer talento, sino ofrecer condiciones para desarrollarlo. En dos mil veinticinco, el treinta y siete con seis por ciento de las nuevas contrataciones fueron a menores de treinta años. Cerca de dos tercios de las prácticas derivan en contrato indefinido y la patronal ha impulsado el portal Jóvenes en Farma para acercarse a los estudiantes."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de los dispositivos médicos, Medical Device Network informa que Greenlight Guru ha lanzado Compliance Guru, una herramienta de inteligencia artificial integrada en el sistema de gestión de calidad. El software detecta brechas regulatorias en operaciones rutinarias comparando borradores con normativas externas, manteniendo la decisión final en el personal interno."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El consejero delegado de la firma, Ed Holmes, destaca que las responsabilidades de los equipos de calidad han aumentado sin un incremento de recursos. La herramienta se lanza tras la entrada en vigor, el dos de febrero de dos mil veintiséis, de la regulación QMSR de la FDA, que permite al organismo acceder a auditorías internas y utilizar herramientas de IA como Elsa para revisar registros."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito del marketing y la publicidad, Marketing Directo repasa las intervenciones de una mesa redonda en el evento Enamorando al Consumidor dos mil veintiséis. Representantes de firmas como Leroy Merlin, Calidad Pascual, Miniso, Somos Experiences y Kolsquare abordaron la transformación del sector de los creadores de contenido."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el debate se destacó cómo figuras como Dulceida profesionalizaron el sector al crear los Premios Ídolo y fundar sus propias empresas. También se mencionaron ejemplos de emprendimiento de creadores como Negin Mirsalehi con la firma Gisou, Violeta Mangriñán con Maison Matcha o las gemelas MacFarlane con la plataforma divulgativa sobre microbiota The Gut Stuff."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en publicidad con previsiones del informe Global Ad Spend Forecasts de Dentsu, publicado en Marketing Directo. La inversión publicitaria mundial cerrará dos mil veintiséis con un crecimiento del seis con cinco por ciento hasta los uno con cero nueve billones de dólares, superando la previsión anterior del cinco por ciento y el avance del PIB global del tres con uno por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Para dos mil veintisiete, Dentsu prevé un crecimiento mundial del seis con tres por ciento. En España la inversión alcanzará los siete mil seiscientos millones de dólares este año, un cuatro con dos por ciento más, pero se desacelerará en dos mil veintisiete hasta el tres con tres por ciento. Además, los canales digitales superarán por primera vez el setenta por ciento del gasto global en dos mil veintisiete."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Llegamos al tema más relevante del día en materia de inteligencia artificial. Redacción Médica se hace eco de una revisión sistemática publicada en la revista científica Computers, Informatics, Nursing sobre el uso de la IA generativa en la enseñanza de la Enfermería."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El estudio, titulado Aplicación ética de la inteligencia artificial generativa en la educación en enfermería, ha sido elaborado por Limei Yang, Piia Lehesvuori, Mika Alhonkoski y Heli Virtanen. Los investigadores examinaron cuarenta y tres trabajos recopilados entre abril de dos mil veinticinco y abril de dos mil veintiséis en seis bases de datos científicas como PubMed, Scopus y Web of Science."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La conclusión central de la investigación subraya que no se deben pasar por alto los matices humanos. Los autores defienden que, si bien la IA generativa ayuda en el aprendizaje, en ningún caso debe reemplazar la interacción humana ni la supervisión docente indispensable para adentrarse en la profesión."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El informe identifica cuatro riesgos éticos concretos. El primero es la amenaza a la integridad académica por el mal uso de la IA en la resolución de tareas. El segundo es la reducción de implicación del estudiante, que limita sus resultados de aprendizaje. Los otros dos factores son las brechas socioeconómicas de acceso y la falta de alfabetización digital en IA de alumnos y profesores."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Los investigadores remarcan que tanto los docentes como los estudiantes necesitan comprender las capacidades y restricciones de estas herramientas para garantizar que su uso pedagógico sea ético y no perjudique el desarrollo de los cuidados enfermeros."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Sin salir de la inteligencia artificial, IPMARK analiza cómo preservar la identidad de marca al generar publicidad con estas tecnologías. El texto advierte sobre el uso de instrucciones o prompts muy genéricos como elegante o profesional, que producen composiciones e imágenes intercambiables entre empresas competidoras."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Para evitar perder la personalidad corporativa, la publicación recomienda definir previamente en el manual de identidad de la empresa qué significan esos atributos visuales y concretar el tratamiento de las imágenes y composiciones antes de introducirlos en las herramientas de IA."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el aspecto financiero de la IA, Adweek recoge declaraciones de Sarah Friar, directora financiera de OpenAI, en el encuentro Axios AI Plus Summit. Friar confirmó que los ingresos publicitarios de ChatGPT alcanzaron una tasa de ejecución anualizada de tres mil millones de dólares a partir del gasto registrado durante el Cyber Monday."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta división se ha triplicado en cuatro meses tras extender los anuncios a noventa países y sumar más de cien mil anunciantes. La directiva señaló que la facturación total de OpenAI se ha estancado en unos cincuenta mil millones de dólares anualizados, un veinte por ciento por debajo de sus previsiones internas, si bien estiman alcanzar cincuenta y tres mil millones solo en publicidad para dos mil veintinueve."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Entramos en el apartado de análisis de mercado. Un estudio de la consultora Forrester advierte sobre la financiación del despliegue de infraestructuras de IA. En el tercer trimestre de dos mil veinticinco, Alphabet, Amazon, Meta y Microsoft captaron cincuenta y cinco mil millones de dólares mediante deuda o acciones para financiar sus centros de datos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según el modelo de Forrester, las cuatro grandes empresas han pasado de financiar casi todo su crecimiento con su caja operativa a requerir un ocho por ciento de capital externo. La puntuación de salud financiera descendió de ochenta y dos a setenta y nueve puntos, destacando el caso de Amazon, que gastó un dólar con veintiocho en equipos e instalaciones por cada dólar ingresado por operaciones."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La consultora avisa también sobre pasivos fuera de balance correspondientes a arrendamientos no iniciados de centros de datos. En el caso de Oracle, estas obligaciones futuras ascienden a doscientos ochenta y ocho mil millones de dólares, mientras que en CoreWeave alcanzan los cuarenta y siete mil millones."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En otro orden de cosas, una publicación de la consultora Gartner recoge un marco de análisis sobre las herramientas de marketing destinadas a proveedores tecnológicos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por último, una estimación de la consultora Euromonitor indica que el mercado ilícito de nicotina en América Latina representó un tercio del total durante el año dos mil veinticinco."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Con esto concluimos la información del día de hoy, gracias por escucharnos y hasta mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "file": "2026-12-04.mp3",
    "title": "La Mañana: Criptografía postcuántica, reforma farmacéutica e IA en las empresas",
