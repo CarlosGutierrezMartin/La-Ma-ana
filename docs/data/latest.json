@@ -1,11 +1,11 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T14:43:30.648303+00:00",
+ "generated_at": "2026-12-06T15:59:09.482914+00:00",
  "stats": {
-  "fetched": 1828,
-  "fresh": 573,
-  "stories": 489,
-  "selected": 95
+  "fetched": 1826,
+  "fresh": 570,
+  "stories": 491,
+  "selected": 97
  },
  "brief": null,
  "ai_model": null,
@@ -15,21 +15,21 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
+    "55ea5b7ef4",
+    "ace5b3fbf9",
     "407422d00c",
     "aa094c6772",
-    "988db55f10",
-    "ace5b3fbf9",
     "3faf02ef2a",
-    "074408731c",
     "842c9def47",
-    "861799de6b",
+    "c049496f83",
+    "b38ff78d8a",
     "1d68fbb1ad",
+    "30b2237de0",
     "35b8ee6d2b",
-    "34ba03a507",
     "c742064901",
-    "6fab155cb0",
     "c21b3fc6a9",
-    "a03dd2d1cc"
+    "5bee291712",
+    "14b69347dc"
    ]
   },
   {
@@ -38,16 +38,16 @@
    "short": "IA",
    "items": [
     "aa094c6772",
-    "407422d00c",
     "861799de6b",
-    "3faf02ef2a",
+    "407422d00c",
     "563c512a3b",
+    "3faf02ef2a",
     "c049496f83",
     "7f37d3e598",
     "7575c96041",
     "ecc40179e4",
-    "1d68fbb1ad",
     "4ab270266e",
+    "1d68fbb1ad",
     "e36ef3eaa5",
     "ae11c998fb",
     "408e276831",
@@ -67,10 +67,10 @@
     "d656d2e9df",
     "cbe7d53b62",
     "50b1445434",
-    "ec9c1f2280",
     "4ab270266e",
-    "ae11c998fb",
-    "408e276831"
+    "ec9c1f2280",
+    "5df7f00210",
+    "ae11c998fb"
    ]
   },
   {
@@ -83,13 +83,13 @@
     "c93ddc4e56",
     "4563319eb4",
     "3fbeab6f5e",
-    "a9ddf9c74a",
     "8eb56b41ab",
     "a61b1ab15d",
     "41583827eb",
     "84099a80f3",
+    "0b1da3ede6",
     "ff11578763",
-    "dcdd5ad98a"
+    "5c745d6ee3"
    ]
   },
   {
@@ -98,7 +98,6 @@
    "short": "Economía",
    "items": [
     "6f8a3b8b69",
-    "182a4049ee",
     "4cc5ee977b",
     "5bee291712",
     "29b7199380",
@@ -106,7 +105,7 @@
     "cec6bd6982",
     "d2fc0254c9",
     "0af1d009ec",
-    "4177321866"
+    "c4f5a143e2"
    ]
   },
   {
@@ -114,12 +113,12 @@
    "name": "España",
    "short": "España",
    "items": [
-    "988db55f10",
+    "55ea5b7ef4",
     "ace5b3fbf9",
-    "074408731c",
     "2309aedf0d",
     "32d1137e5c",
     "b38ff78d8a",
+    "20c75411e7",
     "5d36d46d94",
     "4150183f5f",
     "c32fd22448",
@@ -136,11 +135,11 @@
     "47584e8bd6",
     "bcc4c26ab5",
     "c514659e19",
-    "d3c0e2c3bf",
     "7c317707b3",
-    "a9ddf9c74a",
-    "d2c0144fde",
-    "3d8aab94d2"
+    "14b69347dc",
+    "82e8de9ede",
+    "41effacb74",
+    "99338ae5ac"
    ]
   },
   {
@@ -167,14 +166,14 @@
    "items": [
     "817d7f71e2",
     "31e84cd309",
-    "1543c34ce2",
-    "a03dd2d1cc",
-    "f47f3a73ff",
     "2ccc47bcc2",
     "457a41e35e",
     "83ef858ac2",
+    "a03dd2d1cc",
     "50b1445434",
-    "9b651590a4"
+    "006be57677",
+    "9b651590a4",
+    "d62ef844fd"
    ]
   },
   {
@@ -182,13 +181,14 @@
    "name": "Medical devices",
    "short": "MedTech",
    "items": [
-    "6fab155cb0",
-    "a03dd2d1cc",
     "d51a6ff194",
+    "a03dd2d1cc",
     "c93ddc4e56",
     "054947b3dd",
     "2ccc47bcc2",
-    "2a7d672905",
+    "50b1445434",
+    "d62ef844fd",
+    "6cb30f70af",
     "e7c77d8b6b",
     "9b651590a4"
    ]
@@ -204,10 +204,10 @@
     "5af228b164",
     "b974ec942b",
     "280dec5040",
-    "734550fc5a",
-    "1543c34ce2",
-    "6fab155cb0",
-    "f7b4ea3443"
+    "f7b4ea3443",
+    "d1fe535e57",
+    "9086d85e53",
+    "7f37d3e598"
    ]
   }
  ],
@@ -226,6 +226,50 @@
   "348b213c11"
  ],
  "items": {
+  "55ea5b7ef4": {
+   "title": "El momento del saludo entre Sánchez y Feijóo en el acto del Día de la Constitución",
+   "url": "https://elpais.com/videos/2026-12-06/el-momento-del-saludo-entre-sanchez-y-feijoo-en-el-acto-del-dia-de-la-constitucion.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-06T12:23:56+00:00",
+   "summary": "El presidente del Gobierno en funciones se ha acercado al líder del PP y ganador de las elecciones del 29-N tras el acto institucional en el Congreso; Núñez Feijóo le ha dicho: “Nos vemos uno de estos días”, y Pedro Sánchez le ha respondido: “Cuando quieras”",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/LOJ6GHXZE5CH3GN2EEEJBZ2WTE.jpg?auth=3462cd72e9da0ebfdb66eb7f7cbd26bb17f88758aad2eafd994bba7fb059b777",
+   "topics": [
+    "espana"
+   ],
+   "score": 13.463,
+   "also": [
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdjc5aU5IcmtRSU03eDI2SVNoT1ViRnZmbmdMTUVxalJTRTNWYWJYOEtwdmNwdUNZakxXMEpvdXczSWdoQy1lZS0yRkZvVkdPd21lOF83MEtOZE93LTJYbjZPdWxhREcxdDNmazZzV1RVNklkbEwyVV9IQ3RXRldVMVlubTIxcUtNRTZZOWxoaVptVXVCb3VrNW1rMkcyUzFXVkIxbGxocmJEc1ozUjZwekhnSGZtaVMtajh2UTcySXMwdDNQWVpZVk5Fei1COUF0UTE1NUN6cWNJR09uWHdjU1NlNTUxMElySzc2WW9kdmVqcWN1cjVRejdlZ2d3N0wwSVl4andabExyX011WFVYT3VFNEjSAf8BQVVfeXFMTnctTC0tcG1TbGJNaFJ3QWNQWURDTFZqeTVFMDdCMnJxWWVXcVBlckN1bk9NV1pRLThORnBwZGR6TFlUUUptQWsxeFBPdUprRzEtTF9xd3psZ2VjeS1aZmY4LVdPRkJ5bndOaEo1X0h2M2NybzZXbnRTZV9DMmgxaG1fVFhKZWJyUWg2SVRhVnlBeVE3Yk9CT01TckdIWEZpa0RLRUllaTJCUlJhNFF2Nk04ejE3azk0SUFVQTZlLVRNUDNVRloyazlUeFl5WjA1SjNiV0VIZ0ZxVzdkQy12Snh0UkhZMnBEazdCZ0c3V1ZNTW1XRDdMb1NHMmpvVGNj?oc=5",
+     "title": "El fugaz saludo de Pedro Sánchez y Alberto Núñez Feijóo en el Día de la Constitución: \"Nos vemos un día de estos\""
+    }
+   ]
+  },
+  "ace5b3fbf9": {
+   "title": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
+   "url": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-06T13:38:30+00:00",
+   "summary": "El líder de los 'populares' ha llegado con retraso al Congreso por la cancelación de su vuelo desde A Coruña. El presidente en funciones le ha saludado brevemente y ambos han acordado verse \"un día de estos\" Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965558377425.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 13.145,
+   "also": [
+    {
+     "source_id": "elpais",
+     "source": "El País",
+     "url": "https://elpais.com/espana/2026-12-06/feijoo-una-coalicion-bien-acordada-da-estabilidad-a-la-nacion.html",
+     "title": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”"
+    }
+   ]
+  },
   "407422d00c": {
    "title": "Aplicar IA al TAC de pulmón permite cribar cáncer de riñón sin inyectar contraste ni hacer más pruebas",
    "url": "https://www.redaccionmedica.com/innovacion/avances/20261206/aplicar-ia-al-tac-de-pulmon-permite-cribar-cancer-rinon-sin-inyectar-contraste-ni-hacer-mas-pruebas/367798_0.html",
@@ -239,7 +283,7 @@
     "salud",
     "ia"
    ],
-   "score": 12.607,
+   "score": 12.223,
    "also": []
   },
   "aa094c6772": {
@@ -254,7 +298,7 @@
    "topics": [
     "ia"
    ],
-   "score": 10.8,
+   "score": 10.61,
    "also": [
     {
      "source_id": "techcrunch",
@@ -270,36 +314,6 @@
     }
    ]
   },
-  "988db55f10": {
-   "title": "Última hora de la actualidad política, en directo | Feijóo, sobre un Gobierno con Vox: “Una coalición bien acordada da estabilidad a la nación”",
-   "url": "https://elpais.com/espana/2026-12-06/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-06T14:42:44+00:00",
-   "summary": "Sánchez afirma que el futuro Ejecutivo “encuentra un país mucho mejor” que el que él recibió | Armengol reivindica la Constitución como el mayor “éxito colectivo” de España",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/TKHHYUVT7FECPA7KIP76QOFCTE.jpg?auth=a509953a8ae280d7c7a5d7b8015fcf3732f64ed792fa677e980bee064a1c4e21",
-   "topics": [
-    "espana"
-   ],
-   "score": 9.996,
-   "also": []
-  },
-  "ace5b3fbf9": {
-   "title": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
-   "url": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-06T13:38:30+00:00",
-   "summary": "El líder de los 'populares' ha llegado con retraso al Congreso por la cancelación de su vuelo desde A Coruña. El presidente en funciones le ha saludado brevemente y ambos han acordado verse \"un día de estos\" Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965558377425.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 9.708,
-   "also": []
-  },
   "3faf02ef2a": {
    "title": "OpenAI y Anthropic detectan vulnerabilidades criptográficas y refuerzan su seguridad",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRnJpTjRjRGZGeUtMb3V1SXljYkVCandXRjNuQlR1TXJxZmpJOVk4QnpBS2pIUDQyYnFhM3NyVWowX3RITkdJVUJBLTk3Qk41M094QkwxN2hmWDlyWFJhSmdnWkhzclZrY25zOHlxMWJiSHJwOUduVktjMFBDVWltcURoZnlLUGU5NVoxMWRfallsaE9nWlpsSElPY0tVOHc4aTdfYjRZc3JrLXNlX0kya3lsUWlSYU5LWTN2Tm1HQk9fcW5tVUNsRldMY2FOYjJHV3BxTFhvdW56dTMwLXNWMThoS0t0SlE?oc=5",
@@ -312,22 +326,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.866,
-   "also": []
-  },
-  "074408731c": {
-   "title": "Los límites del PP ante Vox: violencia machista, ayudas por arraigo y estabilidad del Gobierno",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/los-limites-del-pp-ante-vox-violencia-machista-ayudas-por-arraigo-y-estabilidad-del-gobierno.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-06T04:30:01+00:00",
-   "summary": "El PP contempla que Abascal quiera quedarse fuera del Ejecutivo aunque haya ministros de Vox y que pida para su partido la cartera de Defensa",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/4RCABW334FDGVIEGIEKLH4DXEQ.jpg?auth=5428f87b023c08ba9f2f6ddcc930caab000bdf334c4a9920ad79d69755f8b915",
-   "topics": [
-    "espana"
-   ],
-   "score": 8.46,
+   "score": 8.571,
    "also": []
   },
   "842c9def47": {
@@ -342,7 +341,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.259,
+   "score": 8.038,
    "also": []
   },
   "c049496f83": {
@@ -358,7 +357,7 @@
     "ia",
     "tech"
    ],
-   "score": 8.146,
+   "score": 7.947,
    "also": []
   },
   "861799de6b": {
@@ -373,7 +372,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.07,
+   "score": 7.93,
    "also": []
   },
   "b38ff78d8a": {
@@ -388,7 +387,22 @@
    "topics": [
     "espana"
    ],
-   "score": 7.731,
+   "score": 7.492,
+   "also": []
+  },
+  "20c75411e7": {
+   "title": "Sánchez empieza a despedirse: reivindica un legado de \"estabilidad\" mientras se alegra en privado por no dejar \"un PSOE roto\"",
+   "url": "https://www.elconfidencial.com/espana/2026-12-06/sanchez-despedida-estabilidad-psoe-roto_4479648/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-06T15:04:00+00:00",
+   "summary": "El socialista hace un positivo balance de su paso por el Gobierno, ignorando los récords de decretos tumbados, la baja productividad de leyes y su incapacidad para agotar cada una de las legislaturas",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/RCzq1rYKX_NGRa-S-x2s2Pxk-PA=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F567%2F844%2F01b%2F56784401b9b7eabb5f99075c770585c7.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.411,
    "also": []
   },
   "1d68fbb1ad": {
@@ -404,22 +418,7 @@
     "negocios",
     "ia"
    ],
-   "score": 7.625,
-   "also": []
-  },
-  "5d36d46d94": {
-   "title": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
-   "url": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-06T13:37:49+00:00",
-   "summary": "Feijóo asegura que los equipos negociadores están comenzando ya a elaborar \"un texto\" con las medidas, pero sin repartir aún los sillones Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965637924338.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 7.376,
+   "score": 7.37,
    "also": []
   },
   "563c512a3b": {
@@ -435,7 +434,22 @@
     "ia",
     "salud"
    ],
-   "score": 7.332,
+   "score": 7.242,
+   "also": []
+  },
+  "5d36d46d94": {
+   "title": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+   "url": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-06T13:37:49+00:00",
+   "summary": "Feijóo asegura que los equipos negociadores están comenzando ya a elaborar \"un texto\" con las medidas, pero sin repartir aún los sillones Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965637924338.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.134,
    "also": []
   },
   "32d1137e5c": {
@@ -450,52 +464,22 @@
    "topics": [
     "espana"
    ],
-   "score": 7.206,
+   "score": 7.03,
    "also": []
   },
-  "4150183f5f": {
-   "title": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/sanchez-garantiza-un-traspaso-ejemplar-y-reivindica-su-legado-a-lo-largo-de-estos-anos-espana-ha-mejorado.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-06T11:48:54+00:00",
-   "summary": "El presidente del Gobierno en funciones reaparece en el Congreso tras dejar la dirección del PSOE para reivindicar sus ocho años y medio en La Moncloa",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/V4DDE4PIMVFXVLI2ZWSUIKZDV4.jpg?auth=de614d1b0a22c796f4287145587a19ff1334239011fc796e8c02dcaccd342c36",
-   "topics": [
-    "espana"
-   ],
-   "score": 7.033,
-   "also": []
-  },
-  "35b8ee6d2b": {
-   "title": "Luis José Escaf, el oftalmólogo que convirtió a Barranquilla en referente de la salud visual",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYlJZUGdOLVlMSEU1SGc3ckxvZDN2cnNvUWJnRklWUks1bXZUdnFSWG1LbWxLeEpudUFPV0s5RHl4QzNwRWpvNmhmb3lhV3BfOHd1b1JnMXBBbHNJUjVJMVlOZXp5Vlh3U0hocDdfcTFjYURRZE03eFNyWDRXRWYxNUR1c3c3eHMxbi1GaVg4d3RWTmZCNjlrZzZ6VVhPeWdud0d2ZkhfY3NRd0p4T0daaFRWNzRjeVExRlZpVU93MGZlWnlKRWl4dl9NZ2tIc0RjY2hTMTJfeGxYbmpwcnFQUUhnX1cwRGQzZ0ljbFdUaVBfdTZjVEVKQS00VHhGR0ZWVEZkQjJB0gGaAkFVX3lxTE8zUEhWdFlzUlhhSmVfVm5xNEQzU1Z6eVJreU1heEg0TlhjeHdGTFloTk9SZXY4RFk5NGhNRi1iWk5uT2JvVzNlcE1WVXd2UEJVcFF5Q1VlN3ljSW9MVzV1VWptX2NKLWVaUXVVb0hHUXBOLUhYeko5TXl6bFo1RmxBVzVvWVVfdUR6ZmlmWmdCYlJwTmhYb2lGU29Bb0Jna3JyRDhpTmY5NmYyS1A1Qko5ZzFKVDl2Tzlkakd2Q0FxRjFMbHVxZEQ0S2tnaU1vdXQtV3FzUE5XMFkwT3dWWU95Y255Ty1NOGExRWdFQ2h4U1V0RHdFVVhudDVOXzFEUWR5MHhuYkQ2UGpuT2JNd0h4T09DVU40N3llQQ?oc=5",
-   "source": "EL PAÍS",
-   "source_id": "optica_es",
-   "published": "2026-12-06T09:30:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 6.992,
-   "also": []
-  },
-  "34ba03a507": {
-   "title": "Felipe, el estudiante de Medicina que superó un cáncer de niño: \"Es más fácil acercarse al miedo\"",
-   "url": "https://www.redaccionmedica.com/formacion/estudiantes/20261206/felipe-el-estudiante-de-medicina-que-descubrio-su-vocacion-tras-un-cancer-infantil-es-mas-facil-acercarse-al-miedo-cuando-ya-lo-has-pasado/367295_0.html",
+  "30b2237de0": {
+   "title": "El ICO reservará antes de Navidad dos sillas para los pacientes en su segundo centro oncológico integral",
+   "url": "https://www.redaccionmedica.com/autonomias/catalunya/20261206/el-ico-reservara-antes-de-navidad-dos-sillas-para-los-pacientes-en-su-segundo-centro-oncologico-integral/367251_0.html",
    "source": "Redacción Médica",
    "source_id": "redaccionmedica",
-   "published": "2026-12-06T04:00:00+00:00",
-   "summary": "Tras superar un linfoma de células T en estadio 3 diagnosticado con 12 años, Felipe cursa cuarto de Medicina en la Universidad Autónoma de Barcelona con la mirada puesta en la Oncología Infantil. \"Quiero devolver a los pacientes pediátricos el apoyo que a mí me salvó la vida\", afirma Y además: Paula , la alumna que \"temblaba\" al ver una bata blanca y que hoy estudia Medicina: \" Quiero devolverle todo lo que ha hecho…",
+   "published": "2026-12-06T15:20:26+00:00",
+   "summary": "La institución aspira en 2028 a tener aprobado su otro Comprehensive Cancer Center, el NordCat Y además: El ICO valora incorporar a oncólogos junior en la toma de decisiones",
    "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161008.jpg?p=c:947:534:nowe:0:348/w:1706/h:960&h=4W9_mDmq",
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/160991.jpg?p=g:fp:0.47:0.29/w:1706/h:960&h=6QlTlENl",
    "topics": [
     "salud"
    ],
-   "score": 6.98,
+   "score": 6.877,
    "also": []
   },
   "2309aedf0d": {
@@ -510,7 +494,52 @@
    "topics": [
     "espana"
    ],
-   "score": 6.958,
+   "score": 6.826,
+   "also": []
+  },
+  "4150183f5f": {
+   "title": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/sanchez-garantiza-un-traspaso-ejemplar-y-reivindica-su-legado-a-lo-largo-de-estos-anos-espana-ha-mejorado.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-06T11:48:54+00:00",
+   "summary": "El presidente del Gobierno en funciones reaparece en el Congreso tras dejar la dirección del PSOE para reivindicar sus ocho años y medio en La Moncloa",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/V4DDE4PIMVFXVLI2ZWSUIKZDV4.jpg?auth=de614d1b0a22c796f4287145587a19ff1334239011fc796e8c02dcaccd342c36",
+   "topics": [
+    "espana"
+   ],
+   "score": 6.814,
+   "also": []
+  },
+  "34ba03a507": {
+   "title": "Felipe, el estudiante de Medicina que superó un cáncer de niño: \"Es más fácil acercarse al miedo\"",
+   "url": "https://www.redaccionmedica.com/formacion/estudiantes/20261206/felipe-el-estudiante-de-medicina-que-descubrio-su-vocacion-tras-un-cancer-infantil-es-mas-facil-acercarse-al-miedo-cuando-ya-lo-has-pasado/367295_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-06T04:00:00+00:00",
+   "summary": "Tras superar un linfoma de células T en estadio 3 diagnosticado con 12 años, Felipe cursa cuarto de Medicina en la Universidad Autónoma de Barcelona con la mirada puesta en la Oncología Infantil. \"Quiero devolver a los pacientes pediátricos el apoyo que a mí me salvó la vida\", afirma Y además: Paula , la alumna que \"temblaba\" al ver una bata blanca y que hoy estudia Medicina: \" Quiero devolverle todo lo que ha hecho…",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161008.jpg?p=c:947:534:nowe:0:348/w:1706/h:960&h=4W9_mDmq",
+   "topics": [
+    "salud"
+   ],
+   "score": 6.812,
+   "also": []
+  },
+  "35b8ee6d2b": {
+   "title": "Luis José Escaf, el oftalmólogo que convirtió a Barranquilla en referente de la salud visual",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYlJZUGdOLVlMSEU1SGc3ckxvZDN2cnNvUWJnRklWUks1bXZUdnFSWG1LbWxLeEpudUFPV0s5RHl4QzNwRWpvNmhmb3lhV3BfOHd1b1JnMXBBbHNJUjVJMVlOZXp5Vlh3U0hocDdfcTFjYURRZE03eFNyWDRXRWYxNUR1c3c3eHMxbi1GaVg4d3RWTmZCNjlrZzZ6VVhPeWdud0d2ZkhfY3NRd0p4T0daaFRWNzRjeVExRlZpVU93MGZlWnlKRWl4dl9NZ2tIc0RjY2hTMTJfeGxYbmpwcnFQUUhnX1cwRGQzZ0ljbFdUaVBfdTZjVEVKQS00VHhGR0ZWVEZkQjJB0gGaAkFVX3lxTE8zUEhWdFlzUlhhSmVfVm5xNEQzU1Z6eVJreU1heEg0TlhjeHdGTFloTk9SZXY4RFk5NGhNRi1iWk5uT2JvVzNlcE1WVXd2UEJVcFF5Q1VlN3ljSW9MVzV1VWptX2NKLWVaUXVVb0hHUXBOLUhYeko5TXl6bFo1RmxBVzVvWVVfdUR6ZmlmWmdCYlJwTmhYb2lGU29Bb0Jna3JyRDhpTmY5NmYyS1A1Qko5ZzFKVDl2Tzlkakd2Q0FxRjFMbHVxZEQ0S2tnaU1vdXQtV3FzUE5XMFkwT3dWWU95Y255Ty1NOGExRWdFQ2h4U1V0RHdFVVhudDVOXzFEUWR5MHhuYkQ2UGpuT2JNd0h4T09DVU40N3llQQ?oc=5",
+   "source": "EL PAÍS",
+   "source_id": "optica_es",
+   "published": "2026-12-06T09:30:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 6.79,
    "also": []
   },
   "7f37d3e598": {
@@ -526,7 +555,7 @@
     "ia",
     "salud"
    ],
-   "score": 6.604,
+   "score": 6.428,
    "also": []
   },
   "c742064901": {
@@ -541,7 +570,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.346,
+   "score": 6.153,
    "also": []
   },
   "ecc40179e4": {
@@ -556,7 +585,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.267,
+   "score": 6.113,
    "also": []
   },
   "b974ec942b": {
@@ -571,24 +600,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.204,
-   "also": []
-  },
-  "6fab155cb0": {
-   "title": "Global AI/ML Medical Device Market Opportunities and Strategies to 2035 Featuring Siemens Healthineers, GE HealthCare, Philips and Tempus AI",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XSmxKeXhPbmVuRVNtN1MtcW8yQnpubTBXV2JPWkJ5VTFIMVJ2MmY3TC1MeE15dDJKSmJoYzg1dkhVeDNFTk52bXpMaURUYXZPNmpuVUhBWFhZVENLRHc5OWx3?oc=5",
-   "source": "Supply Chain Digital",
-   "source_id": "medtech_search",
-   "published": "2026-12-04T14:55:41+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "ia",
-    "salud"
-   ],
-   "score": 6.201,
+   "score": 6.055,
    "also": []
   },
   "c21b3fc6a9": {
@@ -603,22 +615,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.879,
-   "also": []
-  },
-  "6f8a3b8b69": {
-   "title": "El mercado da por hecha una subida de tipos de la Fed al 4,25% por la inflación persistente",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX01JcUVtZ3pYdWVEYjVaanNuNGNVM3duNGJCZTlyNTJzLURRSEJaTnpNNlp6NkZZaFhoZERwTnJTeV82NzBYM052U3pqNDJyRDc4SHZRaTY3VnpSaG53TEJTNzRMOEk4NmNBM1dJZHhaNTFydVpHd1lJeFdkMjdsc3hYSTRVSVRXRFpkbFkyM2FudXhZZUlOZ0NHQk5BOHZ2YVNHcjBVYThRckp6ODA2YmliM0FxWnhtaEd2dThWQzNRZktpa2E2NTdfbkhLa2hPUjNlTHRqaWJYdDNBRDI2VHE4UTh1NmViUkJR?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-06T13:45:36+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 5.843,
+   "score": 5.853,
    "also": []
   },
   "e36ef3eaa5": {
@@ -634,7 +631,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.83,
+   "score": 5.664,
    "also": []
   },
   "280dec5040": {
@@ -649,7 +646,37 @@
    "topics": [
     "salud"
    ],
-   "score": 5.78,
+   "score": 5.659,
+   "also": []
+  },
+  "6f8a3b8b69": {
+   "title": "El mercado da por hecha una subida de tipos de la Fed al 4,25% por la inflación persistente",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX01JcUVtZ3pYdWVEYjVaanNuNGNVM3duNGJCZTlyNTJzLURRSEJaTnpNNlp6NkZZaFhoZERwTnJTeV82NzBYM052U3pqNDJyRDc4SHZRaTY3VnpSaG53TEJTNzRMOEk4NmNBM1dJZHhaNTFydVpHd1lJeFdkMjdsc3hYSTRVSVRXRFpkbFkyM2FudXhZZUlOZ0NHQk5BOHZ2YVNHcjBVYThRckp6ODA2YmliM0FxWnhtaEd2dThWQzNRZktpa2E2NTdfbkhLa2hPUjNlTHRqaWJYdDNBRDI2VHE4UTh1NmViUkJR?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-06T13:45:36+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 5.651,
+   "also": []
+  },
+  "5af228b164": {
+   "title": "Los médicos canarios aplazan su huelga tras desbloquearse la negociación con Sanidad",
+   "url": "https://www.redaccionmedica.com/autonomias/20261205/los-medicos-canarios-aplazan-su-huelga-tras-desbloquearse-la-negociacion-con-sanidad/367817_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-05T14:45:25+00:00",
+   "summary": "CESM Canarias y SEMCA suspenden el paro previsto para el 7 de diciembre tras recibir garantías de que los 180 millones pactados se destinarán a las mejoras reclamadas por los facultativos Y además : Los médicos canarios levantan su huelga tras garantizarse una inversión de 180 millones",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/147802.jpg?p=w:1706/h:960&h=DV4nypEw",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.608,
    "also": []
   },
   "4563319eb4": {
@@ -665,7 +692,7 @@
     "ia",
     "negocios"
    ],
-   "score": 5.738,
+   "score": 5.597,
    "also": []
   },
   "c32fd22448": {
@@ -680,46 +707,8 @@
    "topics": [
     "espana"
    ],
-   "score": 5.721,
+   "score": 5.537,
    "also": []
-  },
-  "5af228b164": {
-   "title": "Los médicos canarios aplazan su huelga tras desbloquearse la negociación con Sanidad",
-   "url": "https://www.redaccionmedica.com/autonomias/20261205/los-medicos-canarios-aplazan-su-huelga-tras-desbloquearse-la-negociacion-con-sanidad/367817_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-05T14:45:25+00:00",
-   "summary": "CESM Canarias y SEMCA suspenden el paro previsto para el 7 de diciembre tras recibir garantías de que los 180 millones pactados se destinarán a las mejoras reclamadas por los facultativos Y además : Los médicos canarios levantan su huelga tras garantizarse una inversión de 180 millones",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/147802.jpg?p=w:1706/h:960&h=DV4nypEw",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.688,
-   "also": []
-  },
-  "a03dd2d1cc": {
-   "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
-   "url": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-04T09:36:56+00:00",
-   "summary": "Leerink analysts see Seismiq 4CE as “a potentially underappreciated source of upside” for Boston Scientific.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/M2nK3_tUp7Ka2omxUTGCzdR2lDmI7Wn7yx22dgbESpw/g:nowe:0:0/c:1500:847/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Cb3N0b25fU2NpZW50aWZpY19TRUlTTUlRXzRDRV9Db3JvbmFyeV9JbnRyYXZhc2N1bGFyX0xpdGhvdHJpcHN5X0NhdGhldGVyLmpwZw==.webp",
-   "topics": [
-    "medtech",
-    "pharma"
-   ],
-   "score": 5.656,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "MedTech Dive",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEJkOGRlUG1UejZNeHhQUjZMZ2p1SGVjZThENlAwQW1qcGk4VXA1cmk3QmIxdy1HSEQyMjJrOU54dUQ0T0FSQVBRcFFoS2NCNTRGMW9HbGpkTXhJZl9xVG03ZmdGMTNfdHpDRzRrSUdKU1BDMUE2NzYyZU9ZR2t2VmVRelBnLUJKX284R0ZuZmdfVV9BcFNrZ2NyS1pXYXVXWnN2YXpfZHVFdFVrZlE?oc=5",
-     "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J"
-    }
-   ]
   },
   "7575c96041": {
    "title": "Q3 AI Bubble Update: The AI Build-Out Has Started Running On Borrowed Money",
@@ -735,30 +724,8 @@
     "tech",
     "marketing"
    ],
-   "score": 5.233,
+   "score": 5.21,
    "also": []
-  },
-  "d3c0e2c3bf": {
-   "title": "Tenpoint Therapeutics and Apotex Ink Licensing Deal to Commercialize Yuvezzi Presbyopia Treatment in Canada",
-   "url": "http://www.visionmonday.com/business/article/tenpoint-therapeutics-and-apotex-ink-licensing-deal-to-commercialize-yuvezzi-presbyopia-treatment-in-canada/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-04T05:21:00+00:00",
-   "summary": "TORONTO and SEATTLE— Tenpoint Therapeutics, Ltd. and Apotex Health Corp. (TSX: APTX) announced an exclusive licensing agreement for Yuvezzi (carbachol and brimonidine tartrate ophthalmic solution) 2.75%/0.1%.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 5.206,
-   "also": [
-    {
-     "source_id": "optometrytimes",
-     "source": "Optometry Times",
-     "url": "https://www.optometrytimes.com/view/apotex-to-commercialize-yuvezzi-presbyopia-drop-in-canada",
-     "title": "Apotex to commercialize Yuvezzi presbyopia drop in Canada"
-    }
-   ]
   },
   "2a95b03e24": {
    "title": "Pampa Energía comienza a construir una planta de fertilizantes de 2.500 millones que promete implicar a Santander y BBVA",
@@ -772,22 +739,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 5.171,
-   "also": []
-  },
-  "f7b4ea3443": {
-   "title": "Seis personas, trasladadas anoche al Hospital de Calahorra tras una colisión entre cinco vehículos en la N-232",
-   "url": "https://www.elconfidencial.com/espana/2026-12-06/heridos-colision-multiple-calahorra-1tna-1tps_4479544/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-06T08:47:00+00:00",
-   "summary": "El suceso se produjo sobre las 19.04 horas en el punto kilométrico 362 y movilizó a Guardia Civil, bomberos, sanitarios y personal de carreteras",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/cG2YfAiHMknnr3cMN3epRPXn_a0=/0x0:930x548/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fea0%2F429%2Fd7c%2Fea0429d7c5c6bc565cb16e014604d5d6.jpg",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.157,
+   "score": 5.045,
    "also": []
   },
   "d656d2e9df": {
@@ -803,7 +755,22 @@
     "ia",
     "tech"
    ],
-   "score": 5.125,
+   "score": 5.018,
+   "also": []
+  },
+  "f7b4ea3443": {
+   "title": "Seis personas, trasladadas anoche al Hospital de Calahorra tras una colisión entre cinco vehículos en la N-232",
+   "url": "https://www.elconfidencial.com/espana/2026-12-06/heridos-colision-multiple-calahorra-1tna-1tps_4479544/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-06T08:47:00+00:00",
+   "summary": "El suceso se produjo sobre las 19.04 horas en el punto kilométrico 362 y movilizó a Guardia Civil, bomberos, sanitarios y personal de carreteras",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/cG2YfAiHMknnr3cMN3epRPXn_a0=/0x0:930x548/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fea0%2F429%2Fd7c%2Fea0429d7c5c6bc565cb16e014604d5d6.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.011,
    "also": []
   },
   "47584e8bd6": {
@@ -818,7 +785,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.06,
+   "score": 4.989,
    "also": []
   },
   "4cc5ee977b": {
@@ -834,22 +801,7 @@
     "ia",
     "economia"
    ],
-   "score": 5.004,
-   "also": []
-  },
-  "5bee291712": {
-   "title": "Un incendio calcina por completo una vivienda de madera en Piloña (Asturias) sin causar heridos",
-   "url": "https://www.elconfidencial.com/espana/2026-12-06/incendio-vivienda-miyares-pilona-1tna-1tps_4479643/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-06T14:06:00+00:00",
-   "summary": "Las llamas destruyeron por completo la casa y obligaron a desplegar efectivos de varios parques, aunque no hubo personas afectadas",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/n_yCWyJy6oEk-eO6jNGKCNXuFeE=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff47%2Fd8c%2Fcfb%2Ff47d8ccfb52cc45819fee0fc303bf8ea.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.915,
+   "score": 4.843,
    "also": []
   },
   "bcc4c26ab5": {
@@ -864,8 +816,45 @@
    "topics": [
     "optica"
    ],
-   "score": 4.813,
+   "score": 4.758,
    "also": []
+  },
+  "5bee291712": {
+   "title": "Un incendio calcina por completo una vivienda de madera en Piloña (Asturias) sin causar heridos",
+   "url": "https://www.elconfidencial.com/espana/2026-12-06/incendio-vivienda-miyares-pilona-1tna-1tps_4479643/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-06T14:06:00+00:00",
+   "summary": "Las llamas destruyeron por completo la casa y obligaron a desplegar efectivos de varios parques, aunque no hubo personas afectadas",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/n_yCWyJy6oEk-eO6jNGKCNXuFeE=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff47%2Fd8c%2Fcfb%2Ff47d8ccfb52cc45819fee0fc303bf8ea.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.751,
+   "also": []
+  },
+  "14b69347dc": {
+   "title": "Apotex to commercialize Yuvezzi presbyopia drop in Canada",
+   "url": "https://www.optometrytimes.com/view/apotex-to-commercialize-yuvezzi-presbyopia-drop-in-canada",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-04T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.737,
+   "also": [
+    {
+     "source_id": "visionmonday",
+     "source": "Vision Monday",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYURzQjc2SGdfQzdheXFwSHpTeldDZG9mV1lUY090M0lPajRrSldWTDJTdElUOWsxcUE3TWJrdUphSWppN3JLT0k0YWxMd1FxZHFhQ2x0OTZkakZ1d3ZsWGYtXzlIMXZXbEcycEFUd0Z2VGtJTXNzMEF4SGoxYVExZEV6MTdJWkl4VmUtWVdpTjdmRFpJeFNWeDdRRVNJR1kyMFRCN19fdS02eHA2REktS0FaNWtod3U2SnhVV2otLUdNdjAzNlhBWUZUQ3RIV3d1T3ZLVDJ1WFVncFRXXzhEVjNrdUxMcl9yV0E?oc=5",
+     "title": "Tenpoint Therapeutics and Apotex Ink Licensing Deal to Commercialize Yuvezzi Presbyopia Treatment in Canada"
+    }
+   ]
   },
   "bae5502e53": {
    "title": "Feijóo habría ofrecido a VOX una vicepresidencia y cuatro ministerios en el futuro Gobierno",
@@ -879,23 +868,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.769,
-   "also": []
-  },
-  "120d40664a": {
-   "title": "Chipmakers seek to reduce dependence on Nvidia",
-   "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-06T05:00:06+00:00",
-   "summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "ia"
-   ],
-   "score": 4.689,
+   "score": 4.609,
    "also": []
   },
   "4ab270266e": {
@@ -912,7 +885,23 @@
     "tech",
     "marketing"
    ],
-   "score": 4.592,
+   "score": 4.572,
+   "also": []
+  },
+  "120d40664a": {
+   "title": "Chipmakers seek to reduce dependence on Nvidia",
+   "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-06T05:00:06+00:00",
+   "summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech",
+    "ia"
+   ],
+   "score": 4.572,
    "also": []
   },
   "c93ddc4e56": {
@@ -928,7 +917,7 @@
     "negocios",
     "medtech"
    ],
-   "score": 4.581,
+   "score": 4.51,
    "also": []
   },
   "101110de13": {
@@ -943,7 +932,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.501,
+   "score": 4.386,
    "also": []
   },
   "817d7f71e2": {
@@ -958,22 +947,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.407,
-   "also": []
-  },
-  "0cdc5ac35a": {
-   "title": "El responsable del organismo de ciberseguridad del CNI: “La red eléctrica, el control de aguas y cualquier servicio pueden ser atacados”",
-   "url": "https://elpais.com/espana/2026-12-06/el-responsable-del-organismo-de-ciberseguridad-del-cni-la-red-electrica-el-control-de-aguas-y-cualquier-servicio-pueden-ser-atacados.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-06T04:30:01+00:00",
-   "summary": "Javier Candau, al frente del Centro Criptológico Nacional (CCN), pide a las empresas un cambio de mentalidad para combatir las nuevas amenazas del ciberespacio",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/2N2RZ5T7X5CQ5A2Q4UPI7FHXSE.jpg?auth=5806c4ad504ef12c78bfc84c3f21ba24ae12ca7289657e73c1ac96f5ccfd419e",
-   "topics": [
-    "tech"
-   ],
-   "score": 4.387,
+   "score": 4.379,
    "also": []
   },
   "31e84cd309": {
@@ -988,7 +962,37 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.304,
+   "score": 4.284,
+   "also": []
+  },
+  "0cdc5ac35a": {
+   "title": "El responsable del organismo de ciberseguridad del CNI: “La red eléctrica, el control de aguas y cualquier servicio pueden ser atacados”",
+   "url": "https://elpais.com/espana/2026-12-06/el-responsable-del-organismo-de-ciberseguridad-del-cni-la-red-electrica-el-control-de-aguas-y-cualquier-servicio-pueden-ser-atacados.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-06T04:30:01+00:00",
+   "summary": "Javier Candau, al frente del Centro Criptológico Nacional (CCN), pide a las empresas un cambio de mentalidad para combatir las nuevas amenazas del ciberespacio",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/2N2RZ5T7X5CQ5A2Q4UPI7FHXSE.jpg?auth=5806c4ad504ef12c78bfc84c3f21ba24ae12ca7289657e73c1ac96f5ccfd419e",
+   "topics": [
+    "tech"
+   ],
+   "score": 4.279,
+   "also": []
+  },
+  "0ff3a10710": {
+   "title": "No es una caída de influencers, sino una transformación del sector: nuevos retos y tendencias",
+   "url": "https://www.marketingdirecto.com/especiales/enamorando-al-consumidor/influencer-marketing-creadores-contenido-autenticidad",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-05T11:00:00+00:00",
+   "summary": "En Enamorando al Consumidor 2026 debaten expertos en influencer marketing de FiftyKey, Leroy Merlin, Bifrutas, Kolsquare, Somos Experiences y Miniso. La entrada No es una caída de influencers, sino una transformación del sector: nuevos retos y tendencias se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 4.199,
    "also": []
   },
   "2ccc47bcc2": {
@@ -1004,22 +1008,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.272,
-   "also": []
-  },
-  "0ff3a10710": {
-   "title": "No es una caída de influencers, sino una transformación del sector: nuevos retos y tendencias",
-   "url": "https://www.marketingdirecto.com/especiales/enamorando-al-consumidor/influencer-marketing-creadores-contenido-autenticidad",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-05T11:00:00+00:00",
-   "summary": "En Enamorando al Consumidor 2026 debaten expertos en influencer marketing de FiftyKey, Leroy Merlin, Bifrutas, Kolsquare, Somos Experiences y Miniso. La entrada No es una caída de influencers, sino una transformación del sector: nuevos retos y tendencias se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 4.25,
+   "score": 4.158,
    "also": []
   },
   "8eb56b41ab": {
@@ -1035,23 +1024,7 @@
     "ia",
     "negocios"
    ],
-   "score": 4.185,
-   "also": []
-  },
-  "182a4049ee": {
-   "title": "El bitcóin acumula una caída del entorno al 40 % en el año afectado por la Fed y la IA",
-   "url": "https://www.elconfidencial.com/economia/2026-12-05/bitcoin-caida-computacion-cuantica-1tps_4479368/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-05T08:59:00+00:00",
-   "summary": "La principal criptomoneda afronta un año negro, lastrada por los tipos de interés, las dudas sobre la inteligencia artificial y las alertas de seguridad cuántica",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/YLfpnZCL6P8IVoqOF5Crv4GM-Xg=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F923%2F5b0%2Ffaf%2F9235b0faf7a29e8546b05accb3d9928c.jpg",
-   "topics": [
-    "ia",
-    "economia"
-   ],
-   "score": 4.171,
+   "score": 4.082,
    "also": []
   },
   "ae11c998fb": {
@@ -1067,7 +1040,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.077,
+   "score": 4.075,
    "also": []
   },
   "408e276831": {
@@ -1083,7 +1056,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.077,
+   "score": 4.075,
    "also": []
   },
   "9a9d875319": {
@@ -1099,7 +1072,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.077,
+   "score": 4.075,
    "also": []
   },
   "457a41e35e": {
@@ -1115,7 +1088,7 @@
     "pharma",
     "optica"
    ],
-   "score": 4.063,
+   "score": 4.041,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -1137,39 +1110,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.056,
-   "also": []
-  },
-  "1543c34ce2": {
-   "title": "Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX01RZVk5M0tVNXpZSXBWUHJyekh5c0s0ZXlWakN2WXJCWkRiUlZUejBEd0VDQTNJWHlQNFVxMW11dVo0QTRMZ2N5bzlmb0c2dnhKZE5lX2l5d2ZPUVhwdmRYZHZJVmRfWWNaZVVWekljdFRkY1BOblRJVWs1MWhQUTRGVFVzWjN2ZmRmOFlvdEQ5ZlN3VGdadFRQSExiUXZscFNRY0g5VXFzUmFFNlgzX2NR?oc=5",
-   "source": "Fierce Pharma (marketing)",
-   "source_id": "fiercepharma",
-   "published": "2026-12-04T14:45:44+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "pharma"
-   ],
-   "score": 3.877,
-   "also": []
-  },
-  "cbe7d53b62": {
-   "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc095NnlLdjFMSUJUN09ULVdlWTZkUUFpQVYyMW1VYXpONVNVNmV4TjY5UllTVUxrOGoxSi1GWHRONy1TTnNQcVh1cTNQbG5ULTlaTEcyUzRCNmc3UWxoaWVjNmxSelQta3RXeDhDU29tNmVDYlhhWXlYRWtmcHV5am4tR1lxZThDUmdlREtqQllzVGpoMXg3OWJLZU54bTNJYzh4aXJ1aTJkWVdTdjZzR0JUTmEtSnY0Rzl2LTEyZTFzZVNoQ2F4MA?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-06T09:11:50+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "marketing"
-   ],
-   "score": 3.775,
+   "score": 3.931,
    "also": []
   },
   "d51a6ff194": {
@@ -1185,23 +1126,7 @@
     "medtech",
     "optica"
    ],
-   "score": 3.709,
-   "also": []
-  },
-  "a9ddf9c74a": {
-   "title": "Cascade Prodrug Tags Veteran Ophthalmology Leader Stephen From as CEO",
-   "url": "http://www.visionmonday.com/eyecare/article/cascade-prodrug-tags-veteran-ophthalmology-leader-stephen-from-as-ceo/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-04T05:18:00+00:00",
-   "summary": "EUGENE, Ore.— Cascade Prodrug Inc. , a biotechnology company developing a paradigm-shifting antiangiogenic prodrug for ophthalmic diseases, has announced the appointment of veteran ophthalmology leader Stephen From as CEO and a member of its board of directors.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica",
-    "negocios"
-   ],
-   "score": 3.696,
+   "score": 3.704,
    "also": []
   },
   "c514659e19": {
@@ -1216,23 +1141,23 @@
    "topics": [
     "optica"
    ],
-   "score": 3.674,
+   "score": 3.669,
    "also": []
   },
-  "2a7d672905": {
-   "title": "University of Cape Town secures licence for medical device manufacturing, revolutionising local healthcare innovation",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55d0VkUl81ZkZHWC12Ynk1eW1ZWkJrREVyQU1LazQ0azY5NDVYWWlzV1g1QTNkM0h5azhFQlhyRHQtNHF5TmFuaWEyRWFub3pQQXVSUkxHZG5iSU1TN3VwVWx1NA?oc=5",
-   "source": "weekendargus.co.za",
-   "source_id": "medtech_search",
-   "published": "2026-12-05T22:55:54+00:00",
+  "cbe7d53b62": {
+   "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc095NnlLdjFMSUJUN09ULVdlWTZkUUFpQVYyMW1VYXpONVNVNmV4TjY5UllTVUxrOGoxSi1GWHRONy1TTnNQcVh1cTNQbG5ULTlaTEcyUzRCNmc3UWxoaWVjNmxSelQta3RXeDhDU29tNmVDYlhhWXlYRWtmcHV5am4tR1lxZThDUmdlREtqQllzVGpoMXg3OWJLZU54bTNJYzh4aXJ1aTJkWVdTdjZzR0JUTmEtSnY0Rzl2LTEyZTFzZVNoQ2F4MA?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-06T09:11:50+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "medtech",
-    "salud"
+    "tech",
+    "marketing"
    ],
-   "score": 3.664,
+   "score": 3.667,
    "also": []
   },
   "b4be6a1cdb": {
@@ -1249,7 +1174,23 @@
     "tech",
     "marketing"
    ],
-   "score": 3.645,
+   "score": 3.638,
+   "also": []
+  },
+  "a03dd2d1cc": {
+   "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
+   "url": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
+   "source": "MedTech Dive",
+   "source_id": "medtechdive",
+   "published": "2026-12-04T09:36:56+00:00",
+   "summary": "Leerink analysts see Seismiq 4CE as “a potentially underappreciated source of upside” for Boston Scientific.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/M2nK3_tUp7Ka2omxUTGCzdR2lDmI7Wn7yx22dgbESpw/g:nowe:0:0/c:1500:847/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Cb3N0b25fU2NpZW50aWZpY19TRUlTTUlRXzRDRV9Db3JvbmFyeV9JbnRyYXZhc2N1bGFyX0xpdGhvdHJpcHN5X0NhdGhldGVyLmpwZw==.webp",
+   "topics": [
+    "medtech",
+    "pharma"
+   ],
+   "score": 3.54,
    "also": []
   },
   "50b1445434": {
@@ -1266,7 +1207,23 @@
     "tech",
     "pharma"
    ],
-   "score": 3.561,
+   "score": 3.522,
+   "also": []
+  },
+  "054947b3dd": {
+   "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
+   "url": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+   "source": "MedTech Dive",
+   "source_id": "medtechdive",
+   "published": "2026-12-03T21:00:33+00:00",
+   "summary": "The continuous glucose monitor coverage proposal is more restrictive than investors had hoped, analysts wrote, leading to a selloff of Dexcom and Abbott stocks.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/BmE9ItavOTNSO-kMd9Dg7VvyW5oJlTnTvFTTtUz7yks/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUFA4MEVNLmpwZw==.webp",
+   "topics": [
+    "medtech",
+    "salud"
+   ],
+   "score": 3.457,
    "also": []
   },
   "a61b1ab15d": {
@@ -1283,23 +1240,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 3.465,
-   "also": []
-  },
-  "054947b3dd": {
-   "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
-   "url": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-03T21:00:33+00:00",
-   "summary": "The continuous glucose monitor coverage proposal is more restrictive than investors had hoped, analysts wrote, leading to a selloff of Dexcom and Abbott stocks.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/BmE9ItavOTNSO-kMd9Dg7VvyW5oJlTnTvFTTtUz7yks/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUFA4MEVNLmpwZw==.webp",
-   "topics": [
-    "medtech",
-    "salud"
-   ],
-   "score": 3.463,
+   "score": 3.428,
    "also": []
   },
   "7c317707b3": {
@@ -1314,22 +1255,23 @@
    "topics": [
     "optica"
    ],
-   "score": 3.437,
+   "score": 3.418,
    "also": []
   },
-  "ec9c1f2280": {
-   "title": "Galicia se pone las pilas: un chip adherido a la avispa velutina para localizar su nido",
-   "url": "https://www.elconfidencial.com/tecnologia/2026-12-06/galicia-pone-pilas-chip-adherido-avispa-velutina-localizar-nido-1qrt_4479571/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-06T12:59:00+00:00",
-   "summary": "Esta nueva tecnología permite hacer un seguimiento más preciso y controlado del número de ejemplares de este insecto en la comunidad autónoma",
+  "006be57677": {
+   "title": "Los fármacos para la IC también pueden mejorar la función de las válvulas cardíacas",
+   "url": "https://www.diariomedico.com/medicina/cardiologia/farmacos-ic-tambien-mejorar-funcion-valvulas-cardiacas.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-06T15:00:00+00:00",
+   "summary": "Cardiología raquelserrano Congreso EACVI 2026 El tratamiento con inhibidores del cotransportador de sodio-glucosa 2 (SGLT2) produce cambios positivos en las cuatro cavidades y válvulas cardíacas , según los resultados presentados hoy en EACVI 2026 , encuentro anual de imagen cardiovascular organizado por la Asociación Europea de Imagen Cardiovascular (ESC) , que se está celebrando en Milán, Italia, lo que abre paso…",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/hMeUa8LF6cletRInjXY4bdq4d_Y=/0x0:2272x1490/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff88%2F035%2F714%2Ff8803571417ba3314006747fe60dcea3.jpg",
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/valvula_cardiaca_0.jpg",
    "topics": [
-    "tech"
+    "pharma",
+    "salud"
    ],
-   "score": 3.434,
+   "score": 3.407,
    "also": []
   },
   "41583827eb": {
@@ -1344,22 +1286,68 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.408,
+   "score": 3.356,
    "also": []
   },
-  "734550fc5a": {
-   "title": "Repealing Big Beautiful Bill’s healthcare provisions would cost $2T, conservative think tank warns",
-   "url": "https://www.healthcaredive.com/news/repealing-big-beautiful-bills-healthcare-provisions-would-cost-2t-conser/876418/",
-   "source": "Healthcare Dive",
-   "source_id": "healthcaredive",
-   "published": "2026-12-04T15:02:34+00:00",
-   "summary": "Democrats want to undo the reconciliation law's healthcare provisions. But the Paragon Health Institute says a repeal would balloon federal spending, hike up premiums and benefit powerful hospitals and insurers.",
+  "ec9c1f2280": {
+   "title": "Galicia se pone las pilas: un chip adherido a la avispa velutina para localizar su nido",
+   "url": "https://www.elconfidencial.com/tecnologia/2026-12-06/galicia-pone-pilas-chip-adherido-avispa-velutina-localizar-nido-1qrt_4479571/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-06T12:59:00+00:00",
+   "summary": "Esta nueva tecnología permite hacer un seguimiento más preciso y controlado del número de ejemplares de este insecto en la comunidad autónoma",
    "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/Ir1pL8NCr7hMXm3LvW27DfvqDfOKMpdLm-QCXAgwLME/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjIyODgwNjkyX3VNSFNzRTYuanBn.webp",
+   "image": "https://images.ecestaticos.com/hMeUa8LF6cletRInjXY4bdq4d_Y=/0x0:2272x1490/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff88%2F035%2F714%2Ff8803571417ba3314006747fe60dcea3.jpg",
    "topics": [
-    "salud"
+    "tech"
    ],
-   "score": 3.373,
+   "score": 3.323,
+   "also": []
+  },
+  "0b1da3ede6": {
+   "title": "Ucrania admite que puede perder miles de empleos por los nuevos requisitos a las empresas críticas",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObmlYWmx2cXljT0U2TGJtSWozLVZucnh1eUlaTE9LbVFxd1pqaTNUUlBIX01yRDFmd09hVUw0Qk9iOTRpTjhEWDhNMDVfVXZBaHdqN0hadmRkRThTRkFwQ1ZFdnVOZ29PWmJrTWQ0SWNBOGxzUklmdncxWU94T19ET1NzUTU3VmhTWE9sdWJFbjRwUld3T1hxcWxJcmZYUy1JWTljU3pnX2RTX21lQ2RtS2duMGxNVUIxTHlldWI1NjcxQ3g5UUVYRTBSV3J0TldJeWh0NWdqZEx1MXVWNlF1Q3ZQTkJWdnJ1dzY2enJleE9WVURxQl9v?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-06T15:39:44+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 3.271,
+   "also": []
+  },
+  "5df7f00210": {
+   "title": "South Africa's Transnet declares force majeure after cybersecurity incident",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-06T12:09:03+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 3.255,
+   "also": []
+  },
+  "82e8de9ede": {
+   "title": "More Spending, More AI: The Holiday Retail Forecast and What It Means for Eyewear",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQakF0SHhHY3hwd0NrdjM0NklPUGk3SkdJcEVMRWFEMWNDQnZmelFROWFKa0JRNkFnTldrYnlsQnhubW5XdXN5UWxoUGJfRWVFVmpSLXB4RzliWEFQNHNJR3R4OTdQcnc2b2FfSWdMVXJRbnhqQ0dZM0t4T0pZeEE3Y0dBTWJYbVMzeHhmRlFQbGpMZlR5VjdVLWRlTzlSLTZJTXY0R0pzZ09sZnlrb3kzV3lpcHBYVkxBcTY2U3o3Nmw1NmV1OFh4bFU1dm1Bck03djRhQjdtOFNOMVJyWlE?oc=5",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-04T13:30:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica",
+    "ia"
+   ],
+   "score": 3.248,
    "also": []
   },
   "29b7199380": {
@@ -1374,7 +1362,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.232,
+   "score": 3.148,
    "also": []
   },
   "0af1d009ec": {
@@ -1389,37 +1377,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.133,
-   "also": []
-  },
-  "d2c0144fde": {
-   "title": "Italian Eyewear Exports ‘Rebalance’ as Shipments to U.S. Fall 22.5 Percent in First Eight Months of 2026, ANFAO Says",
-   "url": "http://www.visionmonday.com/business/article/italian-eyewear-exports-rebalance-as-shipments-to-us-fall-225-percent-in-first-eight-months-of-2026-anfao-says/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-04T05:24:00+00:00",
-   "summary": "MILAN—The first eight months of 2026 show recovery signals in the Italian eyewear industry, according to data from the Italian National Association of Optical Goods Manufacturers (ANFAO). The association reports that total sector exports for the period reached almost €3.5 billion, limiting the decline to 1.3 percent compared with the same period in 2025, against a decrease of 2.7 percent recorded at the end of the…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.124,
-   "also": []
-  },
-  "3d8aab94d2": {
-   "title": "Southern College of Optometry Renames Eye Center Following $3 Million Gift From Hayes Family",
-   "url": "http://www.visionmonday.com/scene-and-heard/article/southern-college-of-optometry-renames-eye-center-following-3-million-gift-from-hayes-family/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-04T05:15:00+00:00",
-   "summary": "MEMPHIS, Tenn.— Southern College of Optometry (SCO) has announced that 1973 alumnus Jerry Hayes, OD, and his wife, Cris, have pledged $3 million to the college’s Greater Vision Campaign. The gift is the largest philanthropic contribution in the college’s history.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.123,
+   "score": 3.057,
    "also": []
   },
   "ff11578763": {
@@ -1435,37 +1393,68 @@
     "negocios",
     "espana"
    ],
-   "score": 3.092,
+   "score": 3.014,
    "also": []
   },
-  "dcdd5ad98a": {
-   "title": "La UE estrecha el cerco a la seguridad en el tren: exigirá auditorías anuales obligatorias a las compañías del sector",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNeFFyTkdTeTB0dkwzRkZlNWlEaXF0U0h1OXBtUDhCUUUwTUl4YkM5WkhWQ0phWUJLMm1XdU5BbjR3UTltTVI4WHBGYUZIM0pjQlhNaDJ6bkJoQW1FQWEtbmZleUJFV3BrcS1iZUZBZVk2U3pHR3JReDRmZVp2RzV5MXJvdm92Rmd3ZXlza0RaNVlkTTRIX2kyX3NpMk8zN0psQTNLdlc2OUVFSm9JYm1ySHBTbXYyQ1F5RERramhvblBFdGlyTFQzQngxSVVxYzZCS0JFQUtNdTl5NTNqenpUbTFVMDB1Vm9PdmlUUVkwVm5WNXZZamptUGJXLXNUWXZqeXJjMVJyUjVwRWZIUXJneHQ4ZFpKcEhreS1mUE530gGIAkFVX3lxTE8wNF94b2ZzS1k3VWdWdkhSQmVyR1I2dTJSSUJwMlVfRzB1Q2NqUUM0TmltTEFIeWNJR1R2cWpzSDVUVmFDQjlUc1ljTV9TUjY3RGlpMVRjaVRyUmhLSWRZbEVkLVVQaFBJT3lUUFc5ZTJuZWw4YnoxZFVUaWxaY0E3dG5NdFhtbjZKOXYzVWZ3R1h6YzFGalNHRE8wWEFmRGZyeUUtNlNfdm90NW5zbTl4REVpZjUxaWlYSDR5YVB1T3E4SHNHRG1hNUhDTXZIdDNlTU91aDg5RGhfNHRyRkJRcHFMYmdHZ1Q3c282NHpoV2V0UElSUEF1YVcwamxxc1M0ZjlGQUo0aA?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-06T11:24:30+00:00",
+  "41effacb74": {
+   "title": "Takeaways from this week in optometry: November 30-December 4",
+   "url": "https://www.optometrytimes.com/view/takeaways-from-this-week-in-optometry-nov-30-dec-4",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-05T11:00:00+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "negocios"
+    "optica"
    ],
-   "score": 3.022,
+   "score": 3.0,
    "also": []
   },
-  "7685bac0fe": {
-   "title": "La campaña de Navidad impulsará el empleo en diciembre pero se estima una desaceleración en 2027",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNUxPNGR3VHQ4Y0d0MUFaM0VQMU5hMGxyRWNva2dwU2Zra29IVWQxODBNMEhkbVMzdmRNZjBoSm5zay1GdTZPY29KVEZacHBaRGNZV1JNV0ZTZEV1cnVNNUhCMEZKR0tXTnpUdVpWTHAybjBUMnRWODNHLTZBdF9TT1JxaldSX0RlTXdrUEYtdlpiUldVRllRNnZTNTNRN1NyRXlKMk1BNXoyaHZYMzZWSG85dlBrM25keWMtcFYxdVpid2Z5Z3ZaV0dZVTBuN1VsT1BpYkxjeFM4N0V2WFBsV09pVE1SNVdBejgtSmN0VTlNYXhI?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-06T14:22:44+00:00",
+  "d1fe535e57": {
+   "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+   "url": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
+   "source": "Healthcare Dive",
+   "source_id": "healthcaredive",
+   "published": "2026-12-04T19:28:24+00:00",
+   "summary": "Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don’t know Medicare launched a pilot this summer expanding affordable access.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/4IO9ulge0H6fJ4YiPCWAw7RrHL4AZwLV1lJAWxwEpCk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUwMDMyNDE2LmpwZw==.webp",
+   "topics": [
+    "salud"
+   ],
+   "score": 2.928,
+   "also": []
+  },
+  "d62ef844fd": {
+   "title": "FDA Issues Draft Guidance On Modifications Requiring 510(k) Submissions",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHJxVDdBN202QjlkSXVFYU5KUkhHcm9ySExiUTVXUVVRQjJqSEZ1VzU1d2VDajBCZ0dnaE11cnp6SFBWWXNERjdMeWlKempjSV9lMWxqaTB0RnNPRFphOVQwTGo0U2xrc3dZX1ZTbUl2S1E5Q2U2ZW5QTGJKVFBTYVNBMUhfaFBYcjkxUVJrVkpEaE0xYkJfYXNwa3ZIZGxLaWRIdUQxS0R6VUFpOENFQmhnMnRVcFVwX0lFblQ2SGpHSHhIRDBHejQ4SVo4d1VIOHVYMUVIdzVRbHd6Y3Q2VEpWZzEwNkN3c0Z1YUxn?oc=5",
+   "source": "Legal 500",
+   "source_id": "medtech_search",
+   "published": "2026-12-05T03:14:12+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "economia"
+    "medtech",
+    "pharma"
    ],
-   "score": 2.971,
+   "score": 2.923,
+   "also": []
+  },
+  "9086d85e53": {
+   "title": "Sutter Health eyes deal to add two-hospital Southern California system",
+   "url": "https://www.healthcaredive.com/news/sutter-health-community-memorial-deal-california-hospitals/876434/",
+   "source": "Healthcare Dive",
+   "source_id": "healthcaredive",
+   "published": "2026-12-04T16:12:32+00:00",
+   "summary": "The affiliation is Sutter Health’s second major partnership push of the year. It would add two hospitals and dozens of outpatient sites in Southern California to Sutter’s network.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/lZz0QJVl3I9AnXvty0GmtEAtnV713RkeNcN1LYb3LZ8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNjg4OTIyNjgwLmpwZw==.webp",
+   "topics": [
+    "salud"
+   ],
+   "score": 2.89,
    "also": []
   },
   "83ef858ac2": {
@@ -1481,7 +1470,37 @@
     "pharma",
     "salud"
    ],
-   "score": 2.933,
+   "score": 2.887,
+   "also": []
+  },
+  "7685bac0fe": {
+   "title": "La campaña de Navidad impulsará el empleo en diciembre pero se estima una desaceleración en 2027",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNUxPNGR3VHQ4Y0d0MUFaM0VQMU5hMGxyRWNva2dwU2Zra29IVWQxODBNMEhkbVMzdmRNZjBoSm5zay1GdTZPY29KVEZacHBaRGNZV1JNV0ZTZEV1cnVNNUhCMEZKR0tXTnpUdVpWTHAybjBUMnRWODNHLTZBdF9TT1JxaldSX0RlTXdrUEYtdlpiUldVRllRNnZTNTNRN1NyRXlKMk1BNXoyaHZYMzZWSG85dlBrM25keWMtcFYxdVpid2Z5Z3ZaV0dZVTBuN1VsT1BpYkxjeFM4N0V2WFBsV09pVE1SNVdBejgtSmN0VTlNYXhI?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-06T14:22:44+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 2.872,
+   "also": []
+  },
+  "99338ae5ac": {
+   "title": "EssilorLuxottica Extends Short Workweek Model to All Italian Manufacturing Sites",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYkR4akVsdU1LY2lYbEwxQWJSOGhQUTBOWnZFRnZqY0RrQlZRR3Q0dmZLT3NvdF8tdEY5YmdYcHVyWm01ZzBGQ0JDc1ZyV29vV2d5SllhcWd6S00yRzRfem1iM0c2RnFFbDM1WW5lZUNSLTdabmk2U0luWldKaENOaHFpLWx2S0NxUEhzMGJCc1RZRW5IQklDUW92YTY3b1V5ZGFCOWNQWnNmeDR5Nl9hZGM2VERkXzFvVjdVZEFhZUV4d3pMVzJCeENrdTlaZWU5UzdnTndneUdpbjctaDFJ?oc=5",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-04T20:51:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 2.728,
    "also": []
   },
   "362f87067f": {
@@ -1496,22 +1515,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.794,
-   "also": []
-  },
-  "f47f3a73ff": {
-   "title": "Rx Rundown: Jazz Pharmaceuticals, Johnson & Johnson, Summit Therapeutics and more",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRC1sU0R6VTZIT3hhOWtSdWtwM05JUWxzaGdkcXlabmZNaFVZak9NTllIXzJmY0piLTdPSl9Sdk9lN01ValVfZW1IRFVfUUVvOW1EUnNUN2Qtc29TVGRWRE93b2hoZnB5d2taOS00LUc3ZVJrVXo2a2VBOU96aTZSTUwzQVBtc3FlOGRmZXFpVDJzaXR5WF9uVnU1a2lVZElFUVFWdmlsVV9RQU1iX3c?oc=5",
-   "source": "MM+M",
-   "source_id": "mmm",
-   "published": "2026-12-04T15:03:54+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 2.677,
+   "score": 2.706,
    "also": []
   },
   "e7c77d8b6b": {
@@ -1527,7 +1531,7 @@
     "ia",
     "medtech"
    ],
-   "score": 2.549,
+   "score": 2.546,
    "also": []
   },
   "7fd8c6b479": {
@@ -1542,7 +1546,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.45,
+   "score": 2.386,
    "also": []
   },
   "cec6bd6982": {
@@ -1557,22 +1561,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.378,
-   "also": []
-  },
-  "d2fc0254c9": {
-   "title": "Rosalía y la economía",
-   "url": "https://elpais.com/economia/negocios/2026-12-06/rosalia-y-la-economia.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-06T04:30:00+00:00",
-   "summary": "La cantante catalana reúne tres rasgos de los países dinámicos y modernos: creatividad, riesgo y vocación global",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da",
-   "topics": [
-    "economia"
-   ],
-   "score": 2.35,
+   "score": 2.319,
    "also": []
   },
   "9b651590a4": {
@@ -1588,7 +1577,22 @@
     "pharma",
     "medtech"
    ],
-   "score": 2.307,
+   "score": 2.303,
+   "also": []
+  },
+  "d2fc0254c9": {
+   "title": "Rosalía y la economía",
+   "url": "https://elpais.com/economia/negocios/2026-12-06/rosalia-y-la-economia.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-06T04:30:00+00:00",
+   "summary": "La cantante catalana reúne tres rasgos de los países dinámicos y modernos: creatividad, riesgo y vocación global",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da",
+   "topics": [
+    "economia"
+   ],
+   "score": 2.292,
    "also": []
   },
   "84099a80f3": {
@@ -1603,7 +1607,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.231,
+   "score": 2.199,
    "also": []
   },
   "fddc7115a4": {
@@ -1620,22 +1624,53 @@
     "marketing",
     "tech"
    ],
-   "score": 2.19,
+   "score": 2.189,
    "also": []
   },
-  "4177321866": {
-   "title": "Antonio López-Triviño, abogado: “Los padres pueden actuar como un banco para ayudar a sus hijos a comprar una vivienda sin tener que regalarles el dinero”",
-   "url": "https://www.elconfidencial.com/economia/2026-12-05/antonio-lopez-trivino-abogado_4470051/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-05T08:58:00+00:00",
-   "summary": "El abogado explica las diferencias entre prestar y donar dinero a los hijos para comprar una casa, así como las ventajas fiscales que existen en Andalucía y los trámites necesarios para evitar problemas con Hacienda",
+  "6cb30f70af": {
+   "title": "First Trust Indxx Medical Devices ETF (MDEV.N) | Stock Price & Latest News",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zQXhVSllHYjMzQU1scnltNjJERV9TRWFQX0RsWlZ6T2tQU2VKb3hKandhUmVqN09OYjVCa1Ayakp4VnpmZzMwelk5RGNoZ2RoMm5kaUhaSU12dHl1SE1nRTlCbzdneFNNQi0w?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-05T23:10:55+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/g5Afpg1v3t4T1G2R7qK6PPG3vyA=/0x0:1254x836/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F412%2F41d%2F1ba%2F41241d1bacf452fe9b2a8111fe22eb75.jpg",
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 2.09,
+   "also": []
+  },
+  "5c745d6ee3": {
+   "title": "Edwards Lifesciences forecasts 2027 earnings in line with estimates",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWk5QldsNkRBMzJLZGd6UVZESl9Ya1NoanptWDFPaE9rdGRGcnlsa2xKa3dUVFFEYjJocmxmNVd3ZTczNkFjYjBVU3FSSmVLM1ZsazJ5d2NRazhpUHRvWlZMY0YyNlRNbEFxdExvcWVVcV9IdTRoanhDaWZiLVdKS29HOHJmUmxNSzdSUkMwX0RWcm1OUDJxN05ya0o?oc=5",
+   "source": "WSAU",
+   "source_id": "medtech_search",
+   "published": "2026-12-04T16:49:54+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "medtech"
+   ],
+   "score": 1.835,
+   "also": []
+  },
+  "c4f5a143e2": {
+   "title": "Francia, el elefante en la habitación",
+   "url": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-06T04:30:00+00:00",
+   "summary": "El peso del país en Europa hace que cualquier sobresalto se transmita a los mercados de deuda pública",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/6HCPN5VVVZJDNPSJ7NQOLFRP3A.jpg?auth=8577c79bfc54c9894a8272c6f8647783ecbfe1ab949cc789ec87ae7520157ef5",
    "topics": [
     "economia"
    ],
-   "score": 1.787,
+   "score": 1.528,
    "also": []
   },
   "3ea6d22020": {
@@ -1651,7 +1686,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.067,
+   "score": 4.066,
    "also": []
   },
   "ed604da8e3": {
@@ -1667,7 +1702,7 @@
     "tech",
     "marketing"
    ],
-   "score": 1.581,
+   "score": 1.573,
    "also": []
   },
   "a44c6215ac": {
@@ -1682,7 +1717,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.014,
+   "score": 1.013,
    "also": []
   },
   "63ae5d7b03": {
@@ -1736,7 +1771,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 203,
+   "count": 202,
    "ok": true,
    "errors": []
   },
@@ -1744,7 +1779,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 79,
+   "count": 76,
    "ok": true,
    "errors": []
   },
@@ -1834,10 +1869,12 @@
   {
    "id": "visionmonday",
    "name": "Vision Monday",
-   "via": "rss",
-   "count": 10,
+   "via": "google-news",
+   "count": 17,
    "ok": true,
-   "errors": []
+   "errors": [
+    "https://www.visionmonday.com/rss/latest-news/: TimeoutError: The read operation timed out"
+   ]
   },
   {
    "id": "healio_eye",
@@ -1947,7 +1984,7 @@
    "id": "mmm",
    "name": "MM+M",
    "via": "google-news",
-   "count": 9,
+   "count": 6,
    "ok": true,
    "errors": []
   },
@@ -1955,7 +1992,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 10,
+   "count": 9,
    "ok": true,
    "errors": []
   },
@@ -1979,7 +2016,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 50,
+   "count": 49,
    "ok": true,
    "errors": []
   },
