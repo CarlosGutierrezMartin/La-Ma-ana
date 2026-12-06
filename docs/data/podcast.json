@@ -1,6 +1,427 @@
 {
  "episodes": [
   {
+   "date": "2026-12-06",
+   "file": "2026-12-06.mp3",
+   "title": "La Mañana: Inteligencia artificial aplicada a la salud y ciberseguridad",
+   "duration": 643,
+   "bytes": 5145366,
+   "published": "2026-12-06T14:36:26.012607+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "35b8ee6d2b",
+    "d3c0e2c3bf",
+    "a03dd2d1cc",
+    "6fab155cb0",
+    "c742064901",
+    "e36ef3eaa5",
+    "4ab270266e",
+    "407422d00c",
+    "aa094c6772",
+    "408e276831",
+    "ed604da8e3",
+    "63ae5d7b03"
+   ],
+   "story_items": [
+    {
+     "id": "35b8ee6d2b",
+     "relevance": 55,
+     "title": "Luis José Escaf, el oftalmólogo que convirtió a Barranquilla en referente de la salud visual",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYlJZUGdOLVlMSEU1SGc3ckxvZDN2cnNvUWJnRklWUks1bXZUdnFSWG1LbWxLeEpudUFPV0s5RHl4QzNwRWpvNmhmb3lhV3BfOHd1b1JnMXBBbHNJUjVJMVlOZXp5Vlh3U0hocDdfcTFjYURRZE03eFNyWDRXRWYxNUR1c3c3eHMxbi1GaVg4d3RWTmZCNjlrZzZ6VVhPeWdud0d2ZkhfY3NRd0p4T0daaFRWNzRjeVExRlZpVU93MGZlWnlKRWl4dl9NZ2tIc0RjY2hTMTJfeGxYbmpwcnFQUUhnX1cwRGQzZ0ljbFdUaVBfdTZjVEVKQS00VHhGR0ZWVEZkQjJB0gGaAkFVX3lxTE8zUEhWdFlzUlhhSmVfVm5xNEQzU1Z6eVJreU1heEg0TlhjeHdGTFloTk9SZXY4RFk5NGhNRi1iWk5uT2JvVzNlcE1WVXd2UEJVcFF5Q1VlN3ljSW9MVzV1VWptX2NKLWVaUXVVb0hHUXBOLUhYeko5TXl6bFo1RmxBVzVvWVVfdUR6ZmlmWmdCYlJwTmhYb2lGU29Bb0Jna3JyRDhpTmY5NmYyS1A1Qko5ZzFKVDl2Tzlkakd2Q0FxRjFMbHVxZEQ0S2tnaU1vdXQtV3FzUE5XMFkwT3dWWU95Y255Ty1NOGExRWdFQ2h4U1V0RHdFVVhudDVOXzFEUWR5MHhuYkQ2UGpuT2JNd0h4T09DVU40N3llQQ?oc=5",
+     "source": "EL PAÍS",
+     "source_id": "optica_es",
+     "published": "2026-12-06T09:30:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 7.034,
+     "also": []
+    },
+    {
+     "id": "d3c0e2c3bf",
+     "relevance": 41,
+     "title": "Tenpoint Therapeutics and Apotex Ink Licensing Deal to Commercialize Yuvezzi Presbyopia Treatment in Canada",
+     "url": "http://www.visionmonday.com/business/article/tenpoint-therapeutics-and-apotex-ink-licensing-deal-to-commercialize-yuvezzi-presbyopia-treatment-in-canada/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-04T05:21:00+00:00",
+     "summary": "TORONTO and SEATTLE— Tenpoint Therapeutics, Ltd. and Apotex Health Corp. (TSX: APTX) announced an exclusive licensing agreement for Yuvezzi (carbachol and brimonidine tartrate ophthalmic solution) 2.75%/0.1%.",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 5.209,
+     "also": [
+      {
+       "source_id": "optometrytimes",
+       "source": "Optometry Times",
+       "url": "https://www.optometrytimes.com/view/apotex-to-commercialize-yuvezzi-presbyopia-drop-in-canada",
+       "title": "Apotex to commercialize Yuvezzi presbyopia drop in Canada"
+      }
+     ]
+    },
+    {
+     "id": "a03dd2d1cc",
+     "relevance": 45,
+     "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
+     "url": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
+     "source": "MedTech Dive",
+     "source_id": "medtechdive",
+     "published": "2026-12-04T09:36:56+00:00",
+     "summary": "Leerink analysts see Seismiq 4CE as “a potentially underappreciated source of upside” for Boston Scientific.",
+     "image": "https://imgproxy.divecdn.com/M2nK3_tUp7Ka2omxUTGCzdR2lDmI7Wn7yx22dgbESpw/g:nowe:0:0/c:1500:847/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Cb3N0b25fU2NpZW50aWZpY19TRUlTTUlRXzRDRV9Db3JvbmFyeV9JbnRyYXZhc2N1bGFyX0xpdGhvdHJpcHN5X0NhdGhldGVyLmpwZw==.webp",
+     "topics": [
+      "medtech",
+      "pharma"
+     ],
+     "score": 5.66,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEJkOGRlUG1UejZNeHhQUjZMZ2p1SGVjZThENlAwQW1qcGk4VXA1cmk3QmIxdy1HSEQyMjJrOU54dUQ0T0FSQVBRcFFoS2NCNTRGMW9HbGpkTXhJZl9xVG03ZmdGMTNfdHpDRzRrSUdKU1BDMUE2NzYyZU9ZR2t2VmVRelBnLUJKX284R0ZuZmdfVV9BcFNrZ2NyS1pXYXVXWnN2YXpfZHVFdFVrZlE?oc=5",
+       "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J"
+      }
+     ]
+    },
+    {
+     "id": "6fab155cb0",
+     "relevance": 49,
+     "title": "Global AI/ML Medical Device Market Opportunities and Strategies to 2035 Featuring Siemens Healthineers, GE HealthCare, Philips and Tempus AI",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XSmxKeXhPbmVuRVNtN1MtcW8yQnpubTBXV2JPWkJ5VTFIMVJ2MmY3TC1MeE15dDJKSmJoYzg1dkhVeDNFTk52bXpMaURUYXZPNmpuVUhBWFhZVENLRHc5OWx3?oc=5",
+     "source": "Supply Chain Digital",
+     "source_id": "medtech_search",
+     "published": "2026-12-04T14:55:41+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "medtech",
+      "ia",
+      "salud"
+     ],
+     "score": 6.207,
+     "also": []
+    },
+    {
+     "id": "c742064901",
+     "relevance": 50,
+     "title": "De esta llamativa valla publicitaria brota un enjambre de avispas gigantes",
+     "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/llamativa-valla-publicitaria-brota-enjambre-avispas-gigantes",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-06T11:00:00+00:00",
+     "summary": "Paramount+ ha promocionado la cuarta temporada de la serie Yellowjackets con un enjambre de avispas gigantes brotando de una valla publicitaria. La entrada De esta llamativa valla publicitaria brota un enjambre de avispas gigantes se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 6.385,
+     "also": []
+    },
+    {
+     "id": "e36ef3eaa5",
+     "relevance": 46,
+     "title": "La IA revoluciona las compras navideñas: así deben actuar las marcas",
+     "url": "https://www.marketingdirecto.com/digital-general/digital/inteligencia-artificial-compras-navidenas-marcas",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-06T09:00:00+00:00",
+     "summary": "Muchos consumidores investigan, comparan, toman decisiones y hacen sus pedidos sin salir de entornos de búsqueda intermediados por IA. La entrada La IA revoluciona las compras navideñas: así deben actuar las marcas se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 5.865,
+     "also": []
+    },
+    {
+     "id": "4ab270266e",
+     "relevance": 36,
+     "title": "Oracle AI World 2026: Oracle Gives AI Agents The Business Context To Act",
+     "url": "https://www.forrester.com/blogs/oracle-ai-world-2026-oracle-gives-ai-agents-the-business-context-to-act/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-04T14:18:28+00:00",
+     "summary": "AI agents can access databases, documents, applications, and APIs, but just because an agent has access does not mean the agent has understanding. To reason and act reliably, an agent must understand what business terms mean, how entities relate, which metric definition applies, what policies govern a decision, and which actions are permitted. This is […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 4.596,
+     "also": []
+    },
+    {
+     "id": "407422d00c",
+     "relevance": 100,
+     "title": "Aplicar IA al TAC de pulmón permite cribar cáncer de riñón sin inyectar contraste ni hacer más pruebas",
+     "url": "https://www.redaccionmedica.com/innovacion/avances/20261206/aplicar-ia-al-tac-de-pulmon-permite-cribar-cancer-rinon-sin-inyectar-contraste-ni-hacer-mas-pruebas/367798_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-06T11:05:29+00:00",
+     "summary": "La combinación de IA y machine learning para revisar los TAC de pulmón en pacientes de alto riesgo valida un modelo de cribado de cáncer de riñón en una experiencia en el Reino Unido. Su estudio concluye que la IA no puede sustituir al radiólogo, pero sí que puede hacerle la vida mucho más fácil. Y además: La IA redefine el futuro de Radiología: \"El reto es aprovecharla para ser mejores médicos\"",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161313.png?p=c:1008:567:nowe:82:0/w:1706/h:960&h=pni4P34W",
+     "topics": [
+      "salud",
+      "ia"
+     ],
+     "score": 12.686,
+     "also": []
+    },
+    {
+     "id": "aa094c6772",
+     "relevance": 85,
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-05T19:49:32+00:00",
+     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 10.839,
+     "also": [
+      {
+       "source_id": "techcrunch",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+      },
+      {
+       "source_id": "reuters",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+       "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks"
+      }
+     ]
+    },
+    {
+     "id": "408e276831",
+     "relevance": 32,
+     "title": "Why AI Productivity Gains Fail to Deliver ROI",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92T29vYlNUWmU2eFRMalJfSkdrMV9fZkhhNEYtMWVOVHE2UlVzd1d1NnpoMUY3eWtjZEh6WjVFeFRxMHNsa19zYzRsV3hIa0pRRmpRZVdCVlZsZDBKNzBNR2NTa3VxMVU4LXB1MzlSYnc1ODY4bzJmbFFSMzJ4UQ?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-02T20:25:36+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 4.077,
+     "also": []
+    },
+    {
+     "id": "ed604da8e3",
+     "relevance": 12,
+     "title": "The Forrester Wave™ For DEXM Solutions Is Out — Here’s What Else I Noticed",
+     "url": "https://www.forrester.com/blogs/dexm-trends-digital-workplace-leaders/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-04T19:30:55+00:00",
+     "summary": "When you spend months evaluating vendors for a Forrester Wave™, you learn quite a bit about a market. Some of those insights make it into the report. Others are interesting observations that don’t fit neatly into the evaluation criteria but are worth sharing. It’s been about a month since we published The Forrester Wave™: […]",
+     "image": null,
+     "topics": [
+      "tech",
+      "marketing"
+     ],
+     "score": 1.583,
+     "also": []
+    },
+    {
+     "id": "63ae5d7b03",
+     "relevance": 8,
+     "title": "Global Economic Outlook for Q4 2026: Growth Holds Up but Rests on a Narrow Base",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGozN1FMZS1ZdF9uWHBhUE93YzMzVENOTi1zaHMxS05fclhaMGJxSktQSEFpRmwtemVvSXpCTU9rbTZiNlI4ZE9rRmJsYXZNbkNIcFA5VzZLQlQ0aWJzdEhuSmlJcS01RmVBRnBDeTN2NzZlZXhZcklEbGNNLXRNRWtNNUxCdmo3NmsycnFuOGF4SVM3UFhfRF85TlVTcWZLb1VmU1dINVg3cm5uTkZ1NlZzVEk?oc=5",
+     "source": "Euromonitor",
+     "source_id": "euromonitor",
+     "published": "2026-12-01T16:28:27+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 1.001,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: EL PAÍS, Euromonitor, Forrester, Gartner, Marketing Directo, MedTech Dive, Redacción Médica, Supply Chain Digital, The Verge, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es domingo, seis de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el ámbito de la salud visual porque, según publica El País, el oftalmólogo Luis José Escaf ha convertido a la ciudad colombiana de Barranquilla en un referente de la salud visual."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El diario destaca la trayectoria de este especialista al frente de la transformación oftalmológica y la atención ocular en dicha ciudad."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos en el sector óptico y farmacéutico. Según informa Vision Monday, en una noticia que también recoge Optometry Times, las compañías Tenpoint Therapeutics y Apotex han firmado un acuerdo de licencia exclusiva para comercializar en Canadá el tratamiento Yuvezzi para la presbicia en adultos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Yuvezzi es una solución oftálmica de carbacol al dos coma setenta y cinco por ciento y tartrato de brimonidina al cero coma uno por ciento. Se administra en gotas una vez al día combinando ambos agentes. Mediante esta alianza, Apotex obtiene los derechos exclusivos para distribuir, promocionar y vender el fármaco en el mercado canadiense."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Hay que precisar que el producto todavía no cuenta con la aprobación de Health Canada ni está a la venta en ese país. Tenpoint Therapeutics presentó la solicitud de nuevo fármaco ante el regulador canadiense en noviembre de dos mil veintiséis. El medicamento ya recibió la aprobación de la FDA en enero de dos mil veintiséis y se comercializa en Estados Unidos desde marzo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además, en julio remitieron la solicitud de autorización a la Agencia Reguladora de Medicamentos y Productos Sanitarios del Reino Unido. Según los directivos de ambas empresas, el acuerdo refuerza la cartera de oftalmología de Apotex y avanza en la expansión internacional del tratamiento diseñado para el ojo envejecido."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En la industria de tecnología médica, MedTech Dive informa de que Boston Scientific ha obtenido la aprobación de la FDA para un catéter de litotricia intravascular con el que busca competir contra Johnson and Johnson."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los analistas de la firma Leerink señalan que este dispositivo, denominado Seismiq cuatro CE, representa una fuente potencial de crecimiento e ingresos que el mercado podría estar infravalorando."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el terreno de los dispositivos médicos, la publicación Supply Chain Digital recoge un informe sobre las oportunidades y estrategias en el mercado global de dispositivos médicos basados en inteligencia artificial y aprendizaje automático con vistas al año dos mil treinta y cinco."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El documento incluye el posicionamiento y las perspectivas estratégicas de grandes corporaciones del sector como Siemens Healthineers, GE HealthCare, Philips y Tempus AI."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la publicidad. Según Marketing Directo, Paramount Plus ha instalado en Los Ángeles una valla publicitaria tridimensional de la que brota un enjambre de avispas gigantes para promocionar la cuarta y última temporada de la serie Yellowjackets, emitida en España a través de SkyShowtime y Movistar Plus."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El soporte se ubica en el cruce de Cahuenga Boulevard con Sunset Boulevard. Las avispas forman una corona sobre la cabeza de la actriz Courtney Eaton, que interpreta al personaje de Lottie Matthews. La acción se complementó el once de noviembre con un espectáculo de cientos de drones con forma de avispa sobrevolando los estudios Paramount bajo el lema Hive, assemble, dirigido a la comunidad de seguidores."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En Nueva York la compañía también instaló otra valla donde las figuras simulaban batir las alas con el viento. El concepto publicitario alude directamente al título de la producción y a la tensión argumental de las cuatro futbolistas supervivientes de un accidente aéreo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Seguimos en marketing con un análisis publicado por Marketing Directo a partir de datos de Google sobre la influencia de la inteligencia artificial en la campaña navideña. Las empresas que activaron sus campañas comerciales antes del Día del Soltero, el once de noviembre, están logrando crecimientos interanuales por encima de la media del mercado."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Google identifica cuatro patrones en los compradores españoles. Primero, exploran más: los usuarios de inteligencia artificial interactúan con una media de diez coma dos puntos de contacto frente a los tres coma seis habituales, con consultas el triple de largas y conversacionales. Segundo, deciden más rápido: el setenta y tres por ciento afirma que el Modo IA les ayuda a resolver sus compras en menos tiempo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El tercer dato indica que el noventa y seis por ciento de los compradores navideños en España que recurren a YouTube realiza acciones de compra tras ver vídeos relacionados. Por último, las compras se alargan hasta mediados de enero, el llamado quinto trimestre: entre el veintiséis de diciembre y las rebajas, el setenta y cuatro por ciento de las operaciones son regalos y un sesenta por ciento autorregalos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El informe recomienda a las marcas prepararse para los motores de búsqueda asistidos por IA, optimizar los contenidos para las personas, colaborar con creadores de vídeo y detallar claramente precios, disponibilidad y condiciones de envío."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el plano tecnológico empresarial, Forrester analiza las novedades del evento Oracle AI World dos mil veintiséis. La compañía tecnológica ha presentado su plataforma Oracle AI Data Platform para dotar de contexto operativo a los agentes autónomos de inteligencia artificial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Forrester subraya que los agentes ya acceden a bases de datos y aplicaciones, pero carecen de comprensión semántica sobre qué significan los términos internos, qué métricas aplicar o qué políticas rigen cada decisión corporativa. Para solucionar este obstáculo, la plataforma combina ontologías empresariales con un motor de razonamiento semántico."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Un agente interno analiza los activos estructurados y no estructurados de la organización y genera esquemas que son supervisados por expertos humanos. Según explicó T.K. Anand, vicepresidente ejecutivo de Oracle, las compañías necesitan un sistema contextual que refleje el funcionamiento real de sus procesos para reutilizar ese conocimiento en tiempo de ejecución."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Llegamos a la noticia más relevante del día en el campo de la inteligencia artificial y la oncología. Redacción Médica informa sobre el desarrollo de RADAR, un sistema de IA de la Universidad de Cambridge capaz de detectar cáncer de riñón aprovechando tomografías computarizadas de pulmón ya realizadas en pacientes de riesgo, sin necesidad de inyectar contraste ni encargar nuevas exploraciones."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El contexto clínico es crítico: el cáncer renal carece de pruebas de cribado validadas en sangre u orina y cerca del ochenta y siete por ciento de los tumores pequeños se desarrollan sin presentar ningún síntoma. Ante este vacío, el catedrático de cirugía oncológica Grant D. Stewart y el investigador William McGough plantearon reutilizar las imágenes torácicas existentes ampliando la observación hacia la zona abdominal."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Para entrenar la herramienta, los investigadores emplearon mil trescientos veintinueve TAC de pacientes con tumor renal ya confirmado. El modelo aprendió a identificar en imágenes sin contraste los patrones que hasta ahora solo resultaban visibles mediante agentes de contraste radiológico. Los resultados completos de la investigación acaban de publicarse en la revista Nature y abarcan tres áreas diferenciadas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En la validación interna, realizada sobre noventa y cuatro TAC de baja dosis propios de cribados pulmonares, RADAR alcanzó una sensibilidad del ochenta y cuatro coma siete por ciento. Esto supone trece coma nueve puntos porcentuales más que la media registrada por cinco radiólogos, con una diferencia estadísticamente significativa de p igual a cero coma cero cero ocho, manteniendo la misma tasa de falsos positivos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Eso sí, el estudio matiza que en pruebas con tomografía a dosis completa la inteligencia artificial no logró batir al radiólogo más experimentado. La segunda fase se probó en un ensayo real con tres mil novecientas noventa y nueve personas asintomáticas en Yorkshire. El algoritmo detectó los trece cánceres de riñón confirmados, con una sensibilidad del cien por cien y una especificidad de hasta el noventa y tres coma cuatro por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "De hecho, en ese ensayo clínico real el software identificó una masa de dos coma tres centímetros que había pasado inadvertida en los informes radiológicos rutinarios. La tercera pata del estudio evaluó la viabilidad económica mediante un modelo proyectado sobre cien mil personas de cincuenta y cinco a setenta y cinco años con cribados cuatrienales durante dos décadas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Las proyecciones demuestran que situar a la IA como filtro previo para descartar casos negativos recortaría el gasto sanitario en un cuarenta y cuatro por ciento, bajando de nueve coma un millones de libras a cinco coma uno. También reduciría la radiación acumulada en un veintinueve por ciento y permitiría detectar un uno por ciento más de tumores renales en estadios iniciales, por debajo de los cuatro centímetros."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector de la ciberseguridad, The Verge publica, junto a medios como TechCrunch, Reuters, elEconomista y Financial Times, que OpenAI y Anthropic han identificado debilidades en la criptografía que sostiene la seguridad de internet. Ambas compañías han emitido una declaración conjunta comunicando el hallazgo de forma simultánea."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Las debilidades fueron localizadas por separado durante las pruebas de modelos de inteligencia artificial avanzados que aún no han salido al mercado. Según explican, los fallos residen en los propios fundamentos matemáticos de los sistemas criptográficos actuales y han existido siempre. Ambas empresas notificaron sus conclusiones de inmediato al gobierno de Estados Unidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "OpenAI y Anthropic han confirmado además que son las empresas a las que hizo referencia la Agencia de Seguridad Nacional estadounidense en su comunicado del dos de diciembre, donde instaba a acelerar la implantación de estándares de criptografía postcuántica. Ambas aclaran que el hallazgo no afecta a los estándares postcuánticos del NIST ni supone una amenaza inmediata para la población."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sin embargo, la NSA advierte de que actores maliciosos podrían estar recopilando ya tráfico de datos cifrados con el objetivo de descifrarlos en el futuro. Ante esta situación, OpenAI y Anthropic han decidido adelantar su propia transición a la criptografía postcuántica al primer semestre de dos mil veintisiete, reduciendo un plan previsto originalmente a varios años."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Asimismo, han anunciado que blindarán la seguridad de sus modelos más avanzados, reforzarán los cortafuegos de sus productos comerciales y no harán públicos los métodos utilizados para descubrir estas vulnerabilidades matemáticas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos en el bloque de análisis de mercado. La consultora Gartner ha publicado un análisis centrado en las razones por las cuales las ganancias de productividad derivadas de la inteligencia artificial están fallando a la hora de generar un retorno efectivo de la inversión en las empresas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, un informe de Forrester evalúa las soluciones de gestión de la experiencia digital del empleado correspondientes al cuarto trimestre de dos mil veintiséis. La consultora constata que estas herramientas ya no se limitan a monitorizar ordenadores lentos, pero advierte de que recopilar más telemetría o automatizar parches no se traduce necesariamente en una mejor experiencia de trabajo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según el análisis de Forrester, la verdadera diferenciación técnica no está en los asistentes conversacionales ni en los resúmenes automáticos, que considera ya generalizados, sino en la capacidad de cruzar señales, diagnosticar problemas y comprobar si la intervención informática realmente solucionó la incidencia del trabajador."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Para terminar, según las previsiones de la consultora Euromonitor sobre la economía mundial en el cuarto trimestre de dos mil veintiséis, el crecimiento económico global se sostiene, aunque advierte de que se apoya sobre una base excesivamente estrecha."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Gracias por acompañarnos y que tengan un excelente domingo."
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "file": "2026-12-05.mp3",
    "title": "La Mañana - 05/12/2026",
