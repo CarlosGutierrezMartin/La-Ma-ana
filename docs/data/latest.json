@@ -1,10 +1,10 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T17:06:29.272591+00:00",
+ "generated_at": "2026-12-07T17:36:26.464417+00:00",
  "stats": {
-  "fetched": 1830,
+  "fetched": 1835,
   "fresh": 664,
-  "stories": 584,
+  "stories": 583,
   "selected": 101
  },
  "brief": null,
@@ -24,12 +24,12 @@
     "c8d4daaa31",
     "01fef3f406",
     "b3648f5d39",
+    "b6586ae7bd",
     "c9bec82651",
     "19d2322037",
     "0670587b23",
     "2ab23c2de5",
-    "6b6249d145",
-    "cbe29aba6e"
+    "6b6249d145"
    ]
   },
   {
@@ -81,6 +81,7 @@
     "e58cfd77b6",
     "10e3eecb12",
     "73e7afb4ee",
+    "8c69173b5d",
     "2d841fec54",
     "e6b718ed38",
     "bf5c577772",
@@ -88,8 +89,7 @@
     "6161ae5ec1",
     "d3fe6acf09",
     "6df35e0c1b",
-    "e566cb9e5e",
-    "3fbeab6f5e"
+    "e566cb9e5e"
    ]
   },
   {
@@ -98,14 +98,14 @@
    "short": "Economía",
    "items": [
     "cda5d84f3e",
-    "5875afee59",
+    "e696c6f6de",
     "956b3260ae",
     "803772e051",
     "2d841fec54",
+    "5875afee59",
     "68cfa4b2c7",
     "5cc6adf8c0",
     "e632578674",
-    "14abcc9223",
     "e10ed1295f"
    ]
   },
@@ -116,14 +116,14 @@
    "items": [
     "1dbe301c61",
     "6488498f61",
+    "b6586ae7bd",
     "81c3e0f934",
     "52eecf8324",
     "f2a3aa9509",
     "72fc96f01f",
     "64a8089c6a",
     "0969bc6ec4",
-    "689f1b4342",
-    "0c506dd107"
+    "c8c19e2b56"
    ]
   },
   {
@@ -135,12 +135,12 @@
     "bcc4c26ab5",
     "4c72c07150",
     "fc52e48393",
+    "f936b80089",
     "7c317707b3",
-    "3afa455ffb",
     "41effacb74",
-    "99338ae5ac",
     "a252b2294e",
-    "457a41e35e"
+    "65b96e5e10",
+    "567bd009eb"
    ]
   },
   {
@@ -152,12 +152,12 @@
     "0670587b23",
     "6b6249d145",
     "1682093e6a",
+    "8c69173b5d",
     "4aeebf2b84",
+    "d20096ca41",
     "7dc502d857",
     "615e897412",
-    "655adb42b5",
-    "7575c96041",
-    "cbe7d53b62"
+    "655adb42b5"
    ]
   },
   {
@@ -165,16 +165,16 @@
    "name": "Industria y marketing farmacéutico",
    "short": "Pharma",
    "items": [
+    "dce0a1ebcf",
     "cbe29aba6e",
     "ca6255a347",
     "e71cd05c19",
+    "78866c4715",
     "cb0da4bae7",
     "82cd8fd466",
     "fea648d15f",
     "5da11078bc",
-    "26653eac6e",
-    "830094b917",
-    "6ca576a95d"
+    "e70e163888"
    ]
   },
   {
@@ -200,15 +200,15 @@
    "short": "Salud",
    "items": [
     "2ab23c2de5",
-    "e69dedd7b0",
+    "b6586ae7bd",
     "fc52e48393",
+    "e69dedd7b0",
     "2ef720f438",
     "4fd7f452ac",
+    "c4c726763e",
     "e1d28ce8d9",
     "bb8198cf25",
-    "87af78d912",
-    "2fa536f67e",
-    "337ac2464d"
+    "87af78d912"
    ]
   }
  ],
@@ -238,7 +238,7 @@
    "topics": [
     "espana"
    ],
-   "score": 16.997,
+   "score": 16.768,
    "also": [
     {
      "source_id": "elmundo",
@@ -255,18 +255,18 @@
    ]
   },
   "cda5d84f3e": {
-   "title": "Así será la gestión de Hernández de Cos al frente del BCE: \"Actuar con contundencia\" ante la inflación y ve \"crítico\" que los países rebajan su deuda pública",
+   "title": "Así será la gestión de Hernández de Cos al frente del BCE: actuará \"con contundencia\" ante la inflación y ve \"crítico\" que los países rebajen su deuda pública",
    "url": "https://www.elmundo.es/economia/2026/12/07/6b16c4a221efa01c1d8b4590.html",
    "source": "El Mundo",
    "source_id": "elmundo",
    "published": "2026-12-07T15:45:51+00:00",
-   "summary": "El ex gobernador del Banco de España respalda la política de subida de tipos marcada por su antecesora Lagarde, y también ha dado una gran importancia al impacto de la IA sobre la economía Leer",
+   "summary": "El ex gobernador se pone el traje de 'halcón' monetario y respalda la política de subida de tipos marcada por Lagarde. Y señala también la necesidad de que Europa vuelva sea atractiva para la inversión Leer",
    "ai_summary": null,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966541837778.jpg",
    "topics": [
     "economia"
    ],
-   "score": 15.424,
+   "score": 14.27,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -289,7 +289,7 @@
     "negocios",
     "tech"
    ],
-   "score": 13.55,
+   "score": 13.389,
    "also": [
     {
      "source_id": "elpais",
@@ -317,7 +317,7 @@
    "topics": [
     "ia"
    ],
-   "score": 13.043,
+   "score": 12.871,
    "also": []
   },
   "c2aeec0e47": {
@@ -332,7 +332,7 @@
    "topics": [
     "tech"
    ],
-   "score": 11.14,
+   "score": 10.994,
    "also": [
     {
      "source_id": "techcrunch",
@@ -360,7 +360,7 @@
    "topics": [
     "espana"
    ],
-   "score": 10.96,
+   "score": 10.841,
    "also": [
     {
      "source_id": "eleconomista",
@@ -382,7 +382,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 10.776,
+   "score": 10.645,
    "also": [
     {
      "source_id": "medtech_search",
@@ -405,7 +405,7 @@
     "ia",
     "salud"
    ],
-   "score": 10.699,
+   "score": 10.556,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -427,7 +427,7 @@
    "topics": [
     "ia"
    ],
-   "score": 10.419,
+   "score": 10.282,
    "also": []
   },
   "b3648f5d39": {
@@ -442,7 +442,23 @@
    "topics": [
     "marketing"
    ],
-   "score": 10.392,
+   "score": 10.258,
+   "also": []
+  },
+  "b6586ae7bd": {
+   "title": "El PP reclama al Gobierno conocer los gastos detallados de Sanidad para el traspaso de poderes",
+   "url": "https://www.redaccionmedica.com/politica/20261207/el-pp-reclama-al-gobierno-conocer-los-gastos-detallados-de-sanidad-para-el-traspaso-poderes/367842_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-07T17:07:15+00:00",
+   "summary": "El Partido Popular requiere las previsiones de gasto en sanidad, dependencia, pensiones y desempleo hasta 2030 También el \"detalle por ministerios de las obligaciones recogidas pendientes de pago\" Y además: Tarjeta sanitaria única y plan contra listas de espera: la sanidad de una alianza PP-Vox tras el 29N",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161332.jpg?p=w:1706/h:960&h=jaQX7MwZ",
+   "topics": [
+    "salud",
+    "espana"
+   ],
+   "score": 9.472,
    "also": []
   },
   "c9bec82651": {
@@ -457,7 +473,7 @@
    "topics": [
     "ia"
    ],
-   "score": 9.468,
+   "score": 9.352,
    "also": []
   },
   "19d2322037": {
@@ -473,7 +489,7 @@
     "medtech",
     "tech"
    ],
-   "score": 9.373,
+   "score": 9.27,
    "also": [
     {
      "source_id": "medtech_search",
@@ -496,7 +512,7 @@
     "ia",
     "tech"
    ],
-   "score": 9.231,
+   "score": 9.114,
    "also": []
   },
   "0670587b23": {
@@ -511,7 +527,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 8.551,
+   "score": 8.467,
    "also": []
   },
   "73e7afb4ee": {
@@ -527,7 +543,7 @@
     "ia",
     "negocios"
    ],
-   "score": 8.507,
+   "score": 8.409,
    "also": []
   },
   "2ab23c2de5": {
@@ -542,7 +558,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.017,
+   "score": 7.935,
    "also": []
   },
   "27d556e539": {
@@ -557,7 +573,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.566,
+   "score": 7.482,
    "also": []
   },
   "6b6249d145": {
@@ -573,7 +589,7 @@
     "marketing",
     "ia"
    ],
-   "score": 7.313,
+   "score": 7.243,
    "also": []
   },
   "10e3eecb12": {
@@ -588,7 +604,22 @@
    "topics": [
     "negocios"
    ],
-   "score": 7.248,
+   "score": 7.152,
+   "also": []
+  },
+  "dce0a1ebcf": {
+   "title": "Roche’s Gazyva/Gazyvaro approved by FDA for systemic lupus erythematosus",
+   "url": "https://pmlive.com/pharma_news/roches-gazyva-gazyvaro-approved-by-fda-for-systemic-lupus-erythematosus/",
+   "source": "PMLiVE",
+   "source_id": "pmlive",
+   "published": "2026-12-07T12:48:54+00:00",
+   "summary": "SLE is a potentially life-threatening autoimmune disease affecting more than 200,000 people in the US",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 7.065,
    "also": []
   },
   "cbe29aba6e": {
@@ -603,7 +634,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.994,
+   "score": 6.901,
    "also": []
   },
   "ca6255a347": {
@@ -618,7 +649,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.842,
+   "score": 6.764,
    "also": []
   },
   "ced08e69ff": {
@@ -633,7 +664,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.797,
+   "score": 6.734,
    "also": []
   },
   "ff9abc6ee9": {
@@ -648,7 +679,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.746,
+   "score": 6.66,
    "also": []
   },
   "fc52e48393": {
@@ -664,7 +695,7 @@
     "salud",
     "optica"
    ],
-   "score": 6.691,
+   "score": 6.607,
    "also": []
   },
   "e71cd05c19": {
@@ -681,7 +712,7 @@
     "ia",
     "salud"
    ],
-   "score": 6.406,
+   "score": 6.335,
    "also": []
   },
   "de9e873ad9": {
@@ -697,7 +728,22 @@
     "ia",
     "tech"
    ],
-   "score": 6.066,
+   "score": 6.028,
+   "also": []
+  },
+  "78866c4715": {
+   "title": "La SEFH traslada desde Orlando las novedades farmacoterapéuticas del encuentro ASHP",
+   "url": "https://diariofarma.com/2026/12/07/la-sefh-traslada-desde-orlando-las-novedades-farmacoterapeuticas-del-encuentro-ashp",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-07T17:24:08+00:00",
+   "summary": "La Sociedad Española de Farmacia Hospitalaria despliega un equipo de nueve facultativos en el 61.º Midyear Clinical Meeting & Exhibition de la ASHP, en Orlando, para trasladar las novedades farmacoterapéuticas y tecnológicas a los hospitales españoles.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/261207-Midyear3.webp",
+   "topics": [
+    "pharma"
+   ],
+   "score": 5.966,
    "also": []
   },
   "2ef720f438": {
@@ -713,22 +759,7 @@
     "salud",
     "medtech"
    ],
-   "score": 5.951,
-   "also": []
-  },
-  "72fc96f01f": {
-   "title": "El Gobierno en funciones replica al PP que no aceptará exigencias \"ilegales o insidiosas\" y que hará un traspaso de poderes \"ejemplar\"",
-   "url": "https://www.elmundo.es/espana/2026/12/07/6b169801fc6c83ea768b456d.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-07T11:28:27+00:00",
-   "summary": "El Ejecutivo en funciones lleva \"días trabajando con discreción\" en la elaboración de un dossier con los expedientes Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966427870199.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.886,
+   "score": 5.877,
    "also": []
   },
   "81c3e0f934": {
@@ -743,7 +774,22 @@
    "topics": [
     "espana"
    ],
-   "score": 5.881,
+   "score": 5.84,
+   "also": []
+  },
+  "72fc96f01f": {
+   "title": "El Gobierno en funciones replica al PP que no aceptará exigencias \"ilegales o insidiosas\" y que hará un traspaso de poderes \"ejemplar\"",
+   "url": "https://www.elmundo.es/espana/2026/12/07/6b169801fc6c83ea768b456d.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-07T11:28:27+00:00",
+   "summary": "El Ejecutivo en funciones lleva \"días trabajando con discreción\" en la elaboración de un dossier con los expedientes Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966427870199.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.818,
    "also": []
   },
   "e3df743ae0": {
@@ -758,7 +804,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.854,
+   "score": 5.776,
    "also": []
   },
   "7dc502d857": {
@@ -773,7 +819,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.8,
+   "score": 5.728,
    "also": [
     {
      "source_id": "adweek",
@@ -795,7 +841,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.731,
+   "score": 5.67,
    "also": []
   },
   "f2a3aa9509": {
@@ -810,7 +856,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.634,
+   "score": 5.584,
    "also": []
   },
   "52eecf8324": {
@@ -825,7 +871,22 @@
    "topics": [
     "espana"
    ],
-   "score": 5.614,
+   "score": 5.575,
+   "also": []
+  },
+  "e696c6f6de": {
+   "title": "Next ECB boss De Cos sees inflation being pulled in opposite directions",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWVfMWJDNG9rTlJLSXJpU2hsbzR5cGE2V2RjTWotbFBzRXN2WmdZb25sSTlRdHJsQ0pWMFpXNVFQbFhPZko3eTFGNVlkSGJ4X040WUlVMTl5dVRNVjQxeUw1aDdPU2tkdHpOVHRsdUxfMmtJem5iRG5vb2xTZkNzVExjYWR1ZzFweTQxZGFQa2k2TFUwcFpHNWtDUEdtVVBPOTBlRTZId3lUQ0ZITnNQdHg2d3BHTzdFX0Q3VW5n?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-07T14:05:43+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 5.468,
    "also": []
   },
   "956b3260ae": {
@@ -840,7 +901,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.52,
+   "score": 5.451,
    "also": []
   },
   "64a8089c6a": {
@@ -855,7 +916,23 @@
    "topics": [
     "espana"
    ],
-   "score": 5.489,
+   "score": 5.432,
+   "also": []
+  },
+  "8c69173b5d": {
+   "title": "Publicis’ Le Truc Taps Ex-Ogilvy PR CEO to Lead New Social and Creator Practice",
+   "url": "https://www.adweek.com/agencies/publicis-le-truc-taps-ex-ogilvy-pr-ceo-to-lead-new-social-and-creator-practice/",
+   "source": "Adweek",
+   "source_id": "adweek",
+   "published": "2026-12-07T12:26:21+00:00",
+   "summary": "Julianna Richter will build out the platform that seeks to elevate the creator in modern marketing.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing",
+    "negocios"
+   ],
+   "score": 5.376,
    "also": []
   },
   "2d841fec54": {
@@ -872,7 +949,7 @@
     "negocios",
     "economia"
    ],
-   "score": 5.436,
+   "score": 5.37,
    "also": []
   },
   "615e897412": {
@@ -888,7 +965,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.247,
+   "score": 5.196,
    "also": []
   },
   "4fd7f452ac": {
@@ -903,7 +980,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.231,
+   "score": 5.162,
    "also": []
   },
   "e9e78328f5": {
@@ -920,7 +997,22 @@
     "ia",
     "salud"
    ],
-   "score": 5.201,
+   "score": 5.144,
+   "also": []
+  },
+  "c4c726763e": {
+   "title": "Hospitals lose bid to stop HHS’ 340B rebate model launch",
+   "url": "https://www.healthcaredive.com/news/hospitals-lose-bid-to-stop-340b-rebate-model/876557/",
+   "source": "Healthcare Dive",
+   "source_id": "healthcaredive",
+   "published": "2026-12-07T15:44:18+00:00",
+   "summary": "A federal judge said the 340B rebate model can launch on Jan. 1, as hospitals are unlikely to win their case to stop it. The AHA plans to appeal and push for emergency relief.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/ES-1lYXCZKXcjsTy_FcRQiqWBq07Dr4gAOHYzuKj9l4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MzAzNjUyMTVfcHpBSmNQTS5qcGc=.webp",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.134,
    "also": []
   },
   "0266d611e2": {
@@ -936,7 +1028,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.121,
+   "score": 5.055,
    "also": []
   },
   "0969bc6ec4": {
@@ -951,7 +1043,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.088,
+   "score": 5.041,
    "also": []
   },
   "a31efed76c": {
@@ -966,7 +1058,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.058,
+   "score": 5.002,
    "also": [
     {
      "source_id": "medtech_search",
@@ -975,36 +1067,6 @@
      "title": "J&J launches Monarch robotic surgery platform for urology in US"
     }
    ]
-  },
-  "4aeebf2b84": {
-   "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
-   "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
-   "source": "Marketing Dive",
-   "source_id": "marketingdive",
-   "published": "2026-12-07T14:30:00+00:00",
-   "summary": "An analysis from the measurement platform underscores the value creators offer over traditional advertising around loyalty, attention and exposure.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/D_Z24Yv4JYPjdtjXyV9Q8FR_KHiUSprOXRB6e6bkxVA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzgyNTI1ODAzX1pYRE5wZmouanBn.webp",
-   "topics": [
-    "marketing"
-   ],
-   "score": 5.036,
-   "also": []
-  },
-  "5875afee59": {
-   "title": "European shares hold ground as banks counter industrials weakness; GDP data, Fed in focus",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQREhSNkRyb25qSE9yeEp3RTNOYmdwU1Y2dnhqNDMwWDA5VURwQkRiWktxSmp4YTN1M0hkUXRHeXlpMkhpRERXRVhNRWw4S3E0b0VJUVdjX05USlNVODFLNDFGcDBHMVQ4SGlkbzRDWDNkM3lsclQwN29veTlYcDBYWXl2U3djRHoweU1ONzJZR1ZIcDRhc19NM3NUc0hCazA2UF8xM1JFYVZGZU45?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-07T09:55:12+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 5.012,
-   "also": []
   },
   "7575c96041": {
    "title": "Q3 AI Bubble Update: The AI Build-Out Has Started Running On Borrowed Money",
@@ -1020,7 +1082,22 @@
     "tech",
     "marketing"
    ],
-   "score": 4.977,
+   "score": 4.975,
+   "also": []
+  },
+  "4aeebf2b84": {
+   "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
+   "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+   "source": "Marketing Dive",
+   "source_id": "marketingdive",
+   "published": "2026-12-07T14:30:00+00:00",
+   "summary": "An analysis from the measurement platform underscores the value creators offer over traditional advertising around loyalty, attention and exposure.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/D_Z24Yv4JYPjdtjXyV9Q8FR_KHiUSprOXRB6e6bkxVA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzgyNTI1ODAzX1pYRE5wZmouanBn.webp",
+   "topics": [
+    "marketing"
+   ],
+   "score": 4.972,
    "also": []
   },
   "e1d28ce8d9": {
@@ -1035,7 +1112,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.922,
+   "score": 4.869,
    "also": []
   },
   "bf5c577772": {
@@ -1051,22 +1128,22 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.831,
+   "score": 4.771,
    "also": []
   },
-  "337ac2464d": {
-   "title": "La presión asistencial de Urgencias 'abandona' una parte clave para el paciente",
-   "url": "https://www.redaccionmedica.com/profesionales/medicina/20261207/la-presion-asistencial-de-urgencias-abandona-una-parte-clave-para-el-paciente/367835_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-07T15:31:36+00:00",
-   "summary": "Un estudio realizado revela que la urgencia biomédica y la falta de tiempo relegan el cuidado emocional y relacional a un segundo plano Esto provoca que este tipo de atención dependa del criterio individual del personal de Enfermería Y además : Atención Primaria crea un puente con el hospital para reducir ingresos en insuficiencia cardiaca",
+  "d20096ca41": {
+   "title": "Virtual Vanguard: Rebuilding the Marketing Team",
+   "url": "https://www.adweek.com/brand-marketing/virtual-vanguard-rebuilding-the-marketing-team/",
+   "source": "Adweek",
+   "source_id": "adweek",
+   "published": "2026-12-07T12:31:53+00:00",
+   "summary": "The best marketing teams are organizing around capacity, not headcount. In November, Lara Vandenberg joined a group of ~10 Marketing Vanguard members for a discussion on what the future marketing […]",
    "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161328.jpg?p=g:fp:0.28:0.64/w:1706/h:960&h=ktes-jJJ",
+   "image": null,
    "topics": [
-    "salud"
+    "marketing"
    ],
-   "score": 4.79,
+   "score": 4.737,
    "also": []
   },
   "35b8ee6d2b": {
@@ -1081,7 +1158,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.691,
+   "score": 4.672,
+   "also": []
+  },
+  "c8c19e2b56": {
+   "title": "El PP exige al Gobierno en funciones frenar la aprobación de los nuevos planes hidrológicos hasta 2033",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWDEtUDJkbjczTHJUTzdueVZ4eG5oNkJtWXBjSnNuZloyMEI4LTlZeFk0X212TzEzXzJ5anBnTmhmTFhVbnJ0eEZJWUIwSnVRU3ZNdDNJN3puUzV0ZEJ3LUlqVDl1dndyckJsT3pYamwxMHVENjhYbllITmgtWjFSTGdJSk5fTWs0aHF3QlB4R1RqVW5NOGhEcGI4OUZZbkNqa2lvcXY0bklKTmt0SXhsZXM5VU45X2htSlV6eHltUXdQSGdoVDlnSWZUZHNNUWhfRUVmaHViM0k4Z3lWbWx5MUFFRHR0YU5vXzFjYU5heW93Sy04NTBMN3pxa9IB5gFBVV95cUxQcVdlS2l6U0FWcVFuZHM3RFR1R3Y4cGlyU05fV2tFdTBUTjBxVVlHdGVFOEtxbl9mSjBacjE5dDU0VXVETjgtZF80UHhjTGNfZmlVcXdTT2ppRk9EZ3ZBYV9EX3pyMzI2ZFVuNzc4dGs1NHZiZXpDa0RfZVhXQWE3Rm1WTjFkSjc4MFg0UmF0T2JVOWFDb0pjd3dCTE1GRDhBLU96MjZ6QThGT0ZTOHRheEdLRVFPVEsweUdyeVpUaEtxZ09feHpST1JSTmt5QVlJR3RRcGpfeWJEcF8yVDNVdW9LTVZaUQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-07T16:30:03+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 4.657,
    "also": []
   },
   "31169a8226": {
@@ -1096,39 +1188,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.624,
-   "also": []
-  },
-  "95f8e784b6": {
-   "title": "AI data startup Datology raises $100 million at $1 billion valuation",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-07T10:23:30+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 4.559,
-   "also": []
-  },
-  "82cd8fd466": {
-   "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
-   "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
-   "source": "STAT",
-   "source_id": "statnews",
-   "published": "2026-12-07T09:30:00+00:00",
-   "summary": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
-   "ai_summary": null,
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2281598324-1024x576.jpg",
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 4.552,
+   "score": 4.57,
    "also": []
   },
   "cb0da4bae7": {
@@ -1144,7 +1204,54 @@
     "pharma",
     "salud"
    ],
-   "score": 4.539,
+   "score": 4.514,
+   "also": []
+  },
+  "f936b80089": {
+   "title": "International Eyewear Collective Launches With Six Exclusive Design Houses, Five Making Their U.S. Debut",
+   "url": "http://www.visionmonday.com/eyecare/article/international-eyewear-collective-launches-with-six-exclusive-design-houses-five-making-their-us-debut/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-07T05:18:00+00:00",
+   "summary": "LEXINGTON, Ky.—The International Eyewear Collective (IEC) has announced its launch with a curated portfolio of six luxury and independent eyewear houses from four countries to select optical practices across the United States.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.514,
+   "also": []
+  },
+  "95f8e784b6": {
+   "title": "AI data startup Datology raises $100 million at $1 billion valuation",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-07T10:23:30+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 4.508,
+   "also": []
+  },
+  "82cd8fd466": {
+   "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
+   "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
+   "source": "STAT",
+   "source_id": "statnews",
+   "published": "2026-12-07T09:30:00+00:00",
+   "summary": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
+   "ai_summary": null,
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2281598324-1024x576.jpg",
+   "topics": [
+    "pharma",
+    "salud"
+   ],
+   "score": 4.503,
    "also": []
   },
   "fea648d15f": {
@@ -1159,7 +1266,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.529,
+   "score": 4.473,
    "also": []
   },
   "bb8198cf25": {
@@ -1174,7 +1281,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.519,
+   "score": 4.469,
    "also": []
   },
   "5da11078bc": {
@@ -1189,7 +1296,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.49,
+   "score": 4.435,
    "also": []
   },
   "87af78d912": {
@@ -1204,22 +1311,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.448,
-   "also": []
-  },
-  "2fa536f67e": {
-   "title": "\"La sanidad concertada va a perder atractivo para quienes aspiran después a una plaza en el sistema público\"",
-   "url": "https://www.redaccionmedica.com/empresas/sanidad-privada/20261207/la-sanidad-concertada-va-perder-atractivo-para-quienes-aspiran-despues-una-plaza-en-el-sistema-publico/365082_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-07T04:00:00+00:00",
-   "summary": "Carlos Zarco, presidente de la International Health Cooperative Organisation, analiza la sentencia del Tribunal Supremo que establece que los profesionales de la concertada no podrán computar su experiencia para cobrar la carrera profesional en la pública Y además: Trabajar en la sanidad concertada \"no computa\" en la carrera de la pública",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/141159.jpg?p=w:1706/h:960&h=XMCv0aGh",
-   "topics": [
-    "salud"
-   ],
-   "score": 4.448,
+   "score": 4.409,
    "also": []
   },
   "1fc3ae3fc2": {
@@ -1234,23 +1326,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.448,
-   "also": []
-  },
-  "d3fe6acf09": {
-   "title": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
-   "url": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-07T04:15:00+00:00",
-   "summary": "El concurso público para elegir nuevo asesor queda desierto tras el ‘no’ de Alvarez & Marsal",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63",
-   "topics": [
-    "negocios",
-    "espana"
-   ],
-   "score": 4.394,
+   "score": 4.409,
    "also": []
   },
   "4ab270266e": {
@@ -1267,22 +1343,38 @@
     "tech",
     "marketing"
    ],
-   "score": 4.367,
+   "score": 4.366,
    "also": []
   },
-  "26653eac6e": {
-   "title": "Roche's Gazyva adds to US lupus patients' treatment options",
-   "url": "https://pharmaphorum.com/news/roches-gazyva-adds-us-lupus-patients-treatment-options",
-   "source": "pharmaphorum",
-   "source_id": "pharmaphorum",
-   "published": "2026-12-07T11:16:49+00:00",
-   "summary": "Phil.Taylor Mon, 07/12/2026 - 11:16 Phil.Taylor Mon, 07/12/2026 - 11:16",
+  "d3fe6acf09": {
+   "title": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
+   "url": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-07T04:15:00+00:00",
+   "summary": "El concurso público para elegir nuevo asesor queda desierto tras el ‘no’ de Alvarez & Marsal",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63",
+   "topics": [
+    "negocios",
+    "espana"
+   ],
+   "score": 4.355,
+   "also": []
+  },
+  "e70e163888": {
+   "title": "Why pharma may be measuring transformation too early",
+   "url": "https://pmlive.com/intelligence/why-pharma-may-be-measuring-transformation-too-early/",
+   "source": "PMLiVE",
+   "source_id": "pmlive",
+   "published": "2026-12-07T12:00:16+00:00",
+   "summary": "A successful launch is the beginning of the measurement, not the end",
    "ai_summary": null,
    "image": null,
    "topics": [
     "pharma"
    ],
-   "score": 4.309,
+   "score": 4.331,
    "also": []
   },
   "801dc9414d": {
@@ -1297,7 +1389,37 @@
    "topics": [
     "tech"
    ],
-   "score": 4.249,
+   "score": 4.209,
+   "also": []
+  },
+  "bcc4c26ab5": {
+   "title": "Transforma DIF-Reynosa la salud visual de 250 personas con cirugías oftalmológicas durante 2026",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5LXFjc282bFgyS2ozWlZDYXYteFN5RTlnTGlOUW9ZWXg3a3JBbkk4X1NBb1VTTFdyYkRKTDRleExXMHpBeEh5Y1JyRjFfdW02dkIwTE1R?oc=5",
+   "source": "La Prensa.mx",
+   "source_id": "optica_es",
+   "published": "2026-12-05T10:03:13+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.183,
+   "also": []
+  },
+  "4c72c07150": {
+   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
+   "source": "PuroMarketing",
+   "source_id": "optica_es",
+   "published": "2026-12-05T09:31:45+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.177,
    "also": []
   },
   "a252b2294e": {
@@ -1313,52 +1435,7 @@
     "ia",
     "optica"
    ],
-   "score": 4.193,
-   "also": []
-  },
-  "bcc4c26ab5": {
-   "title": "Transforma DIF-Reynosa la salud visual de 250 personas con cirugías oftalmológicas durante 2026",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5LXFjc282bFgyS2ozWlZDYXYteFN5RTlnTGlOUW9ZWXg3a3JBbkk4X1NBb1VTTFdyYkRKTDRleExXMHpBeEh5Y1JyRjFfdW02dkIwTE1R?oc=5",
-   "source": "La Prensa.mx",
-   "source_id": "optica_es",
-   "published": "2026-12-05T10:03:13+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.188,
-   "also": []
-  },
-  "4c72c07150": {
-   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
-   "source": "PuroMarketing",
-   "source_id": "optica_es",
-   "published": "2026-12-05T09:31:45+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.182,
-   "also": []
-  },
-  "689f1b4342": {
-   "title": "Primicia: Pedro Sánchez baraja la República Dominicana como destino para irse a vivir con Begoña tras salir de Moncloa",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRjdNX0pySUctb2F5ZmdneWhURzM4V2RieUhxWkpvWkUwMlVUZkNySFhfWktGd2lzOVdwTldWT1p1N21hNDFFN1FsOEY2OXlRLU9RbDVmZ0J5bVZtbkxmOU04YmRDaVRtSnhwbW1VTzlZWk1JZHNuU3JacDdRdGdqVTRUN0FpWjhpRVRZOFNnZXdpbWxiTWxkd20ySUJreDRQSHFwTEFBZnpBd0xQQlgwODFOLUJPb0FBTk1ZTElCQkMtaDR6b1hQLTRKUGhsc2pGOVBGWEpxekRxSWJveGdWc1hkZ3VBc25iVk9oRENwaUlwZ29XYV8tejhUZk5uUjB5RFRxbmR6UTUtZE1pU3Z1WjVFUFhFYzZkdXNwQVNR0gGIAkFVX3lxTFBYRTh5N3R3bHJSN2p6R0YwNi1sdl9makVIMmlXaktfcTcxdmp5WXJFaVkwTmt0YnhYLVh5UlBDbGdnTGtROW53SFh2TW9GcXdlZTd6MEFHVl9XZ3ZtN0ZrMTdvVldvdFpwS3h1eG85aHJmcldYZ2NUNXRWOEoyeG1aTERTY0xjT1JMbU84bFNtbGR1RXVTVzNLbHNhaWdDdHF6ejlYbzN0bEV4RXNCOUh3NWJLV3Axc1pRZS1hVnZkXzdselBKcDhQdVBzOF91djE3dWdJUEpuSkRlNE5CNnhYWTRraGlDM3VGWmZFcV9pQWZmSXBRRFBaVklIVzdlbXJnZW9PRkNySw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-07T11:33:26+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "espana"
-   ],
-   "score": 4.163,
+   "score": 4.139,
    "also": []
   },
   "e566cb9e5e": {
@@ -1373,22 +1450,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.106,
-   "also": []
-  },
-  "830094b917": {
-   "title": "Five things for pharma marketers to know for Monday, December 7, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0tRWWlITk1HVkNYSldBUUM4cmM2dDJUb216bVRKWW4tblNWdkdxbVNVTy02N25YbEFBUFVHOWpnTGxncGpHbzBBMXBPNF9TTmNsV280M0VHY0Fka1c3M0pUM1dxcWhaRlVnem56cTdGWHdaWmxPa0VGbUcyOEY5aU8xUG5kWmFkUm53TzFCYVpyZkYxZUN4MVQtRy1vRkpKaXc?oc=5",
-   "source": "MM+M",
-   "source_id": "mmm",
-   "published": "2026-12-07T09:00:43+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 4.094,
+   "score": 4.067,
    "also": []
   },
   "ae11c998fb": {
@@ -1452,75 +1514,7 @@
     "ia",
     "negocios"
    ],
-   "score": 4.011,
-   "also": []
-  },
-  "0c506dd107": {
-   "title": "Sindicatos de Guardia Civil y Policía Nacional saludan al nuevo Gobierno de Feijóo para abordar la jubilación y la profesión de riesgo, la equiparación salarial y el principio de autoridad",
-   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOYlFkS19rUWJldk9vQ2F4RHlWV0Rtd0d0UXY0czM4aDRINU1MRWJ3RUhEQUNPTmJxZWp1UmVuSVlMc204MWdiUC04Vmw3WmVBdzcwWjhVQjQ2M0x5WnNUZVU3SVlqSHJPNWtlYkhWc1RtVm96Mk9KeHRhcXFvb2l0M1lxYUk0Y3NvUl9PZWZzLVJldE5hYXdVQ2YxTDVJUFRkZ1Nrd01YWjUzMHp3R1FwY0I1YTZ4a0lsVzZ1di1iSlcteFlsZS1LOUZqQmF3YVF2SndFdXhuNXNGQlNCc0M0VWM3ZE5OQWZuazNSS3g2RzEtZk45cExwdHc3RGhCbHdfVEJrT3d4UFZyMEMxbHBlaGM1a21zSmdqQWFhM1lTZTRqYndKcGQyTXRsOFpiRzByUzVLSXdfcHdHbVU4NU0xRjMyTXdyTXgwME9wSVFxanExR2FvdTQzRG9ENmNJWTBRdkU5QjZnWGdndkV2M1E?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-07T09:13:21+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "espana"
-   ],
-   "score": 3.949,
-   "also": []
-  },
-  "457a41e35e": {
-   "title": "FDA approves Alvotech's aflibercept-cyyn (Jyelei), interchangeable aflibercept biosimilar to Eylea",
-   "url": "https://www.optometrytimes.com/view/fda-approves-alvotech-s-aflibercept-cyyn-jyelei-interchangeable-aflibercept-biosimilar-to-eylea",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-04T18:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma",
-    "optica"
-   ],
-   "score": 3.822,
-   "also": [
-    {
-     "source_id": "ophthalmologytimes",
-     "source": "Ophthalmology Times",
-     "url": "https://www.ophthalmologytimes.com/view/jyelei-approved-interchangeable-aflibercept-biosimilar-eylea",
-     "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea"
-    }
-   ]
-  },
-  "3afa455ffb": {
-   "title": "International Eyewear Collective Launches With Six Exclusive Design Houses, Five Making Their U.S. Debut",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDBMbFFpWFMwZVpIeXQtR1FFWVBEc3pqd0hjZWFCNjFjRzFZcFJwRDZBUE9odVdDV2hkTUFxMEVXNzlZZkd0bnlpZHVzaUxQR2xQZ29nUTdMNlNfc0dJWDk0bGRqX09GY2VaNjVCOVhMcWxVNTdVMXY3Zmg2YUhBdk5qMGRIaTJORzdLQjh3V0F6SVRqXzR1ZzNHa0xpcmJPTUkxS2xRNm9ZQmx2NkpObHdFYTZsNmRvcVpSUUNocFc4N1NoVVp1TlJyUl9KQXRwZmJPWlJITkRxdGhDd05WSA?oc=5",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-07T05:18:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.797,
-   "also": []
-  },
-  "6ca576a95d": {
-   "title": "The hidden cost of fragmentation in pharma manufacturing",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVl9vNlpJNUYzSFFyRFNlWkw1dkMtVVdESTJPdUZ4dl9ENEhLWjBhejZqN19za3dJc0JpbFd6QlpreDE0c205eElwYVBjQ1JXWEJ2VTRQSk52U2c0aXUySE55NXJkQlZjU2tjS1ZiY2ZDZ1BCX3FhYUQzVnlEdFN4eHdJUFF3Unh6aVNRcFdB?oc=5",
-   "source": "Fierce Pharma (marketing)",
-   "source_id": "fiercepharma",
-   "published": "2026-12-07T05:02:54+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 3.779,
+   "score": 3.989,
    "also": []
   },
   "803772e051": {
@@ -1535,7 +1529,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.758,
+   "score": 3.724,
    "also": []
   },
   "cbe7d53b62": {
@@ -1551,7 +1545,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.718,
+   "score": 3.676,
    "also": []
   },
   "6161ae5ec1": {
@@ -1567,7 +1561,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 3.496,
+   "score": 3.461,
    "also": []
   },
   "f336363ab7": {
@@ -1583,7 +1577,7 @@
     "ia",
     "tech"
    ],
-   "score": 3.257,
+   "score": 3.235,
    "also": []
   },
   "7c317707b3": {
@@ -1598,7 +1592,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.216,
+   "score": 3.214,
    "also": []
   },
   "6df35e0c1b": {
@@ -1614,7 +1608,22 @@
     "negocios",
     "salud"
    ],
-   "score": 3.154,
+   "score": 3.134,
+   "also": []
+  },
+  "5875afee59": {
+   "title": "European shares retreat as RENK, Vestas slide; Fed in focus",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQREhSNkRyb25qSE9yeEp3RTNOYmdwU1Y2dnhqNDMwWDA5VURwQkRiWktxSmp4YTN1M0hkUXRHeXlpMkhpRERXRVhNRWw4S3E0b0VJUVdjX05USlNVODFLNDFGcDBHMVQ4SGlkbzRDWDNkM3lsclQwN29veTlYcDBYWXl2U3djRHoweU1ONzJZR1ZIcDRhc19NM3NUc0hCazA2UF8xM1JFYVZGZU45?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-07T17:28:56+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 2.99,
    "also": []
   },
   "68cfa4b2c7": {
@@ -1630,7 +1639,7 @@
     "economia",
     "espana"
    ],
-   "score": 2.923,
+   "score": 2.892,
    "also": []
   },
   "655adb42b5": {
@@ -1645,22 +1654,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.909,
+   "score": 2.891,
    "also": []
   },
   "5cc6adf8c0": {
-   "title": "Dollar gives back some gains as traders look to the Fed",
+   "title": "Dollar eases before likely Fed rate hike this week",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
    "source": "Reuters",
    "source_id": "reuters",
-   "published": "2026-12-07T14:00:24+00:00",
+   "published": "2026-12-07T15:27:49+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "economia"
    ],
-   "score": 2.763,
+   "score": 2.832,
    "also": []
   },
   "e632578674": {
@@ -1676,37 +1685,23 @@
     "economia",
     "espana"
    ],
-   "score": 2.719,
+   "score": 2.694,
    "also": []
   },
-  "14abcc9223": {
-   "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-07T12:26:29+00:00",
+  "567bd009eb": {
+   "title": "FLORetina-ICOOR 2026: AI choroidal analysis from research to practice",
+   "url": "https://www.ophthalmologytimes.com/view/floretina-icoor-2026-ai-choroidal-analysis-research-to-practice-qa",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-12-06T11:00:00+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "economia"
+    "ia",
+    "optica"
    ],
-   "score": 2.657,
-   "also": []
-  },
-  "3fbeab6f5e": {
-   "title": "Carla Barber, médica y empresaria: \"Cuando monté la empresa, me prometí ir a los mejores productos, y como eres capaz de tener gente que quiera pagar, cobras un precio más alto\"",
-   "url": "https://www.elconfidencial.com/economia/2026-12-06/carla-barber-medica-y-empresaria_4475292/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-06T11:40:00+00:00",
-   "summary": "La empresaria explica cómo la calidad de los productos y el posicionamiento de marca influyen en los precios de sus clínicas estéticas",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/wlnh51YaCDijrN3LCMAT-MAMJnY=/0x0:1440x1080/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8bb%2F677%2Fd4f%2F8bb677d4f8450ebbebe3ede2ea81c5a7.png",
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.629,
+   "score": 2.661,
    "also": []
   },
   "41effacb74": {
@@ -1721,7 +1716,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.624,
+   "score": 2.62,
    "also": []
   },
   "b40103e7e0": {
@@ -1736,7 +1731,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 2.617,
+   "score": 2.583,
    "also": []
   },
   "e10ed1295f": {
@@ -1751,22 +1746,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.561,
-   "also": []
-  },
-  "99338ae5ac": {
-   "title": "EssilorLuxottica Extends Short Workweek Model to All Italian Manufacturing Sites",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYkR4akVsdU1LY2lYbEwxQWJSOGhQUTBOWnZFRnZqY0RrQlZRR3Q0dmZLT3NvdF8tdEY5YmdYcHVyWm01ZzBGQ0JDc1ZyV29vV2d5SllhcWd6S00yRzRfem1iM0c2RnFFbDM1WW5lZUNSLTdabmk2U0luWldKaENOaHFpLWx2S0NxUEhzMGJCc1RZRW5IQklDUW92YTY3b1V5ZGFCOWNQWnNmeDR5Nl9hZGM2VERkXzFvVjdVZEFhZUV4d3pMVzJCeENrdTlaZWU5UzdnTndneUdpbjctaDFJ?oc=5",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-04T20:51:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 2.556,
+   "score": 2.532,
    "also": []
   },
   "7fe5bdb5a1": {
@@ -1781,7 +1761,22 @@
    "topics": [
     "medtech"
    ],
-   "score": 2.343,
+   "score": 2.315,
+   "also": []
+  },
+  "65b96e5e10": {
+   "title": "Kering Again Awarded CDP ‘Triple A’ Score for Its Commitment to Environmental Leadership",
+   "url": "http://www.visionmonday.com/eyecare/article/kering-again-awarded-cdp-triple-a-score-for-its-commitment-to-environmental-leadership/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-07T05:21:00+00:00",
+   "summary": "PARIS— Kering , a global, family-led luxury group and parent company of Kering Eyewear , has announced it has earned a CDP (formerly the Carbon Disclosure Project) Triple A rating in 2026 for the fourth year in a row.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 2.259,
    "also": []
   },
   "3ea6d22020": {
@@ -1814,7 +1809,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.572,
+   "score": 3.571,
    "also": []
   },
   "ed0e16abdf": {
@@ -1830,7 +1825,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.264,
+   "score": 3.224,
    "also": []
   },
   "f406889c14": {
@@ -1845,7 +1840,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.701,
+   "score": 1.682,
    "also": []
   },
   "a44c6215ac": {
@@ -1982,12 +1977,10 @@
   {
    "id": "visionmonday",
    "name": "Vision Monday",
-   "via": "google-news",
-   "count": 15,
+   "via": "rss",
+   "count": 10,
    "ok": true,
-   "errors": [
-    "https://www.visionmonday.com/rss/latest-news/: TimeoutError: The read operation timed out"
-   ]
+   "errors": []
   },
   {
    "id": "healio_eye",
@@ -2035,7 +2028,9 @@
    "via": "google-news",
    "count": 0,
    "ok": false,
-   "errors": []
+   "errors": [
+    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "id": "adweek",
@@ -2080,13 +2075,10 @@
   {
    "id": "pmlive",
    "name": "PMLiVE",
-   "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "https://www.pmlive.com/rss: HTTPError: HTTP Error 403: Forbidden",
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "via": "rss",
+   "count": 10,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "pharmexec",
@@ -2100,7 +2092,7 @@
    "id": "mmm",
    "name": "MM+M",
    "via": "google-news",
-   "count": 7,
+   "count": 6,
    "ok": true,
    "errors": []
   },
@@ -2132,7 +2124,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 51,
+   "count": 52,
    "ok": true,
    "errors": []
   },
