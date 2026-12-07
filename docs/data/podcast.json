@@ -1,6 +1,414 @@
 {
  "episodes": [
   {
+   "date": "2026-12-07",
+   "file": "2026-12-07.mp3",
+   "title": "La Mañana: Actualidad y Mercados",
+   "duration": 330,
+   "bytes": 2637231,
+   "published": "2026-12-07T17:08:54.196256+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "fc52e48393",
+    "cbe29aba6e",
+    "c8d4daaa31",
+    "b3648f5d39",
+    "0670587b23",
+    "6b6249d145",
+    "94699fdaa2",
+    "01fef3f406",
+    "c9bec82651",
+    "3ea6d22020",
+    "ed0e16abdf",
+    "f406889c14"
+   ],
+   "story_items": [
+    {
+     "id": "fc52e48393",
+     "relevance": 51,
+     "title": "El Hospital Santamarina lleva adelante controles oftalmológicos a pacientes con diabetes",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmh4a2trXzllWE5RcEZZUTFXcHRrdDhrZElXNW43SXg2VmdrdFN6Mkw1aU14bHlnMXlJclBKZHZ5eFlCZTlNS0lfS01DbWxuRDU0RkNxMC1IMVQ4TXZOdXlpSFBsTERibjVveDBmdXdJdDJCMTZYWmVvcXJhR3BvOW1KdmROdlp4REh5ZWdGWlNIb290QVZTdXVsN2IyZWpQcHREMjJMT19wQ1hUTDkxX3huOTJPZlc2VGdFdGN4Qkc?oc=5",
+     "source": "El Eco",
+     "source_id": "optica_es",
+     "published": "2026-12-07T14:05:36+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "salud",
+      "optica"
+     ],
+     "score": 6.691,
+     "also": []
+    },
+    {
+     "id": "cbe29aba6e",
+     "relevance": 54,
+     "title": "Pharmaceutical Executive Daily: FDA Approves Oral Arayhu for ADHD",
+     "url": "https://www.pharmexec.com/view/daily-fda-approves-oral-arayhu-adhd",
+     "source": "Pharmaceutical Executive",
+     "source_id": "pharmexec",
+     "published": "2026-12-07T16:02:42+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "pharma"
+     ],
+     "score": 6.994,
+     "also": []
+    },
+    {
+     "id": "c8d4daaa31",
+     "relevance": 83,
+     "title": "Top surgical robotics news in the second half of 2026",
+     "url": "https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/",
+     "source": "MedTech Dive",
+     "source_id": "medtechdive",
+     "published": "2026-12-07T13:00:00+00:00",
+     "summary": "Medtronic and Johnson & Johnson began to roll out soft tissue systems, while Stryker entered the space with an investment in CMR Surgical. Catch up on all the developments in MedTech Dive’s coverage roundup.",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 10.776,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmFkV2ZHUmhzSEE1VGpaWTVqTEJUQzNscW9UcUVDeDh3ZjhCZ2hWR183SktLeFJrRUlENXBnT3Q2N041YVhNSXRTOFppOUw0UXVHTEpKbkV6SmUwWHdVSHZwd2N0Njg2OWRqczRHenl5Z1VIcjRlbHJpUm1lMmowNko5M1NUTDNRMzU2Z1VUUE84X3ZyNUlVbk5R?oc=5",
+       "title": "Top surgical robotics news in the second half of 2026"
+      }
+     ]
+    },
+    {
+     "id": "b3648f5d39",
+     "relevance": 80,
+     "title": "¿Quo vadis, influencer marketing? 5 tendencias que abrazará esta disciplina en 2027",
+     "url": "https://www.marketingdirecto.com/digital-general/social-media-marketing/quo-vadis-influencer-marketing-tendencias-abrazara-disciplina-2027",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-07T15:00:00+00:00",
+     "summary": "La importancia de las ventas canalizadas a través de las redes sociales y los influencers orientados a nichos específicos son algunas de las tendencias para el influencer marketing en 2027. La entrada ¿Quo vadis, influencer marketing? 5 tendencias que abrazará esta disciplina en 2027 se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 10.392,
+     "also": []
+    },
+    {
+     "id": "0670587b23",
+     "relevance": 66,
+     "title": "La publicidad mundial crecerá un 8,5% en 2027, según WPP Media",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/wpp-media-crecimiento-publicidad-mundial-2027",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-07T06:30:00+00:00",
+     "summary": "El extenso dossier \"This Year Next Year\" recoge una radiografía del estado del sector a cierre de 2026 y pronostica las tendencias del año próximo. La entrada La publicidad mundial crecerá un 8,5% en 2027, según WPP Media se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 8.551,
+     "also": []
+    },
+    {
+     "id": "6b6249d145",
+     "relevance": 56,
+     "title": "El desafío del ‘estante invisible’: cómo la IA agéntica transforma la publicidad mundial",
+     "url": "https://ipmark.com/el-desafio-del-estante-invisible-como-la-ia-agentica-transforma-la-publicidad-mundial/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-07T06:00:00+00:00",
+     "summary": "Con un mercado global que rozará los 1,3 billones de dólares en 2026, el informe de WPP Media constata un cambio de ciclo en el que las marcas deben convencer tanto a los algoritmos como a los consumidores para no quedar fuera de la cesta de compra. La entrada El desafío del ‘estante invisible’: cómo la IA agéntica transforma la publicidad mundial se publicó primero en IPMARK | Información de valor sobre marketing,…",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia"
+     ],
+     "score": 7.313,
+     "also": []
+    },
+    {
+     "id": "94699fdaa2",
+     "relevance": 100,
+     "title": "Anthropic y OpenAI desdicen a EEUU ante el potencial 'cíberpoder' de la IA",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNalgxMDFnc0xNQ2UtVWxlXzRjZjVfa01NMUpsaW5CQml2S2JReGJRcTcxUEpiTlNyczEtOHNIQUp2X1YwSU80V19zNjVmbDBUYTB6YXFhLTNsemo4UXUzN08zd1c4YVFibmpveS10Zl93eVBzcGY4eFQyODJWTjFWUWZpU2ZLRy1LYm5uZTNjZ21xSmY5VmpWSkk4cHM5cDBGeFFOVm9YdGZqV0x4dVYwMmtleXZkT05halRFY2w5bUdKTnNIMHQ2Z2o1a1JRdU1OZjZ1NkJKMA?oc=5",
+     "source": "elEconomista",
+     "source_id": "eleconomista",
+     "published": "2026-12-07T15:50:48+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 13.043,
+     "also": []
+    },
+    {
+     "id": "01fef3f406",
+     "relevance": 80,
+     "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-07T15:47:33+00:00",
+     "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 10.419,
+     "also": []
+    },
+    {
+     "id": "c9bec82651",
+     "relevance": 73,
+     "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+     "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+     "source": "MIT Technology Review",
+     "source_id": "mittr",
+     "published": "2026-12-07T13:10:00+00:00",
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 9.468,
+     "also": []
+    },
+    {
+     "id": "3ea6d22020",
+     "relevance": 31,
+     "title": "Physical AI Safety: Manufacturing Risks for CIOs",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pQS1leXVJazZqQUttaVpLVWFLNV9Eb3dHOWJ2OUFyclBsTjBYS3ZVYzFUVkhMOGhtLWVhN3BYQ043a09JdlIycDFwNXVEb0VBRG1EelgxNEViQnNBSGNOeWxRRVNSYl8tOXl1UVhtMzNWb3c?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-02T12:31:16+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 4.054,
+     "also": []
+    },
+    {
+     "id": "ed0e16abdf",
+     "relevance": 25,
+     "title": "Three Recommendations From The Content Creation And Optimization Solutions Forrester Wave™",
+     "url": "https://www.forrester.com/blogs/three-recommendations-from-the-content-creation-and-optimization-solutions-forrester-wave/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-07T13:23:38+00:00",
+     "summary": "Access to enterprise AI has expanded what marketers can do. But marketing leaders face a more demanding set of challenges: Improve brand visibility in AI-powered search, ensure the quality and performance of digital experiences, scale creative production across markets and channels, and enable more employees to create effective, brand-aligned content. How leaders address these challenges […]",
+     "image": null,
+     "topics": [
+      "marketing",
+      "tech"
+     ],
+     "score": 3.264,
+     "also": []
+    },
+    {
+     "id": "f406889c14",
+     "relevance": 13,
+     "title": "Global CHC Growth Shows Slight MAT Q3 Improvement",
+     "url": "https://nicholashallcompany.wordpress.com/2026/12/07/global-chc-growth-shows-slight-mat-q3-improvement/",
+     "source": "Nicholas Hall",
+     "source_id": "nicholashall",
+     "published": "2026-12-07T10:42:42+00:00",
+     "summary": "The MAT Q3 2026 update from DB6 shows the global store retail market improved in the 12 months to end-September 2026, advancing by 1.9% (vs +1.6% MAT Q2 2026) in value terms (all date at MSP). Europe (+2.7%) held its growth and position as the fastest-growing major region. Western Europe advanced (+2.3%) thanks to mid […]",
+     "image": "https://1.gravatar.com/avatar/7a63ca6d19dc5f755f1ff0087d8b42384951a1e94b57dc962c06d84fc80e6559?s=96&d=identicon&r=G",
+     "topics": [
+      "pharma"
+     ],
+     "score": 1.701,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Eco, Forrester, Gartner, IPMARK, MIT Technology Review, Marketing Directo, MedTech Dive, Nicholas Hall, Pharmaceutical Executive, TechCrunch, elEconomista. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es lunes siete de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos con la primera noticia de óptica y optometría del día."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según publica El Eco, el Hospital Santamarina lleva adelante controles oftalmológicos a pacientes con diabetes."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la industria y marketing farmacéutico con Pharmaceutical Executive."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La Agencia de Alimentos y Medicamentos de Estados Unidos ha aprobado Arayhu, un nuevo tratamiento oral para el trastorno por déficit de atención con hiperactividad desarrollado por Rosemont Pharmaceuticals y Hyloris Pharmaceuticals."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El fármaco, una solución oral de atomoxetina en concentraciones de cuatro y ocho miligramos por milímetro, está indicado para adultos y pacientes pediátricos de seis años en adelante con problemas para tragar comprimidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Rosemont comercializará la formulación líquida bajo un acuerdo exclusivo en Estados Unidos, con la dosis de ocho miligramos prevista para el primer trimestre de dos mil veintisiete y la de cuatro miligramos para el segundo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Además, Halozyme Therapeutics ha firmado un acuerdo global con AbbVie para su tecnología Enhanze en terapias subcutáneas de inmunología, recibiendo pagos iniciales y por hitos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Y Mark Mikhael, director ejecutivo de Olympia Pharmaceuticals, ha defendido que la agencia estadounidense debería incluir los péptidos compuestos en su lista de productos a granel para evitar problemas de suministro en farmacias."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos en dispositivos médicos con MedTech Dive."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Medtronic y Johnson and Johnson comenzaron a desplegar sistemas de tejido blando, mientras que Stryker entró en el sector con una inversión en CMR Surgical."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a marketing y publicidad con Marketing Directo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según HypeAuditor, el marketing de influencers en dos mil veintisiete se centrará en las ventas a través de redes, creadores de nicho y la inteligencia artificial, impulsado por herramientas como TikTok Shop."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La plataforma opera en México y Brasil y se prepara para llegar a más países de Latinoamérica, incrementando el uso de programas de afiliados y contratos por comisiones de venta."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "También se espera que el comercio en directo gane fuelle en categorías donde la demostración es crucial, como belleza, moda, hogar y electrónica."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos con otra información de Marketing Directo y WPP Media."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La inversión publicitaria mundial crecerá un ocho coma cinco por ciento en dos mil veintisiete, tras cerrar dos mil veintiséis con un aumento estimado del once por ciento, según las previsiones del informe This Year Next Year de WPP Media."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El estudio señala que el mercado estará marcado por la inteligencia artificial y la concentración, destacando la búsqueda generativa como el canal de crecimiento más rápido de la historia."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los ingresos del comercio electrónico publicitario alcanzarán los doscientos un mil trescientos millones de dólares a finales de dos mil veintisiete, con el retail media concentrando doscientos trece mil quinientos millones."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Y Amazon y Walmart acapararán aproximadamente el setenta por ciento de los ingresos publicitarios de retail media."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Continuamos con IPMARK y más datos del informe de WPP Media."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La inversión publicitaria global excluirá el gasto político en Estados Unidos para cerrar dos mil veintisiete con un crecimiento anual compuesto proyectado del siete coma cuatro por ciento hasta dos mil treinta y uno."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El informe advierte de una incertidumbre radical y una economía en forma de K, donde las rentas altas pagan suscripciones sin anuncios y las bajas consumen televisión gratuita con publicidad."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos en inteligencia artificial con elEconomista."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Anthropic y OpenAI desdicen a Estados Unidos ante el potencial ciberpoder de la inteligencia artificial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos con TechCrunch."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "OpenAI ha pedido a los tribunales federales que desestimen las demandas por el tiroteo escolar de Tumbler Ridge, argumentando que no tenía la obligación legal de alertar a la policía sobre las interacciones de la tiradora Jesse Van Rootselaar con ChatGPT."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La petición llega tras una resolución judicial que permite hacer públicos los registros de las conversaciones, donde OpenAI defendió que el sistema rechazó sus solicitudes más de mil ochocientas veces y recomendó ayuda profesional más de quinientas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La compañía explicó que bloqueó la cuenta de Van Rootselaar en junio de dos mil veinticinco tras describir escenarios de violencia armada, y que el uso de la plataforma cayó más de un noventa por ciento cuando ella misma dejó de usar las nuevas versiones."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Vamos con MIT Technology Review."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El científico jefe de OpenAI, Jakub Pachocki, ha advertido sobre los riesgos de una carrera armamentística en inteligencia artificial que conduzca a sistemas incontrolables, abogando por un punto de parada coordinado entre empresas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos al análisis de mercado de Gartner."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según un análisis de Gartner, la seguridad de la inteligencia artificial física plantea riesgos de fabricación específicos para los directores de sistemas de información."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos con un análisis de Forrester."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Una encuesta de Forrester realizada en junio de dos mil veintisiete señala que el cuarenta y nueve por ciento de los profesionales percibe que las herramientas de inteligencia artificial general ya satisfacen sus necesidades de contenido."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Además, el cuarenta y siete por ciento muestra incertidumbre sobre el valor comercial medible y el retorno de la inversión en soluciones especializadas de creación de contenidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Y cerramos con un análisis de Nicholas Hall."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según una previsión de Nicholas Hall, el mercado minorista mundial de salud y consumo mejoró en los doce meses hasta septiembre de dos mil veintisiete, avanzando un uno coma nueve por ciento en valor."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Europa se mantuvo como la región de crecimiento más rápido con un dos coma siete por ciento, seguida de Asia con un dos coma cuatro por ciento, mientras que las Américas retrocedieron un cero coma cuatro por ciento."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El mercado general de salud y consumo creció un tres coma cinco por ciento globalmente, impulsado por el comercio electrónico y las ventas por internet que aumentaron un once coma uno por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Gracias por acompañarnos en este repaso informativo de la jornada."
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "file": "2026-12-06.mp3",
    "title": "La Mañana: Inteligencia artificial aplicada a la salud y ciberseguridad",
