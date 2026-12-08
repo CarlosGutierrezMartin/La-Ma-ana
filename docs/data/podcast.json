@@ -1,6 +1,303 @@
 {
  "episodes": [
   {
+   "date": "2026-12-08",
+   "file": "2026-12-08.mp3",
+   "title": "La Mañana: Novedades en salud ocular, industria farmacéutica e IA",
+   "duration": 339,
+   "bytes": 2714065,
+   "published": "2026-12-08T16:50:58.687910+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "ce8793c434",
+    "2ed97b9ea7",
+    "09a98a3d7f",
+    "bf1f96dfc6",
+    "8566c2ea7a",
+    "258b28cb51",
+    "3f1b15fb07",
+    "d225005933",
+    "9b4ea3bd6d"
+   ],
+   "story_items": [
+    {
+     "id": "ce8793c434",
+     "relevance": 98,
+     "title": "FDA approves Alcon's Precision1 Multifocal contact lens for presbyopia",
+     "url": "https://www.optometrytimes.com/view/fda-approves-alcon-s-precision1-multifocal-contact-lens-for-presbyopia",
+     "source": "Optometry Times",
+     "source_id": "optometrytimes",
+     "published": "2026-12-08T14:17:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica",
+      "pharma"
+     ],
+     "score": 14.721,
+     "also": [
+      {
+       "source_id": "ophthalmologytimes",
+       "source": "Ophthalmology Times",
+       "url": "https://www.ophthalmologytimes.com/view/fda-approves-alcon-s-precision1-multifocal-contact-lens-for-presbyopia",
+       "title": "FDA approves Alcon's PRECISION1 Multifocal contact lens for presbyopia"
+      }
+     ]
+    },
+    {
+     "id": "2ed97b9ea7",
+     "relevance": 50,
+     "title": "Ni el Marañón ni La Paz: este es el hospital madrileño que lidera España en plazas MIR 2027 de Oftalmología",
+     "url": "https://www.redaccionmedica.com/formacion/mir/20261208/ni-el-maranon-ni-la-paz-este-es-hospital-madrileno-que-lidera-espana-en-plazas-mir-de-oftalmologia/367786_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-08T04:00:00+00:00",
+     "summary": "El complejo oferta 90 plazas en 34 especialidades, llega a 127 con sus unidades docentes y lidera en solitario Oftalmología Pasa de 87 a 90 plazas (+3,4%), por debajo del 4,3% nacional, y Urgencias sube de una a cuatro Y además: MIR 2027: Todas las plazas disponibles, en el Buscador de Redacción Médica",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/105940.jpg?p=w:1706/h:960&h=8ZhCdDZG",
+     "topics": [
+      "salud",
+      "optica"
+     ],
+     "score": 7.455,
+     "also": [
+      {
+       "source_id": "optica_es",
+       "source": "Redacción Médica",
+       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUDUtbmJDRjVwZXR0OTVhWTkzM2djdGNRMnA0V1dtdHpmZkFLTDNrNnAyZkdUZ3VaOWNjYWhUVkFuRWcwbUhNYlZuSFdwWm11eWRaanYteVNvYk00SDVBd25ZWHhsRHRaYndrMFFZeXJ3RTFCTkhaUEVFWC0xbU9MZ25EWjQtQTV3QlhlNTM1cWtoVlhhdi13U1ZZUFNYc2dGbm84VzU2MUhQcnpGWmRUOFp3TTBnYzZvYWZyQjByM3dHWVdpSHpTQnVPSlFNd01CM3hocTFBVDByYXZrVXFmNDBNU2c5SXV3Qm1UZXNsNU9Ib0h0TnBvVkNfQdIBgAJBVV95cUxOR01zN3JBS29aaGtxWUZIY0xDZ19FTFZ5NnVzVmF5OHU5d1VCU2xuVm5zNzkzNHZqN2tEN2ZUQWxhWTRqT3JYNVVJU2tOOG5sX1I2QnRpOHpsWWU1OHIyWnRoQ25UUDZSMkJYeWJsRXhCYm5yMkxxd0k2dWhBYWY0emhORjRSVUtpS2dPa0ZUSlRuQXF3b0lfWktvLWFYeEo1TGhMODZKcGpnSUVaNk5NRVUyQVk1c3FrM0NKT09GQVZsTG1ETGJwMmc2eUZrWlVFTUViU1lJRDNIUDJyWnhSSHhxZV9sWkZISE9nNkdLU1R5WHlaSlAxeFhOSU1uaGNC?oc=5",
+       "title": "Ni el Marañón ni La Paz: este es el hospital madrileño que lidera España en plazas MIR 2027 de Oftalmología"
+      }
+     ]
+    },
+    {
+     "id": "09a98a3d7f",
+     "relevance": 45,
+     "title": "Few patients undergo interventional glaucoma therapy",
+     "url": "https://www.healio.com/news/ophthalmology/20261208/few-patients-undergo-interventional-glaucoma-therapy",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-08T14:54:45+00:00",
+     "summary": "The use of interventional glaucoma therapies remains low despite its established benefits, according to a study published in Ophthalmology and Therapy. Andrew M. Williams, MD, and colleagues wanted to determine if eye care practitioners were taking advantage of interventional glaucoma therapies such as selective laser trabeculoplasty to reduce the burden of daily drops. {{VIDEO}} “This is a voluntary consortium of…",
+     "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/osn1126williams_video_og.jpg?w=300",
+     "topics": [
+      "optica"
+     ],
+     "score": 6.841,
+     "also": []
+    },
+    {
+     "id": "bf1f96dfc6",
+     "relevance": 47,
+     "title": "STAT+: Pharmalittle: We’re reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more",
+     "url": "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-08T14:41:06+00:00",
+     "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing obesity treatments with longer-lasting effects",
+     "image": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 7.083,
+     "also": []
+    },
+    {
+     "id": "8566c2ea7a",
+     "relevance": 45,
+     "title": "Light-Hope Diagnostics and Mayo Clinic team up on liver cancer tests",
+     "url": "https://www.medicaldevice-network.com/news/light-hope-diagnostics-mayo-clinic-liver-cancer/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-08T11:07:53+00:00",
+     "summary": "Light-Hope Diagnostics has entered into an agreement with Mayo Clinic to support research into blood-based tests for liver cancer. The post Light-Hope Diagnostics and Mayo Clinic team up on liver cancer tests appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "salud",
+      "medtech"
+     ],
+     "score": 6.811,
+     "also": []
+    },
+    {
+     "id": "258b28cb51",
+     "relevance": 36,
+     "title": "Los parones publicitarios se pagan caros y condenan a las marcas a perder cuota de mercado",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/parones-publicitarios-pagan-caros-condenan-marcas-perder-cuota-mercado",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-08T06:30:00+00:00",
+     "summary": "Después de un parón publicitario de apenas tres meses el índice de cuota de mercado de las marcas se contrae de media un 10%. La entrada Los parones publicitarios se pagan caros y condenan a las marcas a perder cuota de mercado se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 5.474,
+     "also": []
+    },
+    {
+     "id": "3f1b15fb07",
+     "relevance": 100,
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-07T18:26:12+00:00",
+     "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 15.051,
+     "also": [
+      {
+       "source_id": "reuters",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+       "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable"
+      }
+     ]
+    },
+    {
+     "id": "d225005933",
+     "relevance": 65,
+     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+     "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-08T11:00:00+00:00",
+     "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 9.777,
+     "also": []
+    },
+    {
+     "id": "9b4ea3bd6d",
+     "relevance": 48,
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-07T21:23:35+00:00",
+     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 7.237,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Healio (ojos), Marketing Directo, Medical Device Network, Optometry Times, Redacción Médica, STAT, TechCrunch, The Verge. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es martes ocho de diciembre de dos mil veintiséis y comenzamos con la información en La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el sector de la óptica y la optometría. Según publica Optometry Times, en una información recogida también por Ophthalmology Times, la Administración de Alimentos y Medicamentos de Estados Unidos ha aprobado la lente de contacto desechable diaria Precision uno Multifocal de Alcon."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Está dirigida a usuarios de lentes esféricas con presbicia emergente o avanzada. Alcon ha comunicado una tasa de éxito de ajuste del noventa y ocho por ciento en la primera lente durante la visita inicial. Su lanzamiento en Estados Unidos está previsto para el primer trimestre de dos mil veintisiete."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El laboratorio destaca que solo el siete por ciento de las prescripciones esféricas en pacientes de cuarenta y cinco o más años cambiaron a multifocales en el último año. No obstante, un análisis internacional sobre más de cincuenta y dos mil adaptaciones muestra que las lentes multifocales y monovisión pasaron del veintiséis por ciento en el año dos mil al sesenta y uno por ciento en dos mil veintitrés."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La lente Precision uno Multifocal incorpora la tecnología Smartsurface, que ofrece más del ochenta por ciento de agua en la superficie y hasta dieciséis horas de comodidad. En pruebas de laboratorio presentó mayor estabilidad de humedad superficial y mejor lubricidad que la lente One Day Acuvue Moist de Johnson and Johnson."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la formación médica en España. Según informa Redacción Médica, el Hospital Universitario Clínico San Carlos de Madrid lidera la oferta nacional de plazas MIR de Oftalmología para la convocatoria de dos mil veintisiete, con un total de seis plazas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Supera al Gregorio Marañón, que oferta cinco plazas. El Clínico San Carlos suma noventa plazas hospitalarias repartidas en treinta y cuatro especialidades, lo que representa un crecimiento del tres coma cuatro por ciento respecto al año anterior. Sumando sus unidades docentes, alcanza las ciento veintisiete plazas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito de la salud ocular, la publicación Healio recoge un estudio publicado en Ophthalmology and Therapy sobre el uso de terapias intervencionistas en glaucoma. Los datos proceden del registro Newton, que abarca treinta y cinco centros de Estados Unidos y más de ciento cincuenta y siete mil pacientes."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La investigación revela que solo el doce coma dos por ciento de los pacientes se sometió a algún procedimiento intervencionista. La trabeculoplastia selectiva con láser fue la intervención más frecuente, representando el cuarenta y cuatro por ciento de los tratamientos realizados. Además, más del cincuenta y seis por ciento de los pacientes tuvo una interrupción en la atención superior a doce meses."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En la industria farmacéutica, según recoge STAT a partir de informaciones de Reuters y Bloomberg, grandes farmacéuticas globales han presentado alegaciones al Departamento del Tesoro estadounidense sobre las restricciones propuestas para la biotecnología en China, advirtiendo de consecuencias comerciales si se prohíben las inversiones directas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, el gobierno suizo ha decidido aplazar hasta al menos dos mil veintisiete la revisión de los precios de los medicamentos con receta. Con esta medida busca equilibrar los costes sanitarios internos y evitar tensiones comerciales con la administración de Donald Trump en Estados Unidos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de los dispositivos médicos, según publica Medical Device Network, la empresa Light-Hope Diagnostics ha alcanzado un acuerdo de colaboración con la Clínica Mayo para investigar pruebas de sangre orientadas a la detección precoz del cáncer de hígado."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La Clínica Mayo aportará muestras biológicas y datos clínicos, mientras que Light-Hope Diagnostics utilizará su plataforma de diagnóstico molecular sin cadena de frío basada en biomarcadores de ARN de cadena corta e inteligencia artificial para facilitar el diagnóstico en entornos descentralizados."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En marketing y publicidad, un estudio del Ehrenberg-Bass Institute for Marketing Science difundido por Marketing Directo analiza el impacto de detener la publicidad a corto plazo. El informe ha evaluado más de mil marcas en veintidós categorías entre dos mil diez y dos mil diecinueve."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los resultados indican que un parón publicitario de tres meses provoca de media una pérdida del diez por ciento en la cuota de mercado. Si la pausa dura dos trimestres consecutivos, la caída alcanza el trece por ciento, y llega al quince por ciento si se extiende a tres trimestres."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En inteligencia artificial, según adelanta The Verge en una información publicada también por Reuters y STAT, las compañías OpenAI, Nvidia, Microsoft y Notion se han aliado para conectar agentes de inteligencia artificial entre distintas plataformas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Las empresas se han comprometido a adoptar el estándar denominado Interoperable Context para compartir habilidades, extensiones e instrucciones entre agentes. El objetivo es permitir a usuarios y empresas utilizar distintos agentes sin necesidad de volver a entrenarlos desde cero."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También en inteligencia artificial, TechCrunch informa de que la empresa emergente Inco AI ha cerrado una ronda de financiación semilla de cuarenta y cinco millones de dólares liderada por B Capital, E14 y Tectonic."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Fundada por exalumnos del MIT, Inco AI utiliza agentes de inteligencia artificial y la técnica de decodificación especulativa basada en el marco de código abierto DFlash para optimizar la velocidad y el coste del procesamiento en tiempo real. La firma procesa actualmente cuatro billones de tokens al día."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Cerramos la información tecnológica con otro reporte de TechCrunch. Un acuerdo confidencial entre Nvidia y los reguladores chinos firmado en dos mil diecinueve para la compra de la empresa israelí Mellanox por seis mil novecientos millones de dólares está recibiendo nuevo escrutinio."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El acuerdo garantizaba el acceso chino a la tecnología de red InfiniBand de Mellanox. En dos mil veinticuatro, el laboratorio chino DeepSeek utilizó estas tarjetas de red para compensar el menor ancho de banda de los chips H800 y entrenar su modelo DeepSeek V3 por menos de seis millones de dólares."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Hasta aquí la información de hoy en La Mañana, tengan una feliz jornada."
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "file": "2026-12-07.mp3",
    "title": "La Mañana: Actualidad y Mercados",
