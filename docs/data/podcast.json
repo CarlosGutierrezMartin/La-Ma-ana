@@ -1,6 +1,441 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "file": "2026-12-09.mp3",
+   "title": "La Mañana: Aprobaciones sanitarias, avances en inteligencia artificial y mercado",
+   "duration": 478,
+   "bytes": 3820959,
+   "published": "2026-12-09T19:04:22.308424+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "b36baf6839",
+    "9d3bb02120",
+    "04f8f2b9f9",
+    "de2fc61b3c",
+    "4272a084b2",
+    "05cea06771",
+    "7b40cebaf4",
+    "8422e0c93f",
+    "e94cbfe696",
+    "e96d14987b",
+    "ef414e40aa",
+    "ee64e20ae7"
+   ],
+   "story_items": [
+    {
+     "id": "b36baf6839",
+     "relevance": 100,
+     "title": "FDA Approves Alcon’s Precision1 Multifocal Contact Lenses, Expanding Its WaterInnovations Portfolio",
+     "url": "http://www.visionmonday.com/business/article/fda-approves-alcons-precision1-multifocal-contact-lenses-expanding-its-waterinnovations-portfolio/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-09T05:27:00+00:00",
+     "summary": "GENEVA— Alcon (SIX/NYSE: ALC) has announced that the U.S. Food and Drug Administration (FDA) has approved Precision1 Multifocal, the newest addition to the company’s WaterInnovations multifocal contact lenses portfolio. Precision1 Multifocal is designed to help eyecare professionals smoothly transition patients into multifocal contact lenses and is expected to be commercially available in the U.S. in the first…",
+     "image": "https://www.healio.com/~/media/slack-news/stock-images/rheumatology/f/fda_approved_healio_23007093.jpg?w=300",
+     "topics": [
+      "optica",
+      "pharma"
+     ],
+     "score": 17.647,
+     "also": [
+      {
+       "source_id": "healio_eye",
+       "source": "Healio (ojos)",
+       "url": "https://www.healio.com/news/optometry/20261208/fda-approves-precision1-multifocal-contact-lenses",
+       "title": "FDA approves Precision1 Multifocal contact lenses"
+      },
+      {
+       "source_id": "optometrytimes",
+       "source": "Optometry Times",
+       "url": "https://www.optometrytimes.com/view/fda-approves-alcon-s-precision1-multifocal-contact-lens-for-presbyopia",
+       "title": "FDA approves Alcon's Precision1 Multifocal contact lens for presbyopia"
+      },
+      {
+       "source_id": "ophthalmologytimes",
+       "source": "Ophthalmology Times",
+       "url": "https://www.ophthalmologytimes.com/view/fda-approves-alcon-s-precision1-multifocal-contact-lens-for-presbyopia",
+       "title": "FDA approves Alcon's PRECISION1 Multifocal contact lens for presbyopia"
+      }
+     ]
+    },
+    {
+     "id": "9d3bb02120",
+     "relevance": 64,
+     "title": "CustoMED lands FDA clearance for 3D orthopaedic surgery software",
+     "url": "https://www.medicaldevice-network.com/news/customed-lands-fda-clearance-for-3d-orthopaedic-surgery-software/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-09T14:16:29+00:00",
+     "summary": "CustoMED's FDA-cleared software is positioned to assist healthcare sites, implant manufacturers and 3D labs in scaling personalised orthopaedic implants more efficiently. The post CustoMED lands FDA clearance for 3D orthopaedic surgery software appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech",
+      "tech",
+      "pharma"
+     ],
+     "score": 11.3,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "Medical Device Network",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHFFaXJKQzZkLXd5ZnRiVUNsR0Jpc2N3eW82OEticW50OUJRbkx1cHIxenVGd05mNjYxV2xZTml0Q1ozNmhkZTFhNVpYSm53SllaNEVBZjVybWltSWVWOUFDeUZJRkNZaGFTaHpBd3gwdzFPeTdmbmpjQkNWX25qSm84R0QyTFlIQ3NQVnFhYmMwc3Q4eVpHdTVzckZSckZBSGpFWFZILVJIQ3dM?oc=5",
+       "title": "CustoMED lands FDA clearance for 3D orthopaedic surgery software"
+      }
+     ]
+    },
+    {
+     "id": "04f8f2b9f9",
+     "relevance": 37,
+     "title": "FDA clears Waters’ vials for bloodstream infection detection",
+     "url": "https://www.medicaldevice-network.com/news/fda-clears-waters-vials-for-bloodstream-infection-detection/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-09T10:43:33+00:00",
+     "summary": "Waters Corporation has secured 510(k) clearance from the US FDA for its BD BACTEC Peds Plus/F Culture Vials when used on the BD BACTEC FXI Culture System. The post FDA clears Waters’ vials for bloodstream infection detection appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "pharma",
+      "medtech"
+     ],
+     "score": 6.605,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "SelectScience",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcldNeThuUFBEVFlfRFdhcnhCQ3lFb2hyVklCUmhOQktNRVRlWWlDcnNPZ3ZlSEV0RVhvTEFZZHFLYU1xbjZFbHdGS2VBTEFmX29yQWRYSl9GNGR1TmVhaU9MOXhHTld2V0Fqc2YzdTcwdWJ6dVp0cGNYclFRWUNoUnRocF8xVkNUa1Y2MWhPS1NuRkhFbkhLS1VpZXJWS3pJUThwWmZoeS1KTHJzQ3Z4QWtPX2M0TF9xSEM5T3o2UFp3WXVUbGd1OFZ2UEpCb2Vt?oc=5",
+       "title": "FDA clears BACTEC pediatric vials"
+      }
+     ]
+    },
+    {
+     "id": "de2fc61b3c",
+     "relevance": 61,
+     "title": "Publicis Groupe invita a desconectar en su felicitación navideña",
+     "url": "https://ipmark.com/publicis-groupe-felicitacion-navidena-2026/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-09T13:01:00+00:00",
+     "summary": "Publicis Groupe ha presentado su tradicional felicitación navideña, protagonizada por Arthur Sadoun, presidente y CEO de la compañía, y Maurice Lévy, presidente emérito. La entrada Publicis Groupe invita a desconectar en su felicitación navideña se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "negocios"
+     ],
+     "score": 10.771,
+     "also": [
+      {
+       "source_id": "marketingdirecto",
+       "source": "Marketing Directo",
+       "url": "https://www.marketingdirecto.com/campanas-navidenas/publicis-despide-ano-felicitacion-navidad-estilo-james-bond",
+       "title": "Publicis despide el año con su felicitación de Navidad al estilo de James Bond"
+      }
+     ]
+    },
+    {
+     "id": "4272a084b2",
+     "relevance": 51,
+     "title": "El futuro de la comunicación, el marketing y la publicidad ante la IA: radiografía a un sector en plena reinvención",
+     "url": "https://www.marketingdirecto.com/marketing-general/futuro-comunicacion-marketing-publicidad-ante-ia-radiografia-sector-plena-reinvencion",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-09T09:01:39+00:00",
+     "summary": "Producido por Pólvora producciones en colaboración con MarketingDirecto.com, el documental 'Aliados' analiza junto a profesionales y creativos los cambios estructurales, los nuevos retos éticos y la revalorización del talento humano frente al algoritmo La entrada El futuro de la comunicación, el marketing y la publicidad ante la IA: radiografía a un sector en plena reinvención se publicó primero en Marketing Directo…",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia"
+     ],
+     "score": 9.051,
+     "also": []
+    },
+    {
+     "id": "05cea06771",
+     "relevance": 95,
+     "title": "Google is rolling out its Gemini AI agent for work",
+     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-09T14:30:00+00:00",
+     "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 16.714,
+     "also": [
+      {
+       "source_id": "techcrunch",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+       "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
+      }
+     ]
+    },
+    {
+     "id": "7b40cebaf4",
+     "relevance": 64,
+     "title": "STAT+: The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
+     "url": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-09T15:15:58+00:00",
+     "summary": "In this edition of AI Prognosis: Takeaways from the Machine Learning for Health symposium in Sydney, and other health AI news you need to know.",
+     "image": "https://www.statnews.com/wp-content/uploads/2026/12/AIPrognosis_Wordpress_MLHC-1024x576.jpg",
+     "topics": [
+      "ia",
+      "salud"
+     ],
+     "score": 11.324,
+     "also": []
+    },
+    {
+     "id": "8422e0c93f",
+     "relevance": 57,
+     "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+     "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-09T16:30:00+00:00",
+     "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 10.095,
+     "also": []
+    },
+    {
+     "id": "e94cbfe696",
+     "relevance": 54,
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-08T21:31:00+00:00",
+     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 9.589,
+     "also": [
+      {
+       "source_id": "techcrunch",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+       "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+      }
+     ]
+    },
+    {
+     "id": "e96d14987b",
+     "relevance": 36,
+     "title": "Gartner Identifies Seven AI Themes Every Chief Sales Officer Must Navigate",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVFU2N3BJQzNoalp0Vjc1eU1xOU1LOS1nTGFrM0pvcUEwclpBZS1VelJveWcwT2FZRXFGRVl3YzczZ2IxLWNyRG5EQnlsaVdSdjhfSUowYlFZcmYyRFc3MjNQTXJqUVVxRDVHMFJUSk5hY2N4bWVNZVY5MEFfY1FYeWVUamNwN0hmamJOcU9iUWhwelJ4NFRTUUU1RVBCMmludmVSc3BJbTlCRVZPTF9OMktsYlNWeGEtTktTZ2lBUlBMV0J4ZnhBd2pUVksyZXcyVFE?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-09T08:34:09+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 6.317,
+     "also": []
+    },
+    {
+     "id": "ef414e40aa",
+     "relevance": 35,
+     "title": "Trust But Verify — Business Buyer Use Of AI Search Matures",
+     "url": "https://www.forrester.com/blogs/trust-but-verify-business-buyer-use-of-ai-search-matures/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-09T13:40:51+00:00",
+     "summary": "AI remains the most meaningful interaction in the B2B buying journey, but buyers have learned not to trust it blindly. As AI use matures, validation, trust, and human experiences are becoming even more important.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 6.189,
+     "also": []
+    },
+    {
+     "id": "ee64e20ae7",
+     "relevance": 8,
+     "title": "Why Discounters Are Winning in Mexico",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xNDF4azk3V0pIaTh5ZzdXTXlpYWZ3eE1od3pLVjl0dWVxNkR5VEd2SEJtRWlxNXE3bFpFLUZ4THYxT0xwWWZDV2hYa2tuZHVxMnhscEdoTTFleWlGSlljOFhoS3NRaGhRZU1sWU82cnJVVUptNlI2aTZONE5nUQ?oc=5",
+     "source": "Euromonitor",
+     "source_id": "euromonitor",
+     "published": "2026-12-09T05:19:10+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 1.467,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Euromonitor, Forrester, Gartner, IPMARK, Marketing Directo, Medical Device Network, STAT, TechCrunch, The Verge, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es miércoles, nueve de diciembre de dos mil veintiséis, y comenzamos La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el sector de la óptica y la optometría con la aprobación por parte de la FDA estadounidense de las lentes de contacto multifocales Precision1 de la compañía Alcon, según informa Vision Monday, noticia de la que también se hacen eco publicaciones como Healio, Optometry Times y Ophthalmology Times."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Estas lentes forman parte del portafolio WaterInnovations de Alcon y están indicadas para usuarios de lentes esféricas que presentan presbicia incipiente o avanzada. Su disponibilidad comercial en Estados Unidos está prevista para el primer trimestre de dos mil veintisiete."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sergio Duplan, presidente para las Américas de Alcon, ha señalado que este lanzamiento completa la familia Precision1. Desde la compañía destacan la dificultad habitual al adaptar a estos pacientes debido al equilibrio entre visión, comodidad, coste y tiempo en consulta."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "De hecho, Alcon aporta un dato relevante: solo el siete por ciento de las prescripciones de lentes esféricas en pacientes de cuarenta y cinco o más años cambiaron a multifocales en el último año. Para responder a esto, las lentes incorporan tecnología con más de un ochenta por ciento de agua en la superficie."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esa tecnología busca ofrecer dieciséis horas de comodidad continuada, incluso durante el uso de dispositivos digitales. Frente a las lentes 1-Day Acuvue Moist, Alcon informa de una estabilidad de hidratación superior y el doble de lubricidad en la superficie."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, la optometrista April L. Jasper ha destacado que contar con opciones pensadas para el proceso de adaptación facilita el cambio a multifocales y da mayor confianza a los profesionales. El catálogo incluye también las opciones Dailies Total 1 Multifocal y Total30 Multifocal."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la industria farmacéutica y de tecnología médica. Según publica Medical Device Network, la FDA ha otorgado la autorización comercial al software de visualización quirúrgica en tres dimensiones de la empresa CustoMED."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "CustoMED es una empresa surgida del centro de innovación ARC del Centro Médico Sheba, en Israel. Su software permite planificar, revisar y aprobar diseños de instrumentos específicos para cada paciente entre cirujanos y laboratorios de impresión en tres dimensiones."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La plataforma utiliza inteligencia artificial para transformar imágenes de tomografía computarizada en planes quirúrgicos personalizados. Or Benifla, cofundador y consejero delegado, ha explicado que el objetivo es hacer que la cirugía personalizada sea rápida, accesible y se convierta en la norma asistencial."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Tras esta autorización, CustoMED acelera su estrategia en Estados Unidos. La empresa prevé lanzar dos soluciones adicionales para procedimientos de articulaciones grandes e instalar un nuevo laboratorio dentro de un hospital estadounidense destacado."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito de los dispositivos médicos, Medical Device Network y SelectScience informan de que Waters Corporation ha recibido la autorización 510(k) de la FDA para los frascos de cultivo BD BACTEC Peds Plus/F en el sistema BD BACTEC FXI."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esta aprobación permite detectar infecciones del torrente sanguíneo en pacientes pediátricos recuperando microorganismos aerobios en muestras de volumen bajo, de entre cero coma cinco y cinco mililitros. El sistema automatiza la medición gravimétrica del volumen de sangre por frasco."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Jianqing Bennett, vicepresidenta sénior de diagnósticos avanzados de Waters, ha destacado que la automatización aporta claridad en el diagnóstico de la sepsis. Este avance llega tras la fusión de los negocios de diagnóstico de Waters y BD, y complementa la marca CE obtenida en septiembre de dos mil veintisiete."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En marketing y publicidad, IPMARK y Marketing Directo recogen la felicitación navideña del grupo Publicis Groupe, titulada Cozy Wishes, protagonizada por Maurice Lévy y Arthur Sadoun. En la campaña repasan con humor el ejercicio económico y la reciente adquisición de LiveRamp."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En lo económico, Publicis ha registrado unos ingresos netos de once mil treinta y ocho millones de euros en los nueve primeros meses de dos mil veintiséis, con un crecimiento orgánico del cuatro coma ocho por ciento y del cinco por ciento en el tercer trimestre."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Para el cierre del año, el grupo prevé un crecimiento orgánico de entre el cuatro coma cinco y el cinco por ciento, consolidando además su liderazgo en nuevo negocio de medios con siete mil ciento ochenta millones de dólares según COMvergence, tras adjudicarse cuentas como PepsiCo, Microsoft o LVMH."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en marketing, donde Marketing Directo informa sobre el documental Aliados, producido por Pólvora producciones y MarketingDirecto.com para analizar el impacto de la inteligencia artificial generativa en el sector publicitario."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En la pieza, Carmen Torrijos remarca la transversalidad de la IA en todas las áreas de negocio, mientras Fernando Polo, de Good Rebels, señala que la exigencia actual de los clientes es usar estas herramientas para entregar el mejor trabajo al mejor precio."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Damos el salto al sector de la inteligencia artificial. Según recogen The Verge y TechCrunch, Google ha iniciado el despliegue global de su agente de inteligencia artificial Gemini enfocado al entorno laboral."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Este agente trabaja conectado a Google Workspace y a servicios como Slack, pudiendo extraer datos del correo, documentos y calendario para ejecutar tareas en la nube de forma continuada en distintos dispositivos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Una novedad destacada es la creación de los Minis, agentes especializados para funciones concretas de uso individual o de equipo. Se pueden etiquetar en Google Chat para redactar listas o en Google Docs para proponer textos en tiempo real."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Google aclara que el agente está diseñado sobre su modelo Gemini 4 Neon, pero es compatible con Claude Opus 5.5 y Sonnet 5.5, y la semana que viene añadirá soporte en vista previa para modelos de OpenAI."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el terreno de la salud y la IA, la publicación STAT aborda desde el simposio Machine Learning for Health en Sídney el debate sobre si conviene frenar el ritmo de despliegue de la inteligencia artificial en el ámbito sanitario para evaluar sus riesgos de cara al próximo año."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, TechCrunch informa del interés del inversor Chamath Palihapitiya por Arizona como nuevo polo de centros de datos para IA. Junto a la promotora Anita Verma-Lallian, ha invertido cien millones de dólares y planea destinar quinientos millones más a la compra de terrenos con acceso a energía."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según Palihapitiya, las restricciones regulatorias en Texas ralentizarán los proyectos allí, favoreciendo a Arizona, que cuenta actualmente con ochenta y ocho centros operativos, veintinueve en construcción y ciento dieciséis planificados, además de evaluar proyectos como el supercomputador Colossus 3 de SpaceXSI."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En seguridad algorítmica, The Verge y TechCrunch reportan que Anthropic ha prohibido el uso de Claude para investigaciones en ciberseguridad orientadas a romper sistemas de criptografía."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta restricción se aplica en los modelos Claude Opus 5.5, Fable 5.2 y Mythos 5.2, después de que la empresa detectara que sus modelos inéditos encontraban fallos en algoritmos estándar y de seguridad cuántica, aunque sin suponer una amenaza inmediata."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos al análisis de mercado. En primer lugar, según una publicación de la consultora Gartner, la firma ha identificado siete grandes temas vinculados a la inteligencia artificial que todo director de ventas debe gestionar en la actualidad."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por su parte, un análisis de la consultora Forrester revela que el uso de la búsqueda con inteligencia artificial por parte de los compradores B2B se ha estabilizado tras dos años de adopción masiva."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Forrester señala que el veintiocho por ciento de los compradores considera la búsqueda con IA la interacción más relevante de su proceso. No obstante, el cuarenta y ocho por ciento afirma haber recibido información inexacta de la IA, por lo que la mitad acude directamente a la web del proveedor para verificar los datos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "A pesar de ello, el ochenta y cinco por ciento sostiene que la IA acelera su proceso de compra. Forrester aconseja a los profesionales de marketing facilitar la validación rápida de datos en sus webs sin barreras de registro y reforzar la confianza de marca."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Para terminar, según una publicación de la consultora Euromonitor, las cadenas de descuento están ganando una posición de liderazgo destacada en el mercado minorista de México."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esto ha sido todo por hoy en La Mañana, gracias por acompañarnos."
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "file": "2026-12-08.mp3",
    "title": "La Mañana: Novedades en salud ocular, industria farmacéutica e IA",
