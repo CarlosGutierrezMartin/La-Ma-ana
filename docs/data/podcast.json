@@ -1,6 +1,477 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "file": "2026-12-10.mp3",
+   "title": "La Mañana: Frenazo a los centros de IA y avances en tecnología médica",
+   "duration": 662,
+   "bytes": 5294742,
+   "published": "2026-12-10T21:02:25.892417+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "a064f38c8d",
+    "1830b654d6",
+    "7205417348",
+    "5b9b6883fc",
+    "f1af47e328",
+    "dd1d63141a",
+    "e988c2266d",
+    "b8e631073d",
+    "b4e87c7f7e",
+    "093f2a78de",
+    "7eee6cdc70",
+    "372c3c6c8d"
+   ],
+   "story_items": [
+    {
+     "id": "a064f38c8d",
+     "relevance": 83,
+     "title": "FDA codifies new class for home retinal imaging, opening 510(k) path",
+     "url": "https://www.optometrytimes.com/view/fda-codifies-new-class-home-retinal-imaging-opening-510k-path",
+     "source": "Optometry Times",
+     "source_id": "optometrytimes",
+     "published": "2026-12-10T20:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica",
+      "pharma",
+      "medtech"
+     ],
+     "score": 14.128,
+     "also": [
+      {
+       "source_id": "ophthalmologytimes",
+       "source": "Ophthalmology Times",
+       "url": "https://www.ophthalmologytimes.com/view/fda-codifies-new-device-class-for-home-retinal-imaging",
+       "title": "FDA codifies new device class for home retinal imaging, opening a 510(k) path for future systems"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "Ophthalmology Times",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnZSRGNKajZRdF9CYTN2SWlLSW8tQTNLaFdxRjF6T0tFUnhxaWlmRTFZWlBCaXhSZjR1SFFEM0N6NkJSY3JTZktfLXdsYzhCOFBfeUJrbkNIaWtWN2N0Q3hiSWJTanp0NWx3VVZ2aC1Nblo3VUo2QVlLV0drQVBFZDRhbXFhZDVnN0VyU3JIOU1Ga0tCZndXTmFB?oc=5",
+       "title": "FDA codifies new device class for home retinal imaging, opening a 510(k) path for future systems"
+      }
+     ]
+    },
+    {
+     "id": "1830b654d6",
+     "relevance": 59,
+     "title": "FDA approves Precision1 Multifocal contact lenses",
+     "url": "https://www.healio.com/news/optometry/20261208/fda-approves-precision1-multifocal-contact-lenses",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-08T17:11:10+00:00",
+     "summary": "The FDA has approved Precision1 Multifocal contact lenses, which Alcon plans to launch in the U.S. early next year, according to a press release from the company. The daily disposable spherical lens is designed to help “confidently transition” patients with presbyopia into multifocal wear, Sergio Duplan, senior vice president, president, Americas at Alcon, said in the release. The lens features Alcon’s SmartSurface…",
+     "image": "https://www.healio.com/~/media/slack-news/stock-images/rheumatology/f/fda_approved_healio_23007093.jpg?w=300",
+     "topics": [
+      "optica",
+      "pharma"
+     ],
+     "score": 9.983,
+     "also": [
+      {
+       "source_id": "visionmonday",
+       "source": "Vision Monday",
+       "url": "http://www.visionmonday.com/business/article/fda-approves-alcons-precision1-multifocal-contact-lenses-expanding-its-waterinnovations-portfolio/",
+       "title": "FDA Approves Alcon’s Precision1 Multifocal Contact Lenses, Expanding Its WaterInnovations Portfolio"
+      },
+      {
+       "source_id": "optometrytimes",
+       "source": "Optometry Times",
+       "url": "https://www.optometrytimes.com/view/fda-approves-alcon-s-precision1-multifocal-contact-lens-for-presbyopia",
+       "title": "FDA approves Alcon's Precision1 Multifocal contact lens for presbyopia"
+      },
+      {
+       "source_id": "ophthalmologytimes",
+       "source": "Ophthalmology Times",
+       "url": "https://www.ophthalmologytimes.com/view/fda-approves-alcon-s-precision1-multifocal-contact-lens-for-presbyopia",
+       "title": "FDA approves Alcon's PRECISION1 Multifocal contact lens for presbyopia"
+      }
+     ]
+    },
+    {
+     "id": "7205417348",
+     "relevance": 57,
+     "title": "FDA fast tracks Axpaxli for wet age-related macular degeneration",
+     "url": "https://www.healio.com/news/ophthalmology/20261210/fda-fast-tracks-axpaxli-for-wet-agerelated-macular-degeneration",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-10T15:18:10+00:00",
+     "summary": "The FDA granted fast track designation to Axpaxli, an investigational tyrosine kinase inhibitor therapy for the treatment of wet age-related macular degeneration. According to a press release from Ocular Therapeutix, the designation is supported by efficacy and safety data through week 52 from the SOL-1 phase 3 superiority trial as well as safety data through week 52 from the SOL-R phase 3 trial. As Healio…",
+     "image": "https://www.healio.com/~/media/slack-news/generic-infographics/2023/generic-fda-news.jpg?w=300",
+     "topics": [
+      "pharma",
+      "optica"
+     ],
+     "score": 9.736,
+     "also": [
+      {
+       "source_id": "optometrytimes",
+       "source": "Optometry Times",
+       "url": "https://www.optometrytimes.com/view/fda-grants-fast-track-status-to-axpaxli-for-wet-amd-rolling-nda-underway",
+       "title": "FDA grants fast track status to Axpaxli for wet AMD; rolling NDA underway"
+      },
+      {
+       "source_id": "ophthalmologytimes",
+       "source": "Ophthalmology Times",
+       "url": "https://www.ophthalmologytimes.com/view/fda-grants-fast-track-designation-to-axpaxli-as-ocular-therapeutix-begins-rolling-nda-in-wet-amd",
+       "title": "FDA grants Fast Track designation to AXPAXLI as Ocular Therapeutix begins rolling NDA in wet AMD"
+      }
+     ]
+    },
+    {
+     "id": "5b9b6883fc",
+     "relevance": 53,
+     "title": "El pacto ‘midterm’ europeo sitúa los medicamentos críticos y la Biotech Act entre sus prioridades",
+     "url": "https://elglobalfarma.com/politica/medidas-farmaceuticas-acuerdo-mitad-legislatura-parlamento-europeo/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-10T17:06:28+00:00",
+     "summary": "PPE, socialdemócratas y liberales se comprometen a buscar consensos sobre los medicamentos críticos, los productos sanitarios y la biotecnología, así como a abordar el cumplimiento del límite arancelario del 15% acordado con Estados Unidos The post El pacto ‘midterm’ europeo sitúa los medicamentos críticos y la Biotech Act entre sus prioridades appeared first on El Globalfarma .",
+     "image": null,
+     "topics": [
+      "pharma"
+     ],
+     "score": 9.039,
+     "also": []
+    },
+    {
+     "id": "f1af47e328",
+     "relevance": 79,
+     "title": "Startup looks to make the Cologuard of breast cancer",
+     "url": "https://www.medtechdive.com/news/startup-looks-to-make-the-cologuard-of-breast-cancer/876959/",
+     "source": "MedTech Dive",
+     "source_id": "medtechdive",
+     "published": "2026-12-10T15:29:56+00:00",
+     "summary": "Feminai is developing a disposable patch to replace at-home breast exams, which the company hopes could be used as a screening tool.",
+     "image": "https://imgproxy.divecdn.com/9vFkHUxWNcBrLxX3DwLk6zqivcMGVSd_1fK8ar5nweE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mZW1pbmFpLTIwMjYtZ3JhbmQtcHJpemUtd2lubmVyLmpwZw==.webp",
+     "topics": [
+      "salud",
+      "tech",
+      "medtech"
+     ],
+     "score": 13.389,
+     "also": [
+      {
+       "source_id": "fiercepharma",
+       "source": "Fierce Pharma (marketing)",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbUpySHF3T2FTYXE2UDcyMmRPX21LLXZIVHdTNHdrNy1DOUpIanpXYXZXUk8xSzAtX3dLcTJ4dzgwZEotQkQyMUwzVFRENjVZeDd0Qk9yelJ4MEVZWDJtbk5mOHp4MWVUNEJtb2V2MTlfcWxhOHFYSGRselpSVG1rS1pKVmZCbVNuMzFGa2tpS0pkTUFOVlNWNWpNMF9oNUZFR0c3RmpjZUx1X2tJLVcxbUJ5N01NWlFKMmw3ZllVeF9kT05jSXc?oc=5",
+       "title": "Merck, Kelun’s ADC sac-TMT looks to challenge AZ, Gilead in first-line triple-negative breast cancer"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDZ3VUlhbldYUVZCZkFkTEJSN3JHWUlDSjRIdHNtVk9hcm4xNF9QZDJGRGpZbGFKaldfNnRDb0g2dTEyV2lBdGZ5U0YtU0x3Z09XRlgwakhGeWQ3QzNsMFFBbTI5Y3hVRVU5eDRGSFVKMERpNVJrM0ZnVTh3S2JuWmNmdUVCTG56WGNoUjl3eEZldlZ6cWRSVQ?oc=5",
+       "title": "Startup looks to make the Cologuard of breast cancer"
+      }
+     ]
+    },
+    {
+     "id": "dd1d63141a",
+     "relevance": 59,
+     "title": "Dentsu Creative promociona a Javier Alvira como director general de estrategia",
+     "url": "https://ipmark.com/dentsu-creative-promociona-a-javier-alvira-como-director-general-de-estrategia/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-10T13:33:24+00:00",
+     "summary": "Se trata de un cargo de nueva creación con el que persigue reforzar el papel de la disciplina dentro de su modelo de trabajo integrado. La entrada Dentsu Creative promociona a Javier Alvira como director general de estrategia se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 9.979,
+     "also": [
+      {
+       "source_id": "marketingdirecto",
+       "source": "Marketing Directo",
+       "url": "https://www.marketingdirecto.com/marketing-general/gente/dentsu-creative-nombra-javier-alvira-director-general-estrategia",
+       "title": "Dentsu Creative nombra a Javier Alvira director general de Estrategia"
+      }
+     ]
+    },
+    {
+     "id": "e988c2266d",
+     "relevance": 100,
+     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-10T14:58:02+00:00",
+     "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 17.001,
+     "also": [
+      {
+       "source_id": "reuters",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+       "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
+      }
+     ]
+    },
+    {
+     "id": "b8e631073d",
+     "relevance": 55,
+     "title": "Instinct brings its AI agent to Google Messages with RCS support",
+     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-10T16:39:55+00:00",
+     "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 9.415,
+     "also": []
+    },
+    {
+     "id": "b4e87c7f7e",
+     "relevance": 52,
+     "title": "Gemini in Chrome can now automatically apply saved AI skills",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-10T18:49:39+00:00",
+     "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 8.925,
+     "also": []
+    },
+    {
+     "id": "093f2a78de",
+     "relevance": 39,
+     "title": "Predictions 2027: The Risks That B2B Providers May Miss As AI Reshapes Buying",
+     "url": "https://www.forrester.com/blogs/predictions-2027-the-risks-that-b2b-providers-may-miss-as-ai-reshapes-buying/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-10T18:49:56+00:00",
+     "summary": "As AI reshapes B2B buying, providers risk losing consideration before they even know an opportunity exists. Questions from our recent B2B Predictions webinar highlight three risks that GTM leaders must address.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 6.706,
+     "also": []
+    },
+    {
+     "id": "7eee6cdc70",
+     "relevance": 26,
+     "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 Las Vegas: Day 2 Highlights",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa2xPTWZRRFZkNmY0VXVYc0JWY2dSWUlOWEktbWlZaDJ4YlpQajU1Qjk1bU9leTRoM2dWamx1VGFNbFJ1cW5PQndHVkhnc1NiV194NXZUcVJESjZWZGZPUHEtd2lGNlpDT3U4ZjBEQUEtZ1B3QlB4cTZ1VHBaR0VzeklXWWE0SU1aTXFWeG9yanQzYy0zRzlFYlRicEJtaVNOYkZVQkZELVRCaHRvM3JKbjVINU82OGlaeDJzRGtGOTktem1vSlhreW5VMkxMSjRzY1Z5a3dqc3BGZVNCUHdfMA?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-10T00:52:05+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "tech",
+      "ia"
+     ],
+     "score": 4.481,
+     "also": []
+    },
+    {
+     "id": "372c3c6c8d",
+     "relevance": 8,
+     "title": "Chart of the Month: Holiday Season Puts Loyalty Points Back on the Shopping List",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWdRZElPOE1qc2JTTDNPOTNLZWJ1T0pPclVTdV9TYjFzQ0RVSDVmdlVXX2JqWjhlck5OeFVaZ3V1OWZYUmRJaXNFUVlHMGJ5N3V0d25hdjRDYkdWclBfOEpfQ2ZWQmlkNjlpVjRFQl9RVjVIbkZvUWQybjE4LWJJam5SQVU3N1BCbzBHd3lGRDFXVE9POVVHQWM2QnB5YnFnTk0tNVlNT09YZktHbmg1djhtTG5EUQ?oc=5",
+     "source": "Euromonitor",
+     "source_id": "euromonitor",
+     "published": "2026-12-10T00:43:04+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 1.325,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Global, Euromonitor, Forrester, Gartner, Healio (ojos), IPMARK, MedTech Dive, Optometry Times, TechCrunch. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es diez de diciembre de dos mil veintiséis y comienza La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Optometry Times y Ophthalmology Times informan de que la Administración de Alimentos y Medicamentos de Estados Unidos ha clasificado una nueva categoría de dispositivos oftálmicos para la monitorización de la retina en el hogar del paciente."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En una orden publicada el nueve de diciembre en el Registro Federal, la agencia clasificó estos sistemas de imagen oftálmica de monitorización domiciliaria en la clase dos con controles especiales, bajo el código veintiuno CFR ochocientos ochenta y seis punto mil seiscientos. Aunque entra en vigor con su publicación, la clasificación ya se aplicaba desde el quince de mayo de dos mil veinticuatro."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta regulación deriva de la solicitud de novo concedida en esa misma fecha a Notal Vision para SCANLY Home OCT. Al crearse la clase dos, SCANLY sirve como dispositivo de referencia o predicado. Otros fabricantes podrán solicitar ahora la autorización quinientos diez k por equivalencia sustancial, en lugar de tramitar una solicitud de novo o una aprobación previa a la comercialización."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La agencia mantiene el requisito de prescripción médica e impone controles especiales estrictos. Estos exigen pruebas clínicas en centros independientes de donde se entrenaron los algoritmos, evaluaciones de factores humanos, un programa de formación para pacientes y un etiquetado de advertencia que indique que el dispositivo no debe sustituir ni retrasar la evaluación presencial en la clínica."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La definición oficial es deliberadamente amplia. Describe el equipo como un sistema bajo prescripción que combina hardware de imagen con procesamiento y análisis automatizados para monitorizar patologías entre consultas programadas. Aunque SCANLY está autorizado para la degeneración macular asociada a la edad neovascular, la norma no cita una técnica de imagen ni una enfermedad concreta, permitiendo futuros sistemas domiciliarios para otras afecciones de la retina."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Seguimos en salud visual. Según publica Healio, y recogen también Vision Monday, Optometry Times y Ophthalmology Times, la FDA ha aprobado las lentes de contacto Precision1 Multifocal de la compañía Alcon."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Alcon tiene previsto lanzar estas lentes desechables diarias en Estados Unidos en el primer trimestre de dos mil veintisiete. Sergio Duplan, vicepresidente sénior y presidente para América de Alcon, señaló que el diseño esférico busca facilitar una transición segura hacia las lentes multifocales en pacientes con presbicia incipiente o avanzada."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La lente cuenta con la tecnología SmartSurface de Alcon, que ofrece más de un ochenta por ciento de contenido de agua en la superficie y dieciséis horas de comodidad, incluso con dispositivos digitales. Precision1 formará parte de la familia WaterInnovations de la compañía, junto a Precision7, Total1 y Total30."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También en oftalmología y según Healio, medio al que se suman Optometry Times y Ophthalmology Times, la FDA ha otorgado la designación de vía rápida a Axpaxli, una terapia en investigación de Ocular Therapeutix para la degeneración macular asociada a la edad húmeda."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Se trata de un implante intravítreo de axitinib, un inhibidor de la tirosina quinasa conocido como OTX-TKI. La decisión se fundamenta en los datos de eficacia y seguridad a cincuenta y dos semanas del ensayo de superioridad de fase tres SOL-1 y en los datos de seguridad a cincuenta y dos semanas del ensayo SOL-R."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ensayo SOL-1 se cumplió el objetivo principal: el setenta y cuatro coma uno por ciento de los pacientes tratados con una única dosis de cero coma cuarenta y cinco miligramos mantuvo la visión a las treinta y seis semanas, frente al cincuenta y cinco coma ocho por ciento en el grupo tratado con dos miligramos de Eylea, de Regeneron."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "A las cincuenta y dos semanas, el sesenta y cinco coma nueve por ciento del grupo de Axpaxli mantuvo la visión frente al cuarenta y cuatro coma dos por ciento con aflibercept. El doctor Mark Barakat destacó en la reunión de la Academia Americana de Oftalmología su potencial clínico. Ocular Therapeutix seguirá un proceso de presentación continua para tramitar la solicitud de nuevo fármaco ante la FDA."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la regulación farmacéutica europea. Según informa El Global, el Partido Popular Europeo, la Alianza Progresista de Socialistas y Demócratas y Renew Europe han renovado su pacto para la segunda mitad de la legislatura comunitaria en el documento del acuerdo de plataforma para dos mil veintisiete a dos mil veintinueve."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El acuerdo, respaldado por Manfred Weber, Iratxe García Pérez y Valérie Hayer, incluye en su apartado sanitario el compromiso de buscar posiciones conjuntas sobre la Ley Europea de Medicamentos Críticos y la revisión de la normativa sobre productos sanitarios, aunque sin concretar todavía las enmiendas que plantearán."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el bloque de competitividad industrial y autonomía estratégica, los tres grupos pactan consensos para las dos iniciativas de la Ley Europea de Biotecnología, la Ley de Aceleración Industrial y la Ley de Productos. Plantean criterios de preferencia europea en sectores estratégicos para preservar la producción y la innovación, asegurando que no afecten de forma desproporcionada a los presupuestos públicos ni limiten las exportaciones."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector de los dispositivos médicos, según informa MedTech Dive, información de la que también se hace eco Fierce Pharma, la empresa emergente Feminai está desarrollando un parche desechable para sustituir las autoexploraciones mamarias en el hogar."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La compañía confía en que este nuevo dispositivo pueda llegar a emplearse como una herramienta de cribado en la detección precoz del cáncer de mama."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En publicidad y agencias, IPMARK y Marketing Directo informan de que Dentsu Creative ha nombrado a Javier Alvira director general de estrategia, un cargo de nueva creación dentro de la compañía."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Alvira, que se incorporó a Dentsu en dos mil quince y ejercía como director general de cuentas, asume la responsabilidad de coordinar creatividad, medios, experiencia de cliente, datos e innovación, impulsando el modelo One Dentsu."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Marta Gutiérrez, consejera delegada de Dentsu Creative, ha destacado la importancia de dotar a esta disciplina de la autoridad necesaria para transformar el negocio. Alvira, por su parte, señaló su compromiso de integrar capacidades para responder a los retos de la fragmentación de audiencias y la aceleración tecnológica."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos en el ámbito de la inteligencia artificial con el proyecto de infraestructuras más relevante del momento. TechCrunch y Reuters informan de que Nscale ha paralizado el desarrollo de su centro de datos Monarch Compute Campus, de ocho gigavatios, ubicado en Virginia Occidental."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Nscale comunicó en la página de Facebook del proyecto una reducción controlada de los trabajos para detenerlos de forma temporal mientras aborda la financiación. Aunque la pausa estaba programada para las fiestas, la promotora con sede en Reino Unido asume que se prolongará hasta dos mil veintisiete. Nscale espera cerrar la financiación en el primer trimestre y ha retrasado su salida a bolsa hasta el año próximo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta suspensión llega mientras Nvidia replantea su estrategia de respaldo financiero. El fabricante de chips ha ejercido habitualmente de aval en grandes operaciones para facilitar mejores condiciones crediticias a los promotores, lo que le valió el apodo del Banco de Nvidia. Este año, Nvidia se ha comprometido a más de cuarenta mil millones de dólares en inversiones de capital en firmas de inteligencia artificial y a sostener los precios de reventa de sus chips si un operador quiebra."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Este esquema de financiación circular ha intensificado las alertas sobre el posible estallido de la burbuja del sector. En su último informe trimestral presentado con retraso, la propia Nvidia admitió a los inversores que sus socios en la nube afrontan retrasos en la captación de capital y problemas para asegurar terrenos, energía o infraestructuras en los plazos previstos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En ese mismo informe, Nvidia reconoció que sus controles financieros internos ya no deben considerarse fiables y señaló que está teniendo problemas para equilibrar su oferta con la demanda del mercado."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El impacto directo sobre terceros es mayúsculo. Nscale tenía previsto asignar aproximadamente un tercio de la capacidad inicial de uno coma treinta y ocho gigavatios de Monarch a Anthropic. Anthropic, a su vez, había anunciado que gastaría hasta cuarenta y cinco mil millones de dólares para utilizar chips de Nvidia alojados en este campus de Virginia Occidental."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por otro lado, TechCrunch informa de que la empresa emergente Instinct, valorada en diez mil millones de dólares, integrará su agente de inteligencia artificial en la aplicación Mensajes de Google a través del estándar RCS."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "RCS es el protocolo que sustituye al SMS tradicional y añade soporte para imágenes en alta resolución, confirmaciones de lectura e indicadores de escritura. El fundador de Instinct, Noah Shinn, destacó en la red social X que los usuarios de Android en Estados Unidos envían a diario más de mil millones de mensajes desde esa aplicación."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El despliegue de RCS comienza en Estados Unidos y se extenderá pronto a escala global. Instinct ya funcionaba en iMessage de Apple, WhatsApp, SMS, Telegram y correo electrónico. Con esta alianza evita obligar al usuario a instalar una aplicación específica y mantiene sincronizadas las cuentas, tareas y memoria del asistente entre distintas plataformas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Seguimos con Google. Según publica TechCrunch, la compañía ha anunciado una actualización para Gemini en el navegador Chrome de escritorio que permite aplicar habilidades guardadas de forma automática cuando sean pertinentes para la página web y la tarea que se esté realizando."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Las habilidades son instrucciones reutilizables para que Gemini ejecute tareas de forma consistente. Hafsah Ismail, responsable de producto de Chrome, explicó en una publicación oficial que los usuarios pueden chatear con Gemini para crear la habilidad, mientras el sistema plantea preguntas para ajustar su comportamiento. También se pueden adjuntar archivos de referencia como guías de estilo o plantillas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "De este modo, si se ha creado una habilidad con restricciones alimentarias familiares, Gemini avisará automáticamente si una receta en pantalla no encaja. Google permite activar o desactivar el uso automático para cada habilidad y mantiene la opción de ejecutarlas escribiendo. La novedad se está desplegando a nivel global en todos los idiomas donde Gemini en Chrome esté disponible."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el terreno del análisis de mercado, según un informe de previsiones para dos mil veintisiete presentado en un seminario web por la consultora Forrester, los equipos comerciales de empresa a empresa afrontan riesgos severos debido a la adopción de la inteligencia artificial por parte de los compradores."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Forrester proyecta que los agentes de inteligencia artificial influirán en el setenta y cinco por ciento de las compras. La consultora advierte de que las empresas proveedoras corren el riesgo de ser descartadas de las listas de candidatos antes de enterarse de la oportunidad si su información de producto es incompleta o contradictoria entre distintas fuentes."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El análisis de Forrester destaca además que los compradores cotejarán las promesas de los proveedores sobre rendimiento y resultados con datos de clientes y registros públicos. La consultora recomienda estructurar evidencias verificables y reservar el contacto humano para las fases donde se requiere juicio experto y evaluación de tolerancia al riesgo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, según un análisis publicado por la consultora Gartner, la firma ha recogido las conclusiones de la segunda jornada de su Conferencia sobre Infraestructura de Tecnologías de la Información, Operaciones y Estrategias Cloud dos mil veintiséis, celebrada en Las Vegas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Y para finalizar, según una previsión mensual en formato gráfico de la consultora Euromonitor, la temporada navideña vuelve a situar los puntos de fidelización en la lista de la compra de los consumidores."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Hasta aquí la información de hoy, gracias por acompañarnos y les esperamos mañana en La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "file": "2026-12-09.mp3",
    "title": "La Mañana: Aprobaciones sanitarias, avances en inteligencia artificial y mercado",
