@@ -1,10 +1,10 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T21:26:31.170762+00:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-10T23:36:41.509882+00:00",
  "stats": {
-  "fetched": 1902,
-  "fresh": 934,
-  "stories": 842,
+  "fetched": 1901,
+  "fresh": 924,
+  "stories": 831,
   "selected": 97
  },
  "brief": null,
@@ -16,8 +16,10 @@
    "short": "Portada",
    "items": [
     "e988c2266d",
+    "fdcb2aed70",
     "a064f38c8d",
     "f877b699ff",
+    "2428f01339",
     "f1af47e328",
     "1830b654d6",
     "0b786e41c5",
@@ -25,8 +27,6 @@
     "924b26f6f5",
     "dd1d63141a",
     "7205417348",
-    "5b0b22f408",
-    "b8e631073d",
     "5b9b6883fc",
     "a1847bc225",
     "dfe400e114"
@@ -37,12 +37,13 @@
    "name": "Inteligencia artificial",
    "short": "IA",
    "items": [
+    "fdcb2aed70",
     "e988c2266d",
-    "b8e631073d",
+    "2428f01339",
     "29a7857ea9",
+    "b8e631073d",
     "b4e87c7f7e",
     "ab89c401db",
-    "5b0b22f408",
     "ec8b3cc9d9",
     "30832d4ad8",
     "78515a54a9",
@@ -50,8 +51,7 @@
     "7c95700028",
     "f53e15ede8",
     "dfe400e114",
-    "d02666a730",
-    "85003d960b"
+    "d02666a730"
    ]
   },
   {
@@ -59,17 +59,17 @@
    "name": "Tecnología y big tech",
    "short": "Tech",
    "items": [
+    "2428f01339",
+    "fdcb2aed70",
     "f1af47e328",
-    "b8e631073d",
     "78515a54a9",
-    "5b0b22f408",
+    "b8e631073d",
     "3403b840f5",
     "9d3bb02120",
-    "4d1ba84ca3",
     "ab89c401db",
+    "4d1ba84ca3",
     "d02666a730",
     "8163b3f105",
-    "e4bd59c3e5",
     "7eee6cdc70"
    ]
   },
@@ -88,8 +88,8 @@
     "03ff9bfa8f",
     "82be3ba4a7",
     "7c95700028",
-    "532f72285a",
-    "3170c02b35"
+    "5b0b22f408",
+    "532f72285a"
    ]
   },
   {
@@ -102,10 +102,10 @@
     "04d9b36727",
     "ebbbe0bfa4",
     "a24deacad0",
-    "e498950fd5",
     "afce1fdb09",
+    "e498950fd5",
     "53b53b3c24",
-    "db4800e2ee",
+    "a9ea09465d",
     "11eb8c45ea"
    ]
   },
@@ -117,13 +117,13 @@
     "924b26f6f5",
     "01313275f5",
     "00f43a7930",
-    "a16c6117c7",
     "9684a4ed56",
     "4d6a7d5a05",
     "e71cc92663",
     "f7d318c4cd",
     "76c2ae0dd0",
-    "c87e3c8f4d"
+    "c06ae9fde1",
+    "c6b5fb10fb"
    ]
   },
   {
@@ -140,7 +140,7 @@
     "045795781a",
     "372f7157ce",
     "99bfa84fe5",
-    "9f62877682"
+    "4fa67fbc4c"
    ]
   },
   {
@@ -153,11 +153,11 @@
     "a1847bc225",
     "745f257d77",
     "4146795b27",
-    "ac76d9848a",
     "85b9e58c02",
+    "d6b3cb86cd",
     "d2956b0333",
-    "ed914b1e06",
-    "9bd6d49ed6"
+    "4d1ba84ca3",
+    "ed914b1e06"
    ]
   },
   {
@@ -173,8 +173,8 @@
     "5cd654072c",
     "c3e9b7cff3",
     "9005589ed4",
-    "ce1743c49f",
-    "82be3ba4a7"
+    "6db9132383",
+    "ce1743c49f"
    ]
   },
   {
@@ -186,12 +186,12 @@
     "9d3bb02120",
     "f1af47e328",
     "2b95fe0b38",
-    "8c7df7d051",
+    "a73a410fde",
+    "33d3a00329",
     "46f7658f88",
-    "6c2ab1cc69",
     "1dbad4aae5",
     "008640d069",
-    "8014e6d75f"
+    "04f8f2b9f9"
    ]
   },
   {
@@ -220,9 +220,10 @@
   "7eee6cdc70",
   "a15d20d9b5",
   "7bd3943cea",
-  "ff1e8aebd7",
+  "2f1664faee",
   "372c3c6c8d",
   "ee64e20ae7",
+  "53fc31678f",
   "f406889c14"
  ],
  "items": {
@@ -238,7 +239,7 @@
    "topics": [
     "ia"
    ],
-   "score": 16.809,
+   "score": 16.024,
    "also": [
     {
      "source_id": "reuters",
@@ -247,6 +248,22 @@
      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
     }
    ]
+  },
+  "fdcb2aed70": {
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-10T21:59:56+00:00",
+   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 15.391,
+   "also": []
   },
   "a064f38c8d": {
    "title": "FDA codifies new class for home retinal imaging, opening 510(k) path",
@@ -262,7 +279,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 13.942,
+   "score": 13.182,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -290,7 +307,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 13.636,
+   "score": 12.968,
    "also": [
     {
      "source_id": "elmundo",
@@ -303,6 +320,29 @@
      "source": "elEconomista",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPM3hXV2pHWThodHhReWNFN0FLRTNiMjhqWDZBU3BOUVBqaWo1X3VxMGVpMVJUUG1NZUctQXI4TllYa3c4bTcwQzdHc3Z5LV80WW1pdnBQTG5SZjdfMmQ3RllVUDYyNi1SOExMSEF5NHZGTlVwUWZubWhjQmhsVjF6VkZfOG0xSW42czE5TENvcnVDeTNBMVFRdG1INnplS0Y1WmNGSktrQ1R2VGRJNWZObS1hSllZSUQxamRYblhSVnlMY1VmaWZyVXJBaWpmUURnek1ZQVBxWXhFWExvODNhclRDdmxqb3BETTA0NdIB1wFBVV95cUxQaWNmUHM4Ung5NEE3SzlhRmpDaU1Xd2FJYnJMR0dFQXVOT2NTa2I4TFlWTm5nSllyQzBDSUJPT292T1dyUzdzMVdFdUpYd1lpVHMwMmRLOUVXLVVGTFRXcExCU0NZejh5dlViRDM2OUpvdlhCOWcyVUtBQktwdWNhNk5YUUZ4YjhkRmlwcDhnVENzRUF1UDE3MXJUVDZUeFlnU2pPZllReDhtU2JBakFKX04tNV90c3dCX0Z5ZVR4R0VyXzB6WVAwTzU4YlJ5OG1Bcm40cldROA?oc=5",
      "title": "Tendam, la propietaria de Cortefiel, acelera su crecimiento y adquiere el 65% de Silbon"
+    }
+   ]
+  },
+  "2428f01339": {
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-10T21:28:16+00:00",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 12.762,
+   "also": [
+    {
+     "source_id": "techcrunch",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
     }
    ]
   },
@@ -320,7 +360,7 @@
     "tech",
     "medtech"
    ],
-   "score": 13.235,
+   "score": 12.606,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -349,7 +389,7 @@
     "optica",
     "pharma"
    ],
-   "score": 11.867,
+   "score": 11.797,
    "also": [
     {
      "source_id": "visionmonday",
@@ -389,7 +429,7 @@
    "topics": [
     "salud"
    ],
-   "score": 10.499,
+   "score": 9.988,
    "also": []
   },
   "b38ca19986": {
@@ -404,7 +444,7 @@
    "topics": [
     "salud"
    ],
-   "score": 10.146,
+   "score": 9.709,
    "also": []
   },
   "924b26f6f5": {
@@ -419,7 +459,7 @@
    "topics": [
     "espana"
    ],
-   "score": 9.999,
+   "score": 9.568,
    "also": [
     {
      "source_id": "elpais",
@@ -441,7 +481,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 9.872,
+   "score": 9.432,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -464,7 +504,7 @@
     "salud",
     "negocios"
    ],
-   "score": 9.704,
+   "score": 9.289,
    "also": []
   },
   "7205417348": {
@@ -480,7 +520,7 @@
     "pharma",
     "optica"
    ],
-   "score": 9.624,
+   "score": 9.17,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -508,23 +548,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.617,
-   "also": []
-  },
-  "5b0b22f408": {
-   "title": "Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-10T19:41:28+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 9.441,
+   "score": 9.149,
    "also": []
   },
   "b8e631073d": {
@@ -540,7 +564,7 @@
     "ia",
     "tech"
    ],
-   "score": 9.303,
+   "score": 8.844,
    "also": []
   },
   "f1296de532": {
@@ -555,7 +579,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.054,
+   "score": 8.65,
    "also": []
   },
   "5b9b6883fc": {
@@ -570,7 +594,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 8.93,
+   "score": 8.484,
    "also": []
   },
   "b4e87c7f7e": {
@@ -585,7 +609,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.811,
+   "score": 8.347,
    "also": []
   },
   "a1847bc225": {
@@ -601,7 +625,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 8.656,
+   "score": 8.272,
    "also": []
   },
   "dfe400e114": {
@@ -618,7 +642,7 @@
     "ia",
     "negocios"
    ],
-   "score": 8.572,
+   "score": 8.201,
    "also": []
   },
   "ab89c401db": {
@@ -635,7 +659,23 @@
     "negocios",
     "tech"
    ],
-   "score": 8.204,
+   "score": 7.983,
+   "also": []
+  },
+  "29a7857ea9": {
+   "title": "Ophthalmic leaders share how they use generative AI",
+   "url": "https://www.healio.com/news/ophthalmology/20261209/ophthalmic-leaders-share-how-they-use-generative-ai",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-09T22:39:07+00:00",
+   "summary": "Stanford radiologist Curtis Langlotz is credited with saying, “AI won’t replace radiologists, but radiologists who use AI will replace radiologists who don’t.” Ophthalmologists may be apprehensive about adopting generative AI into clinical practice, and there is a learning curve on how to use it for maximum benefit. We consulted physician advisors for Healio AI on how they use the platform in their practices, and…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/ha_1126_ophtestimonials_og.jpg?w=300",
+   "topics": [
+    "ia",
+    "optica"
+   ],
+   "score": 7.593,
    "also": []
   },
   "e8308fe54b": {
@@ -650,38 +690,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.798,
-   "also": []
-  },
-  "29a7857ea9": {
-   "title": "Ophthalmic leaders share how they use generative AI",
-   "url": "https://www.healio.com/news/ophthalmology/20261209/ophthalmic-leaders-share-how-they-use-generative-ai",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-09T22:39:07+00:00",
-   "summary": "Stanford radiologist Curtis Langlotz is credited with saying, “AI won’t replace radiologists, but radiologists who use AI will replace radiologists who don’t.” Ophthalmologists may be apprehensive about adopting generative AI into clinical practice, and there is a learning curve on how to use it for maximum benefit. We consulted physician advisors for Healio AI on how they use the platform in their practices, and…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/images/fscss/i3wyanokecdncom/healio_safe_image.png?w=300",
-   "topics": [
-    "ia",
-    "optica"
-   ],
-   "score": 7.788,
-   "also": []
-  },
-  "3df64ad6ed": {
-   "title": "Cultivar el tumor como 'banco de pruebas': un consorcio busca personalizar el tratamiento del cáncer cerebral",
-   "url": "https://www.consalud.es/profesionales/cultivar-el-tumor-como-banco-de-pruebas-un-consorcio-con-el-cnio-busca-personalizar-el-tratamiento-del-cancer-cerebral.html",
-   "source": "ConSalud",
-   "source_id": "consalud",
-   "published": "2026-12-10T14:57:39+00:00",
-   "summary": "profesionales: Cultivar el tumor como 'banco de pruebas': un consorcio busca personalizar el tratamiento del cáncer cerebral",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud"
-   ],
-   "score": 7.639,
+   "score": 7.423,
    "also": []
   },
   "9d3bb02120": {
@@ -698,7 +707,7 @@
     "tech",
     "pharma"
    ],
-   "score": 7.521,
+   "score": 7.393,
    "also": [
     {
      "source_id": "medtech_search",
@@ -708,19 +717,19 @@
     }
    ]
   },
-  "5514ac9e0a": {
-   "title": "Reino Unido se adelanta a la EMA al definir el uso de controles externos en ensayos",
-   "url": "https://diariofarma.com/2026/12/10/reino-unido-se-adelanta-a-la-ema-al-definir-el-uso-de-controles-externos-en-ensayos",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-10T19:01:00+00:00",
-   "summary": "La agencia británica de medicamentos (MHRA) publica su guía definitiva para utilizar datos de vida real como grupo de control en ensayos clínicos que sustenten decisiones regulatorias, un ámbito en el que también trabajan la EMA y la FDA.",
+  "3df64ad6ed": {
+   "title": "Cultivar el tumor como 'banco de pruebas': un consorcio busca personalizar el tratamiento del cáncer cerebral",
+   "url": "https://www.consalud.es/profesionales/cultivar-el-tumor-como-banco-de-pruebas-un-consorcio-con-el-cnio-busca-personalizar-el-tratamiento-del-cancer-cerebral.html",
+   "source": "ConSalud",
+   "source_id": "consalud",
+   "published": "2026-12-10T14:57:39+00:00",
+   "summary": "profesionales: Cultivar el tumor como 'banco de pruebas': un consorcio busca personalizar el tratamiento del cáncer cerebral",
    "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/04/202603-medicamentos-reino-unido-inglaterra-1200x750.webp",
+   "image": null,
    "topics": [
-    "pharma"
+    "salud"
    ],
-   "score": 7.496,
+   "score": 7.283,
    "also": []
   },
   "30832d4ad8": {
@@ -735,7 +744,22 @@
    "topics": [
     "ia"
    ],
-   "score": 7.356,
+   "score": 7.117,
+   "also": []
+  },
+  "5514ac9e0a": {
+   "title": "Reino Unido se adelanta a la EMA al definir el uso de controles externos en ensayos",
+   "url": "https://diariofarma.com/2026/12/10/reino-unido-se-adelanta-a-la-ema-al-definir-el-uso-de-controles-externos-en-ensayos",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-10T19:01:00+00:00",
+   "summary": "La agencia británica de medicamentos (MHRA) publica su guía definitiva para utilizar datos de vida real como grupo de control en ensayos clínicos que sustenten decisiones regulatorias, un ámbito en el que también trabajan la EMA y la FDA.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/04/202603-medicamentos-reino-unido-inglaterra-1200x750.webp",
+   "topics": [
+    "pharma"
+   ],
+   "score": 7.099,
    "also": []
   },
   "84c0dcc21e": {
@@ -750,7 +774,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.322,
+   "score": 7.001,
    "also": []
   },
   "0111a5a9bc": {
@@ -765,7 +789,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.303,
+   "score": 6.985,
    "also": []
   },
   "03ff9bfa8f": {
@@ -781,30 +805,8 @@
     "ia",
     "negocios"
    ],
-   "score": 7.266,
+   "score": 6.856,
    "also": []
-  },
-  "a16c6117c7": {
-   "title": "El juez Pedraz cita a declarar en enero a Cerdán, Díez y Dolset antes de resolver sobre Sánchez",
-   "url": "https://www.elconfidencial.com/espana/2026-12-10/pedraz-cita-declarar-cerdan-diez-dolset-sanchez_4481358/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-10T11:21:00+00:00",
-   "summary": "La decisión del instructor llega tras la petición de Anticorrupción que solicitó escuchar en sede judicial a los tres investigados antes de decidir sobre la investigación al presidente del Gobierno",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/ERMPcAL9q15lxG90NlggRCufYHM=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F38b%2Fd33%2F63c%2F38bd3363c1bc92c4f699a9cc9e6580a3.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 7.226,
-   "also": [
-    {
-     "source_id": "elpais",
-     "source": "El País",
-     "url": "https://elpais.com/espana/2026-12-10/el-juez-pedraz-cita-a-declarar-en-enero-a-santos-cerdan-leire-diez-y-perez-dolset.html",
-     "title": "El juez Pedraz cita a declarar en enero a Santos Cerdán, Leire Díez y Pérez Dolset"
-    }
-   ]
   },
   "4d1ba84ca3": {
    "title": "Muse, la IA de Meta que descubre quién no te sigue de vuelta en Instagram: todo lo que debes de saber",
@@ -820,7 +822,7 @@
     "tech",
     "marketing"
    ],
-   "score": 7.029,
+   "score": 6.682,
    "also": []
   },
   "04d9b36727": {
@@ -837,7 +839,7 @@
     "economia",
     "pharma"
    ],
-   "score": 6.993,
+   "score": 6.653,
    "also": []
   },
   "4ef993a623": {
@@ -852,38 +854,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.921,
-   "also": []
-  },
-  "2b95fe0b38": {
-   "title": "Stryker amps up with FDA clearance in peripheral intravascular lithotripsy",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmxvVGQxTXo0cmQzLTBnUnk4b09GTXNJaXpkR2p3Q3NpQ2lST1JLOV9kQVFQR0VrNFlnRnZVQmpsZ0dmOVZHMVZJaHNvT0xDMDQwbDl4QTFleXp6Ung5U21ZbDZkSDc2akcxV1JBcFJ0MkRwM0RCNUpSTUhUR3BKd0VsX0U4RXRsR1psYXJ5ZXVkbkxvNm1ycTRjakZBUzdiN2pZTQ?oc=5",
-   "source": "MassDevice",
-   "source_id": "medtech_search",
-   "published": "2026-12-10T15:59:41+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "pharma"
-   ],
-   "score": 6.847,
-   "also": []
-  },
-  "00f43a7930": {
-   "title": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T17:18:17+00:00",
-   "summary": "Tras la cita de Feijóo y Abascal, sus equipos ya se están viendo y \"avanzan en el ámbito programático\", sin hablar aún de puestos en el Consejo de Ministros Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963259619960.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 6.82,
+   "score": 6.646,
    "also": []
   },
   "78515a54a9": {
@@ -899,39 +870,38 @@
     "ia",
     "tech"
    ],
-   "score": 6.729,
+   "score": 6.594,
    "also": []
   },
-  "d02666a730": {
-   "title": "Google’s new Gemini transcription models are built right into the app",
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-10T19:29:32+00:00",
-   "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+  "2b95fe0b38": {
+   "title": "Stryker amps up with FDA clearance in peripheral intravascular lithotripsy",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmxvVGQxTXo0cmQzLTBnUnk4b09GTXNJaXpkR2p3Q3NpQ2lST1JLOV9kQVFQR0VrNFlnRnZVQmpsZ0dmOVZHMVZJaHNvT0xDMDQwbDl4QTFleXp6Ung5U21ZbDZkSDc2akcxV1JBcFJ0MkRwM0RCNUpSTUhUR3BKd0VsX0U4RXRsR1psYXJ5ZXVkbkxvNm1ycTRjakZBUzdiN2pZTQ?oc=5",
+   "source": "MassDevice",
+   "source_id": "medtech_search",
+   "published": "2026-12-10T15:59:41+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 6.603,
-   "also": []
-  },
-  "c3e9b7cff3": {
-   "title": "La Oficina Europea de Patentes destaca el perfil español en IA para el desarrollo de medicamentos",
-   "url": "https://diariofarma.com/2026/12/10/la-oficina-europea-de-patentes-destaca-el-perfil-espanol-en-ia-para-el-desarrollo-de-medicamentos",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-10T16:27:29+00:00",
-   "summary": "El informe de la EPO analiza más de 48.000 familias de patentes internacionales en IA médica y muestra que España presenta especialización relativa en cribado de laboratorio, ensayos clínicos y terapia farmacológica",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/12/Base-para-infografias-y-tablas-de-Diariofarma-1-51.webp",
-   "topics": [
-    "ia",
+    "medtech",
     "pharma"
    ],
-   "score": 6.593,
+   "score": 6.516,
+   "also": []
+  },
+  "00f43a7930": {
+   "title": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T17:18:17+00:00",
+   "summary": "Tras la cita de Feijóo y Abascal, sus equipos ya se están viendo y \"avanzan en el ámbito programático\", sin hablar aún de puestos en el Consejo de Ministros Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963259619960.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 6.477,
    "also": []
   },
   "7c95700028": {
@@ -947,7 +917,39 @@
     "ia",
     "negocios"
    ],
-   "score": 6.535,
+   "score": 6.351,
+   "also": []
+  },
+  "c3e9b7cff3": {
+   "title": "La Oficina Europea de Patentes destaca el perfil español en IA para el desarrollo de medicamentos",
+   "url": "https://diariofarma.com/2026/12/10/la-oficina-europea-de-patentes-destaca-el-perfil-espanol-en-ia-para-el-desarrollo-de-medicamentos",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-10T16:27:29+00:00",
+   "summary": "El informe de la EPO analiza más de 48.000 familias de patentes internacionales en IA médica y muestra que España presenta especialización relativa en cribado de laboratorio, ensayos clínicos y terapia farmacológica",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/Base-para-infografias-y-tablas-de-Diariofarma-1-51.webp",
+   "topics": [
+    "ia",
+    "pharma"
+   ],
+   "score": 6.27,
+   "also": []
+  },
+  "d02666a730": {
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-10T19:29:32+00:00",
+   "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 6.248,
    "also": []
   },
   "4d6a7d5a05": {
@@ -962,7 +964,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.477,
+   "score": 6.219,
    "also": [
     {
      "source_id": "elpais",
@@ -972,20 +974,20 @@
     }
    ]
   },
-  "8163b3f105": {
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-10T21:14:59+00:00",
-   "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+  "a73a410fde": {
+   "title": "Stryker receives FDA 510(k) clearance for Amplified IVL",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSE1ldUVWaVR0Y0twR1A5OGlRa1BFWDNCYkVFR2dZc1BWbEM2b012cnQzRTk1WHhmSDFrbEpmVHJZdEV4OXlSZU5CbHlxbVhzMWtiMmYtRlhzbmpoTWxZSWxfVm9lSkU0WDU1dE5pN08zVVJTaW1oWjlza2ZvNmtYRzM5d3haX2VvRzdkek9QQ2hGX1doVWZKNDdMTW4xUQ?oc=5",
+   "source": "Nasdaq",
+   "source_id": "medtech_search",
+   "published": "2026-12-10T13:05:00+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia",
-    "tech"
+    "medtech",
+    "pharma"
    ],
-   "score": 6.446,
+   "score": 6.131,
    "also": []
   },
   "cfbd4473c8": {
@@ -1000,23 +1002,55 @@
    "topics": [
     "optica"
    ],
-   "score": 6.33,
+   "score": 6.123,
    "also": []
   },
-  "5cd654072c": {
-   "title": "STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more",
-   "url": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss",
-   "source": "STAT",
-   "source_id": "statnews",
-   "published": "2026-12-10T14:29:52+00:00",
-   "summary": "Novartis believes three deaths in studies of its CAR-T therapy for autoimmune conditions may have been caused by interactions with immunosupressants",
+  "5b0b22f408": {
+   "title": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-10T22:57:24+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
+   "image": null,
    "topics": [
-    "pharma",
-    "salud"
+    "ia",
+    "tech",
+    "negocios"
    ],
-   "score": 6.3,
+   "score": 6.114,
+   "also": []
+  },
+  "8163b3f105": {
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-10T21:14:59+00:00",
+   "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 6.082,
+   "also": []
+  },
+  "ec8b3cc9d9": {
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-09T23:19:04+00:00",
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 6.045,
    "also": []
   },
   "d2956b0333": {
@@ -1031,7 +1065,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.299,
+   "score": 6.038,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -1041,19 +1075,20 @@
     }
    ]
   },
-  "ec8b3cc9d9": {
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-09T23:19:04+00:00",
-   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+  "5cd654072c": {
+   "title": "STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more",
+   "url": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss",
+   "source": "STAT",
+   "source_id": "statnews",
+   "published": "2026-12-10T14:29:52+00:00",
+   "summary": "Novartis believes three deaths in studies of its CAR-T therapy for autoimmune conditions may have been caused by interactions with immunosupressants",
    "ai_summary": null,
-   "image": null,
+   "image": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
    "topics": [
-    "ia"
+    "pharma",
+    "salud"
    ],
-   "score": 6.204,
+   "score": 6.01,
    "also": []
   },
   "f53e15ede8": {
@@ -1069,7 +1104,38 @@
     "ia",
     "tech"
    ],
-   "score": 5.826,
+   "score": 5.709,
+   "also": []
+  },
+  "d6b3cb86cd": {
+   "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
+   "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+   "source": "Adweek",
+   "source_id": "adweek",
+   "published": "2026-12-10T18:18:00+00:00",
+   "summary": "Jeffreys will report to Jill Hazelbaker, another longtime Uber executive who joined OpenAI as chief corporate affairs officer this fall.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "marketing"
+   ],
+   "score": 5.691,
+   "also": []
+  },
+  "6db9132383": {
+   "title": "Portugal sube por cuarta vez en cinco años el precio de los medicamentos más baratos",
+   "url": "https://diariofarma.com/2026/12/10/portugal-sube-por-cuarta-vez-en-cinco-anos-el-precio-de-los-medicamentos-mas-baratos",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-10T21:26:36+00:00",
+   "summary": "El Gobierno portugués autoriza un incremento del 2,3% para los medicamentos de hasta cinco euros en 2027. Las actualizaciones acumulan una subida potencial del 14% desde 2023, mientras que en España Aeseg reclama medidas similares.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/20261210-Subidas-de-precios-de-los-medicamentos-en-Portugal-2023-2027-1188x800.webp",
+   "topics": [
+    "pharma"
+   ],
+   "score": 5.66,
    "also": []
   },
   "ce1743c49f": {
@@ -1086,45 +1152,29 @@
     "salud",
     "medtech"
    ],
-   "score": 5.791,
+   "score": 5.542,
    "also": []
   },
-  "e4bd59c3e5": {
-   "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
-   "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-10T20:16:17+00:00",
-   "summary": "CEO Jensen Huang tells Congress mooted change to its business model would have avoided chip giant’s smuggling issues",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "ia"
-   ],
-   "score": 5.738,
-   "also": []
-  },
-  "8014e6d75f": {
-   "title": "Oura joins ARPA-H project using AI for heart disease",
-   "url": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
+  "1dbad4aae5": {
+   "title": "Medtronic leads $38M investment in heart failure startup Berlin Heals",
+   "url": "https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/",
    "source": "MedTech Dive",
    "source_id": "medtechdive",
-   "published": "2026-12-09T18:49:16+00:00",
-   "summary": "Oura’s smart rings will be used to study how wearable data can support people living with heart failure.",
+   "published": "2026-12-09T07:39:36+00:00",
+   "summary": "Berlin Heals will use the money to advance development of its cardiac microcurrent therapy for heart failure.",
    "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/PtW_vc0xV0NffQTK3RAsxCIiRmqceotRRtdILtwY1oA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+   "image": "https://imgproxy.divecdn.com/QMRuFnxqha_MeEkSNlcDFPieSHe5TJZgniaU-Fvf6m4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk2MTY2MTgyLmpwZw==.webp",
    "topics": [
-    "ia",
-    "medtech"
+    "medtech",
+    "tech"
    ],
-   "score": 5.679,
+   "score": 5.488,
    "also": [
     {
      "source_id": "medtech_search",
      "source": "MedTech Dive",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNU1kcEhfUzVhU3o3OTlaVnh1X1NEZ2JFRHZTUUMxemZ4VV90VHJ0YjBHRm5oX09aZTdTeUFObXFJdXk5d3MxTTVlZkEyanByWS1vOS1QeF9uWmcwQmhSOEptbnE4T1pIUXd1ZjVfRGU4dXB1WmdvMGlndTVtSjlHZUZUVTRBUzVjN1RrNlJwbWNwTVNOYzBPQ2tZYmdUS1lDWVB1Zw?oc=5",
-     "title": "Oura joins ARPA-H project using AI for heart disease"
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV9lRnZOVHZLTzhxWGlXbzhncGM2eUlKRVIwYlN2d19kOUtzMWVQODF3TmpBd25DR0RaOFFKUWVXZnF3ODFsNFJ1b1JxX0xyd3lLWTRUZWxGVjl1RDAwRWZOU1U0aFFubkk0eDFTQXB0ckxaVk9NeWN5XzBTNVNoNW55R0dwem9JM0pLeU41dk9OWno1US1NcGZWYVEzYmt2RjVGeXRxb01mdC1DVFE?oc=5",
+     "title": "Medtronic leads $38M investment in heart failure startup Berlin Heals"
     }
    ]
   },
@@ -1142,38 +1192,7 @@
     "negocios",
     "salud"
    ],
-   "score": 5.667,
-   "also": []
-  },
-  "a05f3cbca8": {
-   "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-10T18:45:45+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 5.585,
-   "also": []
-  },
-  "85003d960b": {
-   "title": "I wore Google’s trendy new AI glasses for a week",
-   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-10T14:00:00+00:00",
-   "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 5.582,
+   "score": 5.455,
    "also": []
   },
   "008640d069": {
@@ -1188,7 +1207,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.565,
+   "score": 5.342,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -1198,28 +1217,35 @@
     }
    ]
   },
-  "1dbad4aae5": {
-   "title": "Medtronic leads $38M investment in heart failure startup Berlin Heals",
-   "url": "https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-09T07:39:36+00:00",
-   "summary": "Berlin Heals will use the money to advance development of its cardiac microcurrent therapy for heart failure.",
+  "a05f3cbca8": {
+   "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-10T18:45:45+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/QMRuFnxqha_MeEkSNlcDFPieSHe5TJZgniaU-Fvf6m4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk2MTY2MTgyLmpwZw==.webp",
+   "image": null,
    "topics": [
-    "medtech",
-    "tech"
+    "economia"
    ],
-   "score": 5.557,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "MedTech Dive",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV9lRnZOVHZLTzhxWGlXbzhncGM2eUlKRVIwYlN2d19kOUtzMWVQODF3TmpBd25DR0RaOFFKUWVXZnF3ODFsNFJ1b1JxX0xyd3lLWTRUZWxGVjl1RDAwRWZOU1U0aFFubkk0eDFTQXB0ckxaVk9NeWN5XzBTNVNoNW55R0dwem9JM0pLeU41dk9OWno1US1NcGZWYVEzYmt2RjVGeXRxb01mdC1DVFE?oc=5",
-     "title": "Medtronic leads $38M investment in heart failure startup Berlin Heals"
-    }
-   ]
+   "score": 5.292,
+   "also": []
+  },
+  "33d3a00329": {
+   "title": "CG MedTech Wins Approval to Produce 3D-Printed Cervical Implant In-House",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9haGQ0dXZxQzRVSHA2V1hZajBpelJ3UlpXLV9RNS1vMXJPX3JhYnBKZUM5djVaUzlDRXliUlpSb29KY2NwTW16VVR5NGE0WlQtTklkVndR?oc=5",
+   "source": "뉴스1",
+   "source_id": "medtech_search",
+   "published": "2026-12-10T09:22:57+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 5.233,
+   "also": []
   },
   "9005589ed4": {
    "title": "Tres acciones para desbloquear los medicamentos de valor añadido en la UE",
@@ -1233,7 +1259,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.439,
+   "score": 5.219,
    "also": []
   },
   "3403b840f5": {
@@ -1248,7 +1274,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.346,
+   "score": 5.148,
    "also": []
   },
   "745f257d77": {
@@ -1263,22 +1289,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.338,
-   "also": []
-  },
-  "5776d82f36": {
-   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-10T16:40:42+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 5.302,
+   "score": 5.129,
    "also": []
   },
   "ed914b1e06": {
@@ -1294,7 +1305,37 @@
     "negocios",
     "marketing"
    ],
-   "score": 5.297,
+   "score": 5.064,
+   "also": []
+  },
+  "5776d82f36": {
+   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-10T16:40:42+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 5.041,
+   "also": []
+  },
+  "d6f641f368": {
+   "title": "Jornada Empresarial ,Talento y resultados: RRHH ante el reto del crecimiento",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjhvMWh0MG54aUZmeGZmN09IYmpGaHNLbU9KV1lkbmx6S1ItRHpuNHVONGZuNnpvZ0xRNWNlNk5QNlhESHpOS0tCMTZJWXRyZUtwQ19peVV5aTlRSTcxOUxoc0dSZnlZU24wUWg4dzdSZHhkTW1FT1RBc2kybTU5N2FCeG9jTGRlQmpxNDRDQVVxVGdJQUlTRzZOZ0tpSjRHN1RhdHZmdzdZZVZrWFRrX0RfOXVYV3R3aFNocEF6Z2ZpdUxRQU5vNjNn?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-10T12:05:35+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 5.04,
    "also": []
   },
   "532f72285a": {
@@ -1311,37 +1352,7 @@
     "tech",
     "marketing"
    ],
-   "score": 5.279,
-   "also": []
-  },
-  "8c7df7d051": {
-   "title": "CG MedTech wins Korean approval for in-house production of 3D-printed spinal implant",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rVzdHOHh1VEZzMnNJMVZZV2E2NmZVUm1PeDdva1BTRExXbVZGakhMaUFmZW94Slc3MlpRS0FncDJYcGpiRnBXN1Bja0xzOHBTUjQwenpfVW9qZFFNVkxLaE91bmE5YVJYMHZ2OFVn0gFyQVVfeXFMTk0tZk14czRhbkN4RFlBaDlCcVI5eHh2R3hoTVE4a0hiNHlNbFFSZElKSzVoSGNXVll5OHY5TDhBTk5VVXBMRExPT3IzUERVbzdwMmtuTktIcVFPaDlfZnFvUEh2TndvYnBCZjlGdEQ3eTd3?oc=5",
-   "source": "Korea Biomedical Review",
-   "source_id": "medtech_search",
-   "published": "2026-12-10T07:39:06+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 5.273,
-   "also": []
-  },
-  "d6f641f368": {
-   "title": "Jornada Empresarial ,Talento y resultados: RRHH ante el reto del crecimiento",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjhvMWh0MG54aUZmeGZmN09IYmpGaHNLbU9KV1lkbmx6S1ItRHpuNHVONGZuNnpvZ0xRNWNlNk5QNlhESHpOS0tCMTZJWXRyZUtwQ19peVV5aTlRSTcxOUxoc0dSZnlZU24wUWg4dzdSZHhkTW1FT1RBc2kybTU5N2FCeG9jTGRlQmpxNDRDQVVxVGdJQUlTRzZOZ0tpSjRHN1RhdHZmdzdZZVZrWFRrX0RfOXVYV3R3aFNocEF6Z2ZpdUxRQU5vNjNn?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-10T12:05:35+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 5.263,
+   "score": 4.992,
    "also": []
   },
   "9684a4ed56": {
@@ -1356,7 +1367,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.162,
+   "score": 4.962,
    "also": []
   },
   "4146795b27": {
@@ -1371,22 +1382,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.136,
-   "also": []
-  },
-  "46f7658f88": {
-   "title": "Shukra MedTech establishes JV with South Korea’s EOFlow for local manufacturing of wearable insulin patch pumps",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb0k5bk1weFdCNDFwVDVKaG0wMmdVYU9rUWdrcDZ3Ny1LbHNMOUNqYkVtbV9ibVhWWW1EQzVFSUpiMTdmblJ4R0c5bW1xTkFPWXlPT3NuZGtqYmRncmRKLTJ0OExURTNXdmszSU9xNTl4TXRnaS10eV9kQmVhTGtTekF1ZFFWMTBKelhmWE9GUm5ySUZLSXJuNEpIVmt5LTRUZ0xxcFc1VW05cXJQOFhTOVJsVlJ2OTRCYWNsYkRvTTFTZ1pIOGVGdUZmNE1HRkhEVU5ibEFfd3JSaXlWNndOdkp1aEktdzRQMFlLVW9PNW1SbWM?oc=5",
-   "source": "BioSpectrum Asia",
-   "source_id": "medtech_search",
-   "published": "2026-12-10T04:28:17+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 5.002,
+   "score": 4.95,
    "also": []
   },
   "01313275f5": {
@@ -1401,7 +1397,22 @@
    "topics": [
     "espana"
    ],
-   "score": 4.959,
+   "score": 4.851,
+   "also": []
+  },
+  "46f7658f88": {
+   "title": "Shukra MedTech establishes JV with South Korea’s EOFlow for local manufacturing of wearable insulin patch pumps",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb0k5bk1weFdCNDFwVDVKaG0wMmdVYU9rUWdrcDZ3Ny1LbHNMOUNqYkVtbV9ibVhWWW1EQzVFSUpiMTdmblJ4R0c5bW1xTkFPWXlPT3NuZGtqYmRncmRKLTJ0OExURTNXdmszSU9xNTl4TXRnaS10eV9kQmVhTGtTekF1ZFFWMTBKelhmWE9GUm5ySUZLSXJuNEpIVmt5LTRUZ0xxcFc1VW05cXJQOFhTOVJsVlJ2OTRCYWNsYkRvTTFTZ1pIOGVGdUZmNE1HRkhEVU5ibEFfd3JSaXlWNndOdkp1aEktdzRQMFlLVW9PNW1SbWM?oc=5",
+   "source": "BioSpectrum Asia",
+   "source_id": "medtech_search",
+   "published": "2026-12-10T04:28:17+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 4.843,
    "also": []
   },
   "045795781a": {
@@ -1417,7 +1428,7 @@
     "optica",
     "tech"
    ],
-   "score": 4.895,
+   "score": 4.674,
    "also": []
   },
   "f7d318c4cd": {
@@ -1433,8 +1444,31 @@
     "salud",
     "espana"
    ],
-   "score": 4.873,
+   "score": 4.638,
    "also": []
+  },
+  "04f8f2b9f9": {
+   "title": "FDA clears Waters’ vials for bloodstream infection detection",
+   "url": "https://www.medicaldevice-network.com/news/fda-clears-waters-vials-for-bloodstream-infection-detection/",
+   "source": "Medical Device Network",
+   "source_id": "mdnetwork",
+   "published": "2026-12-09T10:43:33+00:00",
+   "summary": "Waters Corporation has secured 510(k) clearance from the US FDA for its BD BACTEC Peds Plus/F Culture Vials when used on the BD BACTEC FXI Culture System. The post FDA clears Waters’ vials for bloodstream infection detection appeared first on Medical Device Network .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma",
+    "medtech"
+   ],
+   "score": 4.572,
+   "also": [
+    {
+     "source_id": "medtech_search",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUJ6UkVOTW94UkJYWHlsMklxTFg0WWxaR1VnMGhha0hRSmkyX1pFYUo1SWhkVU9QaGxtTFFBMjZISy1rcHFyeWVuRndOTnJYMGVTX3B1OE95cTZJQ3J0NXNIT1hna29zTDJDNzJtV0lnMGZnODk0QlRHeTZqNnNaTFVocWlva2g3NDUxbUl2Um9GWUNKZ19wMS1kMHFwdw?oc=5",
+     "title": "Waters Gains FDA Clearance for Pediatric Blood Culture Testing"
+    }
+   ]
   },
   "372f7157ce": {
    "title": "Belite Bio en el día de oftalmología de Barclays: avances de tinlarebant",
@@ -1448,7 +1482,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.73,
+   "score": 4.477,
    "also": []
   },
   "99bfa84fe5": {
@@ -1463,7 +1497,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.571,
+   "score": 4.336,
    "also": []
   },
   "7eee6cdc70": {
@@ -1479,54 +1513,7 @@
     "tech",
     "ia"
    ],
-   "score": 4.451,
-   "also": []
-  },
-  "9f62877682": {
-   "title": "Abrimos la matrícula de 'De la teoría a la práctica', el programa de formación en optometría clínica del COORM para 2027",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkZIVVE3c3dwcF9XcTVPT25WSUFIdHhvMjEtdThjby1JTnNaa2Rqcjh2amdBcG4tWHY4Y1ZQaHVYR19hTF9xb3k3ZnRTNmdZZElPcE9KeVkzRnh3VmZ0a0lfbmpIR19KYlNDYlhfSG81aldBSDRCOUVZVzFJbU92ZmsyTnZfNkJPUFM3MjB3V3M0WGlTYS1ISk8yZlNvcklidUQ0MGxHUHNvYTFLSm44V1UzMGZyMDA30gG-AUFVX3lxTE9YMUlWZzFxYzJuYWdnRThobFhUYXY4S2FFbzZuOGJMNGJnT2xzOVI2ZXk2Q3o4eFMzME1jV2g0SUQ2VTBjRTF4MlB4Y21BelowNEg3ZFdsaGZHYnQtVzVpZE1KRkVINTFhRVliVFBfUlJDa096UndrN3FTUDdKUG9yZXNWY1lKMjN3RTFBN3RRaHFCZUwyYzVxMkF2b3ZUMm9feC1aeGFGVFd0Qms0c0FPTkgyOElCMHpLTFZtZnc?oc=5",
-   "source": "La Verdad",
-   "source_id": "optica_es",
-   "published": "2026-12-10T16:58:08+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.45,
-   "also": []
-  },
-  "6c2ab1cc69": {
-   "title": "Utah's Merit Medical to Acquire $240 Million-a-Year Medical Device Business from Boston Scientific for $750 Million in Cash, Over 3.5 Times Larger that its Largest Previous Acquisition",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQbjEtNU5FVnNqSUs2ZXpLeG4wSlNSbzhwME5EWEhadHl1a2kwSGVfYXNpLWZvQ29NNWwyQ3h1aU5wc09NbEZwS0Jxc2RJdFRiNlAyRXYxcHBZbWJ6TXh4NzZpQ2pHTndNeUplQW9BREtVRXA2alk0N09HYnowVTlZOW81MlFibDRXRFJaMnI1Sk5xTTVtTmlLMnNNTEVRb2ZQcVNWdTRob0hWZVVCQ0ZoajdLQjZUbUpxZmhJaWxTcGVVbVBJSFE4TDRPMzBEbnJKX0k4Rl9WczZ5bDVvancxeWNDMGp0TE1Idmp2d2FFNnNSejBPUEgwT0pGMXhwYVg1LV9WcVhCMnQ2XzUwY3BKaDBWZTVxb1AzNkpxbHVDdUVqWlBkbmtMb05lYWg1bm92MzZuTjRTaw?oc=5",
-   "source": "Utah Money Watch",
-   "source_id": "medtech_search",
-   "published": "2026-12-08T22:44:45+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "negocios"
-   ],
-   "score": 4.268,
-   "also": []
-  },
-  "3170c02b35": {
-   "title": "La inversión global en marketing de aplicaciones alcanza los 142.000 millones de dólares",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inversion-global-marketing-aplicaciones-alcanza-millones-dolares",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-09T16:23:00+00:00",
-   "summary": "La inversión en software se acelera impulsada por las herramientas de IA y que el sector del gaming crece por encima de la media del mercado. La entrada La inversión global en marketing de aplicaciones alcanza los 142.000 millones de dólares se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing",
-    "negocios"
-   ],
-   "score": 4.257,
+   "score": 4.329,
    "also": []
   },
   "e71cc92663": {
@@ -1541,38 +1528,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.199,
-   "also": []
-  },
-  "ac76d9848a": {
-   "title": "Publicis despide el año con su felicitación de Navidad al estilo de James Bond",
-   "url": "https://www.marketingdirecto.com/campanas-navidenas/publicis-despide-ano-felicitacion-navidad-estilo-james-bond",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-09T16:26:12+00:00",
-   "summary": "Publicis despide el año con \"The Cozy Wishes\", una felicitación de Navidad protagonizada por sus directivos llena de mucho humor. La entrada Publicis despide el año con su felicitación de Navidad al estilo de James Bond se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 4.199,
-   "also": []
-  },
-  "9bd6d49ed6": {
-   "title": "Publicis felicita la Navidad con una superproducción creada en una semana gracias a la IA",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlEQ3dteEVCNk1lTExxN2tNaUxkV3EzeGhYaTZWVzhoVHVCYjlaYkNvMTRmM2dKMjZYVVJsVWY3VGdiaEFwcXJBQW9pNUtmNUJhZTdheDVmSllEZzZ5dHBoaHpHMG85cTlpWWdfY3hCM01oaXdkS25aTkpjSFMwTm93SnoyMFIyMGxMNk1abEpaWU1QNDMxTG1TSF9KR0tLaERhS1JKeWM?oc=5",
-   "source": "Reason Why",
-   "source_id": "reasonwhy",
-   "published": "2026-12-10T09:09:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing",
-    "ia"
-   ],
-   "score": 4.149,
+   "score": 4.017,
    "also": []
   },
   "a24deacad0": {
@@ -1587,22 +1543,22 @@
    "topics": [
     "economia"
    ],
-   "score": 4.113,
+   "score": 3.93,
    "also": []
   },
-  "76c2ae0dd0": {
-   "title": "Vox pide a Ayuso que aplique la prioridad nacional y ella advierte: “Ahora que van a gobernar nos van a demostrar si es tan fácil”",
-   "url": "https://elpais.com/espana/madrid/2026-12-10/ayuso-vuelve-a-la-asamblea-de-madrid-tras-cuestionar-la-limpieza-de-las-elecciones-y-oponerse-a-recibir-menores-de-ceuta.html",
+  "c06ae9fde1": {
+   "title": "Page se muestra “preocupado” por “qué pueda pasar” con la violencia machista y la discriminación a inmigrantes con el nuevo Gobierno",
+   "url": "https://elpais.com/espana/2026-12-10/page-se-muestra-preocupado-por-que-pueda-pasar-con-la-igualdad-y-el-feminismo-con-el-nuevo-gobierno.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-10T09:35:23+00:00",
-   "summary": "Vox le insistirá a la presidenta si aplicará la “prioridad nacional” en los servicios públicos madrileños",
+   "published": "2026-12-10T19:03:54+00:00",
+   "summary": "El socialista pide al futuro presidente que mantenga el pacto de Estado contra la violencia de género y advierte que estará “ojo avizor” contra las medidas de ‘prioridad nacional’",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/N6OKFJPNZRFTDCG7RSJPG3LCXU.jpg?auth=f204ae0ddb49a1098cca381368503aa50d04a5957facff54dfa8544cf831a69a",
+   "image": "https://imagenes.elpais.com/resizer/v2/E2KUIAMQ5VN3DEWKI5MMD4KJ5U.jpg?auth=5a4a0226e1223af883e5550237ff7d4ccc378f4480267fce0885b24dfbd2cd76",
    "topics": [
     "espana"
    ],
-   "score": 3.946,
+   "score": 3.909,
    "also": []
   },
   "85b9e58c02": {
@@ -1617,7 +1573,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.902,
+   "score": 3.817,
+   "also": []
+  },
+  "76c2ae0dd0": {
+   "title": "Vox pide a Ayuso que aplique la prioridad nacional y ella advierte: “Ahora que van a gobernar nos van a demostrar si es tan fácil”",
+   "url": "https://elpais.com/espana/madrid/2026-12-10/ayuso-vuelve-a-la-asamblea-de-madrid-tras-cuestionar-la-limpieza-de-las-elecciones-y-oponerse-a-recibir-menores-de-ceuta.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-10T09:35:23+00:00",
+   "summary": "Vox le insistirá a la presidenta si aplicará la “prioridad nacional” en los servicios públicos madrileños",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/N6OKFJPNZRFTDCG7RSJPG3LCXU.jpg?auth=f204ae0ddb49a1098cca381368503aa50d04a5957facff54dfa8544cf831a69a",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.793,
    "also": []
   },
   "09a98a3d7f": {
@@ -1632,7 +1603,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.774,
+   "score": 3.754,
    "also": []
   },
   "ebbbe0bfa4": {
@@ -1647,22 +1618,22 @@
    "topics": [
     "economia"
    ],
-   "score": 3.7,
+   "score": 3.62,
    "also": []
   },
-  "c87e3c8f4d": {
-   "title": "Feijóo, no defraudes y viaja en BlaBlaCar al G-20",
-   "url": "https://elpais.com/opinion/2026-12-10/feijoo-no-defraudes-y-viaja-en-blablacar-al-g-20.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T04:30:01+00:00",
-   "summary": "Una foto donde se atisba a Alberto Núñez Feijóo de espaldas y sentado en un avión comercial junto a su pareja se viraliza por agitadores ultras con casi dos millones de visualizaciones",
+  "c6b5fb10fb": {
+   "title": "La Junta Electoral lleva a Ester Muñoz a la Fiscalía por posible delito electoral al exhibir su voto al PP el 29-N",
+   "url": "https://www.elconfidencial.com/espana/2026-12-10/junta-electoral-denuncia-ester-munoz-1tps_4481537/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-10T13:54:00+00:00",
+   "summary": "La resolución señala que la publicación podría vulnerar la ley al mostrar la papeleta y lanzar un mensaje político con los colegios abiertos",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/T5XRXLVOVBAAPGNMNV4DQVX5WA.jpg?auth=2d437c452d4c359c60096c47df2e5c9721c67e420b6c1b4f1f2ef41e3603ea32",
+   "image": "https://images.ecestaticos.com/PH4UauSwehs9l669OrJgMGKKoTA=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F2ff%2F345%2F1d1%2F2ff3451d1fcd5afe0a792d2725820f58.jpg",
    "topics": [
     "espana"
    ],
-   "score": 3.614,
+   "score": 3.483,
    "also": []
   },
   "e498950fd5": {
@@ -1678,7 +1649,7 @@
     "economia",
     "espana"
    ],
-   "score": 3.589,
+   "score": 3.386,
    "also": []
   },
   "53b53b3c24": {
@@ -1694,23 +1665,37 @@
     "medtech",
     "economia"
    ],
-   "score": 3.457,
+   "score": 3.358,
    "also": []
   },
-  "db4800e2ee": {
-   "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
+  "4fa67fbc4c": {
+   "title": "Eyebot and JINS Eyewear Collaborate, Add Vision Testing Kiosks to Select Southern California Stores",
+   "url": "http://www.visionmonday.com/eyecare/article/eyebot-and-jins-eyewear-collaborate-add-vision-testing-kiosks-to-select-southern-california-stores/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-09T05:24:00+00:00",
+   "summary": "LOS ANGELES— Eyebot , a developer of automated vision testing kiosks that provides doctor-verified eyeglass prescriptions, and JINS Eyewear , a leading eyewear brand and retail company founded in Japan in 2001, have announced a collaboration the companies said will simplify eyeglass purchases in Los Angeles. Through the partnership, JINS has added Eyebot’s automated vision test kiosk to select stores. The initial…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.288,
+   "also": []
+  },
+  "a9ea09465d": {
+   "title": "Trump's efforts to influence the Fed were almost all in vain",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV25vckZ0dl9SeEZMZkIyZmZJemZrSGh3RWlFSEg5OHR3dzIzVV92MUk4WHB0eE5lajFfZllCNEdNaU9QelljaHp3b0JnOVl2NDNnbUFiTnlPUmdPWTZFTmtpU3JXUm50VWFxcXdJWVNBRzR0M3lueHNuTERENGRWclc2YTZVbkJYYk52N0JWTDdka2tsTlBqUEdOWkxxZEpyMldjUQ?oc=5",
    "source": "Reuters",
    "source_id": "reuters",
-   "published": "2026-12-09T22:43:22+00:00",
+   "published": "2026-12-10T20:47:11+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia",
     "economia"
    ],
-   "score": 3.368,
+   "score": 2.782,
    "also": []
   },
   "11eb8c45ea": {
@@ -1725,7 +1710,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.935,
+   "score": 2.772,
    "also": []
   },
   "afce1fdb09": {
@@ -1740,7 +1725,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.46,
+   "score": 2.408,
    "also": []
   },
   "093f2a78de": {
@@ -1757,7 +1742,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.621,
+   "score": 6.272,
    "also": []
   },
   "501609c486": {
@@ -1774,7 +1759,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.032,
+   "score": 5.75,
    "also": []
   },
   "e96d14987b": {
@@ -1790,7 +1775,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.572,
+   "score": 4.513,
    "also": []
   },
   "a15d20d9b5": {
@@ -1806,7 +1791,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.304,
+   "score": 4.275,
    "also": []
   },
   "7bd3943cea": {
@@ -1822,23 +1807,23 @@
     "tech",
     "ia"
    ],
-   "score": 3.982,
+   "score": 3.913,
    "also": []
   },
-  "ff1e8aebd7": {
-   "title": "Five Moves RevOps Leaders Can Make Now",
-   "url": "https://www.forrester.com/blogs/five-moves-revops-leaders-can-make-now/",
+  "2f1664faee": {
+   "title": "Agentic Attacks Are Surging — Please Hold",
+   "url": "https://www.forrester.com/blogs/agentic-attacks-are-surging-please-hold/",
    "source": "Forrester",
    "source_id": "forrester",
-   "published": "2026-12-10T20:05:31+00:00",
-   "summary": "RevOps transformation doesn’t have to mean tackling every challenge as a separate project. These five practical moves help leaders identify where the go-to-market operating model is breaking down and take action to improve it.",
+   "published": "2026-12-10T22:11:03+00:00",
+   "summary": "You’re the victim of an agentic attack. Your incident response (IR) firm took your call. Great. But when can it start work? This isn’t a question you’re used to asking but one you should now prepare for and one that’s going to matter when your team is staring at a compromised supplier account and trying […]",
    "ai_summary": null,
    "image": null,
    "topics": [
     "tech",
     "marketing"
    ],
-   "score": 2.795,
+   "score": 2.789,
    "also": []
   },
   "372c3c6c8d": {
@@ -1853,7 +1838,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.316,
+   "score": 1.28,
    "also": []
   },
   "ee64e20ae7": {
@@ -1868,7 +1853,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.108,
+   "score": 1.095,
+   "also": []
+  },
+  "53fc31678f": {
+   "title": "Patient Access to New Drugs in the U.S., EU, Japan, and China",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTRjWU44QmxRQUxxUVl0MVVkQjVRcmJXZDF5c3dKZ3NXVm16THlVR2RpaE03dHlaRXZGUVVtSFEwUlF2a0hHR2xuVTVkZHk5MVBWeXFxcktpS0hTNEtKbndqd3phY3dWT3llUHdlZ09OUkc2UEs3WFhXeFB6RnlZNTZvbzlTc3h2Qm4tbkNlUzY5ZDc0V3NnR3hNUFBUQ2Vhd3hPN3RDand4dDhkUWtyRm1UQVBJWERSQ2xEaXpOVVd6SllMUElBU0FOU2VkZUd5ams0NGVEWQ?oc=5",
+   "source": "IQVIA",
+   "source_id": "iqvia",
+   "published": "2026-12-08T18:14:21+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 1.052,
    "also": []
   },
   "f406889c14": {
@@ -1883,7 +1883,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.01,
+   "score": 1.009,
    "also": []
   }
  },
@@ -1892,7 +1892,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 215,
+   "count": 213,
    "ok": true,
    "errors": []
   },
@@ -2199,11 +2199,9 @@
    "id": "iqvia",
    "name": "IQVIA",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "count": 1,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "euromonitor",

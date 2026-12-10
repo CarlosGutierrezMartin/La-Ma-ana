@@ -1,6 +1,359 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "file": "2026-12-11.mp3",
+   "title": "La Mañana: Actualidad en tecnología médica, inteligencia artificial y mercados",
+   "duration": 602,
+   "bytes": 4817631,
+   "published": "2026-12-10T23:42:32.534800+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "29a7857ea9",
+    "5514ac9e0a",
+    "c3e9b7cff3",
+    "2b95fe0b38",
+    "a1847bc225",
+    "dfe400e114",
+    "fdcb2aed70",
+    "2428f01339",
+    "ab89c401db",
+    "501609c486",
+    "a15d20d9b5",
+    "53fc31678f"
+   ],
+   "story_items": [
+    {
+     "id": "29a7857ea9",
+     "relevance": 49,
+     "title": "Ophthalmic leaders share how they use generative AI",
+     "url": "https://www.healio.com/news/ophthalmology/20261209/ophthalmic-leaders-share-how-they-use-generative-ai",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-09T22:39:07+00:00",
+     "summary": "Stanford radiologist Curtis Langlotz is credited with saying, “AI won’t replace radiologists, but radiologists who use AI will replace radiologists who don’t.” Ophthalmologists may be apprehensive about adopting generative AI into clinical practice, and there is a learning curve on how to use it for maximum benefit. We consulted physician advisors for Healio AI on how they use the platform in their practices, and…",
+     "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/ha_1126_ophtestimonials_og.jpg?w=300",
+     "topics": [
+      "ia",
+      "optica"
+     ],
+     "score": 7.593,
+     "also": []
+    },
+    {
+     "id": "5514ac9e0a",
+     "relevance": 46,
+     "title": "Reino Unido se adelanta a la EMA al definir el uso de controles externos en ensayos",
+     "url": "https://diariofarma.com/2026/12/10/reino-unido-se-adelanta-a-la-ema-al-definir-el-uso-de-controles-externos-en-ensayos",
+     "source": "Diariofarma",
+     "source_id": "diariofarma",
+     "published": "2026-12-10T19:01:00+00:00",
+     "summary": "La agencia británica de medicamentos (MHRA) publica su guía definitiva para utilizar datos de vida real como grupo de control en ensayos clínicos que sustenten decisiones regulatorias, un ámbito en el que también trabajan la EMA y la FDA.",
+     "image": "https://diariofarma.com/wp-content/uploads/2026/04/202603-medicamentos-reino-unido-inglaterra-1200x750.webp",
+     "topics": [
+      "pharma"
+     ],
+     "score": 7.099,
+     "also": []
+    },
+    {
+     "id": "c3e9b7cff3",
+     "relevance": 41,
+     "title": "La Oficina Europea de Patentes destaca el perfil español en IA para el desarrollo de medicamentos",
+     "url": "https://diariofarma.com/2026/12/10/la-oficina-europea-de-patentes-destaca-el-perfil-espanol-en-ia-para-el-desarrollo-de-medicamentos",
+     "source": "Diariofarma",
+     "source_id": "diariofarma",
+     "published": "2026-12-10T16:27:29+00:00",
+     "summary": "El informe de la EPO analiza más de 48.000 familias de patentes internacionales en IA médica y muestra que España presenta especialización relativa en cribado de laboratorio, ensayos clínicos y terapia farmacológica",
+     "image": "https://diariofarma.com/wp-content/uploads/2026/12/Base-para-infografias-y-tablas-de-Diariofarma-1-51.webp",
+     "topics": [
+      "ia",
+      "pharma"
+     ],
+     "score": 6.27,
+     "also": []
+    },
+    {
+     "id": "2b95fe0b38",
+     "relevance": 42,
+     "title": "Stryker amps up with FDA clearance in peripheral intravascular lithotripsy",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmxvVGQxTXo0cmQzLTBnUnk4b09GTXNJaXpkR2p3Q3NpQ2lST1JLOV9kQVFQR0VrNFlnRnZVQmpsZ0dmOVZHMVZJaHNvT0xDMDQwbDl4QTFleXp6Ung5U21ZbDZkSDc2akcxV1JBcFJ0MkRwM0RCNUpSTUhUR3BKd0VsX0U4RXRsR1psYXJ5ZXVkbkxvNm1ycTRjakZBUzdiN2pZTQ?oc=5",
+     "source": "MassDevice",
+     "source_id": "medtech_search",
+     "published": "2026-12-10T15:59:41+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "medtech",
+      "pharma"
+     ],
+     "score": 6.516,
+     "also": []
+    },
+    {
+     "id": "a1847bc225",
+     "relevance": 54,
+     "title": "Los CMO presumen de resultados, pero no se libran del desdén de los CEO",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/cmo-presumen-resultados-no-libran-desden-ceo",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-10T13:26:13+00:00",
+     "summary": "El 89% de los CMO asegura que el impacto en términos de negocio de las actividades de marketing se ha incrementado en el transcurso de los últimos seis años. La entrada Los CMO presumen de resultados, pero no se libran del desdén de los CEO se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "negocios",
+      "marketing"
+     ],
+     "score": 8.272,
+     "also": []
+    },
+    {
+     "id": "dfe400e114",
+     "relevance": 53,
+     "title": "Los CMO priorizan la inversión en IA frente a la creatividad",
+     "url": "https://ipmark.com/cmo-inversion-ia-creatividad-tendencias-marketing-2027/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-10T12:45:47+00:00",
+     "summary": "La optimización de las búsquedas y el marketing de influencia completan las principales apuestas presupuestarias de los responsables de marketing para 2027, que deberán equilibrar la eficiencia tecnológica con la diferenciación de marca. La entrada Los CMO priorizan la inversión en IA frente a la creatividad se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias…",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia",
+      "negocios"
+     ],
+     "score": 8.201,
+     "also": []
+    },
+    {
+     "id": "fdcb2aed70",
+     "relevance": 100,
+     "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-10T21:59:56+00:00",
+     "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 15.391,
+     "also": []
+    },
+    {
+     "id": "2428f01339",
+     "relevance": 83,
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-10T21:28:16+00:00",
+     "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 12.762,
+     "also": [
+      {
+       "source_id": "techcrunch",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
+      }
+     ]
+    },
+    {
+     "id": "ab89c401db",
+     "relevance": 52,
+     "title": "Kai-Fu Lee, CEO de 01.AI y ex presidente de Google China: \"La IA abierta es para China lo que el coche eléctrico fue para su industria\"",
+     "url": "https://www.elmundo.es/economia/2026/12/10/6b1962ffe4d4d8741f8b4594.html",
+     "source": "El Mundo",
+     "source_id": "elmundo",
+     "published": "2026-12-10T00:31:03+00:00",
+     "summary": "El informático y empresario taiwanés defiende que la apuesta china por la inteligencia artificial abierta responde a una lógica de mercado más que a una estrategia política Leer",
+     "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968386415664.jpg",
+     "topics": [
+      "ia",
+      "negocios",
+      "tech"
+     ],
+     "score": 7.983,
+     "also": []
+    },
+    {
+     "id": "501609c486",
+     "relevance": 37,
+     "title": "AWS re:Invent 2026: Taming The Cost Of Agentic AI",
+     "url": "https://www.forrester.com/blogs/aws-reinvent-2026-taming-the-cost-of-agentic-ai/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-10T15:00:09+00:00",
+     "summary": "As enterprises scale agentic AI, unpredictable spending threatens to derail production deployments. AWS’s latest cost management capabilities address this risk, but connecting AI spending to business outcomes remains the bigger challenge.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 5.75,
+     "also": []
+    },
+    {
+     "id": "a15d20d9b5",
+     "relevance": 28,
+     "title": "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHhySlR6akZuUnozQU5tZ0gyNkVsR20wOWFZTTZlbzFBVExHQ2FpT25WaVMzRmlmclJIME5tcldBbnZQdUJrYjNoWlI2dlFfUTFGTzZiMVdpMjNXX3JuTXh2dFRBTWt6cGdBXzU5ZnJPRV91VnBQSzlubUtpRkdUVFNuRzlnZXhmTkdlSWRDYVNkWTRFeVBVTTJCbHNtNllKX0w5UFpyM3laVVcyWHkzRGE1aDhtemZfWUhuM285VlBMZnZzYjRadjVTZ2xpVlVnVklLeA?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-08T19:34:09+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 4.275,
+     "also": []
+    },
+    {
+     "id": "53fc31678f",
+     "relevance": 7,
+     "title": "Patient Access to New Drugs in the U.S., EU, Japan, and China",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTRjWU44QmxRQUxxUVl0MVVkQjVRcmJXZDF5c3dKZ3NXVm16THlVR2RpaE03dHlaRXZGUVVtSFEwUlF2a0hHR2xuVTVkZHk5MVBWeXFxcktpS0hTNEtKbndqd3phY3dWT3llUHdlZ09OUkc2UEs3WFhXeFB6RnlZNTZvbzlTc3h2Qm4tbkNlUzY5ZDc0V3NnR3hNUFBUQ2Vhd3hPN3RDand4dDhkUWtyRm1UQVBJWERSQ2xEaXpOVVd6SllMUElBU0FOU2VkZUd5ams0NGVEWQ?oc=5",
+     "source": "IQVIA",
+     "source_id": "iqvia",
+     "published": "2026-12-08T18:14:21+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "pharma"
+     ],
+     "score": 1.052,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diariofarma, El Mundo, Forrester, Gartner, Healio (ojos), IPMARK, IQVIA, Marketing Directo, MassDevice, The Verge. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es viernes once de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el ámbito de la visión. Varios líderes de la oftalmología han detallado en el medio Healio cómo están integrando la inteligencia artificial generativa en su práctica clínica habitual. La plataforma Healio Inteligencia Artificial actualiza sus contenidos cada quince minutos a partir de fuentes contrastadas como PubMed, ensayos de ClinicalTrials punto gov, bases de datos farmacéuticas y notas de la FDA. Además, incorpora la cobertura en directo de más de treinta congresos internacionales de oftalmología al año, sumando más de sesenta mil piezas editoriales propias."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Entre los médicos consultados figura Richard Lindstrom, director médico editorial de Healio Ocular Surgery News. Explica que antes tardaba horas en revisar la literatura científica para redactar las veinticuatro columnas que publica al año, y ahora esa búsqueda le lleva menos de un minuto. Por su parte, la profesora Kendall Donaldson, del Instituto Oftalmológico Bascom Palmer, utiliza la herramienta para obtener créditos de formación médica continuada y generar folletos informativos que entrega a sus pacientes antes de un diagnóstico o procedimiento."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En la industria farmacéutica, Reino Unido ha tomado la delantera regulatoria. Según informa Diariofarma, la Agencia de Medicamentos británica, la MHRA, ha publicado una guía definitiva sobre el uso de controles externos basados en datos de vida real en ensayos clínicos. La normativa británica se anticipa así a las directrices de la Agencia Europea de Medicamentos y de la FDA estadounidense, culminando una consulta pública iniciada en mayo de dos mil veinticinco."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La agencia británica mantiene los ensayos aleatorizados como estándar prioritario, pero abre la puerta a controles externos cuando realizar un ensayo convencional no sea viable o genere dilemas éticos, como en enfermedades raras o sin alternativas eficaces. La MHRA prefiere diseños híbridos que refuercen el grupo de control mediante historias clínicas electrónicas o registros de pacientes. Eso sí, la guía excluye de forma expresa los datos simulados, artificiales o los ensayos computacionales in silico."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en el sector farmacéutico, porque la Oficina Europea de Patentes sitúa a España en una posición destacada en inteligencia artificial para el desarrollo de medicamentos. Diariofarma recoge los datos de un informe elaborado a partir de más de ciento veintiséis mil familias de patentes entre dos mil cinco y dos mil veinticuatro. En ese documento, nuestro país supera la referencia mundial en áreas como el cribado de laboratorio y los ensayos clínicos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El indicador de ventaja tecnológica otorga a España un uno coma tres en cribado y un uno coma cuatro en ensayos clínicos, un ámbito que incluye el diseño de estudios y la predicción de resultados. En sistemas para la administración de fármacos y adherencia terapéutica, España alcanza un uno coma tres, superando a Alemania y Países Bajos. En cambio, se sitúa por debajo de la media global en bioinformática, con un cero coma cinco, y en modelización molecular."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de la tecnología médica, el medio especializado MassDevice informa de que la compañía Stryker ha conseguido la autorización de la FDA estadounidense para su sistema periférico de litotricia intravascular."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el terreno del marketing, un informe de The Conference Board titulado CMO más CCO Meter revela tensiones entre las direcciones de marketing y las ejecutivas. Según publica Marketing Directo, el ochenta y nueve por ciento de los directores de marketing asegura que el impacto de sus actividades en el negocio ha crecido en el último semestre, la cifra más alta desde dos mil veintidós. Sin embargo, solo el cincuenta y seis por ciento cree que sus directores ejecutivos reconocen esa mejora."
+    },
+    {
+     "speaker": "Álex",
+     "text": "A este desencuentro se suma la falta de recursos. Solo el treinta y dos por ciento de estos responsables afirma contar con un presupuesto suficiente para afrontar sus objetivos, frente al cincuenta por ciento que lo aseguraba hace un año. Para corregir esta falta de sintonía, desde The Conference Board aconsejan definir previamente indicadores de rendimiento claros en términos financieros e involucrar de forma directa a los directores financieros y a los equipos de gestión económica."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "También en marketing, las prioridades de gasto están cambiando. Según recoge IPMARK a partir del estudio Marketing Trends dos mil veintisiete elaborado por la firma SAMY, el setenta y siete por ciento de los directores de marketing prevé aumentar o iniciar su inversión en inteligencia artificial el próximo ejercicio. Por el contrario, la creatividad pierde protagonismo presupuestario: solo un treinta y dos por ciento prevé ampliar su partida, mientras un cincuenta y tres por ciento optará por mantenerla congelada."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La investigación, basada en directivos de grupos como Inditex, L'Oréal o Telefónica, muestra que el cincuenta y seis por ciento de los responsables busca usar la inteligencia artificial para detectar tendencias y analizar audiencias, frente al veinticuatro por ciento que piensa en generar campañas creativas. En cuanto a los canales, el cincuenta y tres por ciento prevé que las búsquedas en redes sociales serán la principal vía de descubrimiento de marcas en dos mil veintisiete, superando ampliamente a los buscadores tradicionales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la inteligencia artificial, con la noticia más destacada de hoy. Apple ha lanzado la versión de software veintisiete punto tres para su pantalla inteligente HomeView. Según publica The Verge citando a Nueve a Cinco Mac, es la primera gran actualización de este dispositivo recién lanzado. Su principal novedad es que permite a los usuarios conversar con asistentes de inteligencia artificial de terceros como ChatGPT, Gemini y Claude directamente desde el equipo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Para que estos sistemas conversacionales aparezcan en la pantalla HomeView, las aplicaciones correspondientes deben estar instaladas en un iPhone vinculado que ejecute el sistema operativo iOS veintisiete punto tres o posterior. La actualización incorpora también una aplicación llamada Soundscapes, diseñada para reproducir imágenes y sonidos ambientales relajantes que ayuden a concentrarse o descansar. Además, Apple ha colocado un icono específico de Siri en la pantalla de inicio para acceder directamente a su propio asistente conversacional."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esta versión veintisiete punto tres resuelve además un fallo técnico importante detectado tras el lanzamiento. La periodista Joanna Stern había señalado en su análisis inicial que Siri presentaba problemas que impedían abrir o desbloquear accesorios domésticos seguros en el ecosistema conectado, como las puertas automáticas de garaje. Con este parche, Apple soluciona ese bloqueo de seguridad y busca afianzar el dispositivo en el centro del hogar inteligente permitiendo la integración de varios motores conversacionales."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito corporativo y geopolítico de los semiconductores, el director ejecutivo de Nvidia, Jensen Huang, ha anunciado un giro radical en su modelo comercial ante el Comité de Inteligencia de la Cámara de Representantes estadounidense. Según recogen The Verge y TechCrunch a partir de una información adelantada por Bloomberg, Nvidia retendrá la propiedad de los sistemas en la nube que suministre a proveedores regionales para evitar el contrabando de microchips hacia territorio chino."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Huang explicó en sus declaraciones preparadas que esta nueva política de cumplimiento le otorgará a Nvidia visibilidad sobre la ubicación física y los usuarios de cada máquina, complementado con inspecciones presenciales. Este esquema busca evitar desvíos como los atribuidos recientemente por fiscales federales a la firma Megaspeed. Además, la compañía limitará el acceso a sus chips más avanzados de la serie Vera Rubin, reservándolos exclusivamente a proveedores regionales bajo este nuevo marco de supervisión contractual."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Se trata de la tercera comparecencia de Huang ante el Congreso de Estados Unidos. El máximo responsable de Nvidia reconoció que sus procesadores han acabado en China debido a la complejidad de la cadena de suministro global, aunque admitió que eso no lo justifica. Huang también pidió disculpas ante los legisladores por mantener relaciones personales con dos empleadas y con la exdirectiva de Megaspeed Alice Huang, acusada de espionaje para Pekín, reconociendo descuidos graves en sus protocolos de seguridad personal."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Sobre la pugna tecnológica entre potencias, El Mundo publica una entrevista con Kai-Fu Lee, consejero delegado de la firma Cero Uno Punto IA y antiguo presidente de Google China. Lee sostiene que el desarrollo de la inteligencia artificial de código abierto representa para China una oportunidad idéntica a la que supuso el vehículo eléctrico en su despegue industrial, comenzando con desarrollos de menor coste para escalar gradualmente hasta disputar el liderazgo tecnológico mundial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Frente al modelo cerrado y secretista de las compañías estadounidenses más destacadas, Lee argumenta que las firmas chinas han adoptado el formato abierto como una necesidad competitiva, especialmente tras el impacto del modelo R-1 de DeepSeek. El directivo recuerda que empresas estadounidenses como Meta o la propia Nvidia también respaldan los sistemas abiertos, pero subraya que en el mercado chino la apertura de modelos responde además a la dificultad histórica que existe en el país para cobrar por licencias de software."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el terreno de los análisis de mercado, la consultora Forrester examina en una publicación reciente las novedades presentadas en la conferencia anual re:Invent de Amazon Web Services, enfocadas en frenar los costes de los agentes de inteligencia artificial. Forrester destaca la unificación del control de gasto de Bedrock, Kiro y Quick en una única consola, permitiendo a los equipos de operaciones financieras ver el consumo en pocos minutos y aplicar límites presupuestarios estrictos en Bedrock."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El análisis de Forrester subraya también la llegada de Bedrock Gateway, que permite a las empresas restringir modelos y redirigir peticiones sencillas a opciones más económicas, logrando ahorros de hasta el cincuenta por ciento. Asimismo, la consultora menciona el nuevo agente para operaciones financieras, capaz de auditar anomalías de gasto en toda la infraestructura de la empresa, aunque advierte de que Amazon planea tarificar este servicio a treinta dólares por hora de agente."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Continuando con análisis de mercado, un informe publicado por la consultora Gartner revela que el treinta y cinco por ciento de las organizaciones permanece bloqueado en la fase piloto de sus proyectos de inteligencia artificial, sin conseguir trasladar estas soluciones a un despliegue operativo definitivo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por último, la consultora especializada IQVIA ha publicado un análisis de mercado centrado en las condiciones de acceso de los pacientes a nuevos medicamentos en cuatro regiones clave: Estados Unidos, la Unión Europea, Japón y China."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Hasta aquí la información de hoy en La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "file": "2026-12-10.mp3",
    "title": "La Mañana: Frenazo a los centros de IA y avances en tecnología médica",
