@@ -1,11 +1,11 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T22:01:39.857271+00:00",
+ "generated_at": "2026-12-11T22:28:11.984041+00:00",
  "stats": {
-  "fetched": 1754,
-  "fresh": 721,
-  "stories": 670,
-  "selected": 95
+  "fetched": 1917,
+  "fresh": 878,
+  "stories": 780,
+  "selected": 101
  },
  "brief": null,
  "ai_model": null,
@@ -18,18 +18,18 @@
     "ebd8d0b6ef",
     "6082b64aaf",
     "974983444a",
+    "7f80652812",
     "bd68fcf4e8",
     "fdcb2aed70",
     "e7cdd78260",
     "e77ab425b7",
+    "a064f38c8d",
     "2863ba8fae",
-    "7f80652812",
     "f4386076cc",
     "0458586203",
     "0b5eaee9d4",
     "80582b3864",
-    "fddfa06fa4",
-    "77a75fccc8"
+    "fddfa06fa4"
    ]
   },
   {
@@ -46,9 +46,9 @@
     "29a7857ea9",
     "1f94438917",
     "bd68fcf4e8",
+    "3581bd4611",
     "bc0165b345",
     "9d31b8674f",
-    "3581bd4611",
     "b8e631073d",
     "e994bfe5be",
     "b4e87c7f7e"
@@ -67,10 +67,10 @@
     "b8e631073d",
     "d9d9fab35e",
     "5b9819f6d7",
+    "f1af47e328",
     "cdef0e7ade",
-    "4d1ba84ca3",
-    "970f612608",
-    "cd3a2b876a"
+    "7eee6cdc70",
+    "4d1ba84ca3"
    ]
   },
   {
@@ -85,10 +85,10 @@
     "5da1d2e2fe",
     "b85148f355",
     "84d2a66f46",
-    "93f460654d",
     "f5abacf745",
     "532f72285a",
     "b44cab051f",
+    "d71c9a8523",
     "dc8e33c830"
    ]
   },
@@ -120,8 +120,8 @@
     "f3d5e8aa63",
     "e593fbdfb6",
     "bbd3623095",
-    "13753394fd",
     "1d2697a4ad",
+    "1d31933829",
     "8b8dfad97a",
     "aeb5a08228"
    ]
@@ -132,15 +132,15 @@
    "short": "Óptica",
    "items": [
     "cfbd4473c8",
+    "a064f38c8d",
+    "5043eb0ad3",
     "29a7857ea9",
     "a46b26df5e",
     "0a41cf7043",
-    "a064f38c8d",
+    "ea6589b4eb",
+    "a744e5fb29",
     "45209ff6c7",
-    "1f94438917",
-    "8255374a9e",
-    "dc8e33c830",
-    "3c8a87f4f5"
+    "341c3656ed"
    ]
   },
   {
@@ -154,8 +154,8 @@
     "fddfa06fa4",
     "970f612608",
     "c3738cafe5",
-    "aa31649ed8",
     "69563bf280",
+    "aa31649ed8",
     "765856474a",
     "f6e2587af5"
    ]
@@ -170,11 +170,11 @@
     "505c272c09",
     "5b9b6883fc",
     "0458586203",
+    "7f80652812",
     "a747472dff",
     "ae0992bb70",
     "5514ac9e0a",
-    "7f80652812",
-    "864c84643b"
+    "a064f38c8d"
    ]
   },
   {
@@ -184,14 +184,14 @@
    "items": [
     "7f80652812",
     "ebd8d0b6ef",
+    "8c7df7d051",
+    "46f7658f88",
     "a064f38c8d",
-    "008640d069",
-    "1dbad4aae5",
-    "45209ff6c7",
-    "5d48bc6fe1",
-    "f1af47e328",
+    "17467069d4",
+    "d22fd06669",
     "128c6d0dfa",
-    "12e5e59699"
+    "f1af47e328",
+    "008640d069"
    ]
   },
   {
@@ -207,8 +207,8 @@
     "f1ff3ca70c",
     "76dd49288e",
     "bdc88d604b",
-    "0666fa477f",
-    "80582b3864"
+    "f1af47e328",
+    "0666fa477f"
    ]
   }
  ],
@@ -217,7 +217,12 @@
   "f6e2587af5",
   "6ca5efebf5",
   "093f2a78de",
+  "e96d14987b",
+  "a15d20d9b5",
+  "7eee6cdc70",
+  "7bd3943cea",
   "ee64e20ae7",
+  "53fc31678f",
   "f406889c14"
  ],
  "items": {
@@ -234,7 +239,7 @@
     "ia",
     "medtech"
    ],
-   "score": 12.48,
+   "score": 12.377,
    "also": [
     {
      "source_id": "healthcaredive",
@@ -256,7 +261,7 @@
    "topics": [
     "tech"
    ],
-   "score": 11.248,
+   "score": 11.14,
    "also": [
     {
      "source_id": "redaccionmedica",
@@ -284,13 +289,42 @@
    "topics": [
     "salud"
    ],
-   "score": 11.092,
+   "score": 10.98,
    "also": [
     {
      "source_id": "consalud",
      "source": "ConSalud",
      "url": "https://www.consalud.es/politica/ministerio-sanidad/sanidad-establece-un-marco-comun-para-desarrollar-la-enfermeria-de-practica-avanzada-en-el-sns.html",
      "title": "Sanidad establece un marco común para desarrollar la Enfermería de Práctica Avanzada en el SNS"
+    }
+   ]
+  },
+  "7f80652812": {
+   "title": "Stryker snags FDA clearance for peripheral IVL system",
+   "url": "https://www.medicaldevice-network.com/news/stryker-snags-fda-clearance-for-peripheral-ivl-system/",
+   "source": "Medical Device Network",
+   "source_id": "mdnetwork",
+   "published": "2026-12-10T15:11:08+00:00",
+   "summary": "Stryker inherited the peripheral IVL system following its acquisition of Amplitude Vascular Systems in April 2026. The post Stryker snags FDA clearance for peripheral IVL system appeared first on Medical Device Network .",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/Hd25xPDWp795miNwrHW7cM24XFXkSJAz0l_vAlvU0vs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zdHJ5a2VyX2FtcGxpZmllZF9pdmwud2VicA==.webp",
+   "topics": [
+    "medtech",
+    "pharma"
+   ],
+   "score": 10.583,
+   "also": [
+    {
+     "source_id": "medtechdive",
+     "source": "MedTech Dive",
+     "url": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
+     "title": "Stryker wins FDA clearance for intravascular lithotripsy system"
+    },
+    {
+     "source_id": "medtech_search",
+     "source": "MedTech Dive",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGRXM0I3LTQxNmlqX3RRRV9DYzlHT1N0aklhemhQX2xjRHhfaG9CbHRHMWVQR1U3M0I4MS0zc00ydEhoWTdRd0wwVTExT0lPTUNrMDhrUDZ4UEdpTEs0TS1COTdNVFpCUTY4VzdMUWlybE9OalBDRmRKX3NSR2RxQnR2ZVc0UGhHcmh5dm9uVzJTb0YwRWFKR2h6UEtCYkRDY1lFdlNGQQ?oc=5",
+     "title": "Stryker wins FDA clearance for intravascular lithotripsy system"
     }
    ]
   },
@@ -307,7 +341,7 @@
     "ia",
     "tech"
    ],
-   "score": 10.631,
+   "score": 10.544,
    "also": [
     {
      "source_id": "reuters",
@@ -330,7 +364,7 @@
     "ia",
     "tech"
    ],
-   "score": 10.156,
+   "score": 10.105,
    "also": []
   },
   "31c74951dd": {
@@ -345,7 +379,7 @@
    "topics": [
     "ia"
    ],
-   "score": 9.667,
+   "score": 9.578,
    "also": []
   },
   "e7cdd78260": {
@@ -360,7 +394,7 @@
    "topics": [
     "espana"
    ],
-   "score": 9.42,
+   "score": 9.322,
    "also": []
   },
   "2b2068e6c7": {
@@ -375,7 +409,7 @@
    "topics": [
     "ia"
    ],
-   "score": 9.306,
+   "score": 9.244,
    "also": []
   },
   "e77ab425b7": {
@@ -390,7 +424,7 @@
    "topics": [
     "espana"
    ],
-   "score": 9.046,
+   "score": 8.958,
    "also": [
     {
      "source_id": "elpais",
@@ -399,6 +433,51 @@
      "title": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla"
     }
    ]
+  },
+  "a064f38c8d": {
+   "title": "FDA codifies new class for home retinal imaging, opening 510(k) path",
+   "url": "https://www.optometrytimes.com/view/fda-codifies-new-class-home-retinal-imaging-opening-510k-path",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-10T20:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech"
+   ],
+   "score": 8.916,
+   "also": [
+    {
+     "source_id": "ophthalmologytimes",
+     "source": "Ophthalmology Times",
+     "url": "https://www.ophthalmologytimes.com/view/fda-codifies-new-device-class-for-home-retinal-imaging",
+     "title": "FDA codifies new device class for home retinal imaging, opening a 510(k) path for future systems"
+    },
+    {
+     "source_id": "medtech_search",
+     "source": "Ophthalmology Times",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnZSRGNKajZRdF9CYTN2SWlLSW8tQTNLaFdxRjF6T0tFUnhxaWlmRTFZWlBCaXhSZjR1SFFEM0N6NkJSY3JTZktfLXdsYzhCOFBfeUJrbkNIaWtWN2N0Q3hiSWJTanp0NWx3VVZ2aC1Nblo3VUo2QVlLV0drQVBFZDRhbXFhZDVnN0VyU3JIOU1Ga0tCZndXTmFB?oc=5",
+     "title": "FDA codifies new device class for home retinal imaging, opening a 510(k) path for future systems"
+    }
+   ]
+  },
+  "3581bd4611": {
+   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-11T21:45:07+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 8.824,
+   "also": []
   },
   "e994bfe5be": {
    "title": "Huang anuncia nuevos controles para que los chips de Nvidia eviten el contrabando a China y admite que su relación extramatrimonial fue un \"grave error personal\"",
@@ -413,7 +492,7 @@
     "ia",
     "tech"
    ],
-   "score": 8.861,
+   "score": 8.796,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -436,7 +515,7 @@
     "ia",
     "negocios"
    ],
-   "score": 8.7,
+   "score": 8.608,
    "also": []
   },
   "2863ba8fae": {
@@ -451,7 +530,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 8.614,
+   "score": 8.539,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -473,8 +552,31 @@
    "topics": [
     "ia"
    ],
-   "score": 8.588,
+   "score": 8.488,
    "also": []
+  },
+  "2428f01339": {
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-10T21:28:16+00:00",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 8.446,
+   "also": [
+    {
+     "source_id": "techcrunch",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
+    }
+   ]
   },
   "d9d9fab35e": {
    "title": "El Ibex resiste los 19.000 puntos en una semana de nervios marcada por la Fed y las dudas sobre la IA",
@@ -490,68 +592,7 @@
     "ia",
     "tech"
    ],
-   "score": 8.499,
-   "also": []
-  },
-  "7f80652812": {
-   "title": "Stryker snags FDA clearance for peripheral IVL system",
-   "url": "https://www.medicaldevice-network.com/news/stryker-snags-fda-clearance-for-peripheral-ivl-system/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-10T15:11:08+00:00",
-   "summary": "Stryker inherited the peripheral IVL system following its acquisition of Amplitude Vascular Systems in April 2026. The post Stryker snags FDA clearance for peripheral IVL system appeared first on Medical Device Network .",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/Hd25xPDWp795miNwrHW7cM24XFXkSJAz0l_vAlvU0vs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zdHJ5a2VyX2FtcGxpZmllZF9pdmwud2VicA==.webp",
-   "topics": [
-    "medtech",
-    "pharma"
-   ],
-   "score": 8.498,
-   "also": [
-    {
-     "source_id": "medtechdive",
-     "source": "MedTech Dive",
-     "url": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
-     "title": "Stryker wins FDA clearance for intravascular lithotripsy system"
-    }
-   ]
-  },
-  "2428f01339": {
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-10T21:28:16+00:00",
-   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 8.488,
-   "also": [
-    {
-     "source_id": "techcrunch",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
-    }
-   ]
-  },
-  "3581bd4611": {
-   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-11T19:50:14+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 8.484,
+   "score": 8.411,
    "also": []
   },
   "f4386076cc": {
@@ -566,7 +607,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 8.145,
+   "score": 8.069,
    "also": []
   },
   "0458586203": {
@@ -584,7 +625,7 @@
     "negocios",
     "salud"
    ],
-   "score": 7.975,
+   "score": 7.9,
    "also": []
   },
   "63f70c8cec": {
@@ -599,7 +640,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.835,
+   "score": 7.776,
    "also": []
   },
   "0b5eaee9d4": {
@@ -614,7 +655,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.755,
+   "score": 7.687,
    "also": []
   },
   "1f94438917": {
@@ -630,7 +671,7 @@
     "ia",
     "optica"
    ],
-   "score": 7.678,
+   "score": 7.625,
    "also": []
   },
   "80582b3864": {
@@ -645,7 +686,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.53,
+   "score": 7.457,
    "also": [
     {
      "source_id": "eleconomista",
@@ -667,7 +708,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.512,
+   "score": 7.441,
    "also": [
     {
      "source_id": "eleconomista",
@@ -690,7 +731,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 7.427,
+   "score": 7.363,
    "also": []
   },
   "08ff497e13": {
@@ -705,7 +746,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.425,
+   "score": 7.346,
    "also": []
   },
   "77a75fccc8": {
@@ -720,7 +761,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 7.319,
+   "score": 7.263,
    "also": []
   },
   "5b9819f6d7": {
@@ -736,7 +777,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.074,
+   "score": 7.022,
    "also": []
   },
   "505c272c09": {
@@ -751,7 +792,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 7.037,
+   "score": 6.999,
    "also": []
   },
   "54e9480d54": {
@@ -766,8 +807,32 @@
    "topics": [
     "salud"
    ],
-   "score": 6.983,
+   "score": 6.911,
    "also": []
+  },
+  "f1af47e328": {
+   "title": "Startup looks to make the Cologuard of breast cancer",
+   "url": "https://www.medtechdive.com/news/startup-looks-to-make-the-cologuard-of-breast-cancer/876959/",
+   "source": "MedTech Dive",
+   "source_id": "medtechdive",
+   "published": "2026-12-10T15:29:56+00:00",
+   "summary": "Feminai is developing a disposable patch to replace at-home breast exams, which the company hopes could be used as a screening tool.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/9vFkHUxWNcBrLxX3DwLk6zqivcMGVSd_1fK8ar5nweE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mZW1pbmFpLTIwMjYtZ3JhbmQtcHJpemUtd2lubmVyLmpwZw==.webp",
+   "topics": [
+    "salud",
+    "tech",
+    "medtech"
+   ],
+   "score": 6.72,
+   "also": [
+    {
+     "source_id": "medtech_search",
+     "source": "MedTech Dive",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDZ3VUlhbldYUVZCZkFkTEJSN3JHWUlDSjRIdHNtVk9hcm4xNF9QZDJGRGpZbGFKaldfNnRDb0g2dTEyV2lBdGZ5U0YtU0x3Z09XRlgwakhGeWQ3QzNsMFFBbTI5Y3hVRVU5eDRGSFVKMERpNVJrM0ZnVTh3S2JuWmNmdUVCTG56WGNoUjl3eEZldlZ6cWRSVQ?oc=5",
+     "title": "Startup looks to make the Cologuard of breast cancer"
+    }
+   ]
   },
   "aa31649ed8": {
    "title": "CCaaS Is At An Inflection Point: AI Is Redrawing The Competitive Landscape",
@@ -783,7 +848,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.779,
+   "score": 6.701,
    "also": []
   },
   "3b7911c931": {
@@ -798,7 +863,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.747,
+   "score": 6.68,
    "also": []
   },
   "c3738cafe5": {
@@ -815,7 +880,7 @@
     "salud",
     "pharma"
    ],
-   "score": 6.633,
+   "score": 6.572,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -824,6 +889,22 @@
      "title": "Real Chemistry snaps up ‘super startup’ Fifth Element to boost med comms, ad offerings"
     }
    ]
+  },
+  "29a7857ea9": {
+   "title": "Ophthalmic leaders share how they use generative AI",
+   "url": "https://www.healio.com/news/ophthalmology/20261209/ophthalmic-leaders-share-how-they-use-generative-ai",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-09T22:39:07+00:00",
+   "summary": "Stanford radiologist Curtis Langlotz is credited with saying, “AI won’t replace radiologists, but radiologists who use AI will replace radiologists who don’t.” Ophthalmologists may be apprehensive about adopting generative AI into clinical practice, and there is a learning curve on how to use it for maximum benefit. We consulted physician advisors for Healio AI on how they use the platform in their practices, and…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/ha_1126_ophtestimonials_og.jpg?w=300",
+   "topics": [
+    "ia",
+    "optica"
+   ],
+   "score": 6.501,
+   "also": []
   },
   "f6e2587af5": {
    "title": "AI Will Reshape Healthcare Work, Yet The US Will Still Need More Workers",
@@ -840,48 +921,8 @@
     "tech",
     "marketing"
    ],
-   "score": 6.551,
+   "score": 6.491,
    "also": []
-  },
-  "29a7857ea9": {
-   "title": "Ophthalmic leaders share how they use generative AI",
-   "url": "https://www.healio.com/news/ophthalmology/20261209/ophthalmic-leaders-share-how-they-use-generative-ai",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-09T22:39:07+00:00",
-   "summary": "Stanford radiologist Curtis Langlotz is credited with saying, “AI won’t replace radiologists, but radiologists who use AI will replace radiologists who don’t.” Ophthalmologists may be apprehensive about adopting generative AI into clinical practice, and there is a learning curve on how to use it for maximum benefit. We consulted physician advisors for Healio AI on how they use the platform in their practices, and…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/ha_1126_ophtestimonials_og.jpg?w=300",
-   "topics": [
-    "ia",
-    "optica"
-   ],
-   "score": 6.512,
-   "also": []
-  },
-  "a064f38c8d": {
-   "title": "FDA codifies new class for home retinal imaging, opening 510(k) path",
-   "url": "https://www.optometrytimes.com/view/fda-codifies-new-class-home-retinal-imaging-opening-510k-path",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-10T20:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica",
-    "pharma",
-    "medtech"
-   ],
-   "score": 6.486,
-   "also": [
-    {
-     "source_id": "ophthalmologytimes",
-     "source": "Ophthalmology Times",
-     "url": "https://www.ophthalmologytimes.com/view/fda-codifies-new-device-class-for-home-retinal-imaging",
-     "title": "FDA codifies new device class for home retinal imaging, opening a 510(k) path for future systems"
-    }
-   ]
   },
   "0845e1e557": {
    "title": "Vacuna contra mutaciones en BRCA: hacer de la resistencia una oportunidad terapéutica",
@@ -895,7 +936,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.456,
+   "score": 6.397,
    "also": []
   },
   "a46b26df5e": {
@@ -911,7 +952,7 @@
     "negocios",
     "optica"
    ],
-   "score": 6.431,
+   "score": 6.387,
    "also": []
   },
   "d6fe31d412": {
@@ -927,7 +968,7 @@
     "marketing",
     "ia"
    ],
-   "score": 6.429,
+   "score": 6.376,
    "also": []
   },
   "a747472dff": {
@@ -942,7 +983,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.36,
+   "score": 6.302,
    "also": []
   },
   "b8e631073d": {
@@ -958,7 +999,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.295,
+   "score": 6.27,
    "also": []
   },
   "f1ff3ca70c": {
@@ -973,7 +1014,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.287,
+   "score": 6.232,
    "also": []
   },
   "76dd49288e": {
@@ -989,7 +1030,7 @@
     "salud",
     "pharma"
    ],
-   "score": 6.276,
+   "score": 6.227,
    "also": []
   },
   "0a41cf7043": {
@@ -1005,7 +1046,7 @@
     "optica",
     "ia"
    ],
-   "score": 6.274,
+   "score": 6.2,
    "also": []
   },
   "ae0992bb70": {
@@ -1021,8 +1062,31 @@
     "pharma",
     "salud"
    ],
-   "score": 6.196,
+   "score": 6.136,
    "also": []
+  },
+  "128c6d0dfa": {
+   "title": "FDA clears Medline UNITE’s IMX Fibula Nail System",
+   "url": "https://www.medicaldevice-network.com/news/fda-medline-unites-imx-fibula-nail-system/",
+   "source": "Medical Device Network",
+   "source_id": "mdnetwork",
+   "published": "2026-12-11T10:42:02+00:00",
+   "summary": "Medline UNITE's IMX fibula nail system for the treatment of fibula fractures has secured US Food and Drug Administration (FDA) clearance. The post FDA clears Medline UNITE’s IMX Fibula Nail System appeared first on Medical Device Network .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma",
+    "medtech"
+   ],
+   "score": 5.985,
+   "also": [
+    {
+     "source_id": "medtech_search",
+     "source": "Ortho Spine News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdE5MRXFiNmJLRmhyY29jWU9KZnZoMWFjVkdoa3RGa19oTDFxamhQXzZYQTA5c0N2MkdlN2l6amtkUVZYTHQxR1BFdEFkVkYzNEExb2tzay0xT1dJTjlMX2x0LXU3a3AxY21IelBPZjVoallSLVEzUTQ0cWVzSml1NGY1ZkN6dU1ZLS1fSGtFWjJYR0FEbXdlb09GQ1Z3c1QzZXpJ?oc=5",
+     "title": "Medline UNITE Secures FDA Clearance for IMX Fibula Nail System"
+    }
+   ]
   },
   "5b9b6883fc": {
    "title": "El pacto ‘midterm’ europeo sitúa los medicamentos críticos y la Biotech Act entre sus prioridades",
@@ -1036,7 +1100,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.003,
+   "score": 5.978,
    "also": []
   },
   "593c4de687": {
@@ -1051,7 +1115,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.992,
+   "score": 5.944,
    "also": []
   },
   "bdc88d604b": {
@@ -1066,22 +1130,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.814,
-   "also": []
-  },
-  "04ebf9ea73": {
-   "title": "Fed policymakers express concerns about inflation path",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-11T20:50:59+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 5.81,
+   "score": 5.758,
    "also": []
   },
   "b4e87c7f7e": {
@@ -1096,7 +1145,22 @@
    "topics": [
     "ia"
    ],
-   "score": 5.768,
+   "score": 5.742,
+   "also": []
+  },
+  "04ebf9ea73": {
+   "title": "Fed policymakers express concerns about inflation path",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-11T20:50:59+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 5.742,
    "also": []
   },
   "765856474a": {
@@ -1111,7 +1175,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.721,
+   "score": 5.667,
    "also": [
     {
      "source_id": "reasonwhy",
@@ -1133,7 +1197,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.539,
+   "score": 5.489,
    "also": []
   },
   "f3d5e8aa63": {
@@ -1148,7 +1212,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.402,
+   "score": 5.363,
    "also": []
   },
   "2c1e9362fb": {
@@ -1163,7 +1227,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.361,
+   "score": 5.315,
    "also": [
     {
      "source_id": "eleconomista",
@@ -1172,6 +1236,22 @@
      "title": "Dia reduce un 44% su deuda bancaria y rebaja en 32 millones el coste financiero anual"
     }
    ]
+  },
+  "ea6589b4eb": {
+   "title": "Médicos en el Territorio lleva la salud visual a los barrios de Comodoro este fin de semana",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNERUYkgwcG9kYldoUHZNVFBOMGV4bWtTWTRpQXZtWUw0eXV5VmszajdLT2ctNkJwaEZmNUJtaXB3Y3Jwd20waEFaQTBlQWhFM0RKZG9VcjRCR2FxbGpWRDhKZld1Umt2c3BTMUYtemg2ZEVzVjNHSWUwaWNseHVSbUZmd3hISzJzS0dWSVBzTXI5WnZqaDJkUC1RZEg5cFFVay0wYnJrd3ZSQkNndnJTbjFrX2V5eXRaOVFtc2JrR2RhRGNZdE9xajZTU05odTFXOUlBR1Axckw2TzltTUxmT2pNRXJacFU?oc=5",
+   "source": "ADNSUR",
+   "source_id": "optica_es",
+   "published": "2026-12-11T19:00:14+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica",
+    "salud"
+   ],
+   "score": 5.246,
+   "also": []
   },
   "c92f4fdb6a": {
    "title": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
@@ -1185,7 +1265,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.273,
+   "score": 5.218,
    "also": []
   },
   "e593fbdfb6": {
@@ -1200,22 +1280,23 @@
    "topics": [
     "espana"
    ],
-   "score": 5.235,
+   "score": 5.2,
    "also": []
   },
-  "8255374a9e": {
-   "title": "Seis investigados por recibir más de 24.000 camisetas, gafas de sol y relojes falsificados",
-   "url": "https://www.elconfidencial.com/espana/2026-12-11/guardia-civil-incauta-camisetas-falsificadas-1tna-1tps_4482610/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-11T15:31:00+00:00",
-   "summary": "Dos partidas llegadas desde Alemania ocultaban camisetas deportivas, equipaciones, gafas y relojes de marcas reconocidas, canalizadas mediante múltiples direcciones",
+  "a744e5fb29": {
+   "title": "Lluís Pérez Mañá tiende un puente entre la dimensión humana de la optometría y la inteligencia artificial",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlpPRzVsMC1QZk9rVGswQjV3UHJ4dG9WcGxUejYteWtrMS1rUXZBVVQ0T1ljMUhETklDWkpfRXIyTjA1aEpyVVY3cUJNY3lkalhvU3hOUTRpM2VOdWFZSmtNczRyclQ2clFoQ2ZpNGk3c3hFTEJkTy1OcjlHbk5fVzEyNGthUmxabXU0SHFIZ0tpaGxOclZQYUpaNXNaR1FfTjZEUGQtZFIyTnM0cjNGZS1QWXl4SFJ0dWdNeHQ2NktfeWpIMXgycA?oc=5",
+   "source": "Modaengafas.com",
+   "source_id": "optica_es",
+   "published": "2026-12-11T14:03:17+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/EDUuceUvWZvjUn_yAbcxKgA24O4=/0x0:930x548/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff45%2Fd7c%2Ffd6%2Ff45d7cfd68e6dc50f34b109c73527e6d.jpg",
+   "image": null,
    "topics": [
-    "optica"
+    "optica",
+    "ia"
    ],
-   "score": 5.089,
+   "score": 4.981,
    "also": []
   },
   "1d2697a4ad": {
@@ -1231,7 +1312,7 @@
     "salud",
     "espana"
    ],
-   "score": 5.022,
+   "score": 4.975,
    "also": []
   },
   "cfbd4473c8": {
@@ -1246,7 +1327,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.967,
+   "score": 4.956,
    "also": []
   },
   "cdef0e7ade": {
@@ -1263,7 +1344,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.922,
+   "score": 4.872,
    "also": []
   },
   "5514ac9e0a": {
@@ -1278,7 +1359,23 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.892,
+   "score": 4.87,
+   "also": []
+  },
+  "17467069d4": {
+   "title": "Europe’s medtech, biotech sidelined as China rises",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQejRJS0RLZ19qMFdYa0dQX0ltbUtKRm40VzNnY0NBVnRyTHYxZGhaVVkzdWh0aUhGcHpyb29oeGY5RDFwVUctWk5vQV9BTGp3bzRUdTA2YWo1bl9WVjlLMkQxUzdtZktOSGN6a24wVDkwMjhuM3ZTU3ozT3RHM2w5SWNlQWd2eVZ5Uk5fR2NWdGIyTGs?oc=5",
+   "source": "BioWorld News",
+   "source_id": "medtech_search",
+   "published": "2026-12-11T20:04:52+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "pharma"
+   ],
+   "score": 4.853,
    "also": []
   },
   "45209ff6c7": {
@@ -1294,7 +1391,7 @@
     "optica",
     "medtech"
    ],
-   "score": 4.83,
+   "score": 4.775,
    "also": []
   },
   "5da1d2e2fe": {
@@ -1309,7 +1406,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.805,
+   "score": 4.769,
    "also": []
   },
   "4d1ba84ca3": {
@@ -1326,22 +1423,38 @@
     "tech",
     "marketing"
    ],
-   "score": 4.754,
+   "score": 4.735,
    "also": []
   },
-  "864c84643b": {
-   "title": "Convocados los Premios Fundación Lilly de Investigación Biomédica 2027",
-   "url": "https://elglobalfarma.com/industria/convocatoria-premios-fundacion-lilly-investigacion-biomedica-2027/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-11T12:19:46+00:00",
-   "summary": "Estos galardones tienen como objetivo fomentar la investigación biomédica de calidad y reconocer la trayectoria de aquellos científicos cuyas aportaciones han contribuido de forma significativa al avance de la biomedicina y las ciencias de la salud The post Convocados los Premios Fundación Lilly de Investigación Biomédica 2027 appeared first on El Globalfarma .",
+  "5043eb0ad3": {
+   "title": "Carl Zeiss Meditec: la rentabilidad anual decepciona; la debilidad en oftalmología retrasa la recuperación",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmpZWlgwNUdBRFlfY0E0cjlTeXNhb1RjcEdfYU8tazhLZ0ZKMkxzNUgwZlQyME5jc2NuYlotMWRrclVWamF5d25yWTczRk5mdFB6M1lZS1pIR0lhZzJYd2wxVzlWRmV6dHpmdzgxcGpJaDVTQ2hHRDlrLUsyZmJsbHA4RU5OTk9GVW9XblRkVldnUkx6M3cySXlfZjNxTllkdm5UY2lLNUd3TmNSbVJvNDF0U1lnRkdlWjlPZ0FYSE1pMUZVamlqYWNuZDRnQUpaRmVXN0taYVVvaHZKakMxV2lqNUZwS0ZnMnc?oc=5",
+   "source": "MarketScreener España",
+   "source_id": "optica_es",
+   "published": "2026-12-10T15:23:37+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "pharma"
+    "optica"
    ],
-   "score": 4.75,
+   "score": 4.712,
+   "also": []
+  },
+  "d22fd06669": {
+   "title": "MHRA debuts draft guidance to streamline AI-enabled medical device regulation",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQl9OZjFhU1ZwMUl5YzVFc2ZlcENpLXdnS0lad2pfaHItV2ZxMWpoc2F5RE5zckN6VVRvMEFBWXdZZ215WXc1ZWR0WEw2QUlIckxKbF9VbGFPdFRfTFNCbUtGTmowQlRUM2xQcGFGbGxab0lfUUlZTHVRSlJuUHAyV2pSZkZfNzFQb0hpWnIzUE1COGJuNk1RczJYVnZrTGZWWFpUVGk5cjlGRzMxREhpVQ?oc=5",
+   "source": "Medical Device Network",
+   "source_id": "medtech_search",
+   "published": "2026-12-11T16:09:35+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "ia"
+   ],
+   "score": 4.697,
    "also": []
   },
   "970f612608": {
@@ -1357,22 +1470,7 @@
     "marketing",
     "tech"
    ],
-   "score": 4.734,
-   "also": []
-  },
-  "93f460654d": {
-   "title": "Una brecha digital en seis países expone los pasaportes de líderes mundiales, realezas europeas y empresarios de EE UU",
-   "url": "https://elpais.com/internacional/2026-12-11/una-brecha-digital-en-seis-paises-expone-los-pasaportes-de-lideres-mundiales-miembros-de-la-realeza-europea-y-empresarios-de-ee-uu.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-11T17:40:47+00:00",
-   "summary": "Un joven accede a las solicitudes de visados en Nigeria, Etiopía, Ghana, Zambia, Fiyi y Sri Lanka para denunciar los fallos del sistema. Entre los datos publicados están los de Macron, Modi, Gates y los duques de Sussex",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/5UIERBLORBFXTD7UVBJDB3KNDQ.jpg?auth=63bab01c0ca6e36e30b8c5fbaa6856c634615a4e8295715c0ea47d6a18bed812",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.731,
+   "score": 4.694,
    "also": []
   },
   "f3ae7c1711": {
@@ -1388,7 +1486,22 @@
     "ia",
     "economia"
    ],
-   "score": 4.723,
+   "score": 4.69,
+   "also": []
+  },
+  "341c3656ed": {
+   "title": "Pólvora puede provocar lesiones oculares irreversibles, advierte optometrista",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalBBVlFFekp3MDNvQW93TU9ycW9iR3QyRjRkbno5emNPYVpKS2JIQjhEbmRHbkd2MUtyc3hhbUpPR2h2RWd0Y3hwM2tUSkJVQy1XTDFwUmg5TTZQY0FfYkJNeXBPZHU0Y0g5UmM1b2xmZmNPYnktN0tKQ3R5WktTbkxDVkN2NmJjR0lnai1KNlZ0Zw?oc=5",
+   "source": "Vos TV",
+   "source_id": "optica_es",
+   "published": "2026-12-11T20:04:27+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.688,
    "also": []
   },
   "b85148f355": {
@@ -1403,23 +1516,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.714,
-   "also": []
-  },
-  "cd3a2b876a": {
-   "title": "Un ciberataque obliga a la ONT a activar un sistema alternativo para gestionar los trasplantes",
-   "url": "https://www.diariomedico.com/medicina/trasplantes/ciberataque-obliga-ont-activar-sistema-alternativo-gestionar-trasplantes.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-11T15:48:36+00:00",
-   "summary": "Trasplantes mariasanchezmonge Sistema 'hackeado' Los sistemas de la Organización Nacional de Trasplantes (ONT) han sufrido este viernes un ciberataque, cuyo alcance están investigando pero que no ha paralizado el circuito de donación y trasplante de órganos, que seguirá activo aunque \"ralentizado\". Según ha avanzado la Cadena SER y han confirmado a EFE fuentes de la ONT, su sistema ha sido \"hackeado\" este viernes…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/beatriz_foto_ok.jpg",
-   "topics": [
-    "tech",
-    "salud"
-   ],
-   "score": 4.526,
+   "score": 4.666,
    "also": []
   },
   "04f47fb56b": {
@@ -1434,24 +1531,22 @@
    "topics": [
     "economia"
    ],
-   "score": 4.469,
+   "score": 4.433,
    "also": []
   },
-  "f1af47e328": {
-   "title": "Startup looks to make the Cologuard of breast cancer",
-   "url": "https://www.medtechdive.com/news/startup-looks-to-make-the-cologuard-of-breast-cancer/876959/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-10T15:29:56+00:00",
-   "summary": "Feminai is developing a disposable patch to replace at-home breast exams, which the company hopes could be used as a screening tool.",
+  "1d31933829": {
+   "title": "El gobierno de Delcy Rodríguez responde ante los \"condicionamientos externos\" de Feijóo",
+   "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c7299e9cf4af2258b456e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-11T22:06:23+00:00",
+   "summary": "\"Venezuela continuará apostando por el cultivo fecundo de sus relaciones internacionales\", aseguró el canciller Leer",
    "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/9vFkHUxWNcBrLxX3DwLk6zqivcMGVSd_1fK8ar5nweE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mZW1pbmFpLTIwMjYtZ3JhbmQtcHJpemUtd2lubmVyLmpwZw==.webp",
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970267365317.jpg",
    "topics": [
-    "salud",
-    "tech",
-    "medtech"
+    "espana"
    ],
-   "score": 4.379,
+   "score": 4.356,
    "also": []
   },
   "84d2a66f46": {
@@ -1466,7 +1561,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.375,
+   "score": 4.347,
    "also": []
   },
   "b44cab051f": {
@@ -1481,22 +1576,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.36,
-   "also": []
-  },
-  "13753394fd": {
-   "title": "La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una cumbre endiablada: \"¿No sabía hasta ahora que no podría votar? Es malo para Europa\"",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T21:45:24+00:00",
-   "summary": "El presidente en funciones pide el cambio de la reunión de líderes apenas una semana antes de que se celebre, desata el malestar y dificulta la negociación del próximo presupuesto de la UE Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969300922091.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.283,
+   "score": 4.319,
    "also": []
   },
   "e94b70c447": {
@@ -1512,23 +1592,7 @@
     "salud",
     "economia"
    ],
-   "score": 4.212,
-   "also": []
-  },
-  "12e5e59699": {
-   "title": "CFOs report a lack of control over agentic AI-related costs",
-   "url": "https://www.medtechdive.com/news/cfos-report-a-lack-of-control-over-agentic-ai-related-costs/876828/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-11T15:03:00+00:00",
-   "summary": "Long-term reliance on human oversight of autonomous agents may not be sustainable as deployments multiply, a Bain & Co. report suggests.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/t8wD0F9Nl0hwX1dL5X-qJa97pPawDWayuZT1WAETcsY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjgyMjIyMjI4LmpwZw==.webp",
-   "topics": [
-    "ia",
-    "medtech"
-   ],
-   "score": 4.197,
+   "score": 4.18,
    "also": []
   },
   "2988e5c5ad": {
@@ -1544,8 +1608,30 @@
     "ia",
     "economia"
    ],
-   "score": 4.15,
+   "score": 4.113,
    "also": []
+  },
+  "008640d069": {
+   "title": "First patients enrolled in LayerBio’s OcuRing-K Phase II trial",
+   "url": "https://www.medicaldevice-network.com/news/first-enrolled-layerbios-ocuring-k-trial/",
+   "source": "Medical Device Network",
+   "source_id": "mdnetwork",
+   "published": "2026-12-10T10:32:53+00:00",
+   "summary": "LayerBio has enrolled the initial patients in the Phase II OCUR-2 clinical study assessing its OcuRing-K ketorolac implant for cataract surgery. The post First patients enrolled in LayerBio’s OcuRing-K Phase II trial appeared first on Medical Device Network .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 4.089,
+   "also": [
+    {
+     "source_id": "ophthalmologytimes",
+     "source": "Ophthalmology Times",
+     "url": "https://www.ophthalmologytimes.com/view/pulsesight-treats-first-patients-in-phase-2a-pst-611-trial-for-ga",
+     "title": "PulseSight treats first patients in phase 2a PST-611 trial for GA"
+    }
+   ]
   },
   "dc8e33c830": {
    "title": "Vanda rechaza la oferta de compra por 455 millones de Bausch Health",
@@ -1561,30 +1647,23 @@
     "negocios",
     "salud"
    ],
-   "score": 4.119,
+   "score": 4.084,
    "also": []
   },
-  "008640d069": {
-   "title": "First patients enrolled in LayerBio’s OcuRing-K Phase II trial",
-   "url": "https://www.medicaldevice-network.com/news/first-enrolled-layerbios-ocuring-k-trial/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-10T10:32:53+00:00",
-   "summary": "LayerBio has enrolled the initial patients in the Phase II OCUR-2 clinical study assessing its OcuRing-K ketorolac implant for cataract surgery. The post First patients enrolled in LayerBio’s OcuRing-K Phase II trial appeared first on Medical Device Network .",
+  "8c7df7d051": {
+   "title": "CG MedTech wins Korean approval for in-house production of 3D-printed spinal implant",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rVzdHOHh1VEZzMnNJMVZZV2E2NmZVUm1PeDdva1BTRExXbVZGakhMaUFmZW94Slc3MlpRS0FncDJYcGpiRnBXN1Bja0xzOHBTUjQwenpfVW9qZFFNVkxLaE91bmE5YVJYMHZ2OFVn0gFyQVVfeXFMTk0tZk14czRhbkN4RFlBaDlCcVI5eHh2R3hoTVE4a0hiNHlNbFFSZElKSzVoSGNXVll5OHY5TDhBTk5VVXBMRExPT3IzUERVbzdwMmtuTktIcVFPaDlfZnFvUEh2TndvYnBCZjlGdEQ3eTd3?oc=5",
+   "source": "Korea Biomedical Review",
+   "source_id": "medtech_search",
+   "published": "2026-12-10T07:39:06+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "medtech"
    ],
-   "score": 4.101,
-   "also": [
-    {
-     "source_id": "ophthalmologytimes",
-     "source": "Ophthalmology Times",
-     "url": "https://www.ophthalmologytimes.com/view/pulsesight-treats-first-patients-in-phase-2a-pst-611-trial-for-ga",
-     "title": "PulseSight treats first patients in phase 2a PST-611 trial for GA"
-    }
-   ]
+   "score": 4.017,
+   "also": []
   },
   "aeb5a08228": {
    "title": "La alianza proeuropea sella su hoja de ruta sanitaria hasta 2029 con la Ley de Biotecnología como bandera",
@@ -1599,7 +1678,22 @@
     "salud",
     "espana"
    ],
-   "score": 4.016,
+   "score": 3.984,
+   "also": []
+  },
+  "46f7658f88": {
+   "title": "Shukra MedTech establishes JV with South Korea’s EOFlow for local manufacturing of wearable insulin patch pumps",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb0k5bk1weFdCNDFwVDVKaG0wMmdVYU9rUWdrcDZ3Ny1LbHNMOUNqYkVtbV9ibVhWWW1EQzVFSUpiMTdmblJ4R0c5bW1xTkFPWXlPT3NuZGtqYmRncmRKLTJ0OExURTNXdmszSU9xNTl4TXRnaS10eV9kQmVhTGtTekF1ZFFWMTBKelhmWE9GUm5ySUZLSXJuNEpIVmt5LTRUZ0xxcFc1VW05cXJQOFhTOVJsVlJ2OTRCYWNsYkRvTTFTZ1pIOGVGdUZmNE1HRkhEVU5ibEFfd3JSaXlWNndOdkp1aEktdzRQMFlLVW9PNW1SbWM?oc=5",
+   "source": "BioSpectrum Asia",
+   "source_id": "medtech_search",
+   "published": "2026-12-10T04:28:17+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 3.949,
    "also": []
   },
   "69563bf280": {
@@ -1614,23 +1708,23 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.778,
+   "score": 3.747,
    "also": []
   },
-  "5d48bc6fe1": {
-   "title": "How to choose mental health CRM software for your organization",
-   "url": "https://www.medicaldevice-network.com/sponsored/how-to-choose-mental-health-crm-software-for-your-organization/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-11T08:36:00+00:00",
-   "summary": "The post How to choose mental health CRM software for your organization appeared first on Medical Device Network .",
+  "7eee6cdc70": {
+   "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 Las Vegas: Day 2 Highlights",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa2xPTWZRRFZkNmY0VXVYc0JWY2dSWUlOWEktbWlZaDJ4YlpQajU1Qjk1bU9leTRoM2dWamx1VGFNbFJ1cW5PQndHVkhnc1NiV194NXZUcVJESjZWZGZPUHEtd2lGNlpDT3U4ZjBEQUEtZ1B3QlB4cTZ1VHBaR0VzeklXWWE0SU1aTXFWeG9yanQzYy0zRzlFYlRicEJtaVNOYkZVQkZELVRCaHRvM3JKbjVINU82OGlaeDJzRGtGOTktem1vSlhreW5VMkxMSjRzY1Z5a3dqc3BGZVNCUHdfMA?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-10T00:52:05+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "tech",
-    "medtech"
+    "ia"
    ],
-   "score": 3.682,
+   "score": 3.643,
    "also": []
   },
   "f5abacf745": {
@@ -1645,7 +1739,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.463,
+   "score": 3.432,
    "also": []
   },
   "532f72285a": {
@@ -1662,7 +1756,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.395,
+   "score": 3.38,
    "also": []
   },
   "8b8dfad97a": {
@@ -1677,7 +1771,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.286,
+   "score": 3.269,
    "also": []
   },
   "b1da4e8ec6": {
@@ -1693,54 +1787,22 @@
     "economia",
     "salud"
    ],
-   "score": 3.284,
+   "score": 3.253,
    "also": []
   },
-  "128c6d0dfa": {
-   "title": "FDA clears Medline UNITE’s IMX Fibula Nail System",
-   "url": "https://www.medicaldevice-network.com/news/fda-medline-unites-imx-fibula-nail-system/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-11T10:42:02+00:00",
-   "summary": "Medline UNITE's IMX fibula nail system for the treatment of fibula fractures has secured US Food and Drug Administration (FDA) clearance. The post FDA clears Medline UNITE’s IMX Fibula Nail System appeared first on Medical Device Network .",
+  "d71c9a8523": {
+   "title": "Endesa disparará la inversión en redes a más de 7.000 millones en España en los próximos tres años",
+   "url": "https://cincodias.elpais.com/companias/2026-12-11/endesa-disparara-la-inversion-en-redes-a-mas-de-7000-millones-en-espana-en-los-proximos-tres-anos.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-11T04:15:00+00:00",
+   "summary": "La multinacional controlada por la italiana Enel prevé hacer una apuesta decidida que eleve la inversión en líneas de baja tensión un 35% hasta 2029 después de que el Gobierno haya elevado los límites de inversión este año",
    "ai_summary": null,
-   "image": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/BJPARMRGI5FFLI2S7DRWIMHUDY.jpg?auth=215046b43e929fb68a99eb8be8d010e0dc79f516ee99450440977a4e9561e91b",
    "topics": [
-    "pharma",
-    "medtech"
+    "negocios"
    ],
-   "score": 3.277,
-   "also": []
-  },
-  "1dbad4aae5": {
-   "title": "Medtronic leads $38M investment in heart failure startup Berlin Heals",
-   "url": "https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-09T07:39:36+00:00",
-   "summary": "Berlin Heals will use the money to advance development of its cardiac microcurrent therapy for heart failure.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/QMRuFnxqha_MeEkSNlcDFPieSHe5TJZgniaU-Fvf6m4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk2MTY2MTgyLmpwZw==.webp",
-   "topics": [
-    "medtech",
-    "tech"
-   ],
-   "score": 3.042,
-   "also": []
-  },
-  "3c8a87f4f5": {
-   "title": "RestoringVision Forms New Partnership With Sri Lanka to Bolster Access to Near-Vision Care",
-   "url": "http://www.visionmonday.com/eyecare/article/restoringvision-forms-new-partnership-with-sri-lanka-to-bolster-access-to-near-vision-care/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-10T05:18:00+00:00",
-   "summary": "SRI LANKA— RestoringVision , a global nonprofit dedicated to creating equitable access to vision services, announced it has signed an agreement with the Ministry of Health of Sri Lanka to expand access to near-vision eyeglasses through the country’s primary healthcare system.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 2.76,
+   "score": 3.0,
    "also": []
   },
   "88be1c6edd": {
@@ -1755,7 +1817,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.588,
+   "score": 2.574,
    "also": []
   },
   "6ca5efebf5": {
@@ -1772,7 +1834,7 @@
     "tech",
     "marketing"
    ],
-   "score": 5.488,
+   "score": 5.441,
    "also": []
   },
   "093f2a78de": {
@@ -1789,7 +1851,55 @@
     "tech",
     "marketing"
    ],
-   "score": 4.334,
+   "score": 4.315,
+   "also": []
+  },
+  "e96d14987b": {
+   "title": "Gartner Identifies Seven AI Themes Every Chief Sales Officer Must Navigate",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVFU2N3BJQzNoalp0Vjc1eU1xOU1LOS1nTGFrM0pvcUEwclpBZS1VelJveWcwT2FZRXFGRVl3YzczZ2IxLWNyRG5EQnlsaVdSdjhfSUowYlFZcmYyRFc3MjNQTXJqUVVxRDVHMFJUSk5hY2N4bWVNZVY5MEFfY1FYeWVUamNwN0hmamJOcU9iUWhwelJ4NFRTUUU1RVBCMmludmVSc3BJbTlCRVZPTF9OMktsYlNWeGEtTktTZ2lBUlBMV0J4ZnhBd2pUVksyZXcyVFE?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-09T08:34:09+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 4.18,
+   "also": []
+  },
+  "a15d20d9b5": {
+   "title": "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHhySlR6akZuUnozQU5tZ0gyNkVsR20wOWFZTTZlbzFBVExHQ2FpT25WaVMzRmlmclJIME5tcldBbnZQdUJrYjNoWlI2dlFfUTFGTzZiMVdpMjNXX3JuTXh2dFRBTWt6cGdBXzU5ZnJPRV91VnBQSzlubUtpRkdUVFNuRzlnZXhmTkdlSWRDYVNkWTRFeVBVTTJCbHNtNllKX0w5UFpyM3laVVcyWHkzRGE1aDhtemZfWUhuM285VlBMZnZzYjRadjVTZ2xpVlVnVklLeA?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-08T19:34:09+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 4.113,
+   "also": []
+  },
+  "7bd3943cea": {
+   "title": "Gartner Says Cloud ERP Applications Will Automate 80% of Transactional Finance Tasks by 2030",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZWt6dC1GcU5MZlpVRWtJVEw0MlNaalZIMERPZkVGbDJtZG9Ob2d3X3A5clplVjNmUDFTX1FmZ21MTHpRYVpGSVJESnpnWEFWQUwwYndpajNFMVJTRWprb0xIa0FKTUduUnU0RWdGODlUQmJCTlVOS0loSUVPcGJPM1lkU3hPamFNdzljMWJsZ2JyckZ0MUpqa25qUkhDVmlrRDNtQmdVSkl0X0EtRWEwQjY2VGpHbEMxVnE0N0V5X0pPa1g1WDRvRHZWSTBUTFV0ZlpNRERBR0htS3dQLWxINkNEVDhXSEJoMlJNUVcxYWppZDg?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-09T14:34:10+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech",
+    "ia"
+   ],
+   "score": 3.526,
    "also": []
   },
   "ee64e20ae7": {
@@ -1805,6 +1915,21 @@
     "marketing"
    ],
    "score": 1.027,
+   "also": []
+  },
+  "53fc31678f": {
+   "title": "Patient Access to New Drugs in the U.S., EU, Japan, and China",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTRjWU44QmxRQUxxUVl0MVVkQjVRcmJXZDF5c3dKZ3NXVm16THlVR2RpaE03dHlaRXZGUVVtSFEwUlF2a0hHR2xuVTVkZHk5MVBWeXFxcktpS0hTNEtKbndqd3phY3dWT3llUHdlZ09OUkc2UEs3WFhXeFB6RnlZNTZvbzlTc3h2Qm4tbkNlUzY5ZDc0V3NnR3hNUFBUQ2Vhd3hPN3RDand4dDhkUWtyRm1UQVBJWERSQ2xEaXpOVVd6SllMUElBU0FOU2VkZUd5ams0NGVEWQ?oc=5",
+   "source": "IQVIA",
+   "source_id": "iqvia",
+   "published": "2026-12-08T18:14:21+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 1.014,
    "also": []
   },
   "f406889c14": {
@@ -1950,11 +2075,9 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "count": 56,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "marketingdirecto",
@@ -2048,7 +2171,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 19,
+   "count": 18,
    "ok": true,
    "errors": []
   },
@@ -2072,11 +2195,9 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "count": 100,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "redaccionmedica",
@@ -2130,18 +2251,16 @@
    "id": "gartner",
    "name": "Gartner",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "count": 7,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "iqvia",
    "name": "IQVIA",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "errors": []
   },
   {
