@@ -1,6 +1,367 @@
 {
  "episodes": [
   {
+   "date": "2026-12-12",
+   "file": "2026-12-12.mp3",
+   "title": "La Mañana: Resultados de Zeiss, avances en litotricia y novedades en IA",
+   "duration": 666,
+   "bytes": 5326806,
+   "published": "2026-12-12T00:03:32.146136+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "a46b26df5e",
+    "f4386076cc",
+    "0458586203",
+    "ebd8d0b6ef",
+    "7f80652812",
+    "2863ba8fae",
+    "31c74951dd",
+    "63f70c8cec",
+    "1f94438917",
+    "aa31649ed8",
+    "7bd3943cea"
+   ],
+   "story_items": [
+    {
+     "id": "a46b26df5e",
+     "relevance": 52,
+     "title": "Carl Zeiss Meditec Reports 2025/26 Revenue, New CEO Charts Course for Future Growth",
+     "url": "http://www.visionmonday.com/eyecare/article/carl-zeiss-meditec-reports-2025-26-revenue-new-ceo-charts-course-for-future-growth/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-11T05:27:00+00:00",
+     "summary": "JENA, Germany— Carl Zeiss Meditec has released its full-year financial results for fiscal year 2025/2026, with a generated €2,174.8 million in reported revenue, representing a 2.4 percent decline from €2,227.6 million in the previous fiscal year, the company said. Adjusted EBITA dropped from €259.3 million to €177.0 million, bringing the adjusted EBITA margin down to 8.1 percent from 11.6 percent year-over-year. For…",
+     "image": null,
+     "topics": [
+      "negocios",
+      "optica"
+     ],
+     "score": 6.245,
+     "also": []
+    },
+    {
+     "id": "f4386076cc",
+     "relevance": 65,
+     "title": "Luz verde de la EMA a diez fármacos nuevos y al primer tratamiento europeo para FOP",
+     "url": "https://diariofarma.com/2026/12/11/luz-verde-de-la-ema-a-diez-farmacos-nuevos-y-al-primer-tratamiento-europeo-para-fop",
+     "source": "Diariofarma",
+     "source_id": "diariofarma",
+     "published": "2026-12-11T13:41:00+00:00",
+     "summary": "El comité científico de la Agencia Europea de Medicamentos avala nuevos tratamientos en áreas como enfermedades raras, oncología, cardiología y vacunación antigripal, además de extender el uso de nueve fármacos ya comercializados en Europa",
+     "image": "https://diariofarma.com/wp-content/uploads/2021/02/Agencia-Europea-de-Medicamentos-EMA-4-680x453.jpg",
+     "topics": [
+      "pharma"
+     ],
+     "score": 7.824,
+     "also": []
+    },
+    {
+     "id": "0458586203",
+     "relevance": 64,
+     "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+     "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-11T14:00:00+00:00",
+     "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
+     "image": "https://www.statnews.com/wp-content/uploads/2024/07/ROL_Rectangle-1024x576.jpg",
+     "topics": [
+      "pharma",
+      "ia",
+      "negocios",
+      "salud"
+     ],
+     "score": 7.658,
+     "also": []
+    },
+    {
+     "id": "ebd8d0b6ef",
+     "relevance": 100,
+     "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT",
+     "url": "https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/",
+     "source": "MedTech Dive",
+     "source_id": "medtechdive",
+     "published": "2026-12-11T10:00:14+00:00",
+     "summary": "Users can connect their lab results to ChatGPT to inform conversations with the AI model.",
+     "image": "https://imgproxy.divecdn.com/mM_n5_-4e8LnrXyEoiiPA1gOKWBOBAeHRUvAX6ZEX2A/g:nowe:0:0/c:1500:847/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp",
+     "topics": [
+      "ia",
+      "medtech"
+     ],
+     "score": 12.049,
+     "also": [
+      {
+       "source_id": "healthcaredive",
+       "source": "Healthcare Dive",
+       "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/",
+       "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT"
+      }
+     ]
+    },
+    {
+     "id": "7f80652812",
+     "relevance": 87,
+     "title": "Stryker snags FDA clearance for peripheral IVL system",
+     "url": "https://www.medicaldevice-network.com/news/stryker-snags-fda-clearance-for-peripheral-ivl-system/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-10T15:11:08+00:00",
+     "summary": "Stryker inherited the peripheral IVL system following its acquisition of Amplitude Vascular Systems in April 2026. The post Stryker snags FDA clearance for peripheral IVL system appeared first on Medical Device Network .",
+     "image": "https://imgproxy.divecdn.com/Hd25xPDWp795miNwrHW7cM24XFXkSJAz0l_vAlvU0vs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zdHJ5a2VyX2FtcGxpZmllZF9pdmwud2VicA==.webp",
+     "topics": [
+      "medtech",
+      "pharma"
+     ],
+     "score": 10.457,
+     "also": [
+      {
+       "source_id": "medtechdive",
+       "source": "MedTech Dive",
+       "url": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
+       "title": "Stryker wins FDA clearance for intravascular lithotripsy system"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGRXM0I3LTQxNmlqX3RRRV9DYzlHT1N0aklhemhQX2xjRHhfaG9CbHRHMWVQR1U3M0I4MS0zc00ydEhoWTdRd0wwVTExT0lPTUNrMDhrUDZ4UEdpTEs0TS1COTdNVFpCUTY4VzdMUWlybE9OalBDRmRKX3NSR2RxQnR2ZVc0UGhHcmh5dm9uVzJTb0YwRWFKR2h6UEtCYkRDY1lFdlNGQQ?oc=5",
+       "title": "Stryker wins FDA clearance for intravascular lithotripsy system"
+      }
+     ]
+    },
+    {
+     "id": "2863ba8fae",
+     "relevance": 69,
+     "title": "La Fede y la Academia de la Publicidad unen fuerzas para impulsar la industria",
+     "url": "https://ipmark.com/la-fede-y-academia-de-la-publicidad-unen-fuerzas-para-impulsar-industria/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-11T11:47:26+00:00",
+     "summary": "El acuerdo suscrito por ambas entidades contempla, entre otros, el intercambio de información sobre proyectos e investigaciones que desarrollen. La entrada La Fede y la Academia de la Publicidad unen fuerzas para impulsar la industria se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 8.297,
+     "also": [
+      {
+       "source_id": "marketingdirecto",
+       "source": "Marketing Directo",
+       "url": "https://www.marketingdirecto.com/digital-general/fede-estrecha-lazos-con-academia-publicidad-impulsar-reconocimiento-sector",
+       "title": "La FEDE estrecha lazos con la Academia de la Publicidad para impulsar el reconocimiento del sector"
+      }
+     ]
+    },
+    {
+     "id": "31c74951dd",
+     "relevance": 77,
+     "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+     "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+     "source": "MIT Technology Review",
+     "source_id": "mittr",
+     "published": "2026-12-11T13:10:00+00:00",
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 9.293,
+     "also": []
+    },
+    {
+     "id": "63f70c8cec",
+     "relevance": 63,
+     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-11T07:41:20+00:00",
+     "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 7.586,
+     "also": []
+    },
+    {
+     "id": "1f94438917",
+     "relevance": 62,
+     "title": "Two Blind Brothers Partner With OpenAI, Highlighting How AI Innovation Furthers Their Mission to Cure Blindness",
+     "url": "http://www.visionmonday.com/business/article/two-blind-brothers-partner-with-openai-highlighting-how-ai-innovation-furthers-their-mission-to-cure-blindness/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-11T05:21:00+00:00",
+     "summary": "SHELTON, Conn.— Two Blind Brothers , the 501c3 nonprofit organization founded by brothers Bradford and Bryan Manning, is expanding its mission through a new partnership with OpenAI, the organization announced.",
+     "image": null,
+     "topics": [
+      "ia",
+      "optica"
+     ],
+     "score": 7.456,
+     "also": []
+    },
+    {
+     "id": "aa31649ed8",
+     "relevance": 54,
+     "title": "CCaaS Is At An Inflection Point: AI Is Redrawing The Competitive Landscape",
+     "url": "https://www.forrester.com/blogs/ccaas-is-at-an-inflection-point-ai-is-redrawing-the-competitive-landscape/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-11T20:19:21+00:00",
+     "summary": "Read Forrester’s The Contact-Center-As-A-Service Platforms Landscape, Q4 2026 to learn how and why technology and customer service leaders must focus on CCaaS providers that demonstrate proven AI execution, open architectures, strong governance, and clear business value.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 6.45,
+     "also": []
+    },
+    {
+     "id": "7bd3943cea",
+     "relevance": 29,
+     "title": "Gartner Says Cloud ERP Applications Will Automate 80% of Transactional Finance Tasks by 2030",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZWt6dC1GcU5MZlpVRWtJVEw0MlNaalZIMERPZkVGbDJtZG9Ob2d3X3A5clplVjNmUDFTX1FmZ21MTHpRYVpGSVJESnpnWEFWQUwwYndpajNFMVJTRWprb0xIa0FKTUduUnU0RWdGODlUQmJCTlVOS0loSUVPcGJPM1lkU3hPamFNdzljMWJsZ2JyckZ0MUpqa25qUkhDVmlrRDNtQmdVSkl0X0EtRWEwQjY2VGpHbEMxVnE0N0V5X0pPa1g1WDRvRHZWSTBUTFV0ZlpNRERBR0htS3dQLWxINkNEVDhXSEJoMlJNUVcxYWppZDg?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-09T14:34:10+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "tech",
+      "ia"
+     ],
+     "score": 3.514,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diariofarma, Forrester, Gartner, IPMARK, MIT Technology Review, MedTech Dive, Medical Device Network, STAT, TechCrunch, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es doce de diciembre de dos mil veintiséis y comenzamos este repaso informativo en La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Iniciamos en el sector de la óptica y la optometría con la publicación de los resultados financieros anuales de Carl Zeiss Meditec para el ejercicio fiscal dos mil veinticinco, dos mil veintiséis. Según recoge Vision Monday, la compañía alemana ingresó dos mil ciento setenta y cuatro coma ocho millones de euros, lo que supone un descenso del dos coma cuatro por ciento respecto al ejercicio anterior. Su beneficio operativo ajustado cayó hasta los ciento setenta y siete millones de euros, situando el margen en el ocho coma uno por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el cuarto trimestre, la facturación fue de seiscientos veintiún coma un millones de euros, una cifra prácticamente plana si se ajustan las fluctuaciones de divisas. El director financiero de la compañía, Justus Felix Wehmer, ha indicado que han cumplido las previsiones revisadas gracias a su programa MED Future, con el que van a revisar sus estructuras de costes. Además, el uno de diciembre asumió el cargo de presidenta y consejera delegada Bronwyn Brophy O'Connor, quien ha señalado su compromiso con la transformación estratégica de la empresa."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por áreas de negocio, la división de oftalmología redujo sus ingresos un cinco coma uno por ciento hasta los mil seiscientos treinta y seis coma dos millones de euros. La compañía atribuye este retroceso a la debilidad de su negocio de lentes intraoculares en China, tras la retirada de una lente bifocal del concurso sanitario público y la consiguiente devolución de existencias. También influyeron la caída en los procedimientos de láser refractivo en Asia fuera de China y un menor nivel de inversión en equipamiento en la región Asia-Pacífico."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En contraste, la división de microcirugía creció un seis coma nueve por ciento, alcanzando quinientos treinta y ocho coma seis millones de euros, impulsada por las ventas de equipos y sistemas neuroquirúrgicos. Por regiones, el mercado de las Américas creció un uno coma nueve por ciento en el ejercicio completo, hasta los quinientos noventa millones de euros, con una aceleración del doce coma cuatro por ciento en el cuarto trimestre gracias a la aportación de Latinoamérica y un ligero repunte en Estados Unidos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la industria farmacéutica. El Comité de Medicamentos de Uso Humano de la Agencia Europea de Medicamentos ha recomendado autorizar diez nuevos fármacos en su reunión de diciembre, según informa Diariofarma. La decisión más destacada es el respaldo a Pasatru, cuyo principio activo es garetosmab. Se trata del primer tratamiento en la Unión Europea destinado a prevenir la osificación heterotópica, es decir, la formación de hueso fuera del esqueleto en adultos con fibrodisplasia osificante progresiva."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esta patología genética ultrarrara genera tejido óseo en músculos, tendones y ligamentos, lo que inmoviliza de forma progresiva las articulaciones. Hasta ahora solo se podían tratar los síntomas y prevenir lesiones. Garetosmab es un anticuerpo monoclonal intravenoso que se administra cada cuatro semanas y actúa bloqueando la proteína activina A. En el ensayo clínico con sesenta y tres pacientes, el grupo tratado con dosis de diez miligramos por kilo presentó dos nuevas zonas de osificación tras cincuenta y seis semanas, frente a diecinueve en el grupo placebo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El comité ha precisado que el ensayo no demostró si se frena la pérdida de movilidad y se ha diseñado un estudio adicional de seguridad, ya que se notificaron efectos adversos como abscesos, acné, hemorragias nasales y algunas infecciones que exigieron hospitalización. En la misma reunión, el comité concedió una autorización condicional a Yorlivi, de doctor Falk Pharma, para adultos con colangitis esclerosante primaria de conductos grandes. Son comprimidos de quinientos miligramos de ácido norucólico que reaccionan con el ácido carbónico biliar para proteger el tejido hepático."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Seguimos en el ámbito farmacéutico con la intervención del consejero delegado de Novartis, Vas Narasimhan, en el pódcast The Readout LOUD, del medio estadounidense STAT. El directivo analizó cómo la multinacional suiza está aplicando la inteligencia artificial para acelerar el desarrollo de medicamentos y mejorar el rendimiento de su departamento de investigación. Narasimhan abordó el alcance real de esta tecnología frente a las expectativas generadas en el sector."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Durante la entrevista, el responsable de Novartis explicó también la situación de la cartera de desarrollo clínico de la farmacéutica, que abarca desde enfermedades raras hasta terapias autoinmunes. Esta estrategia se produce tras haber registrado recientemente varios contratiempos clínicos relevantes, entre ellos el fracaso de un ensayo en fase avanzada dentro del área cardiovascular que había generado gran expectación en el mercado."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector de los dispositivos médicos se ha producido una alianza estratégica relevante. Según publican MedTech Dive y Healthcare Dive, la compañía de diagnóstico clínico Labcorp se ha asociado con OpenAI para integrar los resultados de las pruebas de laboratorio de los pacientes directamente en ChatGPT."
+    },
+    {
+     "speaker": "Álex",
+     "text": "A través de esta integración, los usuarios podrán conectar los informes de sus análisis clínicos al modelo de inteligencia artificial para mantener conversaciones y plantear consultas informadas a partir de sus propios datos médicos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Continuamos en tecnología sanitaria porque Stryker ha recibido la autorización de la Administración de Alimentos y Medicamentos de Estados Unidos para comercializar su sistema Amplified IVL, según detallan Medical Device Network y MedTech Dive. Este hito supone la entrada oficial de Stryker en el mercado de la litotricia intravascular periférica. El equipo utiliza dióxido de carbono presurizado para generar ondas de presión hidráulica de alta frecuencia capaces de fracturar el calcio endurecido en arterias obstruidas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El sistema pertenecía a Amplitude Vascular Systems, empresa que Stryker adquirió en abril de dos mil veintiséis por un importe de hasta ochocientos treinta y cinco millones de dólares cuando el dispositivo se denominaba Pulse IVL. El producto cuenta con respaldo clínico del ensayo POWER en pacientes con estenosis en las arterias femoral superficial y poplítea. Tim Lanier, presidente de la división vascular periférica de Stryker, ha remarcado que esta tecnología amplía sus opciones para abordar patologías arteriales complejas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según datos de la consultora GlobalData citados en la noticia, los procedimientos periféricos representan cerca de tres cuartas partes del mercado total de aterectomía. El líder actual de este segmento es Shockwave, adquirida en dos mil veinticuatro por Johnson and Johnson por trece mil cien millones de dólares. Aunque Shockwave cuenta con datos clínicos a un año en vasos por debajo de la rodilla, el mercado todavía presenta margen para competidores, entre los que también figuran Boston Scientific y Elixir Medical."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de la publicidad en España, La FEDE y la Academia de la Publicidad han firmado un acuerdo de colaboración para fortalecer la industria, según informan IPMARK y Marketing Directo. El convenio ha sido suscrito por Maite Rodríguez Esteban, presidenta de La FEDE, y Francisco José González, presidente de la Academia. El objetivo es coordinar iniciativas institucionales, intercambiar conocimientos e investigaciones, y dar mayor visibilidad a la aportación económica y social de los profesionales del sector."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Entre las medidas concretas pactadas figura la difusión recíproca de proyectos en sus canales corporativos, así como condiciones preferentes y descuentos para los socios en inscripciones y patrocinios de eventos formativos. Asimismo, ambas organizaciones promoverán la participación de sus miembros como ponentes y moderadores en debates y jornadas técnicas sobre las buenas prácticas y la transparencia en la actividad publicitaria."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el terreno de la inteligencia artificial aplicada a la salud, el boletín The Download de MIT Technology Review analiza la creciente automatización en los tratamientos de reproducción asistida. Diversos equipos científicos emplean algoritmos para seleccionar espermatozoides y asistir en la fecundación in vitro, e incluso ya han nacido bebés concebidos mediante procesos robotizados. No obstante, los especialistas advierten de que aún no hay evidencia concluyente de que la inteligencia artificial mejore las tasas de éxito, existiendo dudas por posibles desviaciones biológicas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La misma publicación recoge el plan anunciado por Nvidia para combatir el desvío y contrabando de sus procesadores de inteligencia artificial. La tecnológica mantendrá la propiedad de los sistemas avanzados y monitorizará su localización física, un cambio operativo adoptado mientras legisladores estadounidenses investigan la llegada irregular de chips a China. El boletín añade otros sucesos de seguridad tecnológica, como una intrusión informática en el comando cibernético militar de Estados Unidos y la detección de código chino en plataformas de las Fuerzas Aéreas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por su parte, TechCrunch informa de que la empresa emergente de inteligencia artificial Instinct retirará su agente personal de WhatsApp el catorce de diciembre, debido a las restricciones que Meta aplica a los asistentes externos. La medida se ejecutará a nivel global, excepto en la Unión Europea, Brasil y Turquía, donde las autoridades de competencia han frenado el bloqueo de Meta. De hecho, el regulador británico acaba de abrir una investigación por posibles prácticas anticompetitivas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Noah Shinn, consejero delegado de Instinct, ha explicado que para sortear este cierre han lanzado una aplicación para Android, una fase de pruebas en iOS y compatibilidad con el sistema de mensajería RCS en Estados Unidos, además de operar en Telegram y Signal. Otras compañías de agentes como Twin han recibido requerimientos similares de WhatsApp, mientras Meta impulsa su propio asistente, Muse, que suma más de treinta y cinco millones de descargas según datos de Sensor Tower."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sin salir de la inteligencia artificial, la organización sin ánimo de lucro Two Blind Brothers se ha aliado con OpenAI, según publica Vision Monday. Esta entidad, fundada en dos mil dieciséis por Bradford y Bryan Manning tras ser diagnosticados de niños con la enfermedad de Stargardt, protagoniza una campaña difundida en eventos deportivos en Estados Unidos para mostrar cómo ChatGPT ayuda a personas con discapacidad visual."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los fundadores muestran el uso del modelo para convertir información visual en audio, lo que les permite leer menús, cumplimentar impresos, orientarse en aeropuertos y analizar hojas de cálculo o correos en su oficina. La organización vincula esta iniciativa con su programa de mentoría Thrive Blind y con su línea de gafas en alianza con L'Amy America, que dona el diez por ciento de sus ventas a investigaciones para curar la ceguera."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el área de análisis de mercado, un informe de la consultora Forrester sobre plataformas de centros de contacto como servicio anticipa un cambio radical por la irrupción de la inteligencia artificial agéntica. Según su análisis para el cuarto trimestre de dos mil veintiséis, los sistemas autónomos ya no se limitan a asistir a los teleoperadores, sino que empiezan a resolver solicitudes completas de los clientes, obligando a redefinir los flujos de trabajo corporativos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Forrester prevé que la entrada de grandes proveedores en la nube y especialistas en inteligencia artificial pondrá bajo presión el modelo tradicional de licencias por puesto, desplazándolo hacia esquemas de cobro por consumo o por resolución efectiva de incidencias. En este escenario, la consultora aconseja a las empresas priorizar plataformas que ofrezcan integración abierta con sus bases de datos y controles estrictos sobre las decisiones autónomas que ejecuten las máquinas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Concluimos con una previsión de Gartner en este mismo ámbito de análisis. La consultora calcula que las aplicaciones de gestión empresarial en la nube automatizarán el ochenta por ciento de las tareas financieras de carácter transaccional para el año dos mil treinta."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Hasta aquí la información de hoy, gracias por acompañarnos y les esperamos en nuestra próxima edición de La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "file": "2026-12-11.mp3",
    "title": "La Mañana: Actualidad en tecnología médica, inteligencia artificial y mercados",
@@ -5010,367 +5371,6 @@
     {
      "speaker": "Álex",
      "text": "Gracias por su atención y les esperamos mañana en nuestra próxima edición de La Mañana."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "file": "2026-11-27.mp3",
-   "title": "La Mañana del 27 de noviembre de 2026",
-   "duration": 524,
-   "bytes": 4194356,
-   "published": "2026-11-27T15:41:32.965774+00:00",
-   "topics": [
-    "optica",
-    "pharma",
-    "medtech",
-    "marketing",
-    "ia"
-   ],
-   "topic_names": [
-    "Óptica y optometría",
-    "Industria y marketing farmacéutico",
-    "Medical devices",
-    "Marketing y publicidad",
-    "Inteligencia artificial"
-   ],
-   "stories": [
-    "1c648f8f7e",
-    "f3c2a5b9c4",
-    "41979f2d15",
-    "11e500ffa6",
-    "9a1fe6462d",
-    "8f67a85581",
-    "93472c1a4d",
-    "7f7fc9eef3",
-    "3a851e04d7",
-    "8876a8e90e",
-    "f2be24a804",
-    "c2193df545"
-   ],
-   "story_items": [
-    {
-     "id": "1c648f8f7e",
-     "relevance": 32,
-     "title": "Pablo Caba, optometrista, explica cómo podría superar Marc Márquez sus problemas de diplopía: “Cuanto más joven, más resultados tienes”",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHAzaXdrZVVHWTItNWdXdmpXS2FpN05sLVNTcGRSeGExRWQ2ZklUR0hOSEkyczdYNTYxR2lVc1ZESllPRWxHNHU2b0hwcWxZa2hfRjBCUkdvd05Pb00wQS1hM1NvNHN2SGNfUEFnVGNkN2ZNVUFfQUNmeE02WXdaSmlVcm9SaDJnQ283WWFRWWJCNTZGTnZTb3M2SGc2aURlVzRjVmN2SG1JbEg1cjFvVTlyeGFRb3lGYXVzQjN6Ry1BZDViOHh4Y3MtdlNoRGdMemNwdmVRVFJPLVB5amJiYnFOMGJIQnBtb2VDXzBmWndIS2kxZlHSAfYBQVVfeXFMUHdzZ0ZranM0bDFCWExxeFNSY0pEV29acy1WY0dfVS1ld3hBdl9aNUpTVGYwMXd3ZTFha21JWkJkUmJnSEM5SVFMRHdRY1JXTzFwNkU5S3Y1WC14YUlPOHJ4TzMwWlhYWGVGaWhEa1B2Y3BpZXJVMXBiOGtEcVoxaHN6dVZlWXVMSU9LZ2EtWENQTENZTnFzbU9ISmdZSTc4TUYzQVlSeEdpa0tQTUZPcDhqclVyZmJNckJRTEFBeW1NeW05UXNkOW9pQWllS3RKMjc2aDBWTTd3Ykl2bnhmaU1WOVN1RTNTaW9DUHc0T0tsanNNYW5n?oc=5",
-     "source": "MARCA",
-     "source_id": "optica_es",
-     "published": "2026-11-27T13:36:40+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "optica",
-      "negocios"
-     ],
-     "score": 5.514,
-     "also": []
-    },
-    {
-     "id": "f3c2a5b9c4",
-     "relevance": 52,
-     "title": "El BOE publica el nuevo Estatuto de la AEMPS: consulta aquí las claves",
-     "url": "https://elglobalfarma.com/politica/boe-estatuto-aemps-claves/",
-     "source": "El Global",
-     "source_id": "elglobal",
-     "published": "2026-11-27T11:33:27+00:00",
-     "summary": "Uno de los principales cambios es la creación de una Dirección Adjunta, que asumirá funciones de gestión y coordinación de las relaciones institucionales con las administraciones y organismos competentes The post El BOE publica el nuevo Estatuto de la AEMPS: consulta aquí las claves appeared first on El Globalfarma .",
-     "image": null,
-     "topics": [
-      "pharma"
-     ],
-     "score": 8.985,
-     "also": [
-      {
-       "source_id": "consalud",
-       "source": "ConSalud",
-       "url": "https://www.consalud.es/industria/farmaceutica/publicado-en-el-boe-el-nuevo-estatuto-de-la-aemps-por-el-que-se-crea-una-direccion-adjunta.html",
-       "title": "El BOE publica el nuevo Estatuto de la Aemps por el que se crea una Dirección Adjunta"
-      }
-     ]
-    },
-    {
-     "id": "41979f2d15",
-     "relevance": 36,
-     "title": "Farmaindustria y Cataluña refuerzan la autorregulación de la publicidad de fármacos",
-     "url": "https://diariofarma.com/2026/11/26/farmaindustria-y-cataluna-refuerzan-la-autorregulacion-de-la-publicidad-de-medicamentos",
-     "source": "Diariofarma",
-     "source_id": "diariofarma",
-     "published": "2026-11-26T16:16:13+00:00",
-     "summary": "El Departamento de Salud de Cataluña y Farmaindustria analizan los desafíos de la transformación digital en la promoción sanitaria, en el marco del convenio pionero de autorregulación que ambas entidades mantienen desde noviembre de 2023.",
-     "image": "https://diariofarma.com/wp-content/uploads/2026/11/Gemini_Generated_Image_zch15pzch15pzch1.webp",
-     "topics": [
-      "pharma",
-      "marketing"
-     ],
-     "score": 6.206,
-     "also": []
-    },
-    {
-     "id": "11e500ffa6",
-     "relevance": 100,
-     "title": "UK hospital completes world-first implantation of new Medtronic pacemaker",
-     "url": "https://www.medicaldevice-network.com/news/uk-hospital-completes-world-first-implantation-of-new-medtronic-pacemaker/",
-     "source": "Medical Device Network",
-     "source_id": "mdnetwork",
-     "published": "2026-11-27T13:50:04+00:00",
-     "summary": "Medtronic’s Restoria uses conduction system pacing to directly targets the heart’s natural electrical pathways versus non-selective stimulation as with traditional pacemakers. The post UK hospital completes world-first implantation of new Medtronic pacemaker appeared first on Medical Device Network .",
-     "image": null,
-     "topics": [
-      "medtech",
-      "salud"
-     ],
-     "score": 17.14,
-     "also": [
-      {
-       "source_id": "medtech_search",
-       "source": "Medical Device Network",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXgySjE5Q3JLNE8tWE9oTnJYcHRxS1pSazZtSGtFOTBQd09IOTlKYUNPaWdxZE1TaW5laTFsUGhXOUhKNjVQV2RoaUdVVGZWdHFhc25FSm5lY2loVmpkSUpjN2h6aVdnUENFakhPTzdGaGFlZEllNjRiOGo1a2NtMmlTTUpwWmJSWEIyODJzUG9HbVhWdEFaWlZmQmtJZ1l6TGFvWVhBVXp4Ym1OSTZXMVZfdlBaNWtZ?oc=5",
-       "title": "UK hospital completes world-first implantation of new Medtronic pacemaker"
-      }
-     ]
-    },
-    {
-     "id": "9a1fe6462d",
-     "relevance": 59,
-     "title": "Medica 2026: Consumers open to AI-based medtech, but personal touch remains key",
-     "url": "https://www.medicaldevice-network.com/news/medica-2026-consumers-open-to-ai-based-medtech-but-personal-touch-remains-key/",
-     "source": "Medical Device Network",
-     "source_id": "mdnetwork",
-     "published": "2026-11-27T11:25:28+00:00",
-     "summary": "DNV surveyed 12,500 consumers for their perceived trust and acceptance levels around medical devices and IVDs. The post Medica 2026: Consumers open to AI-based medtech, but personal touch remains key appeared first on Medical Device Network .",
-     "image": null,
-     "topics": [
-      "medtech",
-      "ia"
-     ],
-     "score": 10.075,
-     "also": [
-      {
-       "source_id": "medtech_search",
-       "source": "Medical Device Network",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0tTRmZ2djQyQk45RkdZc09TMG5ISEVyV0hTNEdVOTZhb0xoTnhETDNXTWxWWk1weXZzaW82cnFWY3pmaDVFM1lKYm1SVHRNbmNNZXJYYXIyaV82RWlWRkE0RTNGQ3l2eVpQSks2aTdDUjBIaHRvRExySWZfTUVxU1hPUHFGU3cxeTJIZXlkb2tmSVctbU5VZ0lFSW9mQnpyUjZJZlEtY0dNYkhnN2RoMVN6VEY1eXU2TTFqcG9n?oc=5",
-       "title": "Medica 2026: Consumers open to AI-based medtech, but personal touch remains key"
-      }
-     ]
-    },
-    {
-     "id": "8f67a85581",
-     "relevance": 42,
-     "title": "España registra 6.140 donantes de tejidos y 51.247 implantes en 2025, con la incorporación de leche materna y microbiota fecal",
-     "url": "https://www.consalud.es/pacientes/espana-registra-6140-donantes-de-tejidos-y-51247-implantes-en-2025-con-la-incorporacion-de-leche-materna-y-microbiota-fecal.html",
-     "source": "ConSalud",
-     "source_id": "consalud",
-     "published": "2026-11-27T12:18:04+00:00",
-     "summary": "pacientes: España registra 6.140 donantes de tejidos y 51.247 implantes en 2025, con la incorporación de leche materna y microbiota fecal",
-     "image": null,
-     "topics": [
-      "medtech",
-      "salud"
-     ],
-     "score": 7.208,
-     "also": []
-    },
-    {
-     "id": "93472c1a4d",
-     "relevance": 55,
-     "title": "El criterio humano, la ventaja competitiva del marketing frente a la IA",
-     "url": "https://ipmark.com/criterio-humano-ventaja-competitiva-de-marketing-frente-a-ia/",
-     "source": "IPMARK",
-     "source_id": "ipmark",
-     "published": "2026-11-27T11:29:39+00:00",
-     "summary": "Los anunciantes advierten de los riesgos de la homogeneización publicitaria y reclaman mayor supervisión humana y pensamiento crítico. La entrada El criterio humano, la ventaja competitiva del marketing frente a la IA se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
-     "image": null,
-     "topics": [
-      "marketing",
-      "ia"
-     ],
-     "score": 9.419,
-     "also": []
-    },
-    {
-     "id": "7f7fc9eef3",
-     "relevance": 43,
-     "title": "Addoor firma un acuerdo con Público para gestionar su publicidad nativa",
-     "url": "https://www.marketingdirecto.com/marketing-general/agencias/addoor-firma-acuerdo-publico-gestionar-publicidad-nativa",
-     "source": "Marketing Directo",
-     "source_id": "marketingdirecto",
-     "published": "2026-11-27T12:14:36+00:00",
-     "summary": "La incorporación de Público amplía la cobertura de Addoor en el mercado editorial español y refuerza su apuesta por soluciones de monetización que aportan valor a editores y anunciantes, respetando la experiencia del lector La entrada Addoor firma un acuerdo con Público para gestionar su publicidad nativa se publicó primero en Marketing Directo .",
-     "image": null,
-     "topics": [
-      "marketing"
-     ],
-     "score": 7.312,
-     "also": []
-    },
-    {
-     "id": "3a851e04d7",
-     "relevance": 47,
-     "title": "DPAM señala a Anthropic y OpenAI entre las grandes perjudicadas por el regreso de Jensen Huang",
-     "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-27/dpam-senala-a-anthropic-y-openai-entre-las-grandes-perjudicadas-por-el-regreso-de-jensen-huang.html",
-     "source": "El País",
-     "source_id": "elpais",
-     "published": "2026-11-27T04:25:00+00:00",
-     "summary": "La gestora cree que a las desarrolladoras les interesa que Nvidia se debilite y surjan más competidores en semiconductores",
-     "image": "https://imagenes.elpais.com/resizer/v2/NNF4KWYIWNO6VKKNRDH6C4YUU4.jpg?auth=0115454a3ef29989f04bc452ff0812c1c15c9b1a90c80d41cdad657fa306864e",
-     "topics": [
-      "ia"
-     ],
-     "score": 8.064,
-     "also": []
-    },
-    {
-     "id": "8876a8e90e",
-     "relevance": 24,
-     "title": "Beyond The Label: What The HHS AI Roadmap Means For Healthcare",
-     "url": "https://www.forrester.com/blogs/beyond-the-label-what-the-hhs-ai-roadmap-means-for-healthcare/",
-     "source": "Forrester",
-     "source_id": "forrester",
-     "published": "2026-11-25T14:52:48+00:00",
-     "summary": "The US Department of Health and Human Services has released its Clinical Super Intelligence Roadmap, outlining an ambitious vision for AI that delivers better answers, faster care, and lower costs.",
-     "image": null,
-     "topics": [
-      "ia",
-      "salud",
-      "tech",
-      "marketing"
-     ],
-     "score": 4.186,
-     "also": []
-    },
-    {
-     "id": "f2be24a804",
-     "relevance": 24,
-     "title": "AI Context Platforms Close the Agentic AI Value Gap",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbFZSQWltQTROTWRVelZiakJBNWx5Y0dNM05heE5JTXZaX2liWDZoak1CVmM1TEpsb0h4eXBhVktxQ2oxdXhDX3AtRU0tb2hHTDBwQkRoQ21jdjZrOEg1TDNReWRid21LSy14VFJxeUFrb0VlNTk5azZvekhEdUlWOEFPbw?oc=5",
-     "source": "Gartner",
-     "source_id": "gartner",
-     "published": "2026-11-23T15:34:06+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech"
-     ],
-     "score": 4.069,
-     "also": []
-    },
-    {
-     "id": "c2193df545",
-     "relevance": 11,
-     "title": "IQVIA Announces Acquisition of Quotient Sciences",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12NnZrZXp2eVRJRkpIQ2EyV3VyR0Q0elZaZkVRbzA1LUNkNXRhSnhWQzBUbG9xNjFXM0FqLWJTdzdoQzVZQjJHd3dRbUJQdFZfOWpkZUU0QUV3U0NkWkxIYVFQSWdvVzdCTEpYMkY1bGFNYnM1WUZjYUpIaw?oc=5",
-     "source": "IQVIA",
-     "source_id": "iqvia",
-     "published": "2026-11-23T13:11:32+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "negocios",
-      "pharma"
-     ],
-     "score": 1.908,
-     "also": []
-    }
-   ],
-   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: ConSalud, Diariofarma, El Global, El País, Forrester, Gartner, IPMARK, IQVIA, MARCA, Marketing Directo, Medical Device Network. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
-   "transcript": [
-    {
-     "speaker": "Lucía",
-     "text": "Buenos días, hoy es viernes 27 de noviembre de 2026 y comenzamos el repaso a las noticias más relevantes de la jornada."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Comenzamos en el ámbito de la óptica. Según ha publicado el diario Marca, el optometrista Pablo Caba ha explicado cómo el piloto Marc Márquez podría superar sus problemas de diplopía. Caba señala que cuanto más joven se es, más resultados se obtienen en el tratamiento de esta afección."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En la industria farmacéutica, el Boletín Oficial del Estado ha publicado el Real Decreto 1036/2026, de 25 de noviembre, que aprueba el nuevo Estatuto de la Agencia Española de Medicamentos y Productos Sanitarios, la AEMPS. Según informa El Global, medio que coincide con ConSalud, la norma sustituye al real decreto de 2011 y adapta la regulación a la Ley 40/2015 de Régimen Jurídico del Sector Público."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Esta reforma crea una Dirección Adjunta y un Departamento de Tecnologías de la Información, ambos con rango de Subdirección General. La Dirección Adjunta asumirá la gestión de relaciones institucionales, comunicación, auditorías externas y dirigirá el Plan Nacional frente a la Resistencia a los Antimicrobianos. Por su parte, el Departamento de Tecnologías de la Información impulsará la digitalización, la inteligencia artificial y la ciberseguridad."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Por otra parte, según publica Diariofarma, Farmaindustria y la Generalitat de Cataluña han reforzado su cooperación para promover una publicidad responsable de fármacos. Este avance se presentó en la Tercera Jornada de Publicidad de los Medicamentos de Cataluña, celebrada en la Casa Llotja de Mar de Barcelona, organizada por el Departamento de Salud catalán."
-    },
-    {
-     "speaker": "Álex",
-     "text": "El encuentro contó con intervenciones de la vicepresidenta de Farmaindustria, Fina Lladós, la directora de Ordenación Sanitaria de la Generalitat, Clara Pareja, y la directora de Autocontrol, Patricia Zabala. Se consolidó un marco operativo basado en el convenio firmado en noviembre de 2023, que reconoce el sistema de autorregulación como herramienta clave de supervisión y ética publicitaria."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Pasamos a los dispositivos médicos con la noticia más relevante del día. Según informa Medical Device Network, el hospital Hammersmith de Londres, gestionado por el Imperial College Healthcare de la sanidad pública británica, ha completado el primer implante mundial del marcapasos Restoria de Medtronic. Se trata de un sistema de estimulación del sistema de conducción cardiaca."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Restoria forma parte de la gama Vitalis de Medtronic, junto a los modelos ReSyncra, Refina, Effectra y Confirma, que recibieron el marcado CE europeo el mes pasado. A diferencia de los marcapasos convencionales, que estimulan desde la pared del ventrículo derecho, la estimulación del sistema de conducción se dirige directamente a las vías eléctricas naturales del corazón para regular simultáneamente la frecuencia y la coordinación del latido."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "El doctor Daniel Keene, cardiólogo electrofisiólogo del hospital, ha destacado la presencia del monitor de morfología en Restoria. Esta función permite supervisar remotamente el funcionamiento del marcapasos a lo largo del tratamiento y ofrece mayor tolerancia a la radiación en pacientes que necesiten radioterapia en el futuro. Aunque estudios citados señalan mayor tasa de complicaciones perioperatorias frente a la estimulación convencional, su uso fisiológico gana terreno."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En cuanto al mercado de marcapasos, análisis de la consultora GlobalData recogen que Medtronic lideró el mercado estadounidense en 2025 con un 58,7 por ciento de cuota. Le siguieron Abbott con un 35 por ciento y Biotronik con un 3 por ciento. El mercado mundial de marcapasos crece a una tasa anual compuesta del 4,9 por ciento y proyecta alcanzar los 6.200 millones de dólares en 2035."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Seguimos en el sector de la tecnología sanitaria. En el marco de Medica 2026, la entidad DNV ha realizado una encuesta a 12.500 consumidores sobre el grado de confianza y aceptación hacia los dispositivos médicos y diagnósticos in vitro basados en inteligencia artificial. El análisis muestra que los usuarios están abiertos a esta tecnología, pero la atención y el contacto personal siguen siendo fundamentales."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En España, según datos de la memoria anual de la Organización Nacional de Trasplantes publicados por ConSalud, en 2025 se registraron 6.140 donantes de tejidos y se realizaron 51.247 implantes. Además, 2.930 mujeres donaron leche materna y 48 personas donaron heces para trasplante de microbiota fecal, obteniéndose también 984 calotas para autotrasplante."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "De los 6.140 donantes de tejidos, 5.186 correspondieron a personas fallecidas y 954 a donantes en vida. El tejido osteotendinoso fue el más utilizado, con 2.667 donantes y 56.174 unidades disponibles. Cataluña encabezó la donación tras el fallecimiento con 267,5 donantes por millón de población, seguida de Navarra con 114,7 y Cantabria con 103,4."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En materia de publicidad y marketing, el Observatorio de la Publicidad 2026 de la Asociación Española de Anunciantes concluye que el criterio humano es la mayor ventaja competitiva frente a la inteligencia artificial. Según recoge la revista IPMARK, la mayoría de los anunciantes integran ya la inteligencia artificial y priorizan ahora la gobernanza, las reglas de control y la supervisión humana para evitar la homogeneización."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Durante la presentación del informe, Javier Coromina, vicepresidente económico de la asociación, subrayó que la IA optimiza procesos pero el criterio estratégico y creativo aporta la diferenciación. Por su parte, Patricia Chávez, de Scopen, recordó la importancia de la intuición frente a los datos, mientras que el profesor José María Lasalle explicó que la IA carece de conciencia y criterio ético, por lo que debe guiarse bajo límites humanos."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Por otro lado, según informa Marketing Directo, la plataforma de publicidad nativa Addoor ha cerrado un acuerdo con el diario digital Público para gestionar su inventario publicitario. El medio, fundado en 2007 y 100% digital desde 2012, alcanzó en abril de 2026 más de 5,3 millones de navegadores únicos y 20,5 millones de páginas vistas mensuales según OJD Interactiva."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Esteban Gutiérrez, director general de Addoor, ha señalado que el objetivo es acompañar a los editores en la monetización sostenible respetando la experiencia del lector. Asimismo, Pablo de Zárraga, jefe de operaciones de Público, ha afirmado que la alianza busca desarrollar soluciones publicitarias que aporten valor a los anunciantes y garanticen la sostenibilidad del medio sin perder la confianza de la audiencia."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En el sector de la inteligencia artificial, El País publica un análisis de Humberto Nardiello, gestor del fondo DPAM Equities Artificial Intelligence. Nardiello señala que el verdadero duelo del sector contrapone las distintas capas del negocio, desde los modelos hasta los microchips. Afirma que a Nvidia le conviene tener más desarrolladores para diversificar clientes, mientras que desarrolladores como Anthropic buscan mayor oferta de chips para reducir costes."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "El gestor de DPAM explica también que el regreso de Jensen Huang a Nvidia disparó la acción un 30 por ciento. Nardiello argumenta que el ejecutivo defiende vender chips a China para generar dependencia tecnológica. Además, prevé que en 2027 la oferta de inteligencia artificial se disparará y anticipa un trasvase de valor desde los fabricantes de semiconductores hacia los desarrolladores de aplicaciones finales."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Pasando al análisis de mercado, un informe de la consultora Forrester analiza la hoja de ruta de Inteligencia Superclínica del Departamento de Salud de Estados Unidos. La previsión de Forrester destaca cuatro prioridades: ganar la confianza pública, consolidar las bases de datos de salud, establecer regulaciones claras por riesgo y retribuir los resultados de salud en lugar de la cantidad de visitas."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "El estudio de Forrester añade datos de su encuesta de 2026 a responsables de inteligencia artificial en el sector sanitario y farmacéutico. El 30 por ciento señala la seguridad, privacidad y cumplimiento como su mayor preocupación, seguido por un 21 por ciento enfocado en la gestión de riesgos y otro 21 por ciento en la estrategia de gobernanza."
-    },
-    {
-     "speaker": "Álex",
-     "text": "También dentro del análisis de mercado, un informe publicado por la consultora Gartner aborda cómo las plataformas de contexto de inteligencia artificial cierran la brecha de valor en la inteligencia artificial agéntica."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Finalmente, en el ámbito de los estudios de mercado, la consultora IQVIA ha hecho pública la adquisición de la compañía Quotient Sciences."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Así terminamos el resumen de noticias de hoy en La Mañana, gracias por acompañarnos y que tengan un feliz día."
     }
    ]
   }
