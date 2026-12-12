@@ -1,11 +1,11 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T20:48:30.840602+00:00",
+ "generated_at": "2026-12-12T21:05:58.413214+00:00",
  "stats": {
-  "fetched": 1895,
-  "fresh": 703,
+  "fetched": 1897,
+  "fresh": 702,
   "stories": 597,
-  "selected": 97
+  "selected": 95
  },
  "brief": null,
  "ai_model": null,
@@ -25,11 +25,11 @@
     "b2a85bfd52",
     "563a5ea207",
     "c37d0c0b7e",
+    "1092c7a737",
     "aad668db31",
     "a064f38c8d",
-    "7cda8b9753",
     "cd3a2b876a",
-    "dc38889009"
+    "7cda8b9753"
    ]
   },
   {
@@ -46,12 +46,12 @@
     "e6272eb183",
     "3581bd4611",
     "be3cd8a122",
+    "1bfa9c8557",
     "31fb0ee8ed",
     "1221b6ac42",
     "77edadc121",
     "e96d14987b",
-    "a15d20d9b5",
-    "b981da76d3"
+    "a15d20d9b5"
    ]
   },
   {
@@ -59,7 +59,9 @@
    "name": "Tecnología y big tech",
    "short": "Tech",
    "items": [
+    "1092c7a737",
     "cd3a2b876a",
+    "1bfa9c8557",
     "f1af47e328",
     "5c3abbac01",
     "7eee6cdc70",
@@ -68,9 +70,7 @@
     "c177569cdb",
     "3f5ed44ba8",
     "5d48bc6fe1",
-    "4471368caf",
-    "1c8aad50ff",
-    "f24a41917b"
+    "4471368caf"
    ]
   },
   {
@@ -83,13 +83,13 @@
     "5c3abbac01",
     "b85148f355",
     "cccef6d957",
+    "6b87181238",
     "532f72285a",
     "378455fd8d",
     "9a598656f9",
     "d2e5020195",
-    "0a00474c36",
-    "76d4c185ca",
-    "9c89504c90"
+    "dbc4c487d5",
+    "0a00474c36"
    ]
   },
   {
@@ -99,7 +99,6 @@
    "items": [
     "1811b54555",
     "094781316f",
-    "04ebf9ea73",
     "4dcb95a7e3",
     "cf1db3d69e",
     "89a77fe5dc",
@@ -185,9 +184,9 @@
     "937b569d14",
     "ebd8d0b6ef",
     "7d6fc05fbe",
+    "6b87181238",
+    "9f1ef16a6d",
     "9a598656f9",
-    "440b0d277b",
-    "f24a41917b",
     "a064f38c8d",
     "f1af47e328",
     "128c6d0dfa",
@@ -239,7 +238,7 @@
    "topics": [
     "ia"
    ],
-   "score": 11.272,
+   "score": 11.189,
    "also": []
   },
   "ebd8d0b6ef": {
@@ -255,7 +254,7 @@
     "ia",
     "medtech"
    ],
-   "score": 9.443,
+   "score": 9.424,
    "also": [
     {
      "source_id": "healthcaredive",
@@ -277,7 +276,7 @@
    "topics": [
     "ia"
    ],
-   "score": 9.294,
+   "score": 9.242,
    "also": []
   },
   "937b569d14": {
@@ -293,7 +292,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 8.911,
+   "score": 8.886,
    "also": [
     {
      "source_id": "medtech_search",
@@ -315,7 +314,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.628,
+   "score": 8.577,
    "also": []
   },
   "725f5a726d": {
@@ -330,7 +329,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.494,
+   "score": 8.454,
    "also": []
   },
   "0d46da74f0": {
@@ -345,7 +344,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.106,
+   "score": 8.056,
    "also": []
   },
   "f0537e09c1": {
@@ -361,7 +360,7 @@
     "optica",
     "salud"
    ],
-   "score": 7.75,
+   "score": 7.696,
    "also": []
   },
   "b2a85bfd52": {
@@ -376,35 +375,13 @@
    "topics": [
     "espana"
    ],
-   "score": 7.386,
+   "score": 7.329,
    "also": [
     {
      "source_id": "elmundo",
      "source": "El Mundo",
      "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
      "title": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\""
-    }
-   ]
-  },
-  "563a5ea207": {
-   "title": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer",
-   "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d48b8fdddff224f8b45a7.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-12T13:52:50+00:00",
-   "summary": "\"Está en casa, tranquilo y acompañado de su familia. En estos momentos delicados, pedimos respeto por la intimidad del presidente y de su familia\" Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970813167954.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 7.058,
-   "also": [
-    {
-     "source_id": "elpais",
-     "source": "El País",
-     "url": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
-     "title": "El expresidente de la Generalitat Pasqual Maragall, en estado grave"
     }
    ]
   },
@@ -420,8 +397,30 @@
    "topics": [
     "ia"
    ],
-   "score": 7.037,
+   "score": 7.012,
    "also": []
+  },
+  "563a5ea207": {
+   "title": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer",
+   "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d48b8fdddff224f8b45a7.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-12T13:52:50+00:00",
+   "summary": "\"Está en casa, tranquilo y acompañado de su familia. En estos momentos delicados, pedimos respeto por la intimidad del presidente y de su familia\" Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970813167954.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.012,
+   "also": [
+    {
+     "source_id": "elpais",
+     "source": "El País",
+     "url": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
+     "title": "El expresidente de la Generalitat Pasqual Maragall, en estado grave"
+    }
+   ]
   },
   "3581bd4611": {
    "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
@@ -435,7 +434,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.835,
+   "score": 6.797,
    "also": []
   },
   "c37d0c0b7e": {
@@ -450,7 +449,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.646,
+   "score": 6.606,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -472,7 +471,38 @@
    "topics": [
     "ia"
    ],
-   "score": 6.582,
+   "score": 6.534,
+   "also": []
+  },
+  "1092c7a737": {
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-12T20:50:56+00:00",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 6.435,
+   "also": []
+  },
+  "1bfa9c8557": {
+   "title": "Nvidia's leasing plan could slow AI chip sales, market expert says",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnQTBBZXFQNEFOd25DejBocDdCQWZ4dEllYWFPSXFqQ2p6S3loNVF3eUF6U1d2YjRXaDFLMlNldzVkQkpnRmxBSWJJUXJCM0RVWmhKQXV6UmxxNlg1cm4xS1dHeTctdnMxTGRMSUw0V3dkMzFheHFMcjZn?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-11T23:06:49+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 6.409,
    "also": []
   },
   "aad668db31": {
@@ -487,7 +517,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.269,
+   "score": 6.24,
    "also": []
   },
   "29a7857ea9": {
@@ -503,7 +533,7 @@
     "ia",
     "optica"
    ],
-   "score": 6.198,
+   "score": 6.196,
    "also": []
   },
   "263110a072": {
@@ -518,7 +548,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.163,
+   "score": 6.12,
    "also": []
   },
   "1f94438917": {
@@ -534,7 +564,7 @@
     "ia",
     "optica"
    ],
-   "score": 6.114,
+   "score": 6.104,
    "also": []
   },
   "f1af47e328": {
@@ -551,7 +581,7 @@
     "tech",
     "medtech"
    ],
-   "score": 5.995,
+   "score": 5.99,
    "also": [
     {
      "source_id": "medtech_search",
@@ -574,7 +604,7 @@
     "tech",
     "negocios"
    ],
-   "score": 5.976,
+   "score": 5.932,
    "also": []
   },
   "31fb0ee8ed": {
@@ -590,7 +620,7 @@
     "ia",
     "salud"
    ],
-   "score": 5.857,
+   "score": 5.828,
    "also": []
   },
   "89475760bb": {
@@ -605,7 +635,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.857,
+   "score": 5.828,
    "also": []
   },
   "77edadc121": {
@@ -621,7 +651,7 @@
     "ia",
     "negocios"
    ],
-   "score": 5.848,
+   "score": 5.806,
    "also": []
   },
   "1221b6ac42": {
@@ -636,7 +666,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.746,
+   "score": 5.702,
    "also": []
   },
   "a064f38c8d": {
@@ -653,13 +683,36 @@
     "pharma",
     "medtech"
    ],
-   "score": 5.599,
+   "score": 5.593,
    "also": [
     {
      "source_id": "ophthalmologytimes",
      "source": "Ophthalmology Times",
      "url": "https://www.ophthalmologytimes.com/view/fda-codifies-new-device-class-for-home-retinal-imaging",
      "title": "FDA codifies new device class for home retinal imaging, opening a 510(k) path for future systems"
+    }
+   ]
+  },
+  "cd3a2b876a": {
+   "title": "Un ciberataque obliga a la ONT a activar un sistema alternativo para gestionar los trasplantes",
+   "url": "https://www.diariomedico.com/medicina/trasplantes/ciberataque-obliga-ont-activar-sistema-alternativo-gestionar-trasplantes.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-11T15:48:36+00:00",
+   "summary": "Trasplantes mariasanchezmonge Sistema 'hackeado' Los sistemas de la Organización Nacional de Trasplantes (ONT) han sufrido este viernes un ciberataque, cuyo alcance están investigando pero que no ha paralizado el circuito de donación y trasplante de órganos, que seguirá activo aunque \"ralentizado\". Según ha avanzado la Cadena SER y han confirmado a EFE fuentes de la ONT, su sistema ha sido \"hackeado\" este viernes…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/beatriz_foto_ok.jpg",
+   "topics": [
+    "tech",
+    "salud"
+   ],
+   "score": 5.564,
+   "also": [
+    {
+     "source_id": "consalud",
+     "source": "ConSalud",
+     "url": "https://www.consalud.es/politica/ministerio-sanidad/la-ont-sufre-un-ciberataque-que-ralentiza-sus-sistemas-pero-no-afecta-a-los-procedimientos-de-trasplante.html",
+     "title": "La ONT sufre un ciberataque que ralentiza sus sistemas, pero no afecta a los procedimientos de trasplante"
     }
    ]
   },
@@ -675,31 +728,8 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.582,
+   "score": 5.549,
    "also": []
-  },
-  "cd3a2b876a": {
-   "title": "Un ciberataque obliga a la ONT a activar un sistema alternativo para gestionar los trasplantes",
-   "url": "https://www.diariomedico.com/medicina/trasplantes/ciberataque-obliga-ont-activar-sistema-alternativo-gestionar-trasplantes.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-11T15:48:36+00:00",
-   "summary": "Trasplantes mariasanchezmonge Sistema 'hackeado' Los sistemas de la Organización Nacional de Trasplantes (ONT) han sufrido este viernes un ciberataque, cuyo alcance están investigando pero que no ha paralizado el circuito de donación y trasplante de órganos, que seguirá activo aunque \"ralentizado\". Según ha avanzado la Cadena SER y han confirmado a EFE fuentes de la ONT, su sistema ha sido \"hackeado\" este viernes…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/beatriz_foto_ok.jpg",
-   "topics": [
-    "tech",
-    "salud"
-   ],
-   "score": 5.579,
-   "also": [
-    {
-     "source_id": "consalud",
-     "source": "ConSalud",
-     "url": "https://www.consalud.es/politica/ministerio-sanidad/la-ont-sufre-un-ciberataque-que-ralentiza-sus-sistemas-pero-no-afecta-a-los-procedimientos-de-trasplante.html",
-     "title": "La ONT sufre un ciberataque que ralentiza sus sistemas, pero no afecta a los procedimientos de trasplante"
-    }
-   ]
   },
   "974983444a": {
    "title": "El CGE reclama puestos y retribución para desarrollar la enfermería de práctica avanzada",
@@ -713,7 +743,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.397,
+   "score": 5.382,
    "also": []
   },
   "dd824711a1": {
@@ -728,7 +758,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.35,
+   "score": 5.325,
    "also": []
   },
   "3ff8f22e04": {
@@ -743,7 +773,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.336,
+   "score": 5.311,
    "also": []
   },
   "4dcb95a7e3": {
@@ -759,7 +789,7 @@
     "salud",
     "economia"
    ],
-   "score": 5.211,
+   "score": 5.182,
    "also": []
   },
   "dc38889009": {
@@ -774,7 +804,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.156,
+   "score": 5.138,
    "also": []
   },
   "a46b26df5e": {
@@ -790,7 +820,7 @@
     "negocios",
     "optica"
    ],
-   "score": 5.117,
+   "score": 5.108,
    "also": []
   },
   "a620c7cf8e": {
@@ -805,7 +835,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.081,
+   "score": 5.055,
    "also": []
   },
   "7d6fc05fbe": {
@@ -821,7 +851,7 @@
     "medtech",
     "salud"
    ],
-   "score": 4.922,
+   "score": 4.884,
    "also": []
   },
   "1811b54555": {
@@ -836,7 +866,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.899,
+   "score": 4.869,
    "also": []
   },
   "54e9480d54": {
@@ -851,7 +881,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.841,
+   "score": 4.828,
    "also": []
   },
   "c3738cafe5": {
@@ -868,7 +898,7 @@
     "salud",
     "pharma"
    ],
-   "score": 4.833,
+   "score": 4.821,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -890,7 +920,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.82,
+   "score": 4.815,
    "also": [
     {
      "source_id": "pharmexec",
@@ -912,7 +942,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.775,
+   "score": 4.762,
    "also": []
   },
   "7d17a41c87": {
@@ -927,22 +957,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.774,
-   "also": []
-  },
-  "94b30710aa": {
-   "title": "Galicia abre una consulta al mercado para personalizar la farmacoterapia en salud mental",
-   "url": "https://diariofarma.com/2026/12/12/galicia-abre-una-consulta-al-mercado-para-personalizar-la-farmacoterapia-en-salud-mental",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-12T11:18:20+00:00",
-   "summary": "El Servicio Gallgo de Salud busca soluciones basadas en biomarcadores, farmacocinética y farmacogenética para personalizar los tratamientos psicofarmacológicos. El proceso, abierto hasta el 11 de enero de 2027, precede a la futura licitación pública.",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/12/serviciogallegosalud.webp",
-   "topics": [
-    "pharma"
-   ],
-   "score": 4.769,
+   "score": 4.752,
    "also": []
   },
   "f6e2587af5": {
@@ -960,7 +975,22 @@
     "tech",
     "marketing"
    ],
-   "score": 4.756,
+   "score": 4.744,
+   "also": []
+  },
+  "94b30710aa": {
+   "title": "Galicia abre una consulta al mercado para personalizar la farmacoterapia en salud mental",
+   "url": "https://diariofarma.com/2026/12/12/galicia-abre-una-consulta-al-mercado-para-personalizar-la-farmacoterapia-en-salud-mental",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-12T11:18:20+00:00",
+   "summary": "El Servicio Gallgo de Salud busca soluciones basadas en biomarcadores, farmacocinética y farmacogenética para personalizar los tratamientos psicofarmacológicos. El proceso, abierto hasta el 11 de enero de 2027, precede a la futura licitación pública.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/serviciogallegosalud.webp",
+   "topics": [
+    "pharma"
+   ],
+   "score": 4.741,
    "also": []
   },
   "071b8e1d5a": {
@@ -975,7 +1005,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.684,
+   "score": 4.649,
    "also": []
   },
   "cfbd4473c8": {
@@ -990,7 +1020,23 @@
    "topics": [
     "optica"
    ],
-   "score": 4.632,
+   "score": 4.63,
+   "also": []
+  },
+  "6b87181238": {
+   "title": "Integris Medtech IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOVdYT21VNW42b0tpRkxscWNwdTNRRFhOM3dEX09vclVoMHlINFc0akNlUVp6WTJNc2xtbEZCOW4tVHhTOXR2VmxaYUloT3JfMmdlS1J6aTQ?oc=5",
+   "source": "IPO Watch",
+   "source_id": "medtech_search",
+   "published": "2026-12-12T15:52:25+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "negocios"
+   ],
+   "score": 4.582,
    "also": []
   },
   "128c6d0dfa": {
@@ -1006,7 +1052,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 4.529,
+   "score": 4.52,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1029,7 +1075,7 @@
     "economia",
     "ia"
    ],
-   "score": 4.527,
+   "score": 4.512,
    "also": []
   },
   "d4beec4bd9": {
@@ -1045,7 +1091,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.476,
+   "score": 4.455,
    "also": []
   },
   "aa31649ed8": {
@@ -1062,7 +1108,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.461,
+   "score": 4.446,
    "also": []
   },
   "c177569cdb": {
@@ -1078,7 +1124,22 @@
     "ia",
     "tech"
    ],
-   "score": 4.407,
+   "score": 4.38,
+   "also": []
+  },
+  "9f1ef16a6d": {
+   "title": "Poland, Argentina renew focus on MedTech industry",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOalYwVkt6YmVONEpoanI3bkJ3cUFmbVBObE1VaVZ3N2haY1ZWVFFNWlJFakZUUnlCU2ZKdnB0cS1Vd1VyWVN5VjhBZUhoSkEwcUdJOWs3YUVzazV4NlFFdFBBcWhRcjQ0N1JRNWRMUE9JS2gwengwR1ZpbDlMck1QZ0dR?oc=5",
+   "source": "Medical Buyer",
+   "source_id": "medtech_search",
+   "published": "2026-12-12T18:50:17+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 4.234,
    "also": []
   },
   "5043eb0ad3": {
@@ -1093,7 +1154,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.206,
+   "score": 4.202,
    "also": []
   },
   "6ca5efebf5": {
@@ -1110,7 +1171,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.097,
+   "score": 4.088,
    "also": []
   },
   "e96d14987b": {
@@ -1126,23 +1187,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.088,
-   "also": []
-  },
-  "0a41cf7043": {
-   "title": "AI, retinal imaging could detect disease earlier, but who pays?",
-   "url": "https://www.healio.com/news/optometry/20261211/ai-retinal-imaging-could-support-earlier-detection-of-systemic-disease-but-who-pays",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-11T21:14:04+00:00",
-   "summary": "For the last 40 years, many of us in eye care have preached the importance of eye exams in identifying serious health conditions early, improving outcomes and helping lower overall healthcare costs. The CDC’s National Diabetes Statistics Report indicates that 11 million American adults have undiagnosed diabetes and another 115.2 million have prediabetes. Since an eye exam can detect diabetes before most people know…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/infographics/2026/pcon0926railsback_infographic.jpg?w=300",
-   "topics": [
-    "optica",
-    "ia"
-   ],
-   "score": 4.072,
+   "score": 4.087,
    "also": []
   },
   "a15d20d9b5": {
@@ -1161,6 +1206,22 @@
    "score": 4.068,
    "also": []
   },
+  "0a41cf7043": {
+   "title": "AI, retinal imaging could detect disease earlier, but who pays?",
+   "url": "https://www.healio.com/news/optometry/20261211/ai-retinal-imaging-could-support-earlier-detection-of-systemic-disease-but-who-pays",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-11T21:14:04+00:00",
+   "summary": "For the last 40 years, many of us in eye care have preached the importance of eye exams in identifying serious health conditions early, improving outcomes and helping lower overall healthcare costs. The CDC’s National Diabetes Statistics Report indicates that 11 million American adults have undiagnosed diabetes and another 115.2 million have prediabetes. Since an eye exam can detect diabetes before most people know…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/infographics/2026/pcon0926railsback_infographic.jpg?w=300",
+   "topics": [
+    "optica",
+    "ia"
+   ],
+   "score": 4.058,
+   "also": []
+  },
   "378455fd8d": {
    "title": "Evacuados 17 pasajeros del tren Santander-Bilbao tras varias incidencias y quedar detenido en Cantabria",
    "url": "https://www.elconfidencial.com/espana/2026-12-12/tren-santander-bilbao-evacuado-1hms_4482898/",
@@ -1173,22 +1234,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.03,
-   "also": []
-  },
-  "8c9018dfbc": {
-   "title": "Takeaways from this week in optometry: December 7-11",
-   "url": "https://www.optometrytimes.com/view/takeaways-this-week-in-optometry-december-7-11",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-12T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.95,
+   "score": 4.008,
    "also": []
   },
   "cf1db3d69e": {
@@ -1204,7 +1250,22 @@
     "economia",
     "espana"
    ],
-   "score": 3.947,
+   "score": 3.929,
+   "also": []
+  },
+  "8c9018dfbc": {
+   "title": "Takeaways from this week in optometry: December 7-11",
+   "url": "https://www.optometrytimes.com/view/takeaways-this-week-in-optometry-december-7-11",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-12T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.926,
    "also": []
   },
   "9891489c5d": {
@@ -1219,7 +1280,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.912,
+   "score": 3.898,
    "also": []
   },
   "4471368caf": {
@@ -1235,7 +1296,7 @@
     "ia",
     "tech"
    ],
-   "score": 3.822,
+   "score": 3.804,
    "also": []
   },
   "9a598656f9": {
@@ -1251,37 +1312,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.798,
-   "also": []
-  },
-  "440b0d277b": {
-   "title": "Twente is building a leading European medtech ecosystem",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRzVsY29MOXFmQVBhc2dzUEd4QVIzaTU2NnhHVldYWG9Cdm9aQk9ySVdXUHo1U3hldzJFM3hIVUxpb3RFR0dVVjdVSGJvYWJ3R0xxWjVzOGlpVm5KTnFfcWhPRGZKRzhUUVNSTTJVYl80LTE5aWpaaW1ZUEl3YlB0UWF0NjFhcHVHMkE?oc=5",
-   "source": "IO+",
-   "source_id": "medtech_search",
-   "published": "2026-12-12T14:03:30+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 3.796,
-   "also": []
-  },
-  "04ebf9ea73": {
-   "title": "Fed policymakers express concerns about inflation path",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-11T20:50:59+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 3.793,
+   "score": 3.779,
    "also": []
   },
   "093f2a78de": {
@@ -1298,7 +1329,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.771,
+   "score": 3.767,
    "also": []
   },
   "d2e5020195": {
@@ -1313,22 +1344,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.721,
-   "also": []
-  },
-  "b981da76d3": {
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-11T19:00:00+00:00",
-   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 3.715,
+   "score": 3.704,
    "also": []
   },
   "da493d3537": {
@@ -1343,7 +1359,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.65,
+   "score": 3.642,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1352,22 +1368,6 @@
      "title": "SonoMotion raises $76m to advance kidney stone platform’s US commercialisation"
     }
    ]
-  },
-  "f24a41917b": {
-   "title": "Startup Mantra: From grassroots diagnostics to global medtech ambitions | Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRU9rU0VwWUhSNVZubmhYeFoteHBlazBuM2NXREp3ajVDeFA4UW9rdmsySExabXBVMlY2czh1YUpYNzBvbU5jME03VUxNYXk5akpfNUt4a2R4TkV3cTduWU40aG1NeVdlQVMtRFZSS1hsLWJId3pjemdCV3VSZVBBY1ZWRXNDX29hbUx6elQ0N1I3UU8yeURzQUdQa2h4M0FPSlBQbjJfMXVXSEJWaHNUMnkzSVFYUUFEd1ZGM2xCeWZKLWRMMURrZGtueXREYTg3V3d1VlBn0gHbAUFVX3lxTFBMeV8tTWpyQXg2bjNLeFBiZWhOZU14MjBnaFZqWDlsLVN6SjNESWs0U1FTZW92VzBndHdTeHNiTElnSGRJZTlGVW40QVRKdXdLd0M3bEV5MTlxWVh2c251dDRFQUVUTmRpbUI4OTZTRVg1UzhHbkZVUDZPTHh0c0FVVE1pN1hIS0laUXVTWGZ1V1JfY0Nwc0E0Q1VaazhmNlFuT3FHMno4SUl2RElPeWhEZnNTZ0lJZ0QzbVZoMmVvZV93REl0aXUyVmlyOWpJSUtTU0ZFR05jWEJXVQ?oc=5",
-   "source": "Hindustan Times",
-   "source_id": "medtech_search",
-   "published": "2026-12-12T02:15:10+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "tech"
-   ],
-   "score": 3.602,
-   "also": []
   },
   "cccef6d957": {
    "title": "José Elías, multimillonario y empresario: \"La mili debería volver. A muchos chavales les hace falta ese baño de realidad\"",
@@ -1381,7 +1381,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.536,
+   "score": 3.515,
    "also": []
   },
   "89a77fe5dc": {
@@ -1396,7 +1396,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.524,
+   "score": 3.508,
    "also": []
   },
   "7eee6cdc70": {
@@ -1412,7 +1412,7 @@
     "tech",
     "ia"
    ],
-   "score": 3.452,
+   "score": 3.451,
    "also": []
   },
   "cdef0e7ade": {
@@ -1429,7 +1429,7 @@
     "ia",
     "marketing"
    ],
-   "score": 3.424,
+   "score": 3.414,
    "also": []
   },
   "7dbf00bc6f": {
@@ -1444,7 +1444,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.397,
+   "score": 3.381,
    "also": []
   },
   "7b6765bd98": {
@@ -1459,7 +1459,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.379,
+   "score": 3.36,
    "also": []
   },
   "b85148f355": {
@@ -1474,7 +1474,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.304,
+   "score": 3.295,
    "also": []
   },
   "3f5ed44ba8": {
@@ -1490,7 +1490,22 @@
     "tech",
     "salud"
    ],
-   "score": 3.175,
+   "score": 3.166,
+   "also": []
+  },
+  "dbc4c487d5": {
+   "title": "Resultados de monaco",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTHJRWTItMmhmRTJBdjM2RXF3Ym1FRmRCdW8yb1g5YjNRVm9GUXFWamlyN2xUdE5wMld5Y3h3NzRKcGphLU9vUDhRMmpYX2ZGM2F3WkxBWkFBb2Y5OGpIUTFXYlBDb3lfbU5hTDNndTlxVVhfX0FsS2docHJRT1dMWnlTYXBtczZ1SHNEOUZGSm91Wi0xcWVmbk1wRWFOcjBhM01lOHNFbGc?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-12T18:16:42+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 3.061,
    "also": []
   },
   "0a00474c36": {
@@ -1505,23 +1520,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.082,
-   "also": []
-  },
-  "76d4c185ca": {
-   "title": "Del diagnóstico molecular a los resultados en salud: el reto del gobierno del dato",
-   "url": "https://diariofarma.com/2026/12/12/del-diagnostico-molecular-a-los-resultados-en-salud-el-reto-del-gobierno-del-dato",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-12T11:29:32+00:00",
-   "summary": "Las comunidades autónomas avanzan en el desarrollo de plataformas de información genómica, aunque persisten dificultades para automatizar la recogida de datos, vincularlos con las variables clínicas y evaluar su impacto en la práctica asistencial.",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/12/202611205-Medicina-de-precision-oncologia-IML_2938-1200x800.webp",
-   "topics": [
-    "negocios",
-    "pharma"
-   ],
-   "score": 3.032,
+   "score": 3.059,
    "also": []
   },
   "edcd198680": {
@@ -1536,22 +1535,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.995,
-   "also": []
-  },
-  "9c89504c90": {
-   "title": "La nostalgia se convierte en un filón económico para las empresas: por qué el pasado vuelve a vender",
-   "url": "https://elpais.com/economia/negocios/2026-12-12/la-nostalgia-se-convierte-en-un-filon-economico-para-las-empresas-por-que-el-pasado-vuelve-a-vender.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-12T16:30:00+00:00",
-   "summary": "Marcas de moda, jugueteras, discográficas y plataformas de segunda mano recurren a sus productos históricos para conectar emocionalmente con los consumidores y elevar precios",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/4BWK7F3ANNHMPG5YTPN7VSJUZ4.jpg?auth=e19055330ccff37b81fe04e26a70934b5eb5950ae2c7d515dc8670eed2d392cd",
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.949,
+   "score": 2.987,
    "also": []
   },
   "532f72285a": {
@@ -1568,22 +1552,7 @@
     "tech",
     "marketing"
    ],
-   "score": 2.932,
-   "also": []
-  },
-  "d4d398f8d1": {
-   "title": "Five things for pharma marketers to know for Friday, December 11, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXzZibTRvLXNpNy1PRUtoeHBSZFhYVGNORHpKakQ0TmxMQTJrZFhiZVMxOEtqcjgzR1A2VUZsSWlnblJyZWZkcVhDdWNnc1N1VUlxalJfVzNCeWlGaU53QjRUWGFNSlZsMElFV1pqOGw4bk9uWHd5ODdOLXM4VmdzNWJFSWtKdFY1Mmc?oc=5",
-   "source": "MM+M",
-   "source_id": "mmm",
-   "published": "2026-12-11T13:00:45+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 2.927,
+   "score": 2.929,
    "also": []
   },
   "0aec4cbad0": {
@@ -1599,7 +1568,22 @@
     "optica",
     "espana"
    ],
-   "score": 2.924,
+   "score": 2.922,
+   "also": []
+  },
+  "d4d398f8d1": {
+   "title": "Five things for pharma marketers to know for Friday, December 11, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXzZibTRvLXNpNy1PRUtoeHBSZFhYVGNORHpKakQ0TmxMQTJrZFhiZVMxOEtqcjgzR1A2VUZsSWlnblJyZWZkcVhDdWNnc1N1VUlxalJfVzNCeWlGaU53QjRUWGFNSlZsMElFV1pqOGw4bk9uWHd5ODdOLXM4VmdzNWJFSWtKdFY1Mmc?oc=5",
+   "source": "MM+M",
+   "source_id": "mmm",
+   "published": "2026-12-11T13:00:45+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 2.92,
    "also": []
   },
   "db18111c93": {
@@ -1614,7 +1598,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.915,
+   "score": 2.909,
    "also": []
   },
   "3327829f62": {
@@ -1630,7 +1614,7 @@
     "negocios",
     "economia"
    ],
-   "score": 2.867,
+   "score": 2.854,
    "also": []
   },
   "5d48bc6fe1": {
@@ -1646,7 +1630,7 @@
     "tech",
     "medtech"
    ],
-   "score": 2.832,
+   "score": 2.826,
    "also": []
   },
   "8b3c662645": {
@@ -1661,7 +1645,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.778,
+   "score": 2.758,
    "also": []
   },
   "9ff4d88807": {
@@ -1676,22 +1660,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.586,
-   "also": []
-  },
-  "1c8aad50ff": {
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-11T23:13:05+00:00",
-   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 2.499,
+   "score": 2.569,
    "also": []
   },
   "17aac302c1": {
@@ -1706,7 +1675,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.37,
+   "score": 2.356,
    "also": []
   },
   "b18444dab5": {
@@ -1721,7 +1690,7 @@
    "topics": [
     "economia"
    ],
-   "score": 1.95,
+   "score": 1.943,
    "also": []
   },
   "261c1f8ffa": {
@@ -1736,7 +1705,7 @@
    "topics": [
     "economia"
    ],
-   "score": 1.931,
+   "score": 1.924,
    "also": []
   },
   "cd4b755188": {
@@ -1753,7 +1722,7 @@
     "ia",
     "tech"
    ],
-   "score": 2.347,
+   "score": 2.346,
    "also": []
   },
   "7aeb67ee3b": {
@@ -1768,7 +1737,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.104,
+   "score": 1.102,
    "also": []
   },
   "372c3c6c8d": {
@@ -1783,7 +1752,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.023,
+   "score": 1.022,
    "also": []
   },
   "ee64e20ae7": {
@@ -1944,7 +1913,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 53,
+   "count": 54,
    "ok": true,
    "errors": []
   },
@@ -2040,7 +2009,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 24,
+   "count": 25,
    "ok": true,
    "errors": []
   },
