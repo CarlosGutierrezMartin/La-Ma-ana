@@ -1,11 +1,11 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T19:59:08.838292+00:00",
+ "generated_at": "2026-12-13T20:25:56.509327+00:00",
  "stats": {
-  "fetched": 1856,
-  "fresh": 589,
-  "stories": 468,
-  "selected": 88
+  "fetched": 1869,
+  "fresh": 593,
+  "stories": 474,
+  "selected": 89
  },
  "brief": null,
  "ai_model": null,
@@ -26,10 +26,10 @@
     "2a6e996be2",
     "aaab09f005",
     "ae3d0e498e",
-    "dff59508b1",
     "487ab644c3",
-    "bbfc6cd9ec",
-    "937b569d14"
+    "dff59508b1",
+    "937b569d14",
+    "bbfc6cd9ec"
    ]
   },
   {
@@ -63,14 +63,14 @@
     "7ff7b54eee",
     "7eee6cdc70",
     "c21639b162",
+    "84f45f7b92",
     "70311cbe4d",
+    "e1c0fc1e63",
     "327caa99c8",
     "f6e2587af5",
     "f24a41917b",
     "a15d20d9b5",
-    "7133779a92",
-    "aa31649ed8",
-    "31a71f6312"
+    "7133779a92"
    ]
   },
   {
@@ -89,7 +89,7 @@
     "36baed77a7",
     "0254920358",
     "cd4b755188",
-    "fe86bc5f5b"
+    "32e30ea37d"
    ]
   },
   {
@@ -136,10 +136,10 @@
     "4c72c07150",
     "a46b26df5e",
     "0a41cf7043",
-    "a064f38c8d",
     "8c9018dfbc",
     "45209ff6c7",
-    "1f94438917"
+    "1f94438917",
+    "d396729b3c"
    ]
   },
   {
@@ -182,12 +182,11 @@
    "short": "MedTech",
    "items": [
     "937b569d14",
-    "9a9e526dbf",
+    "0a7f7ae378",
     "cab268fc09",
     "c21639b162",
-    "9934c9fc83",
+    "84f45f7b92",
     "ebd8d0b6ef",
-    "a064f38c8d",
     "45209ff6c7",
     "12e5e59699"
    ]
@@ -237,7 +236,7 @@
    "topics": [
     "ia"
    ],
-   "score": 12.006,
+   "score": 11.861,
    "also": []
   },
   "337ac6c0a8": {
@@ -250,7 +249,7 @@
    "ai_summary": null,
    "image": "https://imagenes.elpais.com/resizer/v2/WIO4QB76MNBJDCBKEXKYTDBZLQ.jpg?auth=68bbaa3480baa3527140d5c5d9c78f13c560565072a06bef8a3d10299be07096",
    "topics": [],
-   "score": 8.828,
+   "score": 8.734,
    "also": [
     {
      "source_id": "elmundo",
@@ -279,7 +278,7 @@
     "salud",
     "negocios"
    ],
-   "score": 8.043,
+   "score": 7.979,
    "also": []
   },
   "473571cba7": {
@@ -294,7 +293,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.885,
+   "score": 7.802,
    "also": []
   },
   "2f46df91b6": {
@@ -309,7 +308,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.509,
+   "score": 7.474,
    "also": []
   },
   "658a384d04": {
@@ -324,7 +323,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.09,
+   "score": 7.049,
    "also": []
   },
   "9c4fee26b1": {
@@ -339,7 +338,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.065,
+   "score": 7.014,
    "also": []
   },
   "66d81540ab": {
@@ -354,7 +353,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 6.902,
+   "score": 6.851,
    "also": []
   },
   "2a6e996be2": {
@@ -369,7 +368,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.687,
+   "score": 6.634,
    "also": []
   },
   "aaab09f005": {
@@ -384,7 +383,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.582,
+   "score": 6.506,
    "also": []
   },
   "617ac8ab60": {
@@ -399,7 +398,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.567,
+   "score": 6.504,
    "also": []
   },
   "ebd8d0b6ef": {
@@ -415,7 +414,7 @@
     "ia",
     "medtech"
    ],
-   "score": 6.499,
+   "score": 6.493,
    "also": []
   },
   "3a1c39f37e": {
@@ -430,7 +429,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.258,
+   "score": 6.19,
    "also": []
   },
   "ae3d0e498e": {
@@ -445,7 +444,22 @@
    "topics": [
     "espana"
    ],
-   "score": 6.173,
+   "score": 6.115,
+   "also": []
+  },
+  "487ab644c3": {
+   "title": "Qué puede hacer Felipe VI mientras el PP y Vox negocian sus funciones en el nuevo Gobierno y la nueva etapa de la Casa Real",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOaGVURkFYN3lRRXVQLUVMckFnWGtROVhRTl9jRnl2ckt5UGNEUEdXMXFRNGY2TU5OZzh5RGt6a0tzc01kUW9sMVhfN1FvRXNiZFk3QzhqaGZRb1dpekZ2a004MnlyQ1FuczJvMWxQN0tuWExPU1R6ZDNYb1QxcDlVUnhKM3NQWVNlaHhZbEVaQnEweVg5VmlwZUtYSkNTY21pc0tLRmt2U25qcVVzTUo3WDVTeGlqWEU3RVNKVlU1aEpGU0FWUnRMcXNUdmZTdmlEQVJJV0ZROEc5dzNoYWdXSDMycTRuTFVRWW9VRmVzeDVkaW9wZFBxQTBhN2c2UXlIbXQyOFVOWUVhZ19Ka2NIc21YeVJnWUpSWWFLQmZmajNpVV9QNVdGOWc0S2vSAZcCQVVfeXFMUG1BM0wtWDZqYTh0U2hkanhKV05kYzNCemUtUUpuN19PelE3aTBaZ0FBSC1QWW9vVjBSOVZ0b1p1eWpkdjBUdUdXTDJPaVhHWXg5N1hkMXFtcmdJV2NrUWVueEZBY0EtbFV6Q2gtSXRKNGxuSkFoa1ZpbkNqdGFGUHZxVm5LS3RrVzlkT2lhajIzZzdKWTBuZlJ1cHEtbjlVbUlJeVI4a2lzeW01aDBRcVFLSmFqWExWa2RYcWYwZldxUXExZTBYM2otcXdsYVE5bTIxcU9VZjR5ZzY4S1hxek9kY0NEUDB5M1d1dk0tekwzZWNXN0hfYTZnNHh5RDBhX1d5d01vR0UwWC1Kd1ZiZk9KWm5ZYUU4?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-13T12:37:54+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 5.934,
    "also": []
   },
   "dff59508b1": {
@@ -461,22 +475,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.993,
-   "also": []
-  },
-  "487ab644c3": {
-   "title": "Qué puede hacer Felipe VI mientras el PP y Vox negocian sus funciones en el nuevo Gobierno y la nueva etapa de la Casa Real",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOaGVURkFYN3lRRXVQLUVMckFnWGtROVhRTl9jRnl2ckt5UGNEUEdXMXFRNGY2TU5OZzh5RGt6a0tzc01kUW9sMVhfN1FvRXNiZFk3QzhqaGZRb1dpekZ2a004MnlyQ1FuczJvMWxQN0tuWExPU1R6ZDNYb1QxcDlVUnhKM3NQWVNlaHhZbEVaQnEweVg5VmlwZUtYSkNTY21pc0tLRmt2U25qcVVzTUo3WDVTeGlqWEU3RVNKVlU1aEpGU0FWUnRMcXNUdmZTdmlEQVJJV0ZROEc5dzNoYWdXSDMycTRuTFVRWW9VRmVzeDVkaW9wZFBxQTBhN2c2UXlIbXQyOFVOWUVhZ19Ka2NIc21YeVJnWUpSWWFLQmZmajNpVV9QNVdGOWc0S2vSAZcCQVVfeXFMUG1BM0wtWDZqYTh0U2hkanhKV05kYzNCemUtUUpuN19PelE3aTBaZ0FBSC1QWW9vVjBSOVZ0b1p1eWpkdjBUdUdXTDJPaVhHWXg5N1hkMXFtcmdJV2NrUWVueEZBY0EtbFV6Q2gtSXRKNGxuSkFoa1ZpbkNqdGFGUHZxVm5LS3RrVzlkT2lhajIzZzdKWTBuZlJ1cHEtbjlVbUlJeVI4a2lzeW01aDBRcVFLSmFqWExWa2RYcWYwZldxUXExZTBYM2otcXdsYVE5bTIxcU9VZjR5ZzY4S1hxek9kY0NEUDB5M1d1dk0tekwzZWNXN0hfYTZnNHh5RDBhX1d5d01vR0UwWC1Kd1ZiZk9KWm5ZYUU4?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-13T12:37:54+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "espana"
-   ],
-   "score": 5.993,
+   "score": 5.926,
    "also": []
   },
   "1221b6ac42": {
@@ -491,7 +490,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.762,
+   "score": 5.733,
    "also": [
     {
      "source_id": "techcrunch",
@@ -513,22 +512,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.751,
-   "also": []
-  },
-  "bbfc6cd9ec": {
-   "title": "El Colegio Profesional de Ópticos-Optometristas de Aragón refuerza su compromiso con la salud visual en una nueva etapa",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYlQxLWJVUUpHX3Uway1PRFNERjhkWVZjWV9LbUh5eWRacnhqdHA3ZThLNUpZRW9ua2NseUE4eWtYTTFYZWFMS0gwMXRVRU8yUnR4U0lia0NlVU9KSHQ5dFp5NVphMGpJZFlfczhWMHU0QkVVS09JV0V5THkya3hsdWpuWWs4WFdTNktPZWNlTmFMb3NFbmJFTmJLVkdETVhZQlAyYzRnMm1PemRfdmR5VTBCT0lzZWV6YXU4ONIBwgFBVV95cUxPMmVuUVhkRHJOMDZHVmtEaUNXd21udzNwTllfVUJYNmhSWFE2RXZpbFI4Umw1UXBzb0lQZHBHVmhGSzA1cEZqREMxZnVKUlE1YUJrOHZfczJpNmkza2pxbjFPN2FLbVhKUm02Q3c3U3g4WHpjS19GR1lVbEFXRE10OF9nN0ZXWEdubzR5ZDRCa01uOHNiY3k5SDU4X3B2aHhndHRNSFRXNE5ZbDVfTngxMFF5ZC02MnVTdGxiNnFTcEVFUQ?oc=5",
-   "source": "El Periódico de Aragón",
-   "source_id": "optica_es",
-   "published": "2026-12-13T04:30:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 5.692,
+   "score": 5.696,
    "also": []
   },
   "937b569d14": {
@@ -544,7 +528,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 5.684,
+   "score": 5.676,
    "also": []
   },
   "1f94438917": {
@@ -560,7 +544,22 @@
     "ia",
     "optica"
    ],
-   "score": 5.669,
+   "score": 5.665,
+   "also": []
+  },
+  "bbfc6cd9ec": {
+   "title": "El Colegio Profesional de Ópticos-Optometristas de Aragón refuerza su compromiso con la salud visual en una nueva etapa",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYlQxLWJVUUpHX3Uway1PRFNERjhkWVZjWV9LbUh5eWRacnhqdHA3ZThLNUpZRW9ua2NseUE4eWtYTTFYZWFMS0gwMXRVRU8yUnR4U0lia0NlVU9KSHQ5dFp5NVphMGpJZFlfczhWMHU0QkVVS09JV0V5THkya3hsdWpuWWs4WFdTNktPZWNlTmFMb3NFbmJFTmJLVkdETVhZQlAyYzRnMm1PemRfdmR5VTBCT0lzZWV6YXU4ONIBwgFBVV95cUxPMmVuUVhkRHJOMDZHVmtEaUNXd21udzNwTllfVUJYNmhSWFE2RXZpbFI4Umw1UXBzb0lQZHBHVmhGSzA1cEZqREMxZnVKUlE1YUJrOHZfczJpNmkza2pxbjFPN2FLbVhKUm02Q3c3U3g4WHpjS19GR1lVbEFXRE10OF9nN0ZXWEdubzR5ZDRCa01uOHNiY3k5SDU4X3B2aHhndHRNSFRXNE5ZbDVfTngxMFF5ZC02MnVTdGxiNnFTcEVFUQ?oc=5",
+   "source": "El Periódico de Aragón",
+   "source_id": "optica_es",
+   "published": "2026-12-13T04:30:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 5.651,
    "also": []
   },
   "c21639b162": {
@@ -577,7 +576,7 @@
     "tech",
     "pharma"
    ],
-   "score": 5.436,
+   "score": 5.376,
    "also": []
   },
   "1d01581bc4": {
@@ -592,7 +591,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.408,
+   "score": 5.368,
    "also": []
   },
   "f0537e09c1": {
@@ -608,7 +607,7 @@
     "optica",
     "salud"
    ],
-   "score": 5.306,
+   "score": 5.283,
    "also": []
   },
   "61f7cf8a10": {
@@ -623,7 +622,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.234,
+   "score": 5.179,
    "also": []
   },
   "207af50cfd": {
@@ -631,7 +630,7 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTk3OUZ5N0Y5SURqZHNQTndWdmRhME85aDZEdTNic3hYZkhhQ1I5R081Mld3MjVvc2xqcU0xS0VNV0trekJxS1VEanoxcDdVUHBCNjdXSXptV05ITWZ1UnNIMlRtemRtamhsWFBzcFktVFhxZnhTZFZpNHdDVkxhcnE2UE9WNFMwQ2lQbXNod0VZS2lGSU01U3A3dVluYnN6RXdNS3hueDloQXo3Vml2YXoxdG10SlJPMnF2NEoxMUxscmZWdThOZkdSSWtKYlJpQTE4ZUkzNjg?oc=5",
    "source": "Modaengafas.com",
    "source_id": "optica_es",
-   "published": "2026-12-13T16:11:56+00:00",
+   "published": "2026-12-13T16:12:27+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
@@ -639,22 +638,22 @@
     "optica",
     "salud"
    ],
-   "score": 5.205,
+   "score": 5.149,
    "also": []
   },
-  "9a9e526dbf": {
+  "0a7f7ae378": {
    "title": "Medtronic Pulled Off the Largest Spin-Off in Medtech History. Here's What Comes Next",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZDIxVkg2anBvZVZ3WG5HcDhBWURDdjh0LVlCTFNTU2dPSGFTcHJ3YnVtSEJqWVRVcUxDTmpDOUx6bFBkT0o3SzU5TFRhWVdGeEg4WGVVVEoxVllhbGdoTWVUOXNfcW9zOFM2bmVINV9uTjVKSzNPVzlCV1UxRHVHclhldjlYUGRFY0pvM3JiaDd5Tm1vQnhRUTJVWllkbi1q?oc=5",
-   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzdSNFVqdzBLVnhDRTNnTXhPYU1PWEx3OF84RjBOdV9VTGxsWGdrNExUUzZhOHVsU3FOaWtvcmZCMWljd3pXbkkyZDQ3Zm1nNmRvMGhWaGU3Z2xsZEY5YlFMUU5TUGFZNnRCQ3hBNGs5VGYtQ2gzVzd1cFljSXZKajZVdU5HeWh1RDJfamlvMnZZd1A5MXZ0bjJhODRtSEdiNHZTTFhOOTY0NFRlbThxVktkVnRFd2l1ak9LMG03alkwT2M?oc=5",
+   "source": "The Motley Fool",
    "source_id": "medtech_search",
-   "published": "2026-12-13T04:05:00+00:00",
+   "published": "2026-12-13T03:45:00+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "medtech"
    ],
-   "score": 5.088,
+   "score": 5.025,
    "also": []
   },
   "da07da298c": {
@@ -669,7 +668,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.033,
+   "score": 4.973,
    "also": []
   },
   "e87c4d3dba": {
@@ -684,7 +683,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.981,
+   "score": 4.944,
    "also": []
   },
   "768b4ada88": {
@@ -700,7 +699,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.97,
+   "score": 4.931,
    "also": []
   },
   "7ff7b54eee": {
@@ -715,7 +714,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.838,
+   "score": 4.803,
    "also": []
   },
   "2c62e5dd68": {
@@ -731,7 +730,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.83,
+   "score": 4.791,
    "also": []
   },
   "ecd1721666": {
@@ -747,22 +746,7 @@
     "ia",
     "economia"
    ],
-   "score": 4.821,
-   "also": []
-  },
-  "f618d91176": {
-   "title": "La senadora del PP que señaló a Landaluce pidió al partido \"la mayor discreción\" por su familia",
-   "url": "https://www.elconfidencial.com/espana/2026-12-13/senadora-pp-landaluce-pidio-discrepcion-familia_4483329/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-13T16:35:00+00:00",
-   "summary": "El exregidor algecireño iba a denunciar al secretario general del PP-A, Antonio Repullo, y al presidente provincial, Bruno García, por supuestas \"coacciones\", por presiones para abandonar sus cargos tras una agresión sexual",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/is0KPZ6yHEhnhEfBORgsuvFG4hs=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff0f%2Ffa0%2F32e%2Ff0ffa032e29975c68b2525b442ff7d19.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.752,
+   "score": 4.767,
    "also": []
   },
   "a46b26df5e": {
@@ -778,7 +762,39 @@
     "negocios",
     "optica"
    ],
-   "score": 4.743,
+   "score": 4.739,
+   "also": []
+  },
+  "84f45f7b92": {
+   "title": "Rematiq, an AI-driven regulatory automation software provider for medical device and life sciences firms based in Berlin and New York, secures $23M in Series A funding (Abhinaya Prabhu/Tech Funding News)",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQeWZRWExsT042aWt1TUNzYkRja2FFZ2p5NmcxQ3lsTUxjbFlsUEVTcVAwNEF4dkdDdDFWVFlmR0lxbzk5SWdMQl9nSW5wWjU0ZXViRjZYRzh4aWxIN0xZZGUtTVFpeHpqRllnWDNjUlJLTEc1UWE3VTJoZUhUSEtYb0pMbEdrZUdWN0poTXFLU2EtOFI3d3IwSTNBbDM3LWNZbUhqdGRXY1hoX0V1eWxWQzFKS21iQWZ6b3lzRDRtX3hrM25kXzZqeU9XN3Q1ZnhYZXVYSWEyWm1uamlFRmg0Y2otcWJQMjBXaXppcFNVU3ZFMFJRWGJheHpuX2lPWkNBMF9NYnZ4NllNRmdySXlhMGNHN2lCbjVfTE95X2NBQnNDOFE2M05SUmhHczZtVllfSTQ1bEtzRklYbzJ3?oc=5",
+   "source": "Intellectia AI",
+   "source_id": "medtech_search",
+   "published": "2026-12-13T07:38:06+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "ia",
+    "tech"
+   ],
+   "score": 4.714,
+   "also": []
+  },
+  "f618d91176": {
+   "title": "La senadora del PP que señaló a Landaluce pidió al partido \"la mayor discreción\" por su familia",
+   "url": "https://www.elconfidencial.com/espana/2026-12-13/senadora-pp-landaluce-pidio-discrepcion-familia_4483329/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-13T16:35:00+00:00",
+   "summary": "El exregidor algecireño iba a denunciar al secretario general del PP-A, Antonio Repullo, y al presidente provincial, Bruno García, por supuestas \"coacciones\", por presiones para abandonar sus cargos tras una agresión sexual",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/is0KPZ6yHEhnhEfBORgsuvFG4hs=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff0f%2Ffa0%2F32e%2Ff0ffa032e29975c68b2525b442ff7d19.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 4.699,
    "also": []
   },
   "70311cbe4d": {
@@ -794,7 +810,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.619,
+   "score": 4.572,
    "also": []
   },
   "cab268fc09": {
@@ -810,7 +826,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.56,
+   "score": 4.545,
    "also": []
   },
   "65d1053031": {
@@ -825,7 +841,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.545,
+   "score": 4.517,
    "also": []
   },
   "9934c9fc83": {
@@ -841,7 +857,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.469,
+   "score": 4.423,
    "also": []
   },
   "be3cd8a122": {
@@ -856,7 +872,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.423,
+   "score": 4.403,
    "also": []
   },
   "d87bf8d9c7": {
@@ -871,7 +887,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.386,
+   "score": 4.352,
    "also": []
   },
   "e248a6ca10": {
@@ -886,7 +902,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.274,
+   "score": 4.268,
    "also": []
   },
   "f6e2587af5": {
@@ -904,7 +920,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.245,
+   "score": 4.24,
    "also": []
   },
   "263110a072": {
@@ -919,7 +935,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.235,
+   "score": 4.217,
    "also": []
   },
   "4c72c07150": {
@@ -934,7 +950,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.215,
+   "score": 4.209,
    "also": []
   },
   "1092c7a737": {
@@ -949,7 +965,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.136,
+   "score": 4.114,
    "also": []
   },
   "a15d20d9b5": {
@@ -980,7 +996,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.005,
+   "score": 3.98,
    "also": []
   },
   "77edadc121": {
@@ -996,7 +1012,7 @@
     "ia",
     "negocios"
    ],
-   "score": 3.927,
+   "score": 3.909,
    "also": []
   },
   "aa31649ed8": {
@@ -1013,7 +1029,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.801,
+   "score": 3.795,
    "also": []
   },
   "fe7e9ef507": {
@@ -1028,7 +1044,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.781,
+   "score": 3.742,
    "also": []
   },
   "6ca5efebf5": {
@@ -1045,7 +1061,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.701,
+   "score": 3.697,
    "also": []
   },
   "1c81ce77e2": {
@@ -1060,7 +1076,24 @@
    "topics": [
     "espana"
    ],
-   "score": 3.7,
+   "score": 3.673,
+   "also": []
+  },
+  "e1c0fc1e63": {
+   "title": "MHRA consults on draft rules letting AI medical device makers pre-agree software updates",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFZTQTJSMk5sY0k1Z0VObzBTb2dRTEdjREJkUDhfZmJSeTFINVBHalE2bklreEh1dDkzQ1RScjM3N1M1T2EzbE5sQ1dCUFJWbXJabXcyZGhVSk9RcUxsejRiRFc3b0Viazlic2YwdlhDNkVTSkJYelhlUnlVNWRTOGRiYV9EeTRnM3dvaDdrZTUtUklTakg3MHZvdDJLaXNnUmc?oc=5",
+   "source": "News Anyway",
+   "source_id": "medtech_search",
+   "published": "2026-12-12T10:27:23+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "ia",
+    "tech"
+   ],
+   "score": 3.64,
    "also": []
   },
   "093f2a78de": {
@@ -1077,23 +1110,23 @@
     "tech",
     "marketing"
    ],
-   "score": 3.611,
+   "score": 3.609,
    "also": []
   },
-  "ef201ef32d": {
-   "title": "Salud reconoce el papel asistencial de la farmacia riojana y sus resultados en el ámbito rural",
-   "url": "https://diariofarma.com/2026/12/13/salud-reconoce-el-papel-asistencial-de-la-farmacia-riojana-y-sus-resultados-en-el-ambito-rural",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-13T17:23:43+00:00",
-   "summary": "El Gobierno de La Rioja respalda la aportación asistencial de los farmacéuticos, subrayando el impacto de las intervenciones en primaria y la continuidad del programa rural en el año 2027.",
+  "d396729b3c": {
+   "title": "Patients want a physician in the loop on AI eye diagnoses, Bulgarian survey finds",
+   "url": "https://www.ophthalmologytimes.com/view/patients-want-a-physician-in-the-loop-on-ai-eye-diagnoses-survey-finds",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-12-13T11:00:00+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/12/506521.webp",
+   "image": null,
    "topics": [
-    "negocios",
-    "pharma"
+    "ia",
+    "optica"
    ],
-   "score": 3.545,
+   "score": 3.582,
    "also": []
   },
   "1990875251": {
@@ -1109,7 +1142,23 @@
     "pharma",
     "medtech"
    ],
-   "score": 3.531,
+   "score": 3.524,
+   "also": []
+  },
+  "ef201ef32d": {
+   "title": "Salud reconoce el papel asistencial de la farmacia riojana y sus resultados en el ámbito rural",
+   "url": "https://diariofarma.com/2026/12/13/salud-reconoce-el-papel-asistencial-de-la-farmacia-riojana-y-sus-resultados-en-el-ambito-rural",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-13T17:23:43+00:00",
+   "summary": "El Gobierno de La Rioja respalda la aportación asistencial de los farmacéuticos, subrayando el impacto de las intervenciones en primaria y la continuidad del programa rural en el año 2027.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/506521.webp",
+   "topics": [
+    "negocios",
+    "pharma"
+   ],
+   "score": 3.505,
    "also": []
   },
   "7eb8ff6e30": {
@@ -1125,7 +1174,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 3.518,
+   "score": 3.482,
    "also": []
   },
   "0a41cf7043": {
@@ -1141,7 +1190,7 @@
     "optica",
     "ia"
    ],
-   "score": 3.445,
+   "score": 3.439,
    "also": []
   },
   "7eee6cdc70": {
@@ -1160,23 +1209,6 @@
    "score": 3.396,
    "also": []
   },
-  "a064f38c8d": {
-   "title": "FDA codifies new class for home retinal imaging, opening 510(k) path",
-   "url": "https://www.optometrytimes.com/view/fda-codifies-new-class-home-retinal-imaging-opening-510k-path",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-10T20:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica",
-    "pharma",
-    "medtech"
-   ],
-   "score": 3.31,
-   "also": []
-  },
   "9c89504c90": {
    "title": "La nostalgia se convierte en un filón económico para las empresas: por qué el pasado vuelve a vender",
    "url": "https://elpais.com/economia/negocios/2026-12-12/la-nostalgia-se-convierte-en-un-filon-economico-para-las-empresas-por-que-el-pasado-vuelve-a-vender.html",
@@ -1189,7 +1221,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.226,
+   "score": 3.211,
    "also": []
   },
   "327caa99c8": {
@@ -1204,7 +1236,7 @@
    "topics": [
     "tech"
    ],
-   "score": 3.073,
+   "score": 3.042,
    "also": []
   },
   "f24a41917b": {
@@ -1220,7 +1252,7 @@
     "medtech",
     "tech"
    ],
-   "score": 2.916,
+   "score": 2.91,
    "also": []
   },
   "8c9018dfbc": {
@@ -1235,7 +1267,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.9,
+   "score": 2.89,
    "also": []
   },
   "36baed77a7": {
@@ -1250,7 +1282,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.885,
+   "score": 2.854,
    "also": []
   },
   "0254920358": {
@@ -1265,22 +1297,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.839,
-   "also": []
-  },
-  "1151359d50": {
-   "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-13T17:34:47+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.812,
+   "score": 2.81,
    "also": []
   },
   "532f72285a": {
@@ -1297,7 +1314,22 @@
     "tech",
     "marketing"
    ],
-   "score": 2.8,
+   "score": 2.799,
+   "also": []
+  },
+  "1151359d50": {
+   "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-13T17:34:47+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 2.78,
    "also": []
   },
   "45209ff6c7": {
@@ -1313,22 +1345,7 @@
     "optica",
     "medtech"
    ],
-   "score": 2.762,
-   "also": []
-  },
-  "48db1826c2": {
-   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-13T15:59:45+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.702,
+   "score": 2.758,
    "also": []
   },
   "7133779a92": {
@@ -1343,37 +1360,22 @@
    "topics": [
     "tech"
    ],
-   "score": 2.694,
+   "score": 2.672,
    "also": []
   },
-  "36b95a8253": {
-   "title": "El «efecto Wrapped»: así resumen las marcas su 2026",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/efecto-wrapped-marcas-resumen-2026-spotify",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-13T15:00:00+00:00",
-   "summary": "Las marcas aprovechan el cierre del año para convertir sus productos y universos creativos en protagonistas de \"recaps\" al más puro estilo Spotify. La entrada El «efecto Wrapped»: así resumen las marcas su 2026 se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 2.637,
-   "also": []
-  },
-  "c451b32655": {
-   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+  "48db1826c2": {
+   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
    "source": "Reuters",
    "source_id": "reuters",
-   "published": "2026-12-13T14:57:00+00:00",
+   "published": "2026-12-13T15:59:45+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "economia"
    ],
-   "score": 2.634,
+   "score": 2.672,
    "also": []
   },
   "12e5e59699": {
@@ -1389,7 +1391,37 @@
     "ia",
     "medtech"
    ],
-   "score": 2.632,
+   "score": 2.629,
+   "also": []
+  },
+  "36b95a8253": {
+   "title": "El «efecto Wrapped»: así resumen las marcas su 2026",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/efecto-wrapped-marcas-resumen-2026-spotify",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-13T15:00:00+00:00",
+   "summary": "Las marcas aprovechan el cierre del año para convertir sus productos y universos creativos en protagonistas de \"recaps\" al más puro estilo Spotify. La entrada El «efecto Wrapped»: así resumen las marcas su 2026 se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 2.609,
+   "also": []
+  },
+  "c451b32655": {
+   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-13T14:57:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 2.606,
    "also": []
   },
   "921c7f1505": {
@@ -1404,22 +1436,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.617,
-   "also": []
-  },
-  "31a71f6312": {
-   "title": "La hija del presidente de Samsung ficha por Google como experta en datos y comienza a trabajar en EEUU",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYm9scjZnemJGX2UzZWtsb0gyZmstR051bnFkLS1iRHVxUVdMYmhTUDl2c3luaWxubl9oUDVvejdvUUdWa2NTSVlLM1JJa1BaLUFSNXJRRnNsNWhFYXlFR29oRC0tZ2VZMjhxU2lRVEo2S2pKcTRqMDNwYjZnd2ZJNXo2cHRKRkEyV0pQMWZVNzZ5WmlPOUVWQmZJeVZIRjJLNl9TNU50SmNEcnpCOU5uamxRSjlSem1IUzk0Tmp2dkpQY0JGYWNVV2xBazBhMzVZOWRzWF95REVHSkhOeHVOUHZYMVlRNjBHMVNWRmotX0N0Ulk3MHcxNWNsRHl3N28?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-13T05:00:46+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 2.583,
+   "score": 2.59,
    "also": []
   },
   "08060ba4fc": {
@@ -1434,7 +1451,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.467,
+   "score": 2.443,
    "also": []
   },
   "5f343931a4": {
@@ -1449,7 +1466,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.463,
+   "score": 2.439,
    "also": []
   },
   "884108dc73": {
@@ -1464,7 +1481,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.411,
+   "score": 2.388,
    "also": []
   },
   "cd4b755188": {
@@ -1484,19 +1501,19 @@
    "score": 2.331,
    "also": []
   },
-  "fe86bc5f5b": {
-   "title": "Portada Resultados de la Busqueda Noticias",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2h4Y1ZGZ2w4ZWdhWlJEQWFUa2RZeERrSm1Ld182andKSjdwT3JsbExIMjlfdG8ycmh6VmwxN090WDd5cGFQS3hGWW9PcTlDTnhuVlFaTU8xR0t3MkVObEpYSS1zUU03OHlzZ2hhTU1UZGRJaHBzdHBNTkdLcVgzSHpmN3JRRUkwQjJOMkVNMW5Hc1MtdGdDMW13dWV5bmRhbndSN0xLc0g4SGdHd3BrNmtJNzFTQQ?oc=5",
+  "32e30ea37d": {
+   "title": "Resultados de eeuu",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2ZiX2xDVEVZN25oWHlFMVJ2eUZjZWFVWUc4ejIxOWM0QmtCT3BXcmpXNGY1QzdEOG94ZGdyWHlmS2RjLUR2bjhnMWpSUnFWNDh2U2V0TTlVYXV3TUh2YnJZYXdWMDd5dENYODBkR3hTMWloc1ZNSWFkdkpVZFZ4UThMSzFJNWRKbXZ0TVhZcGx6ZWE2VGRBVXZUWG5GLVNPMHlhRjFBOA?oc=5",
    "source": "elEconomista",
    "source_id": "eleconomista",
-   "published": "2026-12-13T03:53:32+00:00",
+   "published": "2026-12-13T03:53:54+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "negocios"
    ],
-   "score": 2.325,
+   "score": 2.309,
    "also": []
   },
   "e4a580e1e2": {
@@ -1511,7 +1528,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.24,
+   "score": 2.222,
    "also": []
   },
   "25a40e6891": {
@@ -1526,7 +1543,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.156,
+   "score": 2.14,
    "also": []
   },
   "7aeb67ee3b": {
@@ -1541,7 +1558,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.029,
+   "score": 1.028,
    "also": []
   },
   "5ff689c974": {
@@ -1557,7 +1574,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.941,
+   "score": 1.937,
    "also": []
   },
   "372c3c6c8d": {
@@ -1619,7 +1636,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 83,
+   "count": 84,
    "ok": true,
    "errors": []
   },
@@ -1733,7 +1750,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 55,
+   "count": 56,
    "ok": true,
    "errors": []
   },
@@ -1788,12 +1805,10 @@
   {
    "id": "elglobal",
    "name": "El Global",
-   "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "https://elglobal.es/feed/: URLError: <urlopen error timed out>"
-   ]
+   "via": "rss",
+   "count": 10,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "pharmaphorum",
@@ -1855,7 +1870,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 83,
+   "count": 84,
    "ok": true,
    "errors": []
   },
