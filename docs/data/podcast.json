@@ -3,10 +3,10 @@
   {
    "date": "2026-12-13",
    "file": "2026-12-13.mp3",
-   "title": "La Mañana: Actualidad farmacéutica, tecnológica y de inteligencia artificial",
-   "duration": 457,
-   "bytes": 3654301,
-   "published": "2026-12-13T20:28:57.953390+00:00",
+   "title": "La Mañana: Debate sobre seguridad en IA, avances en genéricos y salud",
+   "duration": 586,
+   "bytes": 4686101,
+   "published": "2026-12-13T22:25:38.686245+00:00",
    "topics": [
     "optica",
     "pharma",
@@ -29,16 +29,16 @@
     "768b4ada88",
     "f6e2587af5",
     "602f3ea3b0",
-    "473571cba7",
     "2f46df91b6",
+    "1f94438917",
     "a15d20d9b5",
     "093f2a78de",
-    "7aeb67ee3b"
+    "f406889c14"
    ],
    "story_items": [
     {
      "id": "bbfc6cd9ec",
-     "relevance": 48,
+     "relevance": 49,
      "title": "El Colegio Profesional de Ópticos-Optometristas de Aragón refuerza su compromiso con la salud visual en una nueva etapa",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYlQxLWJVUUpHX3Uway1PRFNERjhkWVZjWV9LbUh5eWRacnhqdHA3ZThLNUpZRW9ua2NseUE4eWtYTTFYZWFMS0gwMXRVRU8yUnR4U0lia0NlVU9KSHQ5dFp5NVphMGpJZFlfczhWMHU0QkVVS09JV0V5THkya3hsdWpuWWs4WFdTNktPZWNlTmFMb3NFbmJFTmJLVkdETVhZQlAyYzRnMm1PemRfdmR5VTBCT0lzZWV6YXU4ONIBwgFBVV95cUxPMmVuUVhkRHJOMDZHVmtEaUNXd21udzNwTllfVUJYNmhSWFE2RXZpbFI4Umw1UXBzb0lQZHBHVmhGSzA1cEZqREMxZnVKUlE1YUJrOHZfczJpNmkza2pxbjFPN2FLbVhKUm02Q3c3U3g4WHpjS19GR1lVbEFXRE10OF9nN0ZXWEdubzR5ZDRCa01uOHNiY3k5SDU4X3B2aHhndHRNSFRXNE5ZbDVfTngxMFF5ZC02MnVTdGxiNnFTcEVFUQ?oc=5",
      "source": "El Periódico de Aragón",
@@ -49,7 +49,7 @@
      "topics": [
       "optica"
      ],
-     "score": 5.651,
+     "score": 5.483,
      "also": []
     },
     {
@@ -65,7 +65,7 @@
      "topics": [
       "pharma"
      ],
-     "score": 6.506,
+     "score": 6.202,
      "also": []
     },
     {
@@ -82,12 +82,12 @@
       "pharma",
       "salud"
      ],
-     "score": 5.926,
+     "score": 5.655,
      "also": []
     },
     {
      "id": "937b569d14",
-     "relevance": 48,
+     "relevance": 50,
      "title": "Stryker wins FDA clearance for intravascular lithotripsy system",
      "url": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
      "source": "MedTech Dive",
@@ -99,7 +99,7 @@
       "medtech",
       "pharma"
      ],
-     "score": 5.676,
+     "score": 5.646,
      "also": []
     },
     {
@@ -116,12 +116,12 @@
       "ia",
       "marketing"
      ],
-     "score": 4.931,
+     "score": 4.774,
      "also": []
     },
     {
      "id": "f6e2587af5",
-     "relevance": 36,
+     "relevance": 37,
      "title": "AI Will Reshape Healthcare Work, Yet The US Will Still Need More Workers",
      "url": "https://www.forrester.com/blogs/ai-will-reshape-healthcare-work-yet-the-us-will-still-need-more-workers/",
      "source": "Forrester",
@@ -135,7 +135,7 @@
       "tech",
       "marketing"
      ],
-     "score": 4.24,
+     "score": 4.221,
      "also": []
     },
     {
@@ -151,28 +151,12 @@
      "topics": [
       "ia"
      ],
-     "score": 11.861,
-     "also": []
-    },
-    {
-     "id": "473571cba7",
-     "relevance": 66,
-     "title": "AI Weekly: Nvidia's bruising week, encryption warnings in the spotlight",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA1aWlfTHBOUUVBVXg1Y2RNZXRGMHA1Z2kybE9wSHlsc244YUFYcEdYNG91bkVCWWpXbV9RWVAwZl94ODhy?oc=5",
-     "source": "Reuters",
-     "source_id": "reuters",
-     "published": "2026-12-13T14:51:36+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "ia"
-     ],
-     "score": 7.802,
+     "score": 11.275,
      "also": []
     },
     {
      "id": "2f46df91b6",
-     "relevance": 63,
+     "relevance": 65,
      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
      "source": "TechCrunch",
@@ -183,12 +167,29 @@
      "topics": [
       "ia"
      ],
-     "score": 7.474,
+     "score": 7.332,
+     "also": []
+    },
+    {
+     "id": "1f94438917",
+     "relevance": 50,
+     "title": "Two Blind Brothers Partner With OpenAI, Highlighting How AI Innovation Furthers Their Mission to Cure Blindness",
+     "url": "http://www.visionmonday.com/business/article/two-blind-brothers-partner-with-openai-highlighting-how-ai-innovation-furthers-their-mission-to-cure-blindness/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-11T05:21:00+00:00",
+     "summary": "SHELTON, Conn.— Two Blind Brothers , the 501c3 nonprofit organization founded by brothers Bradford and Bryan Manning, is expanding its mission through a new partnership with OpenAI, the organization announced.",
+     "image": null,
+     "topics": [
+      "ia",
+      "optica"
+     ],
+     "score": 5.649,
      "also": []
     },
     {
      "id": "a15d20d9b5",
-     "relevance": 34,
+     "relevance": 36,
      "title": "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHhySlR6akZuUnozQU5tZ0gyNkVsR20wOWFZTTZlbzFBVExHQ2FpT25WaVMzRmlmclJIME5tcldBbnZQdUJrYjNoWlI2dlFfUTFGTzZiMVdpMjNXX3JuTXh2dFRBTWt6cGdBXzU5ZnJPRV91VnBQSzlubUtpRkdUVFNuRzlnZXhmTkdlSWRDYVNkWTRFeVBVTTJCbHNtNllKX0w5UFpyM3laVVcyWHkzRGE1aDhtemZfWUhuM285VlBMZnZzYjRadjVTZ2xpVlVnVklLeA?oc=5",
      "source": "Gartner",
@@ -200,12 +201,12 @@
       "ia",
       "tech"
      ],
-     "score": 4.055,
+     "score": 4.054,
      "also": []
     },
     {
      "id": "093f2a78de",
-     "relevance": 30,
+     "relevance": 32,
      "title": "Predictions 2027: The Risks That B2B Providers May Miss As AI Reshapes Buying",
      "url": "https://www.forrester.com/blogs/predictions-2027-the-risks-that-b2b-providers-may-miss-as-ai-reshapes-buying/",
      "source": "Forrester",
@@ -218,119 +219,219 @@
       "tech",
       "marketing"
      ],
-     "score": 3.609,
+     "score": 3.603,
      "also": []
     },
     {
-     "id": "7aeb67ee3b",
+     "id": "f406889c14",
      "relevance": 9,
-     "title": "APAC Kiosks Encroach on North America/Mexico",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzMtYksyR1FZSE8wbTBxUDNhMjRyQzh3NDlBUnR2SXVTejk1VEJZVWQ0Ql9XQVdiRzVnRUZLbWVBcXgyRTdPSVNjdUxHcnA4SWFsZkdHMDhXZ1VUWlhCaHd0aHptR1E0V25jb1BCWXROVDRzVURPdkN6N0Rxb3VadmtZTTdldw?oc=5",
-     "source": "Euromonitor",
-     "source_id": "euromonitor",
-     "published": "2026-12-11T04:01:30+00:00",
-     "summary": "",
-     "image": null,
+     "title": "Global CHC Growth Shows Slight MAT Q3 Improvement",
+     "url": "https://nicholashallcompany.wordpress.com/2026/12/07/global-chc-growth-shows-slight-mat-q3-improvement/",
+     "source": "Nicholas Hall",
+     "source_id": "nicholashall",
+     "published": "2026-12-07T10:42:42+00:00",
+     "summary": "The MAT Q3 2026 update from DB6 shows the global store retail market improved in the 12 months to end-September 2026, advancing by 1.9% (vs +1.6% MAT Q2 2026) in value terms (all date at MSP). Europe (+2.7%) held its growth and position as the fastest-growing major region. Western Europe advanced (+2.3%) thanks to mid […]",
+     "image": "https://1.gravatar.com/avatar/7a63ca6d19dc5f755f1ff0087d8b42384951a1e94b57dc962c06d84fc80e6559?s=96&d=identicon&r=G",
      "topics": [
-      "marketing"
+      "pharma"
      ],
-     "score": 1.028,
+     "score": 1.0,
      "also": []
     }
    ],
-   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diariofarma, El Periódico de Aragón, Euromonitor, Forrester, Gartner, Marketing Directo, MedTech Dive, Reuters, TechCrunch. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diariofarma, El Periódico de Aragón, Forrester, Gartner, Marketing Directo, MedTech Dive, Nicholas Hall, TechCrunch, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
    "transcript": [
     {
      "speaker": "Lucía",
-     "text": "Buenos días, hoy es domingo trece de diciembre de dos mil veintiséis. Comenzamos con la actualidad en óptica y optometría. Según publica El Periódico de Aragón, el Colegio Profesional de Ópticos-Optometristas de Aragón ha reforzado su compromiso con la salud visual al iniciar una nueva etapa en la entidad."
+     "text": "Buenos días, hoy es domingo, trece de diciembre de dos mil veintiséis, y comienza La Mañana."
     },
     {
      "speaker": "Álex",
-     "text": "Pasamos a la industria farmacéutica. Según informa Diariofarma, la Administración de Alimentos y Medicamentos de Estados Unidos, la FDA, ha publicado veintinueve guías específicas por producto para acelerar el desarrollo de medicamentos genéricos. De este conjunto, veinticuatro documentos corresponden a fármacos que actualmente no tienen versiones genéricas aprobadas."
+     "text": "Comenzamos en Aragón, donde, según publica El Periódico de Aragón, el Colegio Profesional de Ópticos-Optometristas refuerza su compromiso con la salud visual al iniciar una nueva etapa."
     },
     {
      "speaker": "Lucía",
-     "text": "Entre las nuevas guías destaca la primera píldora agonista oral del receptor GLP-1 de toma única diaria aprobada para el control del peso, así como la primera terapia para la fibrosis pulmonar idiopática en más de una década y el primer inhibidor oral de tirosina quinasa para cáncer de pulmón no de células pequeñas con mutación HER2."
+     "text": "El medio no aporta más detalles sobre las medidas concretas de esta etapa, por lo que pasamos directamente al sector farmacéutico internacional."
     },
     {
      "speaker": "Álex",
-     "text": "Diariofarma añade que la FDA ha lanzado diecisiete borradores revisados para medicamentos peptídicos como semaglutida, tirzepatida y liraglutida. Estas directrices abordan vías regulatorias, pruebas de inmunidad innata, umbrales de impurezas y actividad biológica. Además, en dos mil veintiséis se dieron por finalizadas orientaciones generales sobre estudios de bioequivalencia farmacocinética y enfoques estadísticos."
+     "text": "En Estados Unidos, la Administración de Alimentos y Medicamentos, la FDA, ha publicado veintinueve guías específicas por producto para acelerar el desarrollo de medicamentos genéricos y aumentar la competencia."
     },
     {
      "speaker": "Lucía",
-     "text": "En política farmacéutica nacional, la consejera de Sanidad de la Comunidad de Madrid, Fátima Matute, propone integrar la farmacia comunitaria en la estructura asistencial del Sistema Nacional de Salud. Según recoge Diariofarma, Matute defiende reformar la Ley del Medicamento, que acumuló cuatrocientas alegaciones y una enmienda a la totalidad antes de decaer."
+     "text": "Según recoge Diariofarma, veinticuatro de estos documentos abordan fármacos sin versiones genéricas aprobadas en la actualidad. Entre ellos figura la primera píldora oral agonista del receptor GLP-1 de toma diaria aprobada para control de peso."
     },
     {
      "speaker": "Álex",
-     "text": "La consejera ha planteado cambiar el modelo de compra pública para abandonar la adquisición basada solo en volumen y precio. Defiende la compra por valor y resultados en salud con riesgo compartido, lo que permitiría que un fármaco financiado tras la aprobación de la Agencia Europea del Medicamento llegue de inmediato al paciente, aunque no se haya cerrado su precio definitivo."
+     "text": "Las orientaciones también cubren la primera terapia para fibrosis pulmonar idiopática autorizada en más de una década, con mecanismo selectivo de PDE4B, y el primer inhibidor oral de tirosina quinasa para cáncer de pulmón no microcítico con mutación HER2."
     },
     {
      "speaker": "Lucía",
-     "text": "En el sector de tecnología médica, según informa MedTech Dive, la compañía Stryker ha obtenido la autorización 510(k) de la FDA para su sistema de litotricia intravascular. Esta aprobación le otorgará más opciones para tratar lesiones calcificadas en enfermedades arteriales."
+     "text": "Además, la FDA difundió diecisiete borradores revisados para péptidos como semaglutida, tirzepatida y liraglutida, dirigidos a solicitudes abreviadas para obesidad, diabetes tipo dos y osteoporosis, detallando pruebas inmunitarias, umbrales de impureza y actividad biológica."
     },
     {
      "speaker": "Álex",
-     "text": "En el ámbito del marketing y la publicidad, un estudio en Estados Unidos elaborado por TechEquity y What We Will sobre trescientos setenta y tres trabajadores tecnológicos señala que la inteligencia artificial está generando un mayor estrés laboral. Según publica Marketing Directo, el cincuenta y nueve por ciento de los empleados afirma que su carga de trabajo ha aumentado tras la llegada de esta tecnología."
+     "text": "Diariofarma añade que en dos mil veintiséis la agencia finalizó directrices generales de bioequivalencia: dos documentos el veintiocho de mayo sobre farmacocinética y enfoques estadísticos, y otro el diecisiete de marzo sobre caracterización."
     },
     {
      "speaker": "Lucía",
-     "text": "El análisis añade que el setenta y un por ciento de los profesionales declara que los plazos de los proyectos se han reducido drásticamente y el setenta y ocho por ciento asegura que la inteligencia artificial ha elevado sus niveles de estrés. Además, el cuarenta y ocho por ciento teme que la herramienta acabe realizando sus tareas, y el cincuenta y cuatro por ciento admite sentirse presionado por su empresa para utilizarla."
+     "text": "En la sanidad española, la consejera de Sanidad de la Comunidad de Madrid, Fátima Matute, intervino en un desayuno informativo organizado por Europa Press, del que se hace eco Diariofarma."
     },
     {
      "speaker": "Álex",
-     "text": "Siguiendo con análisis del sector, una previsión de la consultora Forrester indica que la inteligencia artificial generativa transformará el trabajo sanitario en Estados Unidos. El informe proyecta que el empleo en el sector pasará de veintidós coma tres millones de puestos en dos mil veinticinco a veintitrés coma ocho millones en dos mil treinta y uno."
+     "text": "Matute defendió reformar la Ley del Medicamento y la contratación pública para incorporar fármacos al Sistema Nacional de Salud desde su autorización europea, garantizando equidad territorial independientemente del lugar de residencia del paciente."
     },
     {
      "speaker": "Lucía",
-     "text": "La consultora Forrester detalla que la proporción de trabajos influidos por la inteligencia artificial generativa pasará del cuatro por ciento al treinta por ciento. Los auxiliares clínicos crecerán más de un tres por ciento anual con solo un cero coma tres por ciento de puestos desplazados, mientras que las tareas administrativas, de gestión de solicitudes y atención al cliente sufrirán los mayores descensos."
+     "text": "Puso como ejemplo a personas con cáncer de mama metastásico o ataxia de Friedreich. Abogó por compras por valor, por resultados y con riesgo compartido, sustituyendo criterios basados exclusivamente en volumen y precio."
     },
     {
      "speaker": "Álex",
-     "text": "Entramos en la inteligencia artificial con el estudio más relevante del día. Según publica TechCrunch, Anthropic ha publicado los resultados de una encuesta a cuatrocientas noventa mil setenta y cuatro personas usuarias de Claude y Claude Code en ciento ochenta países. La propia compañía matiza que la muestra no es representativa de la población general, ya que solo incluye a usuarios de sus plataformas que dedicaron quince minutos a responder."
+     "text": "La consejera pidió cambiar indicadores tradicionales como ocupación o cirugías por resultados en salud y prevención, y cifró en doscientos sesenta y un millones de euros el ahorro madrileño en dos mil veintiséis mediante compras centralizadas."
     },
     {
      "speaker": "Lucía",
-     "text": "La petición principal dirigida a Anthropic es el desarrollo más seguro de la inteligencia artificial, solicitado por el treinta y dos por ciento de los encuestados. Le sigue la mejora del acceso a la tecnología, mencionada por el veintisiete por ciento. Anthropic señala que en los países con mayor nivel de riqueza las peticiones de seguridad son más altas, mientras que en países de menor renta preocupa más el alto coste económico."
+     "text": "En el ámbito de la tecnología sanitaria, MedTech Dive informa de que Stryker ha conseguido la autorización cinco diez k de la FDA para su sistema de litotricia intravascular."
     },
     {
      "speaker": "Álex",
-     "text": "TechCrunch resalta también las diferencias geográficas sobre el ritmo de desarrollo. En América del Norte, un cinco coma nueve por ciento prefiere ralentizar o pausar el avance de la inteligencia artificial, frente a un cuatro por ciento que pide acelerarlo. En Asia Oriental, solo un dos coma tres por ciento apoya frenar el desarrollo, mientras que un ocho por ciento desea acelerarlo."
+     "text": "Esta autorización regulatoria otorgará a la compañía más opciones técnicas para tratar lesiones calcificadas en patologías arteriales."
     },
     {
      "speaker": "Lucía",
-     "text": "Respecto al impacto económico, los encuestados valoran de forma positiva el efecto en sus propias vidas, pero describen en más del ochenta por ciento de los casos un impacto negativo en las personas de su entorno. Las profesiones manuales y de servicios perciben mayores beneficios netos, con un setenta y nueve por ciento a favor, mientras que entre los profesionales del software y las tecnologías de la información el beneficio neto cae al cinco por ciento."
+     "text": "Pasamos al entorno laboral y la tecnología. Según un estudio estadounidense de TechEquity y What We Will sobre trescientos setenta y tres trabajadores tecnológicos, recogido por Marketing Directo, la inteligencia artificial no reduce la carga de trabajo."
     },
     {
      "speaker": "Álex",
-     "text": "También en el ámbito de la inteligencia artificial, según adelanta la agencia Reuters en su boletín semanal, la actualidad queda marcada por una semana difícil en bolsa para la compañía Nvidia y por las advertencias de seguridad sobre el cifrado de datos."
+     "text": "El sesenta y cuatro por ciento de los empleados señala que la inteligencia artificial ha transformado sus tareas, pero el cincuenta y nueve por ciento afirma que ha aumentado su volumen de trabajo, y un doce por ciento dice que creció considerablemente."
     },
     {
      "speaker": "Lucía",
-     "text": "Seguimos en este sector porque, según publica TechCrunch, dos antiguos empleados de seguridad de Anthropic y OpenAI, Gavin Weinberg y Jasmine Wang, se han incorporado a la organización sin ánimo de lucro Encode. Su objetivo es impulsar legislación que obligue a los laboratorios de inteligencia artificial a cumplir límites de seguridad en el desarrollo de estas tecnologías."
+     "text": "Solo un doce por ciento vio reducida su carga. Los empleados destacan que la herramienta no opera sola y exige supervisión humana. Además, el setenta y ocho por ciento asegura que ha disparado sus niveles de estrés."
     },
     {
      "speaker": "Álex",
-     "text": "Encode copatrocina en California el proyecto de ley SB 27, denominado Ley para Mantener el Control Humano de la IA. La propuesta busca permitir al estado limitar el cómputo utilizado en la investigación de modelos frontera y en la automejora recursiva, además de fijar periodos de espera obligatorios tras modificar los pesos de un modelo antes de seguir avanzando."
+     "text": "El setenta y uno por ciento constata que los plazos de entrega se han reducido drásticamente. Además, el setenta y seis por ciento teme por el futuro del sector y el cincuenta y cuatro por ciento se siente presionado para usar estas herramientas."
     },
     {
      "speaker": "Lucía",
-     "text": "Gavin Weinberg explicó que cuando entró en Anthropic en febrero, el modelo Claude dirigía cerca del uno por ciento de su investigación y desarrollo, mientras que en agosto esa cifra ya alcanzaba el veintiséis por ciento. Tanto Weinberg como Wang denuncian que las presiones comerciales están relegando los compromisos de seguridad dentro de estas grandes corporaciones."
+     "text": "Siguiendo con el mercado laboral, la consultora Forrester ha publicado una previsión sobre el impacto de la inteligencia artificial generativa en la sanidad de Estados Unidos entre dos mil veinticinco y dos mil treinta y uno."
     },
     {
      "speaker": "Álex",
-     "text": "En el bloque de análisis de mercado, un informe de la consultora Gartner revela que el treinta y cinco por ciento de las organizaciones se mantienen estancadas en la fase de prueba piloto de proyectos de inteligencia artificial, sin conseguir implantarlos a mayor escala."
+     "text": "Forrester proyecta que el empleo del sector crecerá de veintidós con tres millones de puestos a veintitrés con ocho millones, aunque los empleos influidos por esta tecnología aumentarán del cuatro al treinta por ciento."
     },
     {
      "speaker": "Lucía",
-     "text": "Por su parte, una previsión de la consultora Forrester para dos mil veintisiete advierte sobre los cambios en las compras entre empresas debido a la inteligencia artificial. Forrester proyecta que los agentes de inteligencia artificial influirán en el setenta y cinco por ciento de las compras corporativas, lo que obliga a los proveedores a optimizar la información que procesan estos sistemas."
+     "text": "Según el análisis, los asistentes clínicos crecerán más de un tres por ciento anual, con solo un cero con tres por ciento de puestos desplazados, mientras que administración, reclamaciones y atención al cliente sufrirán los mayores descensos."
     },
     {
      "speaker": "Álex",
-     "text": "El análisis de Forrester señala que los compradores corporativos verificarán minuciosamente las promesas de los proveedores sobre capacidades, tiempos de implantación y resultados. La consultora recomienda crear arquitecturas de prueba para respaldar los datos y concentrar la intervención humana en evaluar el encaje de la solución y la tolerancia al riesgo."
+     "text": "Forrester recomienda rediseñar los flujos de trabajo antes de automatizar, definir responsables en cada paso, usar su matriz de valor para medir resultados y formar al personal en la supervisión de agentes inteligentes."
     },
     {
      "speaker": "Lucía",
-     "text": "Para terminar el repaso de análisis de mercado, una previsión de la consultora Euromonitor señala que los quioscos interactivos de la región de Asia-Pacífico están ganando presencia en los mercados de América del Norte y México. Así concluimos la información de hoy en La Mañana, gracias por escucharnos."
+     "text": "Entramos ahora en el tema de mayor relieve de la jornada. TechCrunch desglosa los resultados de una macroencuesta realizada por Anthropic a casi medio millón de usuarios de Claude y Claude Code en ciento ochenta países."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Anthropic describe el proyecto como el mayor estudio cualitativo realizado hasta ahora, aunque reconoce que no es representativo de la población general: se limitó a su propia base de usuarios mediante entrevistas voluntarias de quince minutos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La propia empresa admite un sesgo de autoselección, ya que las personas con experiencias positivas o posturas más firmes tenían mayor predisposición a participar. Aun así, la petición mayoritaria fue clara: desarrollar inteligencia artificial de manera más segura."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Un treinta y dos por ciento de los encuestados pidió priorizar la seguridad, por delante de abaratar o mejorar el acceso a los modelos, que reunió un veintisiete por ciento de las respuestas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "TechCrunch subraya que las prioridades cambian según el nivel económico del país: a mayor riqueza nacional, mayor es la demanda de seguridad; en países de menores ingresos, la queja dominante es el coste del servicio."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También existen marcadas diferencias geográficas sobre el ritmo de desarrollo. En Norteamérica, el cinco con nueve por ciento pide pausar o ralentizar el avance, frente al cuatro por ciento que prefiere acelerarlo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por el contrario, en Asia Oriental solo un dos con tres por ciento apoya frenar el desarrollo, mientras que un ocho por ciento pide acelerarlo. Moderar la frontera sigue siendo una tesis recurrente del director ejecutivo de Anthropic, Dario Amodei."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el terreno económico, los participantes valoran de forma positiva el impacto de la herramienta en sus vidas particulares, pero más del ochenta por ciento describe como negativos los efectos en su entorno."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por profesiones, en puestos manuales y de servicios la percepción de beneficio neto supera en un setenta y nueve por ciento a la de perjuicio, mientras que entre ingenieros de software e informáticos esa ventaja se reduce a solo un cinco por ciento."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Vinculado a este debate, dos antiguos empleados del área de seguridad de OpenAI y Anthropic han decidido dar el salto a la esfera legislativa, según informa también TechCrunch."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Se trata de Gavin Weinberg, procedente de Anthropic, y Jasmine Wang, despedida de OpenAI en circunstancias que califica de sospechosas. Ambos se han incorporado a la organización Encode para asesorar técnicamente a los legisladores."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Ambos sostienen que las empresas están inmersas en una carrera comercial y no pueden autorregularse. Weinberg reveló que cuando entró en Anthropic en febrero, Claude lideraba el uno por ciento de su investigación interna, y en agosto la cifra alcanzó el veintiséis por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Encode, que ya copatrocinó la ley SB cincuenta y tres en California y apoyó la ley RAISE en Nueva York, promueve ahora el proyecto SB veintisiete en California, denominado Ley para Mantener el Control Humano de la Inteligencia Artificial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esa propuesta permitiría limitar la capacidad de cómputo utilizada en modelos frontera y automejora recursiva, e impondría un periodo de espera obligatorio tras modificar los parámetros internos del modelo antes de usarlo para nuevo desarrollo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En aplicaciones prácticas de inclusión, la organización sin ánimo de lucro Two Blind Brothers se ha asociado con OpenAI, según publica Vision Monday."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La campaña arrancó en septiembre en redes sociales y televisión nacional estadounidense durante la final del Abierto de Tenis y partidos de fútbol americano. Sus fundadores, diagnosticados de la enfermedad de Stargardt, muestran cómo ChatGPT describe su entorno."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los hermanos Manning emplean la herramienta para leer menús, formularios y hojas de cálculo, además de orientarse en aeropuertos, mientras impulsan su programa de mentoría Thrive Blind y mantienen su línea de gafas con L'Amy America."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasando al análisis de adopción corporativa, un informe de la consultora Gartner señala que el treinta y cinco por ciento de las organizaciones continúan atrapadas en la fase de proyectos piloto de inteligencia artificial."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Es una estimación directa de la firma analista que constata las barreras para trasladar las pruebas preliminares a operaciones consolidadas en el tejido empresarial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por su parte, un análisis prospectivo de Forrester hacia dos mil veintisiete advierte a los proveedores de servicios entre empresas de los riesgos de la compra automatizada."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Forrester proyecta que los agentes inteligentes influirán en el setenta y cinco por ciento de las compras corporativas, lo que podría dejar fuera a muchos proveedores antes incluso de detectar la oportunidad comercial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La consultora aconseja trabajar la optimización para motores de respuesta y diseñar una arquitectura de evidencias sólidas para sostener las promesas comerciales sobre rendimiento y resultados cuando sean examinadas por compradores independientes."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Terminamos con el mercado de productos de autocuidado de la salud. Un análisis de la consultora Nicholas Hall sobre su base de datos DB6 muestra una ligera mejora en el tercer trimestre móvil de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El comercio minorista tradicional creció un uno con nueve por ciento en valor, frente al uno con seis del trimestre anterior. Europa fue la región más dinámica con un dos con siete por ciento, impulsada por avances moderados en España y Reino Unido."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En cambio, América cayó un cero con cuatro por ciento, con un descenso del dos con tres en Estados Unidos, compensado en parte por Brasil con un cinco con dos. El comercio electrónico global avanzó un once con uno por ciento."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Así concluye nuestro repaso informativo de hoy; gracias por escucharnos y que tengan un excelente domingo."
     }
    ]
   }

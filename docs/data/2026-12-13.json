@@ -1,10 +1,10 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T20:25:56.509327+00:00",
+ "generated_at": "2026-12-13T22:21:16.694285+00:00",
  "stats": {
-  "fetched": 1869,
-  "fresh": 593,
-  "stories": 474,
+  "fetched": 1861,
+  "fresh": 587,
+  "stories": 473,
   "selected": 89
  },
  "brief": null,
@@ -18,14 +18,14 @@
     "602f3ea3b0",
     "337ac6c0a8",
     "138807c72a",
-    "473571cba7",
     "2f46df91b6",
     "658a384d04",
     "9c4fee26b1",
     "66d81540ab",
+    "ebd8d0b6ef",
     "2a6e996be2",
     "aaab09f005",
-    "ae3d0e498e",
+    "40b5dc4f18",
     "487ab644c3",
     "dff59508b1",
     "937b569d14",
@@ -40,7 +40,6 @@
     "602f3ea3b0",
     "2f46df91b6",
     "ebd8d0b6ef",
-    "473571cba7",
     "1f94438917",
     "be3cd8a122",
     "1221b6ac42",
@@ -51,6 +50,7 @@
     "aa31649ed8",
     "6ca5efebf5",
     "093f2a78de",
+    "84f45f7b92",
     "ecd1721666"
    ]
   },
@@ -62,15 +62,15 @@
     "1092c7a737",
     "7ff7b54eee",
     "7eee6cdc70",
+    "8f5741f38e",
     "c21639b162",
     "84f45f7b92",
-    "70311cbe4d",
+    "1eb1154abb",
     "e1c0fc1e63",
-    "327caa99c8",
     "f6e2587af5",
+    "327caa99c8",
     "f24a41917b",
-    "a15d20d9b5",
-    "7133779a92"
+    "a15d20d9b5"
    ]
   },
   {
@@ -87,8 +87,8 @@
     "7eb8ff6e30",
     "9c89504c90",
     "36baed77a7",
-    "0254920358",
     "cd4b755188",
+    "fe86bc5f5b",
     "32e30ea37d"
    ]
   },
@@ -100,6 +100,7 @@
     "61f7cf8a10",
     "e87c4d3dba",
     "ecd1721666",
+    "843be49974",
     "1151359d50",
     "48db1826c2",
     "c451b32655",
@@ -117,11 +118,11 @@
     "487ab644c3",
     "ae3d0e498e",
     "1d01581bc4",
-    "65d1053031",
     "da07da298c",
     "7189044918",
     "f618d91176",
     "1c81ce77e2",
+    "6d1abedb84",
     "fe7e9ef507"
    ]
   },
@@ -151,8 +152,8 @@
     "f6e2587af5",
     "aa31649ed8",
     "6ca5efebf5",
-    "36b95a8253",
     "093f2a78de",
+    "36b95a8253",
     "5f343931a4",
     "884108dc73",
     "25a40e6891",
@@ -173,7 +174,7 @@
     "c21639b162",
     "cab268fc09",
     "9934c9fc83",
-    "7eb8ff6e30"
+    "578f286760"
    ]
   },
   {
@@ -202,9 +203,9 @@
     "617ac8ab60",
     "3a1c39f37e",
     "9671490a7a",
-    "263110a072",
-    "f0537e09c1",
+    "1eb1154abb",
     "f6e2587af5",
+    "f0537e09c1",
     "207af50cfd"
    ]
   }
@@ -219,7 +220,6 @@
   "cd4b755188",
   "5ff689c974",
   "7aeb67ee3b",
-  "372c3c6c8d",
   "ee64e20ae7",
   "f406889c14"
  ],
@@ -236,7 +236,7 @@
    "topics": [
     "ia"
    ],
-   "score": 11.861,
+   "score": 11.275,
    "also": []
   },
   "337ac6c0a8": {
@@ -249,7 +249,7 @@
    "ai_summary": null,
    "image": "https://imagenes.elpais.com/resizer/v2/WIO4QB76MNBJDCBKEXKYTDBZLQ.jpg?auth=68bbaa3480baa3527140d5c5d9c78f13c560565072a06bef8a3d10299be07096",
    "topics": [],
-   "score": 8.734,
+   "score": 8.356,
    "also": [
     {
      "source_id": "elmundo",
@@ -278,22 +278,7 @@
     "salud",
     "negocios"
    ],
-   "score": 7.979,
-   "also": []
-  },
-  "473571cba7": {
-   "title": "AI Weekly: Nvidia's bruising week, encryption warnings in the spotlight",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA1aWlfTHBOUUVBVXg1Y2RNZXRGMHA1Z2kybE9wSHlsc244YUFYcEdYNG91bkVCWWpXbV9RWVAwZl94ODhy?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-13T14:51:36+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 7.802,
+   "score": 7.719,
    "also": []
   },
   "2f46df91b6": {
@@ -308,7 +293,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.474,
+   "score": 7.332,
    "also": []
   },
   "658a384d04": {
@@ -323,7 +308,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.049,
+   "score": 6.882,
    "also": []
   },
   "9c4fee26b1": {
@@ -338,7 +323,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.014,
+   "score": 6.81,
    "also": []
   },
   "66d81540ab": {
@@ -353,52 +338,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 6.851,
-   "also": []
-  },
-  "2a6e996be2": {
-   "title": "El reto de convertir los recursos sanitarios en una mejor atención al paciente",
-   "url": "https://www.diariomedico.com/medicina/opinion/reto-convertir-recursos-sanitarios-mejor-atencion-paciente.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-13T07:00:00+00:00",
-   "summary": "Opinión cristinareal Fundación IDIS España encara 2027 con cerca de 900.000 pacientes pendientes de una intervención quirúrgica en el Sistema Nacional de Salud (SNS) . Los últimos datos del Ministerio de Sanidad sitúan la demora media para cirugía en 124 días y el número de pacientes en espera ha aumentado un 7,7% respecto al mismo periodo del año anterior. A ellos se suman los más de cuatro millones de personas que…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/foto_fernando_campos_nuevo_presidente_de_la_fundacion_idis.jpg",
-   "topics": [
-    "salud"
-   ],
-   "score": 6.634,
-   "also": []
-  },
-  "aaab09f005": {
-   "title": "La FDA lanza 29 guías para nuevos genéricos y actualiza criterios sobre péptidos GLP-1",
-   "url": "https://diariofarma.com/2026/12/13/la-fda-lanza-29-guias-para-nuevos-genericos-y-actualiza-criterios-sobre-peptidos-glp-1",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-13T17:41:44+00:00",
-   "summary": "El organismo regulador estadounidense actualizó su marco técnico para medicamentos genéricos y varias orientaciones generales sobre bioequivalencia farmacocinética y tópica.",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2021/02/Food-and-Drug-Administration-FDA-680x453.jpg",
-   "topics": [
-    "pharma"
-   ],
-   "score": 6.506,
-   "also": []
-  },
-  "617ac8ab60": {
-   "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
-   "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
-   "source": "STAT",
-   "source_id": "statnews",
-   "published": "2026-12-13T12:00:00+00:00",
-   "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
-   "ai_summary": null,
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_616932565-1024x576.jpeg",
-   "topics": [
-    "salud"
-   ],
-   "score": 6.504,
+   "score": 6.649,
    "also": []
   },
   "ebd8d0b6ef": {
@@ -414,8 +354,73 @@
     "ia",
     "medtech"
    ],
-   "score": 6.493,
+   "score": 6.469,
    "also": []
+  },
+  "2a6e996be2": {
+   "title": "El reto de convertir los recursos sanitarios en una mejor atención al paciente",
+   "url": "https://www.diariomedico.com/medicina/opinion/reto-convertir-recursos-sanitarios-mejor-atencion-paciente.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-13T07:00:00+00:00",
+   "summary": "Opinión cristinareal Fundación IDIS España encara 2027 con cerca de 900.000 pacientes pendientes de una intervención quirúrgica en el Sistema Nacional de Salud (SNS) . Los últimos datos del Ministerio de Sanidad sitúan la demora media para cirugía en 124 días y el número de pacientes en espera ha aumentado un 7,7% respecto al mismo periodo del año anterior. A ellos se suman los más de cuatro millones de personas que…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/foto_fernando_campos_nuevo_presidente_de_la_fundacion_idis.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 6.418,
+   "also": []
+  },
+  "617ac8ab60": {
+   "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+   "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+   "source": "STAT",
+   "source_id": "statnews",
+   "published": "2026-12-13T12:00:00+00:00",
+   "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+   "ai_summary": null,
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_616932565-1024x576.jpeg",
+   "topics": [
+    "salud"
+   ],
+   "score": 6.25,
+   "also": []
+  },
+  "aaab09f005": {
+   "title": "La FDA lanza 29 guías para nuevos genéricos y actualiza criterios sobre péptidos GLP-1",
+   "url": "https://diariofarma.com/2026/12/13/la-fda-lanza-29-guias-para-nuevos-genericos-y-actualiza-criterios-sobre-peptidos-glp-1",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-13T17:41:44+00:00",
+   "summary": "El organismo regulador estadounidense actualizó su marco técnico para medicamentos genéricos y varias orientaciones generales sobre bioequivalencia farmacocinética y tópica.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2021/02/Food-and-Drug-Administration-FDA-680x453.jpg",
+   "topics": [
+    "pharma"
+   ],
+   "score": 6.202,
+   "also": []
+  },
+  "40b5dc4f18": {
+   "title": "Muere Pasqual Maragall, alcalde de la Barcelona olímpica y 'president' del Estatut",
+   "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1d4ebae85eced17b8b457a.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-13T21:52:35+00:00",
+   "summary": "Bajo su alcaldía, la ciudad se situó en el mapa a una escala superior con los Juegos Olímpicos de 1992 Leer",
+   "ai_summary": null,
+   "image": "http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-elmundo&amp;ci=es-widgetueditorial&amp;si=http://www.elmundo.es/rss/index.xml",
+   "topics": [],
+   "score": 5.921,
+   "also": [
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPd1V6LVUtT2kxNzcxT1FUVXZHNFVlaWRIMTY5a1pzTU5mVVVzTVhHaEJGQ2ZhY0dSYTZ6aEYwM193ZlAtLU84bW1vQWdadmRRWUcybDNIZmlJUWhQLXhmUTdYMGJ1Q2txWDVuOHlxWkpRcUItMDlPOXVZOGN5M1BJLXZFSzlmSHBTdmNOLW9Db3EwVDF6MUhjZHFmMDM1SmdlUmo3c3d2Skd4OVAzVjVPSUgxT0FqNWhLbmFhTC1hOW1UQndlTzJkbUU4NTN5WXpYWU43cDd6X3JuWHMyV080N3l6b2RSRzB3YW9oTzBuZjYxX0ZMRFF5amRtYWRBcWc2dWtPYzZERVAxNEJMOHJoaWZwMDNRamJXeW11X3dTMVNYM0d2M2fSAZACQVVfeXFMT0p1b2ZKcEZBLTVHN0ZiQ2xZTjZIWV9fUVYxOEMxcDJqcE1XMlMxVkVib1VGak02SE5FbG5SNkZYOTdMNjNYOFRSUXJ1eUc0YVNvOVg0OUplbG5yNmwxdHl0azZieE1PZkhLQUltaS1nakUwTlVOcXNrLXFPSFZVMDBTUDBIV0E0NlFzMW5IMzVUSjloSXcwVFhQMzBDM2F4b3FRR2ZLd2UxT0pOc0FFUlJfRGNyUkNVQS0xNWkwSFBCa2k0QU9Rd0hkY20ycWtCd3FXOXNOY2trekROVUVsVjNRMXFuRURkWTFTcjIwMTAxZWhha0RJZzFac1VMZnZjNmNTcXdNajBLM2xaZHVkMHc?oc=5",
+     "title": "Muere Pasqual Maragall a los 85 años, el alcalde de la Barcelona Olímpica y éste es el testimonio de sus tres hijos emitido este domingo: \"Era afectuoso e imprevisible\""
+    }
+   ]
   },
   "3a1c39f37e": {
    "title": "Guía para trabajar como médico y enfermero en Suiza: homologación, especialidades y diferencias por regiones",
@@ -429,7 +434,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.19,
+   "score": 5.918,
    "also": []
   },
   "ae3d0e498e": {
@@ -444,7 +449,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.115,
+   "score": 5.881,
    "also": []
   },
   "487ab644c3": {
@@ -459,7 +464,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.934,
+   "score": 5.698,
    "also": []
   },
   "dff59508b1": {
@@ -475,60 +480,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.926,
-   "also": []
-  },
-  "1221b6ac42": {
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-12T19:13:02+00:00",
-   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 5.733,
-   "also": [
-    {
-     "source_id": "techcrunch",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
-    }
-   ]
-  },
-  "9671490a7a": {
-   "title": "Preparar al sanitario para el daño emocional y físico de una misión humanitaria: \"No vuelve la misma persona\"",
-   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261213/preparar-al-sanitario-para-el-dano-emocional-fisico-de-una-mision-humanitaria-no-vuelve-la-misma-persona/367885_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-13T12:02:33+00:00",
-   "summary": "Rebeca Justo, enfermera de emergencias extrahospitalarias, ha participado en misiones humanitarias en Marruecos, Nigeria, Mozambique y Jamaica. Propone preparación emocional, conocimiento del contexto de destino y seguimiento físico y psicológico tras el regreso a España. Y además: La violencia contra profesionales sanitarios se agudiza en zonas de guerra: \"Hay una impunidad rampante\"",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161504.jpg?p=w:1706/h:960&h=YIjgXicp",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.696,
-   "also": []
-  },
-  "937b569d14": {
-   "title": "Stryker wins FDA clearance for intravascular lithotripsy system",
-   "url": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-11T16:34:01+00:00",
-   "summary": "The 510(k) clearance would give Stryker more options for treating calcified lesions in arterial disease.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/Hd25xPDWp795miNwrHW7cM24XFXkSJAz0l_vAlvU0vs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zdHJ5a2VyX2FtcGxpZmllZF9pdmwud2VicA==.webp",
-   "topics": [
-    "medtech",
-    "pharma"
-   ],
-   "score": 5.676,
+   "score": 5.655,
    "also": []
   },
   "1f94438917": {
@@ -544,8 +496,46 @@
     "ia",
     "optica"
    ],
-   "score": 5.665,
+   "score": 5.649,
    "also": []
+  },
+  "937b569d14": {
+   "title": "Stryker wins FDA clearance for intravascular lithotripsy system",
+   "url": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
+   "source": "MedTech Dive",
+   "source_id": "medtechdive",
+   "published": "2026-12-11T16:34:01+00:00",
+   "summary": "The 510(k) clearance would give Stryker more options for treating calcified lesions in arterial disease.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/Hd25xPDWp795miNwrHW7cM24XFXkSJAz0l_vAlvU0vs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zdHJ5a2VyX2FtcGxpZmllZF9pdmwud2VicA==.webp",
+   "topics": [
+    "medtech",
+    "pharma"
+   ],
+   "score": 5.646,
+   "also": []
+  },
+  "1221b6ac42": {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-12T19:13:02+00:00",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 5.619,
+   "also": [
+    {
+     "source_id": "techcrunch",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+    }
+   ]
   },
   "bbfc6cd9ec": {
    "title": "El Colegio Profesional de Ópticos-Optometristas de Aragón refuerza su compromiso con la salud visual en una nueva etapa",
@@ -559,7 +549,53 @@
    "topics": [
     "optica"
    ],
-   "score": 5.651,
+   "score": 5.483,
+   "also": []
+  },
+  "9671490a7a": {
+   "title": "Preparar al sanitario para el daño emocional y físico de una misión humanitaria: \"No vuelve la misma persona\"",
+   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261213/preparar-al-sanitario-para-el-dano-emocional-fisico-de-una-mision-humanitaria-no-vuelve-la-misma-persona/367885_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-13T12:02:33+00:00",
+   "summary": "Rebeca Justo, enfermera de emergencias extrahospitalarias, ha participado en misiones humanitarias en Marruecos, Nigeria, Mozambique y Jamaica. Propone preparación emocional, conocimiento del contexto de destino y seguimiento físico y psicológico tras el regreso a España. Y además: La violencia contra profesionales sanitarios se agudiza en zonas de guerra: \"Hay una impunidad rampante\"",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161504.jpg?p=w:1706/h:960&h=YIjgXicp",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.474,
+   "also": []
+  },
+  "1d01581bc4": {
+   "title": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
+   "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-13T04:30:01+00:00",
+   "summary": "El futuro gobierno de Feijóo y Abascal podría ampliar las expulsiones de los extranjeros que delincan, endurecer los requisitos de residencia y crear centros de acogida en terceros países, pero la norma comunitaria no ampara las deportaciones indiscriminadas que pide la extrema derecha. “El problema lo tienen ellos por haber inflamado su discurso”, apuntan los populares",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/2AGJ7AZM5VBBTDDMLWHHMLRQEE.jpg?auth=d6b2df02dd61a303eae295371f2d433f70f5aa11aebfe956733d184df0f8e70f",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.209,
+   "also": []
+  },
+  "f0537e09c1": {
+   "title": "Retinar y el Hospital Julieta Lanteri ganaron un premio nacional por una investigación sobre salud visual y diabetes",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmx5OHcyVUp3VnRMVUNpbVlPc09yWlllMDBXcHF0UVU2a2R3YzdpLVd4UW1Rak5rVzdlSGlvNVl1TnJheW8wR0JLdTRzVjR2M0dsREhjNEVmWnlMR1U4eVVjZDhnMU13ZW9xd3VWM21MZUl5alFaVkUzVWNWQ1RlWXl6QjBFUmsxVTR3amNoLWZadExzS0w2UWJMR2lYOWxlYXN4QTRGeUtxeE4zQ0ZhUTlaR01faHV4ZVFCc2N3cjRvVGlPRkhvOEY0TFFZdw?oc=5",
+   "source": "ABCHoy",
+   "source_id": "optica_es",
+   "published": "2026-12-12T16:08:10+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica",
+    "salud"
+   ],
+   "score": 5.191,
    "also": []
   },
   "c21639b162": {
@@ -576,38 +612,7 @@
     "tech",
     "pharma"
    ],
-   "score": 5.376,
-   "also": []
-  },
-  "1d01581bc4": {
-   "title": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
-   "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-13T04:30:01+00:00",
-   "summary": "El futuro gobierno de Feijóo y Abascal podría ampliar las expulsiones de los extranjeros que delincan, endurecer los requisitos de residencia y crear centros de acogida en terceros países, pero la norma comunitaria no ampara las deportaciones indiscriminadas que pide la extrema derecha. “El problema lo tienen ellos por haber inflamado su discurso”, apuntan los populares",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/2AGJ7AZM5VBBTDDMLWHHMLRQEE.jpg?auth=d6b2df02dd61a303eae295371f2d433f70f5aa11aebfe956733d184df0f8e70f",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.368,
-   "also": []
-  },
-  "f0537e09c1": {
-   "title": "Retinar y el Hospital Julieta Lanteri ganaron un premio nacional por una investigación sobre salud visual y diabetes",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmx5OHcyVUp3VnRMVUNpbVlPc09yWlllMDBXcHF0UVU2a2R3YzdpLVd4UW1Rak5rVzdlSGlvNVl1TnJheW8wR0JLdTRzVjR2M0dsREhjNEVmWnlMR1U4eVVjZDhnMU13ZW9xd3VWM21MZUl5alFaVkUzVWNWQ1RlWXl6QjBFUmsxVTR3amNoLWZadExzS0w2UWJMR2lYOWxlYXN4QTRGeUtxeE4zQ0ZhUTlaR01faHV4ZVFCc2N3cjRvVGlPRkhvOEY0TFFZdw?oc=5",
-   "source": "ABCHoy",
-   "source_id": "optica_es",
-   "published": "2026-12-12T16:08:10+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica",
-    "salud"
-   ],
-   "score": 5.283,
+   "score": 5.134,
    "also": []
   },
   "61f7cf8a10": {
@@ -622,7 +627,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.179,
+   "score": 4.958,
    "also": []
   },
   "207af50cfd": {
@@ -630,7 +635,7 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTk3OUZ5N0Y5SURqZHNQTndWdmRhME85aDZEdTNic3hYZkhhQ1I5R081Mld3MjVvc2xqcU0xS0VNV0trekJxS1VEanoxcDdVUHBCNjdXSXptV05ITWZ1UnNIMlRtemRtamhsWFBzcFktVFhxZnhTZFZpNHdDVkxhcnE2UE9WNFMwQ2lQbXNod0VZS2lGSU01U3A3dVluYnN6RXdNS3hueDloQXo3Vml2YXoxdG10SlJPMnF2NEoxMUxscmZWdThOZkdSSWtKYlJpQTE4ZUkzNjg?oc=5",
    "source": "Modaengafas.com",
    "source_id": "optica_es",
-   "published": "2026-12-13T16:12:27+00:00",
+   "published": "2026-12-13T16:13:29+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
@@ -638,7 +643,7 @@
     "optica",
     "salud"
    ],
-   "score": 5.149,
+   "score": 4.92,
    "also": []
   },
   "0a7f7ae378": {
@@ -653,22 +658,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.025,
-   "also": []
-  },
-  "da07da298c": {
-   "title": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
-   "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-13T18:47:27+00:00",
-   "summary": "El ministro de Exteriores asegura que el Ejecutivo de Sánchez dijo “mentiras” y frases “indignantes”, pero insiste en “enfrentar los conflictos” desde la diplomacia. También reabrirá la legación en Irlanda",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/TEOWGGGHRNM25NQVHV54G2QBQM.jpg?auth=02134f8c8543a6e59bda482780c8e0c360eccef11903d914efe6eca7d36088a2",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.973,
+   "score": 4.881,
    "also": []
   },
   "e87c4d3dba": {
@@ -683,7 +673,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.944,
+   "score": 4.798,
    "also": []
   },
   "768b4ada88": {
@@ -699,54 +689,22 @@
     "ia",
     "marketing"
    ],
-   "score": 4.931,
+   "score": 4.774,
    "also": []
   },
-  "7ff7b54eee": {
-   "title": "Los tecnoligarcas de Silicon Valley inundan las series: “Siempre nos han encantado las historias de auge y caída de héroes solitarios”",
-   "url": "https://elpais.com/television/series/2026-12-13/los-tecnoligarcas-de-silicon-valley-inundan-las-series-siempre-nos-han-encantado-las-historias-de-auge-y-caida-de-heroes-solitarios.html",
+  "da07da298c": {
+   "title": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+   "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-13T04:30:01+00:00",
-   "summary": "‘Cupertino’, de los creadores de ‘The Good Wife’, se estrena para presentar un bufete de abogados que defiende a los maltratados por las empresas tecnológicas",
+   "published": "2026-12-13T18:47:27+00:00",
+   "summary": "El ministro de Exteriores asegura que el Ejecutivo de Sánchez dijo “mentiras” y frases “indignantes”, pero insiste en “enfrentar los conflictos” desde la diplomacia. También reabrirá la legación en Irlanda",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/PXW4TTRJ7JBK7ODAXXAKTBMKWI.jpg?auth=12b1b529604908f7f01009bf11b461536de663ddf561db53da1f72bcb41df1d5",
+   "image": "https://imagenes.elpais.com/resizer/v2/TEOWGGGHRNM25NQVHV54G2QBQM.jpg?auth=02134f8c8543a6e59bda482780c8e0c360eccef11903d914efe6eca7d36088a2",
    "topics": [
-    "tech"
+    "espana"
    ],
-   "score": 4.803,
-   "also": []
-  },
-  "2c62e5dd68": {
-   "title": "'Pequeña gran revolución' en el tratamiento farmacológico de la esquizofrenia",
-   "url": "https://www.diariomedico.com/medicina/psiquiatria/pequena-gran-revolucion-tratamiento-farmacologico-esquizofrenia.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-13T07:00:00+00:00",
-   "summary": "Psiquiatría raquelserrano Mantener eficacia sin complicaciones El tratamiento farmacológico de la esquizofrenia vive 'una pequeña revolución, según Daniel Guinart , investigador de referencia y experto de la Sociedad Española de Psiquiatría y Salud Mental (Sepsm) . Por primera vez en décadas, la Administración de Alimentos y Medicamentos de Estados Unidos (FDA) ha aprobado un fármaco sin actividad directa sobre los…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/medicamentos_cerebro.jpg.jpg",
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 4.791,
-   "also": []
-  },
-  "ecd1721666": {
-   "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-13T16:46:35+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "economia"
-   ],
-   "score": 4.767,
+   "score": 4.733,
    "also": []
   },
   "a46b26df5e": {
@@ -762,7 +720,38 @@
     "negocios",
     "optica"
    ],
-   "score": 4.739,
+   "score": 4.725,
+   "also": []
+  },
+  "7ff7b54eee": {
+   "title": "Los tecnoligarcas de Silicon Valley inundan las series: “Siempre nos han encantado las historias de auge y caída de héroes solitarios”",
+   "url": "https://elpais.com/television/series/2026-12-13/los-tecnoligarcas-de-silicon-valley-inundan-las-series-siempre-nos-han-encantado-las-historias-de-auge-y-caida-de-heroes-solitarios.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-13T04:30:01+00:00",
+   "summary": "‘Cupertino’, de los creadores de ‘The Good Wife’, se estrena para presentar un bufete de abogados que defiende a los maltratados por las empresas tecnológicas",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/PXW4TTRJ7JBK7ODAXXAKTBMKWI.jpg?auth=12b1b529604908f7f01009bf11b461536de663ddf561db53da1f72bcb41df1d5",
+   "topics": [
+    "tech"
+   ],
+   "score": 4.661,
+   "also": []
+  },
+  "2c62e5dd68": {
+   "title": "'Pequeña gran revolución' en el tratamiento farmacológico de la esquizofrenia",
+   "url": "https://www.diariomedico.com/medicina/psiquiatria/pequena-gran-revolucion-tratamiento-farmacologico-esquizofrenia.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-13T07:00:00+00:00",
+   "summary": "Psiquiatría raquelserrano Mantener eficacia sin complicaciones El tratamiento farmacológico de la esquizofrenia vive 'una pequeña revolución, según Daniel Guinart , investigador de referencia y experto de la Sociedad Española de Psiquiatría y Salud Mental (Sepsm) . Por primera vez en décadas, la Administración de Alimentos y Medicamentos de Estados Unidos (FDA) ha aprobado un fármaco sin actividad directa sobre los…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/medicamentos_cerebro.jpg.jpg",
+   "topics": [
+    "pharma",
+    "salud"
+   ],
+   "score": 4.635,
    "also": []
   },
   "84f45f7b92": {
@@ -779,7 +768,23 @@
     "ia",
     "tech"
    ],
-   "score": 4.714,
+   "score": 4.557,
+   "also": []
+  },
+  "ecd1721666": {
+   "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-13T16:46:35+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "economia"
+   ],
+   "score": 4.55,
    "also": []
   },
   "f618d91176": {
@@ -794,23 +799,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.699,
-   "also": []
-  },
-  "70311cbe4d": {
-   "title": "La crisis de Nvidia pone a prueba a Micron, SK Hynix y TSMC mientras abre una vía de diversificación con los hiperescaladores",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQSHpWR1k4LThqbU9sNDVkN1ZfUXdOUHlwSF85RHJmZnJSRGd3MGd3STRfWnZNRWdtU2k3QkZCa0JNMzRmY3hsUlMwVG9NUmNRWVJtS1VuNmV6VEVsX19malN2akxldUhTbnc3TUthTHVhbjlTMzI5OUJKSFAyWi1HZ1BoN2RjOHl1ZFozR1ZPdnhVSWFoSGl4cnEtSlhuR0VJeTlDTzJ3TUMxY3NNcnU3Q2Zra3lyN1RTSDdIQW1meXQxb191VTJBV3FzVnpnamVQSlp2U2JycEJoMUVjY1pCVjRFRno2eUFDUmo0bmhQZ3ZWZVNMcExvMERuYmtpQktZTGJWRUxYOGk2WVpveEVYSkI0VmRXWnRhQWpHa3g2ajdYeFpETlFya0N5d9IBlgJBVV95cUxPRjNud0laclZZUktfOU5FY1hhVU5aaEs4djlvSUZOVXRZZVJ2S21peTVPLVl5U1F4RWY5S0YydllBRmc5ZjRmZWNoYWRtckN2SEEySEZxMkNydzhhYlpsTUVtekIwczRMbjJPZWx1bHYtcm01X2hoMEt3MW43bnYwcGJ6VEJnVHQ5RVZKWE9EeGctam5WNW5BWktxcUN1VTZpUHh5ejQ4M1BlVzF5U1dENmJHYkl1VnRRQmJhNFZYVU5HWExOdDJBUmN3VWVFckhDeTlSdTZlLW5EMlRST3p0WUlpd2tEV3VBNHhzOF9CYWR6cThwOTlnVmtvSTJPUEZHSWVvcXB2VFo5allkenFxZHBWTmNCUQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-13T13:50:14+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 4.572,
+   "score": 4.487,
    "also": []
   },
   "cab268fc09": {
@@ -826,22 +815,52 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.545,
+   "score": 4.483,
    "also": []
   },
-  "65d1053031": {
-   "title": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
-   "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-13T00:23:46+00:00",
-   "summary": "La formación de Abascal y su fundación, Disenso, abogan por una nueva mayoría con Meloni y Le Pen Leer",
+  "be3cd8a122": {
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-12T17:24:57+00:00",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
    "ai_summary": null,
-   "image": "http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-elmundo&amp;ci=es-widgetueditorial&amp;si=http://www.elmundo.es/rss/index.xml",
+   "image": null,
    "topics": [
-    "espana"
+    "ia"
    ],
-   "score": 4.517,
+   "score": 4.321,
+   "also": []
+  },
+  "8f5741f38e": {
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-13T21:51:05+00:00",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 4.26,
+   "also": []
+  },
+  "e248a6ca10": {
+   "title": "La salud visual, en la mira de oftalmólogos holguineros",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1NMdkZxb3F2SlA0aWJYdWhqUGNYNHZvOHBtQV9zaUE4RUFoMjF5Z3piRWlITnI0TzBaYzVvMEw0ZVZQLTFLUnNNMkNYbFpMSURPS2ptYVYwNkwzcl9IQnpibHhjcE05TUFRSU1wTDlJblcxWHBXUXhQRHlkZ0VERWg4SnQydmFLa01jQzlkS3lxUmRJU21z0gGcAUFVX3lxTE9BZlVGclJ5RWZXVkNCUEE5cHRYcW9UWElOekZoaUY2ZlFxZzJBM0F0SS11ZEI4RTdIUVVCWUVhY0pOUnFjSFV5Nlk4U3NOMTBxUVRmTTR3bmZBR25jZldzWHlPVzl0aWM2UjY1Q3otNk9hcnJTeFVqUEJTbFB6TElaNkltQnZyc19YSDRBZmZseUVlbWIxUlVGbzJDYQ?oc=5",
+   "source": "Periódico ¡ahora!",
+   "source_id": "optica_es",
+   "published": "2026-12-11T19:45:25+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.241,
    "also": []
   },
   "9934c9fc83": {
@@ -857,52 +876,23 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.423,
+   "score": 4.237,
    "also": []
   },
-  "be3cd8a122": {
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-12T17:24:57+00:00",
-   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+  "1eb1154abb": {
+   "title": "España encara el Espacio Europeo de Datos con solidez tecnológica pero sin perfiles profesionales estratégicos",
+   "url": "https://www.redaccionmedica.com/actualidad/20261213/reforzar-los-servicios-de-informatica-sumar-perfiles-especificos-la-receta-para-compartir-datos-sanitarios-en-europa/368037_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-13T16:37:48+00:00",
+   "summary": "El Espacio Europeo de Datos Sanitarios exige pasar de almacenar información clínica a generar datos estructurados, interoperables y reutilizables Coiim y Sedisa aseguran que hacen falta inversión estable, nuevos perfiles profesionales y que las direcciones hospitalarias asuman el gobierno del dato Y además: El Sant Joan de Déu se une a tres hospitales europeos para crear el primer espacio de datos pediátricos",
    "ai_summary": null,
-   "image": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/88157.jpg?p=c:519:292:nowe:0:266/w:1706/h:960&h=PkkBz8at",
    "topics": [
-    "ia"
+    "salud",
+    "tech"
    ],
-   "score": 4.403,
-   "also": []
-  },
-  "d87bf8d9c7": {
-   "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGpTaDZNRXFhZmhoSmJxWkxZMngtSHM3a3UtR19XQkZmNGZ6dENRV0ZLVF9WdnhkODRVaWhUZlBwLUpIdWVUMExWcHJzVV9jMk0zTXNoYVBMdlJjUHp6SGo4VU81NGpaZmpNQXlKVW5NWnhndHJqZFFfWXFnc0lvc1VtbHhDVGpQYjFEVk1EOXNMQ2ZqaHdtUGZuQ0FrdjJmZ3ZfTVk3dXpPMUVCSDRXbjh5YVFjLVBCbENRb212TGdScnVNLWVON2ptSG8?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-13T06:05:08+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 4.352,
-   "also": []
-  },
-  "e248a6ca10": {
-   "title": "La salud visual, en la mira de oftalmólogos holguineros",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1NMdkZxb3F2SlA0aWJYdWhqUGNYNHZvOHBtQV9zaUE4RUFoMjF5Z3piRWlITnI0TzBaYzVvMEw0ZVZQLTFLUnNNMkNYbFpMSURPS2ptYVYwNkwzcl9IQnpibHhjcE05TUFRSU1wTDlJblcxWHBXUXhQRHlkZ0VERWg4SnQydmFLa01jQzlkS3lxUmRJU21z0gGcAUFVX3lxTE9BZlVGclJ5RWZXVkNCUEE5cHRYcW9UWElOekZoaUY2ZlFxZzJBM0F0SS11ZEI4RTdIUVVCWUVhY0pOUnFjSFV5Nlk4U3NOMTBxUVRmTTR3bmZBR25jZldzWHlPVzl0aWM2UjY1Q3otNk9hcnJTeFVqUEJTbFB6TElaNkltQnZyc19YSDRBZmZseUVlbWIxUlVGbzJDYQ?oc=5",
-   "source": "Periódico ¡ahora!",
-   "source_id": "optica_es",
-   "published": "2026-12-11T19:45:25+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.268,
+   "score": 4.233,
    "also": []
   },
   "f6e2587af5": {
@@ -920,22 +910,22 @@
     "tech",
     "marketing"
    ],
-   "score": 4.24,
+   "score": 4.221,
    "also": []
   },
-  "263110a072": {
-   "title": "Isfas cambia el sistema de Atención Primaria en municipios de Guadalajara y Toledo desde enero de 2027",
-   "url": "https://www.redaccionmedica.com/empresas/sanidad-privada/20261212/isfas-cambia-el-sistema-de-atencion-primaria-en-municipios-guadalajara-toledo-desde-enero/368222_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-12T15:53:12+00:00",
-   "summary": "Los afiliados dejarán de recibir asistencia ordinaria en los centros de salud públicos de las localidades afectadas. Un nuevo teléfono gratuito gestionará las consultas de Medicina General y Enfermería, Y además: Muface mira al nuevo Gobierno: \"El 112 no puede seguir siendo un privilegio de la sanidad pública\"",
+  "d87bf8d9c7": {
+   "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGpTaDZNRXFhZmhoSmJxWkxZMngtSHM3a3UtR19XQkZmNGZ6dENRV0ZLVF9WdnhkODRVaWhUZlBwLUpIdWVUMExWcHJzVV9jMk0zTXNoYVBMdlJjUHp6SGo4VU81NGpaZmpNQXlKVW5NWnhndHJqZFFfWXFnc0lvc1VtbHhDVGpQYjFEVk1EOXNMQ2ZqaHdtUGZuQ0FrdjJmZ3ZfTVk3dXpPMUVCSDRXbjh5YVFjLVBCbENRb212TGdScnVNLWVON2ptSG8?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-13T06:05:08+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/101287.jpg?p=w:1706/h:960&h=eUmIPo3z",
+   "image": null,
    "topics": [
-    "salud"
+    "pharma"
    ],
-   "score": 4.217,
+   "score": 4.215,
    "also": []
   },
   "4c72c07150": {
@@ -950,22 +940,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.209,
-   "also": []
-  },
-  "1092c7a737": {
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-12T20:50:56+00:00",
-   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 4.114,
+   "score": 4.188,
    "also": []
   },
   "a15d20d9b5": {
@@ -981,7 +956,37 @@
     "ia",
     "tech"
    ],
-   "score": 4.055,
+   "score": 4.054,
+   "also": []
+  },
+  "1092c7a737": {
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-12T20:50:56+00:00",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 4.026,
+   "also": []
+  },
+  "6d1abedb84": {
+   "title": "La senadora del PP presuntamente agredida por Landaluce respalda la versión del presidente provincial: \"Pedí la máxima discreción\"",
+   "url": "https://www.elmundo.es/andalucia/2026/12/13/6b1ed697fc6c83e34f8b458a.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-13T17:40:54+00:00",
+   "summary": "Carmen Pérez sale al paso de las diferentes versiones de los hechos que están surgiendo tras conocerse la querella del ex alcalde de Algeciras contra la cúpula popular Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971830853585.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.897,
    "also": []
   },
   "7189044918": {
@@ -996,7 +1001,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.98,
+   "score": 3.881,
    "also": []
   },
   "77edadc121": {
@@ -1012,7 +1017,7 @@
     "ia",
     "negocios"
    ],
-   "score": 3.909,
+   "score": 3.837,
    "also": []
   },
   "aa31649ed8": {
@@ -1029,22 +1034,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.795,
-   "also": []
-  },
-  "fe7e9ef507": {
-   "title": "Álvarez de Toledo, junto a Corina Machado: \"Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez\"",
-   "url": "https://www.elconfidencial.com/espana/2026-12-13/pp-defiende-sanciones-delcy-venezuela-1tna-1tps_4483282/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-13T14:02:00+00:00",
-   "summary": "La dirigente conservadora reclama calendario electoral y excarcelar a cientos de presos políticos antes de cualquier alivio internacional",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/xsEl1VBP_HHCCt7rMabqHgY4yzI=/0x0:2272x1731/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fba0%2F870%2F6b7%2Fba08706b72a6afbc9570fb6d31b5e34a.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 3.742,
+   "score": 3.77,
    "also": []
   },
   "6ca5efebf5": {
@@ -1061,39 +1051,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.697,
-   "also": []
-  },
-  "1c81ce77e2": {
-   "title": "¿Es Vox la ‘Alternativa para España’?",
-   "url": "https://elpais.com/opinion/2026-12-13/es-vox-la-alternativa-para-espana.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-13T04:30:01+00:00",
-   "summary": "Es obvio que no es lo mismo gobernar en solitario que ser el ‘junior partner’ de una coalición, pero Vox y la AfD comparten similitudes preocupantes",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/IZSFJXJ6ORHJDK6DR7E5WDBICU.jpg?auth=434ff4d5c971c5623c752860cdda2b3dd40aebc53923d7834b9d88b3571cd8a4",
-   "topics": [
-    "espana"
-   ],
-   "score": 3.673,
-   "also": []
-  },
-  "e1c0fc1e63": {
-   "title": "MHRA consults on draft rules letting AI medical device makers pre-agree software updates",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFZTQTJSMk5sY0k1Z0VObzBTb2dRTEdjREJkUDhfZmJSeTFINVBHalE2bklreEh1dDkzQ1RScjM3N1M1T2EzbE5sQ1dCUFJWbXJabXcyZGhVSk9RcUxsejRiRFc3b0Viazlic2YwdlhDNkVTSkJYelhlUnlVNWRTOGRiYV9EeTRnM3dvaDdrZTUtUklTakg3MHZvdDJLaXNnUmc?oc=5",
-   "source": "News Anyway",
-   "source_id": "medtech_search",
-   "published": "2026-12-12T10:27:23+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "ia",
-    "tech"
-   ],
-   "score": 3.64,
+   "score": 3.682,
    "also": []
   },
   "093f2a78de": {
@@ -1110,23 +1068,54 @@
     "tech",
     "marketing"
    ],
-   "score": 3.609,
+   "score": 3.603,
    "also": []
   },
-  "d396729b3c": {
-   "title": "Patients want a physician in the loop on AI eye diagnoses, Bulgarian survey finds",
-   "url": "https://www.ophthalmologytimes.com/view/patients-want-a-physician-in-the-loop-on-ai-eye-diagnoses-survey-finds",
-   "source": "Ophthalmology Times",
-   "source_id": "ophthalmologytimes",
-   "published": "2026-12-13T11:00:00+00:00",
+  "e1c0fc1e63": {
+   "title": "MHRA consults on draft rules letting AI medical device makers pre-agree software updates",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFZTQTJSMk5sY0k1Z0VObzBTb2dRTEdjREJkUDhfZmJSeTFINVBHalE2bklreEh1dDkzQ1RScjM3N1M1T2EzbE5sQ1dCUFJWbXJabXcyZGhVSk9RcUxsejRiRFc3b0Viazlic2YwdlhDNkVTSkJYelhlUnlVNWRTOGRiYV9EeTRnM3dvaDdrZTUtUklTakg3MHZvdDJLaXNnUmc?oc=5",
+   "source": "News Anyway",
+   "source_id": "medtech_search",
+   "published": "2026-12-12T10:27:23+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
+    "medtech",
     "ia",
-    "optica"
+    "tech"
    ],
-   "score": 3.582,
+   "score": 3.592,
+   "also": []
+  },
+  "fe7e9ef507": {
+   "title": "Álvarez de Toledo, junto a Corina Machado: \"Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez\"",
+   "url": "https://www.elconfidencial.com/espana/2026-12-13/pp-defiende-sanciones-delcy-venezuela-1tna-1tps_4483282/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-13T14:02:00+00:00",
+   "summary": "La dirigente conservadora reclama calendario electoral y excarcelar a cientos de presos políticos antes de cualquier alivio internacional",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/xsEl1VBP_HHCCt7rMabqHgY4yzI=/0x0:2272x1731/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fba0%2F870%2F6b7%2Fba08706b72a6afbc9570fb6d31b5e34a.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.586,
+   "also": []
+  },
+  "1c81ce77e2": {
+   "title": "¿Es Vox la ‘Alternativa para España’?",
+   "url": "https://elpais.com/opinion/2026-12-13/es-vox-la-alternativa-para-espana.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-13T04:30:01+00:00",
+   "summary": "Es obvio que no es lo mismo gobernar en solitario que ser el ‘junior partner’ de una coalición, pero Vox y la AfD comparten similitudes preocupantes",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/IZSFJXJ6ORHJDK6DR7E5WDBICU.jpg?auth=434ff4d5c971c5623c752860cdda2b3dd40aebc53923d7834b9d88b3571cd8a4",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.564,
    "also": []
   },
   "1990875251": {
@@ -1142,39 +1131,23 @@
     "pharma",
     "medtech"
    ],
-   "score": 3.524,
+   "score": 3.497,
    "also": []
   },
-  "ef201ef32d": {
-   "title": "Salud reconoce el papel asistencial de la farmacia riojana y sus resultados en el ámbito rural",
-   "url": "https://diariofarma.com/2026/12/13/salud-reconoce-el-papel-asistencial-de-la-farmacia-riojana-y-sus-resultados-en-el-ambito-rural",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-13T17:23:43+00:00",
-   "summary": "El Gobierno de La Rioja respalda la aportación asistencial de los farmacéuticos, subrayando el impacto de las intervenciones en primaria y la continuidad del programa rural en el año 2027.",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/12/506521.webp",
-   "topics": [
-    "negocios",
-    "pharma"
-   ],
-   "score": 3.505,
-   "also": []
-  },
-  "7eb8ff6e30": {
-   "title": "Invertir en diabetes: las ocho empresas farmacéuticas favoritas de los analistas",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOVJYU094cDdfQmgtOWMzX0hoQUlfMGRFVnJ2YWhNVXFfY05NTzRwN21kX2E5RmNKRjhkOXJUc2thSFRZUXVQUzc0T2NMZFNDd3JRcl93cGFfQnlyeFNOTmVIcDM4NEFkZUtvWGFrTURvXzl5dExqT3dJN1FiWllXaUdWN1JaSV9MRDFndHNlUDZZZndCZjJNWXp4Q0NOQTc4bjBCNDBieFVaNW12b0RUNkRSNW9WQnFhSDJLeEwxWnRVU2FkX1RxYWVvLXhQWHNOUnFRcDNzeHJMVWFvVmtGS0FCb0lzNzg4Smp6WlNkQdIB2gFBVV95cUxPV1dJcV9mZ3FRdXJTZmlubUEyTnJzNEZIUDhNelg4dmhhby1zUGxpOVB2QndmM09QLWpzanBIaEdISWFxS3N0UDhNMUVwbXB2VzlXcUZJNXZ2TEJhLVRxMzFPdklIZW9ZYUR6VVlERXkzV1VIcGxLNTRjQXc3V0lFXzY1YnJuN3pXeWZwQ2l5WGtiN3Axa2lTdzE2VnRVMXFTaWYwc1Rtemx3NEJReVh5bzN1RG1hZzVuTEgtNnN1Q2RheXFaT2N6WTRYWTMtNEUxNGI3ZW9lWUVCdw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-13T14:30:07+00:00",
+  "d396729b3c": {
+   "title": "Patients want a physician in the loop on AI eye diagnoses, Bulgarian survey finds",
+   "url": "https://www.ophthalmologytimes.com/view/patients-want-a-physician-in-the-loop-on-ai-eye-diagnoses-survey-finds",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-12-13T11:00:00+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "negocios",
-    "pharma"
+    "ia",
+    "optica"
    ],
-   "score": 3.482,
+   "score": 3.447,
    "also": []
   },
   "0a41cf7043": {
@@ -1190,7 +1163,7 @@
     "optica",
     "ia"
    ],
-   "score": 3.439,
+   "score": 3.416,
    "also": []
   },
   "7eee6cdc70": {
@@ -1206,7 +1179,55 @@
     "tech",
     "ia"
    ],
-   "score": 3.396,
+   "score": 3.394,
+   "also": []
+  },
+  "578f286760": {
+   "title": "Matute reclama una reforma del acceso a la innovación y del modelo de compra pública",
+   "url": "https://diariofarma.com/2026/12/13/matute-reclama-una-reforma-del-acceso-a-la-innovacion-y-del-modelo-de-compra-publica",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-13T21:02:40+00:00",
+   "summary": "La consejera de Sanidad de Madrid aboga por facilitar el acceso a los medicamentos antes de la fijación de su precio, extender la compra por valor y recuperar la capacidad de coordinación del Ministerio de Sanidad con las comunidades autónomas.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/20261210-Fatima-Matute.webp",
+   "topics": [
+    "pharma",
+    "salud"
+   ],
+   "score": 3.377,
+   "also": []
+  },
+  "ef201ef32d": {
+   "title": "Salud reconoce el papel asistencial de la farmacia riojana y sus resultados en el ámbito rural",
+   "url": "https://diariofarma.com/2026/12/13/salud-reconoce-el-papel-asistencial-de-la-farmacia-riojana-y-sus-resultados-en-el-ambito-rural",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-13T17:23:43+00:00",
+   "summary": "El Gobierno de La Rioja respalda la aportación asistencial de los farmacéuticos, subrayando el impacto de las intervenciones en primaria y la continuidad del programa rural en el año 2027.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/506521.webp",
+   "topics": [
+    "negocios",
+    "pharma"
+   ],
+   "score": 3.342,
+   "also": []
+  },
+  "7eb8ff6e30": {
+   "title": "Invertir en diabetes: las ocho empresas farmacéuticas favoritas de los analistas",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOVJYU094cDdfQmgtOWMzX0hoQUlfMGRFVnJ2YWhNVXFfY05NTzRwN21kX2E5RmNKRjhkOXJUc2thSFRZUXVQUzc0T2NMZFNDd3JRcl93cGFfQnlyeFNOTmVIcDM4NEFkZUtvWGFrTURvXzl5dExqT3dJN1FiWllXaUdWN1JaSV9MRDFndHNlUDZZZndCZjJNWXp4Q0NOQTc4bjBCNDBieFVaNW12b0RUNkRSNW9WQnFhSDJLeEwxWnRVU2FkX1RxYWVvLXhQWHNOUnFRcDNzeHJMVWFvVmtGS0FCb0lzNzg4Smp6WlNkQdIB2gFBVV95cUxPV1dJcV9mZ3FRdXJTZmlubUEyTnJzNEZIUDhNelg4dmhhby1zUGxpOVB2QndmM09QLWpzanBIaEdISWFxS3N0UDhNMUVwbXB2VzlXcUZJNXZ2TEJhLVRxMzFPdklIZW9ZYUR6VVlERXkzV1VIcGxLNTRjQXc3V0lFXzY1YnJuN3pXeWZwQ2l5WGtiN3Axa2lTdzE2VnRVMXFTaWYwc1Rtemx3NEJReVh5bzN1RG1hZzVuTEgtNnN1Q2RheXFaT2N6WTRYWTMtNEUxNGI3ZW9lWUVCdw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-13T14:30:07+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "pharma"
+   ],
+   "score": 3.334,
    "also": []
   },
   "9c89504c90": {
@@ -1221,7 +1242,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.211,
+   "score": 3.155,
    "also": []
   },
   "327caa99c8": {
@@ -1236,7 +1257,7 @@
    "topics": [
     "tech"
    ],
-   "score": 3.042,
+   "score": 2.916,
    "also": []
   },
   "f24a41917b": {
@@ -1252,7 +1273,22 @@
     "medtech",
     "tech"
    ],
-   "score": 2.91,
+   "score": 2.884,
+   "also": []
+  },
+  "843be49974": {
+   "title": "Santiago Niño Becerra, economista: “En todo el país, la vivienda cuesta el doble que en 2015”",
+   "url": "https://www.elconfidencial.com/economia/2026-12-13/economista-pais-vivienda-cuesta-doble-compra-1qrt_4479474/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-13T20:30:00+00:00",
+   "summary": "El crecimiento de los costes en el mercado inmobiliario se ha disparado considerablemente en cuestión de una década",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/clnEiCl5kVcP-bzjAcTp-4vgjlY=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fdf7%2Fef9%2Fbe7%2Fdf7ef9be7d5e387a409bd676904d1fae.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 2.853,
    "also": []
   },
   "8c9018dfbc": {
@@ -1267,37 +1303,22 @@
    "topics": [
     "optica"
    ],
-   "score": 2.89,
+   "score": 2.851,
    "also": []
   },
-  "36baed77a7": {
-   "title": "El 67% de los empresarios apuesta por incentivar que se trabaje más allá de la edad legal de jubilación",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQck5FeTdRUUQyZ1FNb2EzbVJXYXR6aFRvWGpPZlVpM1dTQk9xcDh3cnhGQVY4TUJva29DUUVUdWNFWGMxcmZIZEx0R3pvelhFOTNxM0dwSVh4WF9QTklEUXZ5SmlTSDdUUW5pVlJ0UWdHMzg3WmVXVlBwaDY5Tl8tZDlWLURhaHdQY0VWYlBrRS1uc25QNnB3Rms2T01IZVBCOVUxYTUzLXBJTGw1U3BGMWprYU8zaVVMR1hCUFp2RU5XcGpObmxueHhXN3pjSmNsQV84amtVb1NiZnA5Q0lEUkdUQ0s0bFI3b2w1LVNXZWhoUFlXTm1HLWJPQjE?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-13T14:45:55+00:00",
+  "1151359d50": {
+   "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-13T20:03:42+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "negocios"
+    "economia"
    ],
-   "score": 2.854,
-   "also": []
-  },
-  "0254920358": {
-   "title": "Invertir en robótica sin adivinar el ganador de la guerra de las máquinas: las doce empresas que fabrican las piezas críticas del sector",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPbEh2dGgxaFRUVWJFYWNjM3EyY0NqNURnYkxaLVdYTlU0ckFPZ1ltbEt0Tkd1YmlxdXc0ZXBkTW5sWlpPbUhEcjRZSENaWVJWQzQ3b2U2V1dTSU1qTHhxUXpvYVR5bHlBOW9BdU9aZzZEcWV3NF9Wa2pyTk01aDVzdEo3dnd5TkRjcU9DYkZSRlRXUzRaVHhBaEh6dGxsOFJYdUlBMUczaGpYdUsxZFpNWS1fQ21KMjZmX2VkNUhXcFEycWN1ZzJPNUxJQzZEVzZaa1RZVkJVT2QwS0JnWGRnZVltWk9nTTBsWmRMRWVxWUZmRVprbFNmTVhkTGdycl90ZWQ2enliQ01tWlZjc0l1Uy01MjQ4V1lDX1V1T1I4a2NCaGpQcDFpNmxYanFCTXJ0R1FMZkV6aTU3d9IBpAJBVV95cUxPUHFrZW1LclVDMDVVVDItZ1lUQjE1eHh5bDlDSVRhWDQzQXBINHVNVFZaUFdWUTFyRVFDcTEwVTNoR2o2S3J6SGpZZU02akNZZGlfOVNiTmp2Qy1Kd1hiRmNhVTlnVkVCdndLOXpXU1I5eVNpekVhVHBqV2FxRzVsdjRPdHp3ZHdsdU43UFpIYUZjdjVUSWRHMHM0OG1qUTE2NG5GXzFtSzN4SVA4M0xoQ3Z0SXV6UFNBczVfQk9NMXVETm9pcG94NjVvU3B1VldsYlhNOE1XU2RWcHhRcF9vQnNUTHczTlFCS1dwa0lEWnZWTnE4bXJZLUMwR1lLUUpVeF9nUmRDQ3N3R2pkcU54SWYxcjJRSlNlSFA3SUhVa2s0Z3Zi?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-13T14:05:34+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.81,
+   "score": 2.821,
    "also": []
   },
   "532f72285a": {
@@ -1314,22 +1335,7 @@
     "tech",
     "marketing"
    ],
-   "score": 2.799,
-   "also": []
-  },
-  "1151359d50": {
-   "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-13T17:34:47+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.78,
+   "score": 2.794,
    "also": []
   },
   "45209ff6c7": {
@@ -1345,37 +1351,22 @@
     "optica",
     "medtech"
    ],
-   "score": 2.758,
+   "score": 2.74,
    "also": []
   },
-  "7133779a92": {
-   "title": "Dos de los tres fondos más rentables del año apuestan por la ciberseguridad y ganan más de un 36%",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcFNZNUU3alpNY0t0dFZsbXlHdG9jMm1iWmd0cE1BR19nY1ZLRVlRNDBEbEpzVktHbmF4ZFN4aTN0Z2l5R1NpcWtOREdTMWJuZjdrWXdrSWFRUkhiR1lwX3JRNXEwaEhFbTdYNE5wRUpqdnpsbDMtNTlCN2MxU0RsTmlPX0JvYXBYZWxIYnlORklGb0JiSUptYVd0UGNvVThjWXFrV2Fld1c2VjVmdDZic1ZLR0pLTkdaMVhuNkpFQUdrdlNYNTAzLTdlSUZxUVVqR2RJcWRoME1mTnUzeE5VMGVsSEJPSWtneDBoUHJ6U1pJeWJOX09IVm5sQXREeTFweWUwX1Vn0gHwAUFVX3lxTE1LUDl1OHpfU1FpY1FJY3psMHVsWVp6UVZvaC1wSFBpQWNGRnpjQVlvZC1BUDRfQ01WT2E2LTNZT2Q5cjhscTU1MzAwcWlQUFk2SkxWYk5vUHJ3eTVqb0xnUHJPUUVzVE9RaG4tTVFNQkZZRG9kUnBoUWZ1cFJCd0RQQzZrMVY0YUlnN1lKSEhHNG1nbmtURGVXVExSYUhpQ2puVFBtZ2k1M0taN2VKWHprem9lZ18zUXcyUFpHVk1wdGhsazlueTg0LXdmWDdOel9pWWhVRG5zR3pmTGxOemp4dVh0R1VaanpsMFNSSW5SSw?oc=5",
+  "36baed77a7": {
+   "title": "El 67% de los empresarios apuesta por incentivar que se trabaje más allá de la edad legal de jubilación",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQck5FeTdRUUQyZ1FNb2EzbVJXYXR6aFRvWGpPZlVpM1dTQk9xcDh3cnhGQVY4TUJva29DUUVUdWNFWGMxcmZIZEx0R3pvelhFOTNxM0dwSVh4WF9QTklEUXZ5SmlTSDdUUW5pVlJ0UWdHMzg3WmVXVlBwaDY5Tl8tZDlWLURhaHdQY0VWYlBrRS1uc25QNnB3Rms2T01IZVBCOVUxYTUzLXBJTGw1U3BGMWprYU8zaVVMR1hCUFp2RU5XcGpObmxueHhXN3pjSmNsQV84amtVb1NiZnA5Q0lEUkdUQ0s0bFI3b2w1LVNXZWhoUFlXTm1HLWJPQjE?oc=5",
    "source": "elEconomista",
    "source_id": "eleconomista",
-   "published": "2026-12-13T07:22:54+00:00",
+   "published": "2026-12-13T14:45:55+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "tech"
+    "negocios"
    ],
-   "score": 2.672,
-   "also": []
-  },
-  "48db1826c2": {
-   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-13T15:59:45+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.672,
+   "score": 2.732,
    "also": []
   },
   "12e5e59699": {
@@ -1391,7 +1382,22 @@
     "ia",
     "medtech"
    ],
-   "score": 2.629,
+   "score": 2.616,
+   "also": []
+  },
+  "48db1826c2": {
+   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-13T15:59:45+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 2.554,
    "also": []
   },
   "36b95a8253": {
@@ -1406,7 +1412,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.609,
+   "score": 2.497,
    "also": []
   },
   "c451b32655": {
@@ -1421,7 +1427,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.606,
+   "score": 2.494,
    "also": []
   },
   "921c7f1505": {
@@ -1436,7 +1442,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.59,
+   "score": 2.479,
    "also": []
   },
   "08060ba4fc": {
@@ -1451,7 +1457,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.443,
+   "score": 2.347,
    "also": []
   },
   "5f343931a4": {
@@ -1466,22 +1472,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.439,
-   "also": []
-  },
-  "884108dc73": {
-   "title": "Cruzcampo lanza «Crushcampo» para ayudarte a encontrar el match: un bar de confianza a medida",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/cruzcampo-crushcampo-encontrar-match-ideal-bar",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-13T11:00:00+00:00",
-   "summary": "La marca adapta el formato de los programas de citas junto al creador de contenido Juan Antonio Aguayo, conocido como Guía Sevillana. La entrada Cruzcampo lanza «Crushcampo» para ayudarte a encontrar el match: un bar de confianza a medida se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 2.388,
+   "score": 2.344,
    "also": []
   },
   "cd4b755188": {
@@ -1498,7 +1489,37 @@
     "ia",
     "tech"
    ],
-   "score": 2.331,
+   "score": 2.33,
+   "also": []
+  },
+  "884108dc73": {
+   "title": "Cruzcampo lanza «Crushcampo» para ayudarte a encontrar el match: un bar de confianza a medida",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/cruzcampo-crushcampo-encontrar-match-ideal-bar",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-13T11:00:00+00:00",
+   "summary": "La marca adapta el formato de los programas de citas junto al creador de contenido Juan Antonio Aguayo, conocido como Guía Sevillana. La entrada Cruzcampo lanza «Crushcampo» para ayudarte a encontrar el match: un bar de confianza a medida se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 2.298,
+   "also": []
+  },
+  "fe86bc5f5b": {
+   "title": "Portada Resultados de la Busqueda Noticias",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2h4Y1ZGZ2w4ZWdhWlJEQWFUa2RZeERrSm1Ld182andKSjdwT3JsbExIMjlfdG8ycmh6VmwxN090WDd5cGFQS3hGWW9PcTlDTnhuVlFaTU8xR0t3MkVObEpYSS1zUU03OHlzZ2hhTU1UZGRJaHBzdHBNTkdLcVgzSHpmN3JRRUkwQjJOMkVNMW5Hc1MtdGdDMW13dWV5bmRhbndSN0xLc0g4SGdHd3BrNmtJNzFTQQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-13T03:53:32+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.242,
    "also": []
   },
   "32e30ea37d": {
@@ -1513,7 +1534,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.309,
+   "score": 2.242,
    "also": []
   },
   "e4a580e1e2": {
@@ -1528,7 +1549,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.222,
+   "score": 2.149,
    "also": []
   },
   "25a40e6891": {
@@ -1543,7 +1564,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.14,
+   "score": 2.075,
    "also": []
   },
   "7aeb67ee3b": {
@@ -1558,7 +1579,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.028,
+   "score": 1.025,
    "also": []
   },
   "5ff689c974": {
@@ -1574,22 +1595,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.937,
-   "also": []
-  },
-  "372c3c6c8d": {
-   "title": "Chart of the Month: Holiday Season Puts Loyalty Points Back on the Shopping List",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWdRZElPOE1qc2JTTDNPOTNLZWJ1T0pPclVTdV9TYjFzQ0RVSDVmdlVXX2JqWjhlck5OeFVaZ3V1OWZYUmRJaXNFUVlHMGJ5N3V0d25hdjRDYkdWclBfOEpfQ2ZWQmlkNjlpVjRFQl9RVjVIbkZvUWQybjE4LWJJam5SQVU3N1BCbzBHd3lGRDFXVE9POVVHQWM2QnB5YnFnTk0tNVlNT09YZktHbmg1djhtTG5EUQ?oc=5",
-   "source": "Euromonitor",
-   "source_id": "euromonitor",
-   "published": "2026-12-10T00:43:04+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 1.006,
+   "score": 1.924,
    "also": []
   },
   "ee64e20ae7": {
@@ -1636,7 +1642,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 84,
+   "count": 81,
    "ok": true,
    "errors": []
   },
@@ -1750,7 +1756,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 56,
+   "count": 55,
    "ok": true,
    "errors": []
   },
@@ -1846,7 +1852,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 12,
+   "count": 11,
    "ok": true,
    "errors": []
   },
@@ -1870,7 +1876,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 84,
+   "count": 82,
    "ok": true,
    "errors": []
   },
@@ -1942,7 +1948,7 @@
    "id": "euromonitor",
    "name": "Euromonitor",
    "via": "google-news",
-   "count": 3,
+   "count": 2,
    "ok": true,
    "errors": []
   },
