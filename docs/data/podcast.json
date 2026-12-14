@@ -1,6 +1,442 @@
 {
  "episodes": [
   {
+   "date": "2026-12-14",
+   "file": "2026-12-14.mp3",
+   "title": "La Mañana: Actualidad farmacéutica, tecnológica y publicitaria del 14/12/2026",
+   "duration": 523,
+   "bytes": 4184798,
+   "published": "2026-12-14T22:52:18.755085+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "5a209fe2d7",
+    "ca8ab89de1",
+    "e8fec03709",
+    "eba831d3a2",
+    "fd1030eebc",
+    "a11b42bb05",
+    "beb531d9ed",
+    "b243b8b0fe",
+    "a88f38f77d",
+    "87b9828ab5",
+    "26cf15c2bf",
+    "8654d2ce38"
+   ],
+   "story_items": [
+    {
+     "id": "5a209fe2d7",
+     "relevance": 62,
+     "title": "CooperVision launches MyDay multifocal toric contact lens",
+     "url": "https://www.healio.com/news/optometry/20261214/myday-toric-multifocal-contact-lens-launching-soon-from-coopervision",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-14T20:40:22+00:00",
+     "summary": "Editor’s note: This is a developing news story. Please check back soon for updates. A new MyDay daily disposable contact lens will soon be available in a toric multifocal design, according to a press release from CooperVision. The silicone hydrogel lens is intended to help people continue wearing contact lenses, rather than switching to glasses as they develop presbyopia, according to the company. It will be…",
+     "image": "https://www.healio.com/~/media/slack-news/optometry/misc/stock-images/contact-lens-insertion.jpg?w=300",
+     "topics": [
+      "optica"
+     ],
+     "score": 9.352,
+     "also": []
+    },
+    {
+     "id": "ca8ab89de1",
+     "relevance": 100,
+     "title": "Sanidad recorta 79 días el acceso a medicamentos innovadores",
+     "url": "https://www.diariomedico.com/farmacia/politica/sanidad-recorta-79-dias-acceso-medicamentos-innovadores.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2026-12-14T10:41:19+00:00",
+     "summary": "Política y Normativa Lucía de Mingo Análisis El Ministerio de Sanidad ha publicado el cuarto informe sobre la financiación de medicamentos innovadores en España. El documento analiza los medicamentos autorizados por procedimiento centralizado entre el 1 de julio de 2021 y el 30 de junio de 2025 y actualiza los indicadores de acceso, financiación y tiempos de tramitación. En el periodo estudiado se autorizaron 214…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-03/innovacion1500.jpg",
+     "topics": [
+      "salud",
+      "pharma"
+     ],
+     "score": 15.107,
+     "also": [
+      {
+       "source_id": "redaccionmedica",
+       "source": "Redacción Médica",
+       "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261214/espana-recorta-dias-la-espera-para-financiar-nuevos-farmacos-pero-pierde-velocidad-en-el-acceso/368256_0.html",
+       "title": "España recorta 79 días la espera para financiar nuevos fármacos, pero pierde velocidad en el acceso"
+      },
+      {
+       "source_id": "elglobal",
+       "source": "El Global",
+       "url": "https://elglobalfarma.com/politica/sanidad-tiempo-acceso-medicamentos-innovadores-espana-465-dias/",
+       "title": "Sanidad sitúa en 465 días el tiempo de acceso a medicamentos innovadores en España, un 14,5% menos que en el primer informe"
+      },
+      {
+       "source_id": "consalud",
+       "source": "ConSalud",
+       "url": "https://www.consalud.es/industria/sanidad-reduce-en-79-dias-los-tiempos-de-financiacion-de-farmacos-innovadores.html",
+       "title": "Sanidad reduce en 79 días los tiempos de financiación de fármacos innovadores"
+      }
+     ]
+    },
+    {
+     "id": "e8fec03709",
+     "relevance": 91,
+     "title": "La industria farmacéutica aporta 10.100 millones al año a las arcas públicas",
+     "url": "https://www.diariomedico.com/farmacia/industria/industria-farmaceutica-aporta-10100-millones-ano-arcas-publicas.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2026-12-14T12:46:49+00:00",
+     "summary": "Industria Farmacéutica carmentorrente Datos de 2025 La actividad de la industria farmacéutica genera una huella fiscal de 10.100 millones de euros anuales, según el informe Contribución fiscal de la industria farmacéutica en España , elaborado por la consultora Analistas Financieros Internacionales ( AFI ) para Farmaindustria . Esta cantidad, referente a 2025, equivale aproximadamente al 40% del gasto farmacéutico…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/ok-farmaindustria.jpg",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 13.769,
+     "also": [
+      {
+       "source_id": "elglobal",
+       "source": "El Global",
+       "url": "https://elglobalfarma.com/industria/actividad-industria-farmaceutica-10-100-millones-ingresos-fiscales-espana/",
+       "title": "La actividad de la industria farmacéutica genera 10.100 millones de euros en ingresos fiscales en España"
+      },
+      {
+       "source_id": "diariofarma",
+       "source": "Diariofarma",
+       "url": "https://diariofarma.com/2026/12/14/la-industria-farmaceutica-aporta-10-100-millones-en-impuestos-y-cotizaciones-en-espana",
+       "title": "La industria farmacéutica aporta 10.100 millones en impuestos y cotizaciones en España"
+      }
+     ]
+    },
+    {
+     "id": "eba831d3a2",
+     "relevance": 60,
+     "title": "La EMA, la HMA y la CE inician el despliegue de la información electrónica de medicamentos en la UE con las vacunas",
+     "url": "https://elglobalfarma.com/industria/ema-hma-comision-europea-despliegue-informacion-electronica-medicamentos-ue-vacunas/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-14T12:53:12+00:00",
+     "summary": "La iniciativa permitirá que pacientes y profesionales sanitarios puedan consultar la información autorizada de los medicamentos a través de herramientas digitales, además del prospecto en papel The post La EMA, la HMA y la CE inician el despliegue de la información electrónica de medicamentos en la UE con las vacunas appeared first on El Globalfarma .",
+     "image": null,
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 9.068,
+     "also": []
+    },
+    {
+     "id": "fd1030eebc",
+     "relevance": 68,
+     "title": "Oura closes acquisition of Counsel Health",
+     "url": "https://www.medtechdive.com/news/oura-closes-acquisition-of-counsel-health/877234/",
+     "source": "MedTech Dive",
+     "source_id": "medtechdive",
+     "published": "2026-12-14T16:34:40+00:00",
+     "summary": "Oura bought the virtual primary care company for $625 million, hoping to turn health insights from its wearables into clinical decisions.",
+     "image": "https://imgproxy.divecdn.com/dWwvl3Ls0vDbyjrmbIMaGNVoHBqj64OuWCY1TpoL6HA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8wMl9PdXJhX1JpbmdfNF9Qcm9kdWN0X0ltYWdlcnkuanBn.webp",
+     "topics": [
+      "negocios",
+      "medtech"
+     ],
+     "score": 10.293,
+     "also": [
+      {
+       "source_id": "healthcaredive",
+       "source": "Healthcare Dive",
+       "url": "https://www.healthcaredive.com/news/oura-closes-acquisition-of-counsel-health/877244/",
+       "title": "Oura closes acquisition of Counsel Health"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDh4cGxJekR0a20yUnVfRU9VS1lTMHJXTndOeWhYMHdJenkzdlV0R3pRdklTVzJaM0J1WS00VVNRSzdHSWZiLVZlanB2d3dROG1FQzR4aDE5OGtMZncyc1FMZGFNeVJxTE80SW9fbGpsMTVxU1ZQa0xLdUU1MURsN3BQMl9KTV84a3c?oc=5",
+       "title": "Oura closes acquisition of Counsel Health"
+      }
+     ]
+    },
+    {
+     "id": "a11b42bb05",
+     "relevance": 92,
+     "title": "La inversión publicitaria global, un 12,5% más alta en 2026",
+     "url": "https://ipmark.com/inversion-publicitaria-global-mas-alta-en-2026/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-14T11:26:47+00:00",
+     "summary": "Se estima que la partida global se eleve hasta los 1,35 billones de dólares. Redes sociales será el medio que más crece. La entrada La inversión publicitaria global, un 12,5% más alta en 2026 se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "negocios"
+     ],
+     "score": 13.87,
+     "also": [
+      {
+       "source_id": "marketingdirecto",
+       "source": "Marketing Directo",
+       "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inversion-publicitaria-mundial-superara-135-billones-dolares-2026-segun-warc",
+       "title": "La inversión publicitaria mundial superará los 1,35 billones de dólares en 2026, según WARC"
+      },
+      {
+       "source_id": "reasonwhy",
+       "source": "Reason Why",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT09zLVdqLWNqUDdVWUNia1g2SlE3MTllZmN6cUhwZkl1bVVxbzhlbTF2UkxqUmdQNHJfd2FEbmRNM21WZzJOSEU0TFBSdmdidFVJNTFmaEM1SEp4Q1AyWEhvTnpmZ0hmeUdFSXJTNmNTaVc0QzJOT0U2S2xUR3RWOV9jZTBGbzc5UGFGbHAxTQ?oc=5",
+       "title": "Warc eleva al 12,5% su previsión de crecimiento de la inversión publicitaria mundial en 2026"
+      }
+     ]
+    },
+    {
+     "id": "beb531d9ed",
+     "relevance": 83,
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-14T17:00:00+00:00",
+     "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 12.49,
+     "also": [
+      {
+       "source_id": "techcrunch",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+       "title": "Google’s new Gemini agent takes on Muse and Instinct"
+      }
+     ]
+    },
+    {
+     "id": "b243b8b0fe",
+     "relevance": 65,
+     "title": "Dario Amodei, CEO de Anthropic: \"Si no podemos construir sistemas de IA que no nos arrebaten nuestro libre albedrío, no deberíamos hacerlo\"",
+     "url": "https://www.elconfidencial.com/tecnologia/2026-12-14/dario-amodei-sistemas-ia-libre-albedrio-1qrt_4483713/",
+     "source": "El Confidencial",
+     "source_id": "elconfidencial",
+     "published": "2026-12-14T11:34:00+00:00",
+     "summary": "El máximo responsable de Anthropic reclama límites al desarrollo de la inteligencia artificial y discrepa de las estimaciones más alarmantes sobre el riesgo de extinción humana durante la próxima década",
+     "image": "https://images.ecestaticos.com/agDh5n7nnXmU3IXtLYfD-CK74So=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F840%2F322%2F882%2F840322882318092e5b5f9bb2fe9733a3.jpg",
+     "topics": [
+      "ia",
+      "negocios"
+     ],
+     "score": 9.851,
+     "also": []
+    },
+    {
+     "id": "a88f38f77d",
+     "relevance": 58,
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-14T19:00:00+00:00",
+     "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 8.69,
+     "also": []
+    },
+    {
+     "id": "87b9828ab5",
+     "relevance": 46,
+     "title": "Gartner Says CHROs Need to Rebuild HR's Value in the AI Era",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYjZPODgxR01MTkNPOEZYM0R4M0lJZFltTFM2M3o5YXRZcjFNNGdiNGxra3dpVFlaallwLWNQb01sX3ZzTWY2Yk03V2VYbXNxVlJ3NDFnWWhORTJGM0lXX3UtM1JqUFZQMi13NUcxSmFoSi1raDRMU0pvc1Q2Mkd0TE9tYmU1RnA1emVJWmllSVFrSkZkT3QzVTlBZlY3cDhUdFhaMGpYN0F4aFl3S252YzBnamdSeHFNSVdybQ?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-14T16:34:48+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 6.919,
+     "also": []
+    },
+    {
+     "id": "26cf15c2bf",
+     "relevance": 38,
+     "title": "A Great Coding Model Doesn’t Yet Make A Great Agentic Development Platform",
+     "url": "https://www.forrester.com/blogs/a-great-coding-model-doesnt-yet-make-a-great-agentic-development-platform/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-14T10:55:31+00:00",
+     "summary": "While coding large language models (LLMs) can generate impressive results, enterprise software development demands much more: integration with existing codebases, engineering practices, tools, and controls. That’s where the harness comes in. I recently published The Forrester Wave™: Agentic Development Platforms, Q4 2026, covering eleven vendors: Alibaba Cloud, Amazon Web Services, Anthropic, Cognition, GitHub,…",
+     "image": null,
+     "topics": [
+      "tech",
+      "ia",
+      "marketing"
+     ],
+     "score": 5.785,
+     "also": []
+    },
+    {
+     "id": "8654d2ce38",
+     "relevance": 10,
+     "title": "Top Five Trends Shaping the Payments and Lending Industry in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblBhaHBVWkE1MkRfLXVZTlRVdWluYnlaSXd3TmRxT0JCM2U3Q2h2UEZydVFKSUFjZkY5VFIwNS00TjJLNFk0U1lSazgxWFNfSkVlM2VINlhqb2VwOUs5Y2xNRG9QTkh6UnAybXJzZ2JXWEJZbExUaWgyYUVFR3M4Ykh1TmpJSDBuS1RyZ1dpTXBUa3VwWXVHMy02WE1WYXlHY3Qw?oc=5",
+     "source": "Euromonitor",
+     "source_id": "euromonitor",
+     "published": "2026-12-14T08:31:14+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 1.453,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diario Médico, El Confidencial, El Global, Euromonitor, Forrester, Gartner, Healio (ojos), IPMARK, MedTech Dive, The Verge. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es lunes catorce de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el ámbito de la óptica. Según informa Healio, CooperVision prepara el lanzamiento de MyDay multifocal tórica, una lente de contacto desechable diaria fabricada en hidrogel de silicona. La lente está diseñada para ayudar a que los pacientes que están desarrollando presbicia sigan utilizando lentes de contacto en lugar de cambiarse a las gafas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Este producto incorpora la tecnología de diseño de geometría tórica optimizada y el sistema progresivo binocular de CooperVision para permitir la visión multifocal. Estará disponible este mes en determinadas consultas optométricas de Estados Unidos y llegará a escala global en dos mil veintisiete."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Jerry Warner, presidente de CooperVision, ha indicado en un comunicado que comercializarla ha requerido una inversión notable y desarrollos internos en áreas como investigación, desarrollo, fabricación y logística, con el objetivo de ofrecer a los profesionales y usuarios las mejores opciones visuales posibles."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la industria farmacéutica. El Ministerio de Sanidad ha recortado setenta y nueve días el tiempo de acceso a los medicamentos innovadores en España. Es una noticia de Diario Médico de la que también se hacen eco otros medios especializados como Redacción Médica, El Global y ConSalud, aunque de momento no se han facilitado más detalles del procedimiento en el texto publicado."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos en el sector farmacéutico con datos de impacto económico. Según recoge Diario Médico, en una información difundida también por El Global y Diariofarma, la industria farmacéutica aporta diez mil cien millones de euros al año a las arcas públicas en España."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esta cantidad equivale aproximadamente al cuarenta por ciento del gasto farmacéutico público total en nuestro país, de acuerdo con las conclusiones de un informe elaborado por la consultora AFI para la patronal Farmaindustria."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sin dejar la regulación de medicamentos, la Agencia Europea de Medicamentos, los Jefes de Agencias de Medicamentos y la Comisión Europea han abierto la presentación voluntaria de la información electrónica de producto en la Unión Europea. Según explica El Global, este despliegue digital arranca con las vacunas autorizadas por procedimiento centralizado."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esta medida permitirá consultar el prospecto, la ficha técnica y el etiquetado en herramientas digitales junto al prospecto tradicional en papel. Se utilizará un formato digital semiestructurado que facilitará funciones de accesibilidad, como tipografías de mayor tamaño o lectores de pantalla para personas con discapacidad visual."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Melanie Carr, subdirectora ejecutiva de la agencia europea, señala que el sistema reducirá sensiblemente el tiempo necesario para facilitar actualizaciones de los tratamientos y servirá a las compañías y autoridades para adquirir experiencia ante la nueva legislación farmacéutica europea."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La hoja de ruta prevé que en dos mil veintisiete se incorporen los fármacos oncológicos centralizados y que un primer grupo de países acepte presentaciones electrónicas voluntarias para medicamentos de autorización nacional en el segundo semestre de ese año, seguido por otros dos grupos de Estados miembro a lo largo de dos mil veintiocho."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de los dispositivos médicos, la compañía Oura ha cerrado la compra de Counsel Health por seiscientos veinticinco millones de dólares. Según informan MedTech Dive y Healthcare Dive, Counsel Health es una empresa de atención primaria virtual y Oura pretende transformar las lecturas de salud de sus dispositivos corporales en decisiones clínicas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Entramos en marketing y publicidad. La inversión publicitaria global cerrará dos mil veintiséis con un crecimiento del doce coma cinco por ciento hasta alcanzar uno coma treinta y cinco billones de dólares, encadenando tres años seguidos de avances a doble dígito. Así lo señalan las previsiones de WARC Media que difunden IPMARK, Marketing Directo y Reason Why."
+    },
+    {
+     "speaker": "Álex",
+     "text": "WARC Media ha revisado al alza en seis décimas su estimación por los resultados del tercer trimestre en redes sociales. El mercado superará el ritmo económico general por el gasto en inteligencia artificial y la celebración de eventos como los Juegos Olímpicos de Invierno, el Mundial de Fútbol masculino y las elecciones legislativas en Estados Unidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Sin embargo, Suzy Young, responsable de datos de WARC Media, advierte de factores de riesgo, como la crisis energética en Oriente Medio, que alimenta la inflación y reduce el gasto familiar, los mayores costes empresariales, el alto endeudamiento y el riesgo de una corrección en las inversiones de inteligencia artificial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por canales, las redes sociales lideran el crecimiento con un veintitrés coma nueve por ciento más, hasta cuatrocientos tres mil quinientos millones de dólares, y el vídeo en plataformas sociales crece un treinta coma seis por ciento. Más adelante habrá moderación: Instagram pasará de crecer un treinta y dos coma siete por ciento este año al quince coma siete en dos mil veintiocho."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Google reducirá su avance del catorce coma siete por ciento al seis coma siete por ciento en ese periodo, mientras que los ingresos publicitarios de YouTube subirán un ocho coma nueve por ciento en dos mil veintiséis y un seis coma tres en dos mil veintiocho, por debajo del vídeo bajo demanda."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En la distribución geográfica, los diez principales mercados concentran el setenta y dos coma siete por ciento del volumen global. Estados Unidos representa por sí solo el treinta y seis coma uno por ciento con cuatrocientos ochenta y ocho mil millones de dólares, un quince coma nueve por ciento más, mientras que China registrará doscientos cuarenta mil quinientos millones de dólares."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En inteligencia artificial, Google ha presentado una actualización de Gemini para darle capacidades y aspecto de agente autónomo similar a Muse de Meta, según informa The Verge y recoge TechCrunch. El sistema cuenta con una pestaña llamada Agente para tareas proactivas como marcar avisos en correos, hacer compras o realizar llamadas telefónicas por el usuario."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Google explica que los procesos en segundo plano y en la web se ejecutan en máquinas virtuales aisladas por hardware. Además, Gemini puede recurrir a los datos autorizados de Gmail y Calendar mediante su función de inteligencia personal. La conversación ahora es continua y su icono cambia dinámicamente según use Documentos u otras aplicaciones."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Este agente se despliega hoy en Estados Unidos, Canadá, Australia y Corea del Sur para móvil, web y escritorio. Sus funciones en segundo plano también llegan a la interfaz de voz Gemini Live, tras haber iniciado la semana pasada el despliegue global de un agente enfocado al entorno laboral."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También sobre inteligencia artificial, El Confidencial recoge la entrevista concedida por Dario Amodei, director ejecutivo de Anthropic, al programa Sixty Minutes de la cadena CBS. Amodei rechaza que exista una probabilidad superior al diez por ciento de que la inteligencia artificial provoque la extinción de la humanidad durante los próximos diez años."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El directivo sostiene que cada avance técnico debe diseñarse con una probabilidad de catástrofe muy cercana al cero por ciento. Ante la cuestión de si el sector comete una traición a la humanidad, Amodei señaló que si no son capaces de construir modelos que ennoblezcan a las personas sin arrebatarles el libre albedrío, no deberían construirlos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Amodei afirmó además que Anthropic no ha desarrollado modelos que juzgue peligrosos e insistió en fijar un límite de velocidad que permita asimilar los cambios, advirtiendo de que frenar unilateralmente no servirá de nada si el resto de la industria mantiene el ritmo sin un plan conjunto."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, OpenAI ha incorporado la interfaz Skydive a la aplicación de ChatGPT para macOS, permitiéndole manejar el ordenador del usuario. Según publica The Verge, la función utiliza el modelo GPT seis punto uno Terra y trabaja diecisiete veces más rápido que las herramientas anteriores al editar archivos o navegar por internet."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Skydive procesa una señal de vídeo en directo de la pantalla y la voz del usuario directamente. En las evaluaciones del estándar OSWorld dos punto uno tardó dos minutos frente a los once previos. La herramienta muestra dibujos y textos superpuestos en pantalla y puede detenerse con el botón de parada o pulsando escape dos veces."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El sistema solicita confirmación antes de enviar mensajes o borrar ficheros de forma permanente y OpenAI aclara que no guarda capturas ni audios. Skydive está disponible para usuarios Pro de macOS fuera del Espacio Económico Europeo, Suiza y Reino Unido, así como para empresas, y Bloomberg avanza que llegará a Windows."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos en los análisis de mercado de las consultoras. Según un análisis de Gartner, los directores de recursos humanos necesitan reconstruir el valor de su departamento para adaptarse a las exigencias operativas de la era de la inteligencia artificial."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, según un análisis de la consultora Forrester sobre plataformas de desarrollo con agentes, disponer de un modelo de lenguaje avanzado para programar no equivale a contar con una plataforma completa para el desarrollo empresarial. Su estudio evalúa a once compañías, entre ellas Amazon Web Services, Google, IBM, OpenAI y Anthropic."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Forrester aconseja a las empresas fijarse en el arnés de la plataforma, que aporta contexto del proyecto, verificación de código y rigor de ingeniería en todo el ciclo de desarrollo, en lugar de elegir basándose únicamente en la capacidad del modelo de código subyacente."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por último, según una previsión de la consultora Euromonitor, existen cinco grandes tendencias que marcarán la evolución del sector de los pagos y los préstamos a lo largo de dos mil veintisiete."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esto ha sido todo por hoy en La Mañana, gracias por acompañarnos."
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "file": "2026-12-13.mp3",
    "title": "La Mañana: Debate sobre seguridad en IA, avances en genéricos y salud",
