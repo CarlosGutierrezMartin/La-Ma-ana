@@ -1,10 +1,10 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T22:47:07.955174+00:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-14T23:33:04.180470+00:00",
  "stats": {
-  "fetched": 1900,
-  "fresh": 834,
-  "stories": 743,
+  "fetched": 1884,
+  "fresh": 826,
+  "stories": 739,
   "selected": 97
  },
  "brief": null,
@@ -16,20 +16,20 @@
    "short": "Portada",
    "items": [
     "a5e9c26e10",
-    "ca8ab89de1",
     "a11b42bb05",
-    "e8fec03709",
     "beb531d9ed",
+    "ca8ab89de1",
     "adf9267c70",
+    "e8fec03709",
     "21eb685b92",
     "fd1030eebc",
     "45cf1a3fcb",
-    "b243b8b0fe",
     "5a209fe2d7",
-    "eba831d3a2",
+    "b243b8b0fe",
     "5028834475",
     "9ce885eb9b",
-    "3bf88fa16f"
+    "3bf88fa16f",
+    "5a47eccbc8"
    ]
   },
   {
@@ -51,7 +51,7 @@
     "e20b5cbdec",
     "0871bbf1c4",
     "e61dca7d3b",
-    "35564e8d09"
+    "4a080a9923"
    ]
   },
   {
@@ -102,11 +102,11 @@
     "de206763d0",
     "888cae7b81",
     "c9aa17626a",
+    "1bb01a200b",
     "ffabeb93fc",
     "0e386b9102",
     "ef650333cf",
-    "2472f4a55a",
-    "53dfddce92"
+    "2472f4a55a"
    ]
   },
   {
@@ -116,12 +116,12 @@
    "items": [
     "21eb685b92",
     "1118ede59c",
+    "402c944351",
     "adf9267c70",
     "bc3b75ddf8",
     "b18c974338",
     "6fe406f9f8",
     "c2043545bd",
-    "2abb157375",
     "b0f29ae282",
     "f3d6d21625"
    ]
@@ -133,8 +133,8 @@
    "items": [
     "5a209fe2d7",
     "f0537e09c1",
-    "16ea57dfe3",
     "bbfc6cd9ec",
+    "16ea57dfe3",
     "69110530ef",
     "8279748e70",
     "76c83e7ee9",
@@ -166,15 +166,15 @@
    "short": "Pharma",
    "items": [
     "e8fec03709",
-    "ca8ab89de1",
-    "eba831d3a2",
     "5a47eccbc8",
-    "73e46e29a9",
+    "ca8ab89de1",
     "853609a3fd",
-    "4e829e3f81",
     "9ce885eb9b",
     "46504adf9e",
-    "a7aeea8f79"
+    "a7aeea8f79",
+    "0cb389afa3",
+    "251103bdff",
+    "aaab09f005"
    ]
   },
   {
@@ -188,8 +188,8 @@
     "fd1030eebc",
     "9a9e526dbf",
     "49ac47b237",
+    "dc108298ad",
     "9fa5ed5e7b",
-    "5f1a8db5d0",
     "cebfb0a859",
     "7aa7af403c"
    ]
@@ -202,13 +202,13 @@
     "ca8ab89de1",
     "1e89ee2c0a",
     "b0052535ec",
-    "e8fec03709",
     "46504adf9e",
     "e3f067b8b7",
-    "eba831d3a2",
     "c925fa706c",
     "b0f29ae282",
-    "9a9daa5cbb"
+    "9a9daa5cbb",
+    "e8fec03709",
+    "dc108298ad"
    ]
   }
  ],
@@ -236,7 +236,7 @@
    "ai_summary": null,
    "image": "https://imagenes.elpais.com/resizer/v2/VNGRWPIDOFED7GDPRBPBQKOQCA.jpg?auth=ce4cadfd62c34ca77d04df5eb228e0ea31375ede2df4481c73a8770ecf91d28c",
    "topics": [],
-   "score": 15.381,
+   "score": 15.115,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -264,41 +264,6 @@
     }
    ]
   },
-  "ca8ab89de1": {
-   "title": "Sanidad recorta 79 días el acceso a medicamentos innovadores",
-   "url": "https://www.diariomedico.com/farmacia/politica/sanidad-recorta-79-dias-acceso-medicamentos-innovadores.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-14T10:41:19+00:00",
-   "summary": "Política y Normativa Lucía de Mingo Análisis El Ministerio de Sanidad ha publicado el cuarto informe sobre la financiación de medicamentos innovadores en España. El documento analiza los medicamentos autorizados por procedimiento centralizado entre el 1 de julio de 2021 y el 30 de junio de 2025 y actualiza los indicadores de acceso, financiación y tiempos de tramitación. En el periodo estudiado se autorizaron 214…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-03/innovacion1500.jpg",
-   "topics": [
-    "salud",
-    "pharma"
-   ],
-   "score": 15.107,
-   "also": [
-    {
-     "source_id": "redaccionmedica",
-     "source": "Redacción Médica",
-     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261214/espana-recorta-dias-la-espera-para-financiar-nuevos-farmacos-pero-pierde-velocidad-en-el-acceso/368256_0.html",
-     "title": "España recorta 79 días la espera para financiar nuevos fármacos, pero pierde velocidad en el acceso"
-    },
-    {
-     "source_id": "elglobal",
-     "source": "El Global",
-     "url": "https://elglobalfarma.com/politica/sanidad-tiempo-acceso-medicamentos-innovadores-espana-465-dias/",
-     "title": "Sanidad sitúa en 465 días el tiempo de acceso a medicamentos innovadores en España, un 14,5% menos que en el primer informe"
-    },
-    {
-     "source_id": "consalud",
-     "source": "ConSalud",
-     "url": "https://www.consalud.es/industria/sanidad-reduce-en-79-dias-los-tiempos-de-financiacion-de-farmacos-innovadores.html",
-     "title": "Sanidad reduce en 79 días los tiempos de financiación de fármacos innovadores"
-    }
-   ]
-  },
   "a11b42bb05": {
    "title": "La inversión publicitaria global, un 12,5% más alta en 2026",
    "url": "https://ipmark.com/inversion-publicitaria-global-mas-alta-en-2026/",
@@ -312,7 +277,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 13.87,
+   "score": 13.669,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -325,35 +290,6 @@
      "source": "Reason Why",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT09zLVdqLWNqUDdVWUNia1g2SlE3MTllZmN6cUhwZkl1bVVxbzhlbTF2UkxqUmdQNHJfd2FEbmRNM21WZzJOSEU0TFBSdmdidFVJNTFmaEM1SEp4Q1AyWEhvTnpmZ0hmeUdFSXJTNmNTaVc0QzJOT0U2S2xUR3RWOV9jZTBGbzc5UGFGbHAxTQ?oc=5",
      "title": "Warc eleva al 12,5% su previsión de crecimiento de la inversión publicitaria mundial en 2026"
-    }
-   ]
-  },
-  "e8fec03709": {
-   "title": "La industria farmacéutica aporta 10.100 millones al año a las arcas públicas",
-   "url": "https://www.diariomedico.com/farmacia/industria/industria-farmaceutica-aporta-10100-millones-ano-arcas-publicas.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-14T12:46:49+00:00",
-   "summary": "Industria Farmacéutica carmentorrente Datos de 2025 La actividad de la industria farmacéutica genera una huella fiscal de 10.100 millones de euros anuales, según el informe Contribución fiscal de la industria farmacéutica en España , elaborado por la consultora Analistas Financieros Internacionales ( AFI ) para Farmaindustria . Esta cantidad, referente a 2025, equivale aproximadamente al 40% del gasto farmacéutico…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/ok-farmaindustria.jpg",
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 13.769,
-   "also": [
-    {
-     "source_id": "elglobal",
-     "source": "El Global",
-     "url": "https://elglobalfarma.com/industria/actividad-industria-farmaceutica-10-100-millones-ingresos-fiscales-espana/",
-     "title": "La actividad de la industria farmacéutica genera 10.100 millones de euros en ingresos fiscales en España"
-    },
-    {
-     "source_id": "diariofarma",
-     "source": "Diariofarma",
-     "url": "https://diariofarma.com/2026/12/14/la-industria-farmaceutica-aporta-10-100-millones-en-impuestos-y-cotizaciones-en-espana",
-     "title": "La industria farmacéutica aporta 10.100 millones en impuestos y cotizaciones en España"
     }
    ]
   },
@@ -370,13 +306,42 @@
     "ia",
     "tech"
    ],
-   "score": 12.49,
+   "score": 12.271,
    "also": [
     {
      "source_id": "techcrunch",
      "source": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
      "title": "Google’s new Gemini agent takes on Muse and Instinct"
+    }
+   ]
+  },
+  "ca8ab89de1": {
+   "title": "Sanidad recorta 79 días el acceso a medicamentos innovadores",
+   "url": "https://www.diariomedico.com/farmacia/politica/sanidad-recorta-79-dias-acceso-medicamentos-innovadores.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-14T10:41:19+00:00",
+   "summary": "Política y Normativa Lucía de Mingo Análisis El Ministerio de Sanidad ha publicado el cuarto informe sobre la financiación de medicamentos innovadores en España. El documento analiza los medicamentos autorizados por procedimiento centralizado entre el 1 de julio de 2021 y el 30 de junio de 2025 y actualiza los indicadores de acceso, financiación y tiempos de tramitación. En el periodo estudiado se autorizaron 214…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-03/innovacion1500.jpg",
+   "topics": [
+    "salud",
+    "pharma"
+   ],
+   "score": 11.915,
+   "also": [
+    {
+     "source_id": "redaccionmedica",
+     "source": "Redacción Médica",
+     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261214/espana-recorta-dias-la-espera-para-financiar-nuevos-farmacos-pero-pierde-velocidad-en-el-acceso/368256_0.html",
+     "title": "España recorta 79 días la espera para financiar nuevos fármacos, pero pierde velocidad en el acceso"
+    },
+    {
+     "source_id": "consalud",
+     "source": "ConSalud",
+     "url": "https://www.consalud.es/industria/sanidad-reduce-en-79-dias-los-tiempos-de-financiacion-de-farmacos-innovadores.html",
+     "title": "Sanidad reduce en 79 días los tiempos de financiación de fármacos innovadores"
     }
    ]
   },
@@ -392,7 +357,7 @@
    "topics": [
     "espana"
    ],
-   "score": 11.986,
+   "score": 11.829,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -414,6 +379,29 @@
     }
    ]
   },
+  "e8fec03709": {
+   "title": "La industria farmacéutica aporta 10.100 millones al año a las arcas públicas",
+   "url": "https://www.diariomedico.com/farmacia/industria/industria-farmaceutica-aporta-10100-millones-ano-arcas-publicas.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-14T12:46:49+00:00",
+   "summary": "Industria Farmacéutica carmentorrente Datos de 2025 La actividad de la industria farmacéutica genera una huella fiscal de 10.100 millones de euros anuales, según el informe Contribución fiscal de la industria farmacéutica en España , elaborado por la consultora Analistas Financieros Internacionales ( AFI ) para Farmaindustria . Esta cantidad, referente a 2025, equivale aproximadamente al 40% del gasto farmacéutico…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/ok-farmaindustria.jpg",
+   "topics": [
+    "pharma",
+    "salud"
+   ],
+   "score": 10.46,
+   "also": [
+    {
+     "source_id": "diariofarma",
+     "source": "Diariofarma",
+     "url": "https://diariofarma.com/2026/12/14/la-industria-farmaceutica-aporta-10-100-millones-en-impuestos-y-cotizaciones-en-espana",
+     "title": "La industria farmacéutica aporta 10.100 millones en impuestos y cotizaciones en España"
+    }
+   ]
+  },
   "21eb685b92": {
    "title": "Dos jefes de Gabinete, un ministro y la 'número tres' del PP: los elegidos de Sánchez y Feijóo para pilotar el relevo en La Moncloa, a la espera del nombre de Abascal",
    "url": "https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html",
@@ -426,7 +414,7 @@
    "topics": [
     "espana"
    ],
-   "score": 10.572,
+   "score": 10.39,
    "also": []
   },
   "fd1030eebc": {
@@ -442,7 +430,7 @@
     "negocios",
     "medtech"
    ],
-   "score": 10.293,
+   "score": 10.115,
    "also": [
     {
      "source_id": "healthcaredive",
@@ -470,7 +458,7 @@
    "topics": [
     "espana"
    ],
-   "score": 10.233,
+   "score": 10.065,
    "also": [
     {
      "source_id": "elmundo",
@@ -493,7 +481,22 @@
     "ia",
     "tech"
    ],
-   "score": 10.161,
+   "score": 10.038,
+   "also": []
+  },
+  "5a209fe2d7": {
+   "title": "CooperVision launches MyDay multifocal toric contact lens",
+   "url": "https://www.healio.com/news/optometry/20261214/myday-toric-multifocal-contact-lens-launching-soon-from-coopervision",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-14T20:40:22+00:00",
+   "summary": "A new MyDay daily disposable contact lens will soon be available in a toric multifocal design, according to a press release from CooperVision. It will be available in certain U.S. eye care practices this month and globally in 2027. “MyDay toric multifocal addresses a longstanding challenge in contact lens wear: helping millions of wearers with astigmatism stay in contact lenses as presbyopia emerges,” Jerry Warner,…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/stock-images/contact-lens-insertion.jpg?w=300",
+   "topics": [
+    "optica"
+   ],
+   "score": 10.002,
    "also": []
   },
   "b243b8b0fe": {
@@ -509,22 +512,7 @@
     "ia",
     "negocios"
    ],
-   "score": 9.851,
-   "also": []
-  },
-  "5a209fe2d7": {
-   "title": "CooperVision launches MyDay multifocal toric contact lens",
-   "url": "https://www.healio.com/news/optometry/20261214/myday-toric-multifocal-contact-lens-launching-soon-from-coopervision",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-14T20:40:22+00:00",
-   "summary": "Editor’s note: This is a developing news story. Please check back soon for updates. A new MyDay daily disposable contact lens will soon be available in a toric multifocal design, according to a press release from CooperVision. The silicone hydrogel lens is intended to help people continue wearing contact lenses, rather than switching to glasses as they develop presbyopia, according to the company. It will be…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/stock-images/contact-lens-insertion.jpg?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 9.352,
+   "score": 9.708,
    "also": []
   },
   "abb72c001f": {
@@ -540,23 +528,7 @@
     "ia",
     "tech"
    ],
-   "score": 9.322,
-   "also": []
-  },
-  "eba831d3a2": {
-   "title": "La EMA, la HMA y la CE inician el despliegue de la información electrónica de medicamentos en la UE con las vacunas",
-   "url": "https://elglobalfarma.com/industria/ema-hma-comision-europea-despliegue-informacion-electronica-medicamentos-ue-vacunas/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-14T12:53:12+00:00",
-   "summary": "La iniciativa permitirá que pacientes y profesionales sanitarios puedan consultar la información autorizada de los medicamentos a través de herramientas digitales, además del prospecto en papel The post La EMA, la HMA y la CE inician el despliegue de la información electrónica de medicamentos en la UE con las vacunas appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 9.068,
+   "score": 9.14,
    "also": []
   },
   "5028834475": {
@@ -571,7 +543,7 @@
    "topics": [
     "tech"
    ],
-   "score": 8.95,
+   "score": 8.777,
    "also": [
     {
      "source_id": "eleconomista",
@@ -594,7 +566,7 @@
     "tech",
     "salud"
    ],
-   "score": 8.898,
+   "score": 8.746,
    "also": [
     {
      "source_id": "consalud",
@@ -617,7 +589,7 @@
     "ia",
     "tech"
    ],
-   "score": 8.791,
+   "score": 8.631,
    "also": []
   },
   "9ce885eb9b": {
@@ -634,7 +606,7 @@
     "negocios",
     "salud"
    ],
-   "score": 8.745,
+   "score": 8.601,
    "also": [
     {
      "source_id": "pharmaphorum",
@@ -656,7 +628,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.69,
+   "score": 8.528,
    "also": []
   },
   "3bf88fa16f": {
@@ -671,7 +643,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 8.573,
+   "score": 8.403,
    "also": [
     {
      "source_id": "medtech_search",
@@ -693,35 +665,13 @@
    "topics": [
     "medtech"
    ],
-   "score": 8.541,
+   "score": 8.393,
    "also": [
     {
      "source_id": "medtech_search",
      "source": "Modern Healthcare",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHpOVXpMNlJ4SDh2dUVuNXB1RDV1ako1UzdIRHVpcm40NVV6eTdnRk4tWnpFZ2FEa2p5TVRrQWYzX2ZaeFFreHBrRE5yNVRUY0VRc2Q0V25Wa1d6UWw4QS0ycU9QV01tVkJobFp3TnlMUUJtV2ZYTWxuQm1wWEVXV0ZvYjRubkJMZnM3SzRFMjNyR0lP?oc=5",
      "title": "Medtronic acquires Contego Medical for $380M"
-    }
-   ]
-  },
-  "73e46e29a9": {
-   "title": "Día clave en la EMA: este miércoles elige quién sucederá a Emer Cooke, con María Jesús Lamas entre las candidatas",
-   "url": "https://elglobalfarma.com/industria/ema-miercoles-elige-sucesor-emer-cooke-maria-jesus-lamas-candidatas/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-14T11:49:41+00:00",
-   "summary": "Lamas presentó su candidatura al puesto cuando se abrió el proceso de selección en marzo, según confirmaron fuentes de la AEMPS a El GlobalFarma The post Día clave en la EMA: este miércoles elige quién sucederá a Emer Cooke, con María Jesús Lamas entre las candidatas appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/10/20261026-Maria-Jesus-Lamas-IMG_2475-1200x800.webp",
-   "topics": [
-    "pharma"
-   ],
-   "score": 8.492,
-   "also": [
-    {
-     "source_id": "diariofarma",
-     "source": "Diariofarma",
-     "url": "https://diariofarma.com/2026/12/14/la-ema-elige-el-miercoles-a-su-proximo-director-con-lamas-como-posible-candidata",
-     "title": "La EMA elige el miércoles a su próximo director con Lamas como posible candidata"
     }
    ]
   },
@@ -737,7 +687,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 8.166,
+   "score": 8.014,
    "also": []
   },
   "b0052535ec": {
@@ -752,7 +702,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.875,
+   "score": 7.755,
    "also": []
   },
   "1e89ee2c0a": {
@@ -767,7 +717,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.844,
+   "score": 7.723,
    "also": []
   },
   "08a6831f3e": {
@@ -782,7 +732,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.797,
+   "score": 7.659,
    "also": []
   },
   "c4118aa630": {
@@ -797,7 +747,7 @@
    "topics": [
     "economia"
    ],
-   "score": 7.784,
+   "score": 7.647,
    "also": [
     {
      "source_id": "eleconomista",
@@ -806,6 +756,21 @@
      "title": "El BCE respalda el nombramiento de Pablo Hernández de Cos como su próximo presidente"
     }
    ]
+  },
+  "402c944351": {
+   "title": "El Gobierno renueva la vía exprés para contratar electricistas o gruistas en el extranjero en pleno choque migratorio entre PP y Vox",
+   "url": "https://www.elmundo.es/economia/2026/12/14/6b1c261ce9cf4a10458b4599.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-14T21:37:22+00:00",
+   "summary": "El Ministerio de Trabajo actualiza el Catálogo de Ocupaciones de Difícil Cobertura mientras Feijóo y Abascal negocian el alcance de la \"remigración\" Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/18/17950070912506.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 7.594,
+   "also": []
   },
   "e7652b6ecb": {
    "title": "El CEO de Mango declara que Jonathan Andic sabía desde 2023 que dejaría la gestión",
@@ -819,7 +784,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 7.605,
+   "score": 7.482,
    "also": [
     {
      "source_id": "eleconomista",
@@ -842,7 +807,22 @@
     "salud",
     "pharma"
    ],
-   "score": 7.54,
+   "score": 7.418,
+   "also": []
+  },
+  "602f3ea3b0": {
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-13T19:33:17+00:00",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 7.358,
    "also": []
   },
   "853609a3fd": {
@@ -858,7 +838,7 @@
     "pharma",
     "salud"
    ],
-   "score": 7.489,
+   "score": 7.355,
    "also": []
   },
   "c2043545bd": {
@@ -874,7 +854,7 @@
     "marketing",
     "espana"
    ],
-   "score": 7.444,
+   "score": 7.317,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -898,22 +878,22 @@
     "economia",
     "negocios"
    ],
-   "score": 7.426,
+   "score": 7.316,
    "also": []
   },
-  "602f3ea3b0": {
-   "title": "Claude users’ biggest request is AI safety",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-13T19:33:17+00:00",
-   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+  "973b9b656c": {
+   "title": "Las mayores empresas de España en 2026: cuáles son, cuánto facturan y quién las dirige",
+   "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1af532fdddff425b8b45a9.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-14T00:49:22+00:00",
+   "summary": "Mercadona, un año más, lidera el ranking de las compañías españolas con más ingresos. Por su parte, multinacionales como Repsol, ACS, Iberdrola o Inditex encabezan la clasificación de los mayores grupos empresariales. Leer",
    "ai_summary": null,
-   "image": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970040941324.jpg",
    "topics": [
-    "ia"
+    "negocios"
    ],
-   "score": 7.413,
+   "score": 6.928,
    "also": []
   },
   "3a485f30cc": {
@@ -929,23 +909,30 @@
     "ia",
     "marketing"
    ],
-   "score": 7.024,
+   "score": 6.925,
    "also": []
   },
-  "973b9b656c": {
-   "title": "Las mayores empresas de España en 2026: cuáles son, cuánto facturan y quién las dirige",
-   "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1af532fdddff425b8b45a9.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-14T00:49:22+00:00",
-   "summary": "Mercadona, un año más, lidera el ranking de las compañías españolas con más ingresos. Por su parte, multinacionales como Repsol, ACS, Iberdrola o Inditex encabezan la clasificación de los mayores grupos empresariales. Leer",
+  "0cb389afa3": {
+   "title": "FDA clears first therapy for rare mitochondrial disease PDCD",
+   "url": "https://pharmaphorum.com/news/fda-clears-first-therapy-rare-mitochondrial-disease-pdcd",
+   "source": "pharmaphorum",
+   "source_id": "pharmaphorum",
+   "published": "2026-12-14T11:30:52+00:00",
+   "summary": "Phil.Taylor Mon, 14/12/2026 - 11:30 Phil.Taylor Mon, 14/12/2026 - 11:30",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970040941324.jpg",
+   "image": null,
    "topics": [
-    "negocios"
+    "pharma"
    ],
-   "score": 6.994,
-   "also": []
+   "score": 6.806,
+   "also": [
+    {
+     "source_id": "fiercepharma",
+     "source": "Fierce Pharma (marketing)",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWZ1b2tzcVdVWXk3akVhVVVzRWs4ZVdJc0hrcHAxZXBMVmJPU3BqUl9pX1NXaDhTa1pZOUhsb1FRRE9rVzVkOTktTE83d3FJVWV3azI4OEVXbGR2a0lDTVRYNXF5RmZwTWVzR2Jqc2tzSDBJckZ1aVVYZFpzN1hBWjZIYW9GcE9ranl6ejZCWHlhb0FQZldHaWJrYUo1MkpvMkE?oc=5",
+     "title": "Saol charts course to market with 1st FDA nod in rare mitochondrial disease"
+    }
+   ]
   },
   "87b9828ab5": {
    "title": "Gartner Says CHROs Need to Rebuild HR's Value in the AI Era",
@@ -960,7 +947,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.919,
+   "score": 6.8,
    "also": []
   },
   "49ac47b237": {
@@ -975,7 +962,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.875,
+   "score": 6.776,
    "also": [
     {
      "source_id": "medtech_search",
@@ -984,21 +971,6 @@
      "title": "Siemens Healthineers reaches agreement to become fully independent"
     }
    ]
-  },
-  "4e829e3f81": {
-   "title": "Montserrat celebra la Ley de Medicamentos Críticos: «Europa no puede depender de lo que ocurra fuera»",
-   "url": "https://elglobalfarma.com/politica/montserrat-ley-medicamentos-criticos/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-14T15:14:38+00:00",
-   "summary": "La eurodiputada reivindica, en declaraciones a El Global Farma, el papel de la nueva normativa y del paquete farmacéutico para reforzar la autonomía sanitaria europea e impulsar una industria farmacéutica made in Europe The post Montserrat celebra la Ley de Medicamentos Críticos: «Europa no puede depender de lo que ocurra fuera» appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 6.631,
-   "also": []
   },
   "b0f29ae282": {
    "title": "Vox topa con un escollo legal para detectar inmigrantes en listas de espera: la situación migratoria \"no es un dato clínico\"",
@@ -1013,7 +985,23 @@
     "salud",
     "espana"
    ],
-   "score": 6.55,
+   "score": 6.435,
+   "also": []
+  },
+  "dc108298ad": {
+   "title": "Rising healthcare spending, hospital investment to drive APAC medical device sales",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakNkVWRsT21wclhnN1lieVNVMlZaSnVJM2xGeEVkLTF6cnU1QTVjeG9RajU0QkpBU2ZwTVE5RTBha0o3dWxYZ2F0LTZXek9vbExXYUNOWEpvMlNWbTBwYmZKME9wSWs3UWVtUjVtYVZIWDFJMTZKSEVZSWNWNm5MQWJ1dFh5cXFkQmdraGR5VTRKUERBT3VKcTMwdl9YUHBCcktBNjd3YlRZdGU4UkVscnRaQ1BMUDl5ODViOTZaWnBBU2JEZERYbm9oN2ZMZw?oc=5",
+   "source": "Healthcare Asia Magazine",
+   "source_id": "medtech_search",
+   "published": "2026-12-14T23:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "salud",
+    "medtech"
+   ],
+   "score": 6.427,
    "also": []
   },
   "9a9daa5cbb": {
@@ -1028,7 +1016,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.394,
+   "score": 6.273,
    "also": []
   },
   "bc3b75ddf8": {
@@ -1044,7 +1032,7 @@
     "espana",
     "salud"
    ],
-   "score": 6.319,
+   "score": 6.22,
    "also": []
   },
   "a39752a9cf": {
@@ -1060,7 +1048,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 6.31,
+   "score": 6.211,
    "also": []
   },
   "cebfb0a859": {
@@ -1076,7 +1064,7 @@
     "salud",
     "medtech"
    ],
-   "score": 6.301,
+   "score": 6.203,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1098,7 +1086,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.262,
+   "score": 6.168,
    "also": []
   },
   "568ba423a4": {
@@ -1113,7 +1101,7 @@
    "topics": [
     "tech"
    ],
-   "score": 6.259,
+   "score": 6.145,
    "also": [
     {
      "source_id": "techcrunch",
@@ -1136,22 +1124,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 6.226,
-   "also": []
-  },
-  "6fe406f9f8": {
-   "title": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
-   "url": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-14T18:47:12+00:00",
-   "summary": "Responde así a la información de EL MUNDO sobre el rechazo de los populares europeos a que el partido de Abascal ocupe la cartera de Exteriores Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972727871845.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 6.123,
+   "score": 6.135,
    "also": []
   },
   "e3f067b8b7": {
@@ -1166,7 +1139,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.102,
+   "score": 6.036,
    "also": []
   },
   "d1610dbb3b": {
@@ -1181,7 +1154,22 @@
    "topics": [
     "ia"
    ],
-   "score": 6.085,
+   "score": 6.019,
+   "also": []
+  },
+  "6fe406f9f8": {
+   "title": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
+   "url": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-14T18:47:12+00:00",
+   "summary": "Responde así a la información de EL MUNDO sobre el rechazo de los populares europeos a que el partido de Abascal ocupe la cartera de Exteriores Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972727871845.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 6.009,
    "also": []
   },
   "b18c974338": {
@@ -1196,7 +1184,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.948,
+   "score": 5.859,
    "also": []
   },
   "e20b5cbdec": {
@@ -1212,22 +1200,53 @@
     "ia",
     "tech"
    ],
-   "score": 5.884,
+   "score": 5.808,
    "also": []
   },
-  "35564e8d09": {
-   "title": "Preguntar a la inteligencia artificial en español tiene un coste oculto: por qué consume más energía que en inglés",
-   "url": "https://www.elconfidencial.com/tecnologia/2026-12-14/inteligencia-artificial-consumo-espanol-ingles_4483436/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-14T22:00:00+00:00",
-   "summary": "Un estudio de la Universidad de Michigan revela que el idioma en el que consultamos a la inteligencia artificial puede marcar una diferencia considerable en su consumo energético y su impacto medioambiental",
+  "c925fa706c": {
+   "title": "Europa recomienda cribados cardiovasculares también a pacientes jóvenes: un control sistemático tras cumplir los 35 años",
+   "url": "https://www.redaccionmedica.com/politica/internacional/20261214/europa-recomienda-cribados-cardiovasculares-tambien-pacientes-jovenes-un-control-sistematico-tras-cumplir-los-anos/368233_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-14T09:01:05+00:00",
+   "summary": "El Consejo de la UE marca un estándar común por tramos de edad y condicionado a los factores de riesgo de los pacientes Los problemas cardiovasculares son la causa de más de 1,7 millones de fallecimientos al año en Europa Y además: El cribado de cáncer de mama se amplía: será entre los 45 y los 74 años",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/igUnVbvapVKxV1OwGDI-z6-zpAk=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F48c%2Fdb0%2F827%2F48cdb082713d47b769a7b1d016b06349.jpg",
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161507.jpg?p=g:fp:0.65:0.23/w:1706/h:960&h=8rLDQc6e",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.784,
+   "also": []
+  },
+  "4a080a9923": {
+   "title": "La inteligencia artificial da impulso en la industria",
+   "url": "https://elpais.com/tecnologia/branded/la-red-que-lo-hace-posible/2026-12-14/la-inteligencia-artificial-da-impulso-en-la-industria.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-14T09:00:29+00:00",
+   "summary": "La IA ha dejado de ser una promesa tecnológica para convertirse en una herramienta que mejora la productividad, la seguridad y el crecimiento empresarial. El reto está en integrarla de forma segura en el trabajo diario. Vodafone Empresas ha acompañado al Grupo Gransolar en este camino",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/JIHRSCBIZBDIVB2DYI3V3FS75A.jpg?auth=75009cc8fb42b0561c519cb5371d7247703bc0b50e81e6bd5e1f5bb648f9357f",
    "topics": [
     "ia"
    ],
-   "score": 5.872,
+   "score": 5.783,
+   "also": []
+  },
+  "0871bbf1c4": {
+   "title": "Gartner Predicts 25% of Customers Will Use Personal AI to Initiate Service Issues by 2028",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNclRaREZpTEUyVjB4cnVCSWJ6T3FXbkhoWHpuN2NmS1NzTktUSkhYczJfVndzd1IyODFlWjg3UUh4N1B1eno4enpIZUdTMlJWY1JLNHRrY3NVQmFYckJjRGRfX3R0QUY0aHJTQVZFUWp1a0steHp4U1BtZGRuLXk1YzZVWlhKZ0duTzlHcG52UmJNTlZLWmtVOHRPNDJtTTc5QkdYY2VjYTJ6U3o4OUYtQ2hWTWZZeURjc3NwMnduZHFBM0VEZHkycEVqMnpOeXpubnV5Z2c1MHp3a1NhSjJ3TklxWDFjcmo5VnlPeXV4NA?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-14T08:01:33+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 5.759,
    "also": []
   },
   "de206763d0": {
@@ -1244,38 +1263,7 @@
     "tech",
     "economia"
    ],
-   "score": 5.864,
-   "also": []
-  },
-  "c925fa706c": {
-   "title": "Europa recomienda cribados cardiovasculares también a pacientes jóvenes: un control sistemático tras cumplir los 35 años",
-   "url": "https://www.redaccionmedica.com/politica/internacional/20261214/europa-recomienda-cribados-cardiovasculares-tambien-pacientes-jovenes-un-control-sistematico-tras-cumplir-los-anos/368233_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-14T09:01:05+00:00",
-   "summary": "El Consejo de la UE marca un estándar común por tramos de edad y condicionado a los factores de riesgo de los pacientes Los problemas cardiovasculares son la causa de más de 1,7 millones de fallecimientos al año en Europa Y además: El cribado de cáncer de mama se amplía: será entre los 45 y los 74 años",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161507.jpg?p=g:fp:0.65:0.23/w:1706/h:960&h=8rLDQc6e",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.862,
-   "also": []
-  },
-  "0871bbf1c4": {
-   "title": "Gartner Predicts 25% of Customers Will Use Personal AI to Initiate Service Issues by 2028",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNclRaREZpTEUyVjB4cnVCSWJ6T3FXbkhoWHpuN2NmS1NzTktUSkhYczJfVndzd1IyODFlWjg3UUh4N1B1eno4enpIZUdTMlJWY1JLNHRrY3NVQmFYckJjRGRfX3R0QUY0aHJTQVZFUWp1a0steHp4U1BtZGRuLXk1YzZVWlhKZ0duTzlHcG52UmJNTlZLWmtVOHRPNDJtTTc5QkdYY2VjYTJ6U3o4OUYtQ2hWTWZZeURjc3NwMnduZHFBM0VEZHkycEVqMnpOeXpubnV5Z2c1MHp3a1NhSjJ3TklxWDFjcmo5VnlPeXV4NA?oc=5",
-   "source": "Gartner",
-   "source_id": "gartner",
-   "published": "2026-12-14T08:01:33+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 5.834,
+   "score": 5.747,
    "also": []
   },
   "ae77276cff": {
@@ -1292,7 +1280,7 @@
     "tech",
     "negocios"
    ],
-   "score": 5.811,
+   "score": 5.708,
    "also": []
   },
   "26cf15c2bf": {
@@ -1309,23 +1297,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.785,
-   "also": []
-  },
-  "5194aaaa86": {
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-14T17:00:00+00:00",
-   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 5.589,
+   "score": 5.703,
    "also": []
   },
   "8279748e70": {
@@ -1342,7 +1314,38 @@
     "negocios",
     "pharma"
    ],
-   "score": 5.583,
+   "score": 5.519,
+   "also": []
+  },
+  "5194aaaa86": {
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-14T17:00:00+00:00",
+   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 5.492,
+   "also": []
+  },
+  "251103bdff": {
+   "title": "La UE empieza a definir cómo exigir a la industria que comercialice sus medicamentos",
+   "url": "https://diariofarma.com/2026/12/14/la-ue-empieza-a-definir-como-exigir-a-la-industria-que-comercialice-sus-medicamentos",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-14T20:04:06+00:00",
+   "summary": "El Comité Farmacéutico europeo aborda la aplicación del artículo 59 de la nueva directiva del medicamento, incluida la posibilidad de anticiparla a diciembre de 2027 y establecer procedimientos normalizados para los requerimientos a la industria.",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/Antonio-Costa-and-Ursula-von-der-Leyen-P-071096_00-01_01-ORIGINAL-4175331-1200x800.webp",
+   "topics": [
+    "pharma"
+   ],
+   "score": 5.472,
    "also": []
   },
   "e61dca7d3b": {
@@ -1358,7 +1361,7 @@
     "ia",
     "salud"
    ],
-   "score": 5.537,
+   "score": 5.461,
    "also": []
   },
   "76c83e7ee9": {
@@ -1374,7 +1377,7 @@
     "optica",
     "negocios"
    ],
-   "score": 5.452,
+   "score": 5.346,
    "also": []
   },
   "16ea57dfe3": {
@@ -1389,22 +1392,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.408,
-   "also": []
-  },
-  "2abb157375": {
-   "title": "Feijóo, \"sin ninguna información\" a un mes de la cumbre europea en la que tendrá que defender 12.000 millones anuales para España hasta 2034",
-   "url": "https://www.elmundo.es/espana/2026/12/14/6b2036df21efa001438b4594.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-14T18:43:38+00:00",
-   "summary": "Sánchez avanza las primeras \"explicaciones orales\" al líder del PP sobre lo que lleva negociando más de un año del programa presupuestario plurianual de la UE Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972735020274.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.394,
+   "score": 5.314,
    "also": []
   },
   "6766033d8d": {
@@ -1420,7 +1408,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.369,
+   "score": 5.271,
    "also": []
   },
   "a7aeea8f79": {
@@ -1436,7 +1424,23 @@
     "pharma",
     "salud"
    ],
-   "score": 5.31,
+   "score": 5.245,
+   "also": []
+  },
+  "f13d96ccf5": {
+   "title": "La IA no lo es todo: estas son las claves que marcarán el marketing en 2027, según SAMY",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ia-no-es-todo-claves-marcaran-marketing-2027-segun-samy",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-14T06:30:00+00:00",
+   "summary": "SAMY presenta su informe sobre las tendencias que marcarán el futuro del marketing, desde la inversión en IA hasta la relevancia cultural. La entrada La IA no lo es todo: estas son las claves que marcarán el marketing en 2027, según SAMY se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "marketing"
+   ],
+   "score": 5.204,
    "also": []
   },
   "8fa2843f8d": {
@@ -1453,23 +1457,7 @@
     "ia",
     "negocios"
    ],
-   "score": 5.293,
-   "also": []
-  },
-  "f13d96ccf5": {
-   "title": "La IA no lo es todo: estas son las claves que marcarán el marketing en 2027, según SAMY",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ia-no-es-todo-claves-marcaran-marketing-2027-segun-samy",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-14T06:30:00+00:00",
-   "summary": "SAMY presenta su informe sobre las tendencias que marcarán el futuro del marketing, desde la inversión en IA hasta la relevancia cultural. La entrada La IA no lo es todo: estas son las claves que marcarán el marketing en 2027, según SAMY se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "marketing"
-   ],
-   "score": 5.267,
+   "score": 5.203,
    "also": []
   },
   "05d93c8f08": {
@@ -1484,7 +1472,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 5.166,
+   "score": 5.089,
    "also": []
   },
   "9fa5ed5e7b": {
@@ -1501,7 +1489,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.162,
+   "score": 5.079,
    "also": []
   },
   "cc1cd5694a": {
@@ -1516,7 +1504,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 5.089,
+   "score": 5.033,
    "also": []
   },
   "ea8012b23c": {
@@ -1532,7 +1520,7 @@
     "optica",
     "salud"
    ],
-   "score": 5.086,
+   "score": 4.994,
    "also": []
   },
   "bc621bfb69": {
@@ -1548,7 +1536,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.034,
+   "score": 4.965,
    "also": []
   },
   "c9aa17626a": {
@@ -1564,23 +1552,22 @@
     "salud",
     "economia"
    ],
-   "score": 5.014,
+   "score": 4.932,
    "also": []
   },
-  "5f1a8db5d0": {
-   "title": "MHRA consults on fast-track for AI medical device updates",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjV3ZVk2bVdSUDJ1aWtWd1dfQXI0M0NIekFKQm1mT01MNVdBaVVXeHBTbkNDaGQwbF9SOWZUemgxTnpLNDh1S0RRcmFnc2RNQkwyVjItanZyVlRIenhubnZLLVRVcUZjQURhQWZCRGZkSEpHcWpMOGpqOEYxNl9ySV9IV3hBdXBZbXJF?oc=5",
-   "source": "Pharmacy Business",
-   "source_id": "medtech_search",
-   "published": "2026-12-14T18:02:40+00:00",
-   "summary": "",
+  "1bb01a200b": {
+   "title": "Dos personas mueren en el incendio de una vivienda en La Pesga (Cáceres)",
+   "url": "https://www.elconfidencial.com/espana/2026-12-14/fallecidos-incendio-vivienda-pesga-caceres-1tna-1tps_4484373/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-14T22:38:00+00:00",
+   "summary": "Hasta el lugar se ha desplazado una patrulla del instituto armado, así como bomberos provinciales del SEPEI, que han trabajado en la extinción del fuego",
    "ai_summary": null,
-   "image": null,
+   "image": "https://images.ecestaticos.com/4OPIYZZeoCpK1zWKZz6fg529eCw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa2d%2F72a%2F5f6%2Fa2d72a5f6c201beef8a088c4e3b96c17.jpg",
    "topics": [
-    "medtech",
-    "ia"
+    "economia"
    ],
-   "score": 4.874,
+   "score": 4.876,
    "also": []
   },
   "69110530ef": {
@@ -1595,7 +1582,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.832,
+   "score": 4.777,
    "also": []
   },
   "7783b32fbc": {
@@ -1611,7 +1598,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.75,
+   "score": 4.709,
    "also": []
   },
   "ffabeb93fc": {
@@ -1627,7 +1614,7 @@
     "ia",
     "economia"
    ],
-   "score": 4.695,
+   "score": 4.609,
    "also": []
   },
   "f0537e09c1": {
@@ -1643,7 +1630,7 @@
     "optica",
     "salud"
    ],
-   "score": 4.585,
+   "score": 4.576,
    "also": []
   },
   "7aa7af403c": {
@@ -1659,22 +1646,7 @@
     "ia",
     "medtech"
    ],
-   "score": 4.488,
-   "also": []
-  },
-  "533446c2b1": {
-   "title": "State Farm’s talking stanchion pad returns to support basketball marketing",
-   "url": "https://www.marketingdive.com/news/state-farms-talking-stanchion-pad-returns-to-support-basketball-marketing/877203/",
-   "source": "Marketing Dive",
-   "source_id": "marketingdive",
-   "published": "2026-12-14T14:50:04+00:00",
-   "summary": "Stan, who previously appeared in a spot with Caitlin Clark, shows the insurance marketer tying its in-stadium assets closer to its advertising.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/tecCqrd1RzFzTd-7zJEt8712Q4DN0X_d0qJHRZ3YYcM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TdGFuX2FuZF9Db29wZXJfX01lZGl1bV9Ud28tU2hvdF8wMS5qcGc=.webp",
-   "topics": [
-    "marketing"
-   ],
-   "score": 4.436,
+   "score": 4.427,
    "also": []
   },
   "bbfc6cd9ec": {
@@ -1689,7 +1661,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.382,
+   "score": 4.366,
+   "also": []
+  },
+  "533446c2b1": {
+   "title": "State Farm’s talking stanchion pad returns to support basketball marketing",
+   "url": "https://www.marketingdive.com/news/state-farms-talking-stanchion-pad-returns-to-support-basketball-marketing/877203/",
+   "source": "Marketing Dive",
+   "source_id": "marketingdive",
+   "published": "2026-12-14T14:50:04+00:00",
+   "summary": "Stan, who previously appeared in a spot with Caitlin Clark, shows the insurance marketer tying its in-stadium assets closer to its advertising.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/tecCqrd1RzFzTd-7zJEt8712Q4DN0X_d0qJHRZ3YYcM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TdGFuX2FuZF9Db29wZXJfX01lZGl1bV9Ud28tU2hvdF8wMS5qcGc=.webp",
+   "topics": [
+    "marketing"
+   ],
+   "score": 4.364,
    "also": []
   },
   "ef650333cf": {
@@ -1704,22 +1691,22 @@
    "topics": [
     "economia"
    ],
-   "score": 4.308,
+   "score": 4.233,
    "also": []
   },
-  "2472f4a55a": {
-   "title": "Fallece una mujer de 91 años en un incendio en una vivienda de Mérida",
-   "url": "https://www.elconfidencial.com/espana/2026-12-14/mujer-fallece-incendio-vivienda-merida-1tna-1tps_4484089/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-14T15:11:00+00:00",
-   "summary": "Tres hombres fueron evacuados al hospital por intoxicación leve tras el suceso ocurrido a media mañana en la calle Cimbrón de la capital extremeña",
+  "aaab09f005": {
+   "title": "La FDA lanza 29 guías para nuevos genéricos y actualiza criterios sobre péptidos GLP-1",
+   "url": "https://diariofarma.com/2026/12/13/la-fda-lanza-29-guias-para-nuevos-genericos-y-actualiza-criterios-sobre-peptidos-glp-1",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-13T17:41:44+00:00",
+   "summary": "El organismo regulador estadounidense actualizó su marco técnico para medicamentos genéricos y varias orientaciones generales sobre bioequivalencia farmacocinética y tópica.",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/jcfyEl_r5jqF5I7LqAbZD9jAuYg=/0x0:1920x1440/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe36%2F915%2Fd62%2Fe36915d6231dcc5bcbd816e31058050c.jpg",
+   "image": "https://diariofarma.com/wp-content/uploads/2021/02/Food-and-Drug-Administration-FDA-680x453.jpg",
    "topics": [
-    "economia"
+    "pharma"
    ],
-   "score": 4.139,
+   "score": 4.166,
    "also": []
   },
   "30ed034858": {
@@ -1734,7 +1721,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.132,
+   "score": 4.085,
+   "also": []
+  },
+  "2472f4a55a": {
+   "title": "Fallece una mujer de 91 años en un incendio en una vivienda de Mérida",
+   "url": "https://www.elconfidencial.com/espana/2026-12-14/mujer-fallece-incendio-vivienda-merida-1tna-1tps_4484089/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-14T15:11:00+00:00",
+   "summary": "Tres hombres fueron evacuados al hospital por intoxicación leve tras el suceso ocurrido a media mañana en la calle Cimbrón de la capital extremeña",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/jcfyEl_r5jqF5I7LqAbZD9jAuYg=/0x0:1920x1440/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe36%2F915%2Fd62%2Fe36915d6231dcc5bcbd816e31058050c.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.071,
    "also": []
   },
   "9a9e526dbf": {
@@ -1749,7 +1751,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.936,
+   "score": 3.922,
    "also": []
   },
   "888cae7b81": {
@@ -1764,7 +1766,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.401,
+   "score": 3.364,
    "also": []
   },
   "0e386b9102": {
@@ -1780,7 +1782,7 @@
     "economia",
     "salud"
    ],
-   "score": 3.336,
+   "score": 3.281,
    "also": []
   },
   "f3d6d21625": {
@@ -1795,22 +1797,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.294,
-   "also": []
-  },
-  "53dfddce92": {
-   "title": "La vivienda busca dinero más allá de los bancos: uno de cada 3 euros invertidos en promoción inmobiliaria procede ya de fuentes distintas a las entidades",
-   "url": "https://www.elmundo.es/economia/vivienda/2026/12/14/6b1fc448e9cf4a74098b457b.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-14T11:36:49+00:00",
-   "summary": "Los fondos de inversión, los family offices y las plataformas de crowdfunding elevan el peso que tienen en la financiación para desarrollar vivienda Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961374867980.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 3.075,
+   "score": 3.256,
    "also": []
   },
   "8c9018dfbc": {
@@ -1825,7 +1812,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.59,
+   "score": 2.586,
    "also": []
   },
   "f6e2587af5": {
@@ -1843,7 +1830,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.094,
+   "score": 4.092,
    "also": []
   },
   "a15d20d9b5": {
@@ -1876,7 +1863,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.607,
+   "score": 3.604,
    "also": []
   },
   "6ca5efebf5": {
@@ -1893,7 +1880,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.584,
+   "score": 3.583,
    "also": []
   },
   "6175ba3a97": {
@@ -1908,7 +1895,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.524,
+   "score": 1.502,
    "also": []
   },
   "8654d2ce38": {
@@ -1923,7 +1910,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.453,
+   "score": 1.434,
    "also": []
   },
   "ee64e20ae7": {
@@ -1955,7 +1942,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 84,
+   "count": 77,
    "ok": true,
    "errors": []
   },
@@ -2069,7 +2056,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 52,
+   "count": 51,
    "ok": true,
    "errors": []
   },
@@ -2124,10 +2111,12 @@
   {
    "id": "elglobal",
    "name": "El Global",
-   "via": "rss",
-   "count": 10,
-   "ok": true,
-   "errors": []
+   "via": "google-news",
+   "count": 0,
+   "ok": false,
+   "errors": [
+    "https://elglobal.es/feed/: URLError: <urlopen error timed out>"
+   ]
   },
   {
    "id": "pharmaphorum",
@@ -2189,7 +2178,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 87,
+   "count": 89,
    "ok": true,
    "errors": []
   },
