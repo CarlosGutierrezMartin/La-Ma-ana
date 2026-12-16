@@ -1,11 +1,11 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T16:01:28.969353+00:00",
+ "generated_at": "2026-12-16T16:20:26.844408+00:00",
  "stats": {
-  "fetched": 1877,
-  "fresh": 889,
-  "stories": 791,
-  "selected": 99
+  "fetched": 1931,
+  "fresh": 941,
+  "stories": 827,
+  "selected": 98
  },
  "brief": null,
  "ai_model": null,
@@ -28,8 +28,8 @@
     "334bd8ec68",
     "070f569efc",
     "2db6547545",
-    "5b3a66aeff",
-    "9e930199d1"
+    "724632bab6",
+    "5b3a66aeff"
    ]
   },
   {
@@ -46,12 +46,12 @@
     "98c6b87180",
     "c08d0e268c",
     "3a2b411828",
+    "3de77c01b3",
     "bcee35b286",
     "01fa330c48",
     "fde2f90fd7",
     "cf2ab45d17",
-    "466db88afb",
-    "f6880cc001"
+    "466db88afb"
    ]
   },
   {
@@ -64,13 +64,13 @@
     "809a3077f8",
     "82f32c909e",
     "ff3b946f60",
+    "77159dd23f",
     "c08d0e268c",
     "4c8e7aa07b",
     "26cf15c2bf",
     "890bfd9506",
     "7eee6cdc70",
-    "3698809199",
-    "389fc7a534"
+    "3698809199"
    ]
   },
   {
@@ -82,13 +82,13 @@
     "0575eb1e6a",
     "21eb40548b",
     "574cc5675e",
-    "f9408ab3a8",
     "99df1628a0",
     "9b25f58622",
     "6f037882cb",
     "5b3a66aeff",
     "fd1030eebc",
     "b3bd4da336",
+    "f2f644887b",
     "11156bd4b6"
    ]
   },
@@ -99,14 +99,14 @@
    "items": [
     "c3a7956ef6",
     "36a2ed01bc",
+    "ce737a0ed3",
     "574cc5675e",
     "378c3c341d",
     "04ab6a9f45",
     "297ef864f5",
     "5733931549",
     "48e5ad7330",
-    "cba2daff7e",
-    "81d463049e"
+    "cba2daff7e"
    ]
   },
   {
@@ -136,11 +136,11 @@
     "7653d03b8d",
     "b3bd4da336",
     "070f569efc",
+    "724632bab6",
+    "69110530ef",
     "319a8f6e37",
     "74f3f974e3",
-    "69110530ef",
-    "81191e2de0",
-    "7b57bd05b0"
+    "81191e2de0"
    ]
   },
   {
@@ -169,12 +169,12 @@
     "bc07f19516",
     "ce2ff2fd66",
     "53e054d343",
+    "cf4d6d1dda",
     "733e0046a8",
     "1efedb5228",
     "070f569efc",
     "ef962209b1",
-    "11156bd4b6",
-    "e2e333ef01"
+    "11156bd4b6"
    ]
   },
   {
@@ -186,11 +186,11 @@
     "b397192e6f",
     "733e0046a8",
     "3c253ef029",
-    "601f33cdb5",
     "e77c59da71",
     "3bf88fa16f",
     "fdf2e2dcfb",
     "890bfd9506",
+    "336cd12514",
     "cf1e7a870d"
    ]
   },
@@ -236,7 +236,7 @@
    "topics": [
     "salud"
    ],
-   "score": 16.814,
+   "score": 16.696,
    "also": [
     {
      "source_id": "diariomedico",
@@ -271,7 +271,7 @@
     "pharma",
     "salud"
    ],
-   "score": 13.981,
+   "score": 13.875,
    "also": [
     {
      "source_id": "redaccionmedica",
@@ -299,7 +299,7 @@
    "topics": [
     "ia"
    ],
-   "score": 12.706,
+   "score": 12.596,
    "also": [
     {
      "source_id": "techcrunch",
@@ -322,7 +322,7 @@
     "pharma",
     "optica"
    ],
-   "score": 12.608,
+   "score": 12.557,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -364,7 +364,7 @@
     "negocios",
     "tech"
    ],
-   "score": 12.32,
+   "score": 12.213,
    "also": []
   },
   "080179c566": {
@@ -379,7 +379,7 @@
    "topics": [
     "salud"
    ],
-   "score": 11.26,
+   "score": 11.173,
    "also": []
   },
   "eb49834791": {
@@ -394,7 +394,7 @@
    "topics": [
     "espana"
    ],
-   "score": 11.069,
+   "score": 10.992,
    "also": [
     {
      "source_id": "elpais",
@@ -417,7 +417,7 @@
     "marketing",
     "economia"
    ],
-   "score": 11.052,
+   "score": 10.965,
    "also": [
     {
      "source_id": "ipmark",
@@ -441,7 +441,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 10.971,
+   "score": 10.888,
    "also": [
     {
      "source_id": "statnews",
@@ -463,13 +463,35 @@
    "topics": [
     "ia"
    ],
-   "score": 10.703,
+   "score": 10.618,
    "also": [
     {
      "source_id": "reuters",
      "source": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?"
+    }
+   ]
+  },
+  "334bd8ec68": {
+   "title": "Exterior Plus gana la concesión publicitaria de los aeropuertos de Baleares",
+   "url": "https://ipmark.com/exterior-plus-gana-concesion-publicitaria-aeropuertos-baleares/",
+   "source": "IPMARK",
+   "source_id": "ipmark",
+   "published": "2026-12-16T10:12:13+00:00",
+   "summary": "Con esta adjudicación de Aena, la compañía pasa a gestionar la publicidad de los tres aeropuertos con mayor tráfico de pasajeros de España. La entrada Exterior Plus gana la concesión publicitaria de los aeropuertos de Baleares se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 10.267,
+   "also": [
+    {
+     "source_id": "marketingdirecto",
+     "source": "Marketing Directo",
+     "url": "https://www.marketingdirecto.com/marketing-general/agencias/exterior-plus-gana-concurso-gestionar-publicidad-aeropuertos-baleares",
+     "title": "Exterior Plus gana el concurso para gestionar la publicidad de los aeropuertos de Baleares"
     }
    ]
   },
@@ -486,30 +508,8 @@
     "ia",
     "tech"
    ],
-   "score": 10.349,
+   "score": 10.26,
    "also": []
-  },
-  "334bd8ec68": {
-   "title": "Exterior Plus gana la concesión publicitaria de los aeropuertos de Baleares",
-   "url": "https://ipmark.com/exterior-plus-gana-concesion-publicitaria-aeropuertos-baleares/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-16T10:12:13+00:00",
-   "summary": "Con esta adjudicación de Aena, la compañía pasa a gestionar la publicidad de los tres aeropuertos con mayor tráfico de pasajeros de España. La entrada Exterior Plus gana la concesión publicitaria de los aeropuertos de Baleares se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 10.342,
-   "also": [
-    {
-     "source_id": "marketingdirecto",
-     "source": "Marketing Directo",
-     "url": "https://www.marketingdirecto.com/marketing-general/agencias/exterior-plus-gana-concurso-gestionar-publicidad-aeropuertos-baleares",
-     "title": "Exterior Plus gana el concurso para gestionar la publicidad de los aeropuertos de Baleares"
-    }
-   ]
   },
   "070f569efc": {
    "title": "FDA approves Galleri multicancer blood test for adults over 50",
@@ -525,7 +525,7 @@
     "optica",
     "salud"
    ],
-   "score": 10.155,
+   "score": 10.111,
    "also": [
     {
      "source_id": "pharmaphorum",
@@ -560,7 +560,7 @@
     "ia",
     "tech"
    ],
-   "score": 10.095,
+   "score": 10.014,
    "also": [
     {
      "source_id": "reuters",
@@ -580,7 +580,7 @@
    "ai_summary": null,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2024/02/22/17086248997895.jpg",
    "topics": [],
-   "score": 9.951,
+   "score": 9.865,
    "also": [
     {
      "source_id": "elpais",
@@ -609,7 +609,7 @@
     "salud",
     "negocios"
    ],
-   "score": 9.872,
+   "score": 9.794,
    "also": []
   },
   "809a3077f8": {
@@ -625,13 +625,35 @@
     "ia",
     "tech"
    ],
-   "score": 9.687,
+   "score": 9.654,
    "also": [
     {
      "source_id": "reuters",
      "source": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say"
+    }
+   ]
+  },
+  "a87c694392": {
+   "title": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
+   "url": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-16T11:49:40+00:00",
+   "summary": "Vencían el 10 de enero pero, tras pedir el Ejecutivo en funciones que no se tratasen durante el último Consejo de Asuntos Exteriores, existía el riesgo de que decayesen. El próximo CAE será el 25 de enero Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974214723274.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 9.602,
+   "also": [
+    {
+     "source_id": "elpais",
+     "source": "El País",
+     "url": "https://elpais.com/internacional/2026-12-16/bruselas-prorroga-las-sanciones-a-venezuela-hasta-el-31-de-enero-para-dar-tiempo-a-feijoo.html",
+     "title": "Bruselas prorroga las sanciones a Venezuela hasta el 31 de enero para dar tiempo a Feijóo"
     }
    ]
   },
@@ -648,30 +670,8 @@
     "ia",
     "salud"
    ],
-   "score": 9.328,
+   "score": 9.261,
    "also": []
-  },
-  "e2e333ef01": {
-   "title": "La española María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento",
-   "url": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-sera-la-nueva-directiva-ejecutiva-de-la-agencia-europea-del-medicamento.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-16T12:35:11+00:00",
-   "summary": "La actual responsable de la AEMPS se convierte así en una de las figuras del país con más peso en las instituciones de la UE y mayor influencia en la regulación sanitaria internacional",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/LUL5PVXURZHQXJPYY6LEOWIGH4.jpg?auth=7b26b59660482df6bc96507c8726ad2c11e5ce679628c1d26734666a3498c75c",
-   "topics": [
-    "pharma"
-   ],
-   "score": 9.131,
-   "also": [
-    {
-     "source_id": "diariofarma",
-     "source": "Diariofarma",
-     "url": "https://diariofarma.com/2026/12/16/maria-jesus-lamas-nominada-para-dirigir-la-ema-tras-el-voto-de-su-consejo-extraordinario",
-     "title": "María Jesús Lamas será la próxima directora de la Agencia Europea de Medicamentos"
-    }
-   ]
   },
   "36a2ed01bc": {
    "title": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
@@ -685,7 +685,7 @@
    "topics": [
     "economia"
    ],
-   "score": 9.01,
+   "score": 8.94,
    "also": [
     {
      "source_id": "elmundo",
@@ -694,6 +694,21 @@
      "title": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno"
     }
    ]
+  },
+  "3de77c01b3": {
+   "title": "El sorpasso ya ha llegado: Anthropic tiene 43.000 IA trabajando frente a sus 5.300 empleados humanos",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaG01MzlEaWtRVUo0SHlnbDdRdE9XZlpIVDdURlp1ZjFZN1Zxc0lUbVVFSzhIU1JidmQ0bS1uTTU5cUpCM2NSMGdTRnBnQlZyUzFGdFc5bHNSME5UbEtJSjlVbHp2d01yN1lHbHpMZTVPVm84SVhEUTR5TWN2Y1p6c0cxemR0RnQ4X0VJQUdpSnZlRjlwSnp3bE15TWJDbUpsTlpiQmc2dXJLaGZEUy1sZk5vbmFUQlVIc2s3TUg4UWt6VG5CNmxFel9iTUxtcE1wcWNTb3FzRDBCaHloZndlV3ZjV0YwbHI1M0xIQmZsTE04MnR4R0YtYQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-16T15:11:53+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 8.723,
+   "also": []
   },
   "574cc5675e": {
    "title": "Inditex destrona a LVMH y recupera el liderazgo de la moda europea en Bolsa",
@@ -708,7 +723,7 @@
     "negocios",
     "economia"
    ],
-   "score": 8.509,
+   "score": 8.448,
    "also": [
     {
      "source_id": "elmundo",
@@ -730,31 +745,8 @@
    "topics": [
     "salud"
    ],
-   "score": 8.484,
+   "score": 8.424,
    "also": []
-  },
-  "f9408ab3a8": {
-   "title": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido relaciones sexuales con más mujeres extranjeras",
-   "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-16T02:25:43+00:00",
-   "summary": "Lo hizo la semana pasada en una reunión a puerta cerrada en el Congreso, informó el diario ‘The New York Times’",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/4CUMFVU665EYFKJZ2JBBRD5LYY.jpg?auth=7fad4ecf093e0db6b12327d3bcdc93faeebc73f10631937f14dbd8c19ce8cfc3",
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 8.323,
-   "also": [
-    {
-     "source_id": "elmundo",
-     "source": "El Mundo",
-     "url": "https://www.elmundo.es/economia/2026/12/16/6b22af09e85eceb5608b4577.html",
-     "title": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido varias relaciones extramatrimoniales con mujeres extranjeras"
-    }
-   ]
   },
   "8572155de6": {
    "title": "Vox elige a Montserrat Lluis como interlocutora en el traspaso de poderes y le confía la primera vez del partido en La Moncloa",
@@ -768,7 +760,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.302,
+   "score": 8.231,
    "also": []
   },
   "ce2ff2fd66": {
@@ -783,7 +775,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 8.19,
+   "score": 8.126,
    "also": []
   },
   "53e054d343": {
@@ -799,7 +791,7 @@
     "pharma",
     "salud"
    ],
-   "score": 8.165,
+   "score": 8.101,
    "also": []
   },
   "3a2b411828": {
@@ -814,7 +806,23 @@
    "topics": [
     "ia"
    ],
-   "score": 8.096,
+   "score": 8.046,
+   "also": []
+  },
+  "cf4d6d1dda": {
+   "title": "Sanidad y representantes políticos celebran la nominación de María Jesús Lamas para dirigir la EMA",
+   "url": "https://elglobalfarma.com/politica/reacciones-nominacion-maria-jesus-lamas-ema/",
+   "source": "El Global",
+   "source_id": "elglobal",
+   "published": "2026-12-16T16:16:31+00:00",
+   "summary": "El secretario de Estado de Sanidad, el presidente de la Xunta de Galicia y el comisario europeo de Salud, entre otros, destacan la trayectoria profesional de la actual directora de la AEMPS The post Sanidad y representantes políticos celebran la nominación de María Jesús Lamas para dirigir la EMA appeared first on El Globalfarma .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma",
+    "salud"
+   ],
+   "score": 7.985,
    "also": []
   },
   "336cd12514": {
@@ -831,13 +839,36 @@
     "pharma",
     "medtech"
    ],
-   "score": 7.921,
+   "score": 7.891,
    "also": [
     {
      "source_id": "medtech_search",
      "source": "Medical Device Network",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnBYUDlyM2U1ZHFYSUlmY2NxX19jRXBNMC1PWkRDSFV1OVlna2Uxem9Ybkw5MnhuUkZ4MDJTRldNdlRTVnFYaTBxenkwMWlYSDd6QldNMlZyV1pORGgtN2tQM3RtSTJXU2szVzBneTllQ1ZRc3VUR0dXQ2dHYTVBWjhacDk3cWVXX1R6dXFfX0ZSWUNfa0J0SjFJUFJBbHRtd3FSazlTMDEzXzJLejRSdUlwdHFJSXlxWVdtOHdRN0ZSZw?oc=5",
      "title": "Foundation’s lung cancer companion diagnostic lands FDA approval"
+    }
+   ]
+  },
+  "724632bab6": {
+   "title": "El Dr. Carlos Mateo, reconocido como el oftalmólogo con mejor reputación de España por cuarto año consecutivo",
+   "url": "https://www.consalud.es/industria/sanidad-privada/el-dr-carlos-mateo-reconocido-como-el-oftalmologo-con-mejor-reputacion-de-espana-por-cuarto-ano-consecutivo.html",
+   "source": "ConSalud",
+   "source_id": "consalud",
+   "published": "2026-12-16T15:28:37+00:00",
+   "summary": "sanidad privada: El Dr. Carlos Mateo, reconocido como el oftalmólogo con mejor reputación de España por cuarto año consecutivo",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica",
+    "salud"
+   ],
+   "score": 7.69,
+   "also": [
+    {
+     "source_id": "optica_es",
+     "source": "Modaengafas.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEQ0aGM4TTJvOWVVbG1JN3kxb3Y1T2ZUdmE4RTBJQzU0OW1zN2FyMnl2Y1VoMUVVdHVBaENCMFZJRTFBWUZwWTByWVFyWGcycVFXaEszLXVlSEtVUEFVdHYwR1h0aGE5WkJjMnVVcDhBYk1yVlZPazdJc0daYThqc2l6bkRWZkpUQzJGWFBta3ZqTFdKNWhXMTBGaFRSRVZFeGZUaHlnbEtOZmxwOFFkS3Q0ZjFYWml6M1JQU3pIOWw5Z3c?oc=5",
+     "title": "Carlos Mateo lidera por cuarto año consecutivo el ranking de reputación de los oftalmólogos en España"
     }
    ]
   },
@@ -853,7 +884,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.564,
+   "score": 7.519,
    "also": []
   },
   "e77c59da71": {
@@ -870,7 +901,7 @@
     "salud",
     "medtech"
    ],
-   "score": 7.527,
+   "score": 7.463,
    "also": []
   },
   "5b3a66aeff": {
@@ -886,7 +917,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 7.457,
+   "score": 7.395,
    "also": [
     {
      "source_id": "pharmexec",
@@ -908,7 +939,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.226,
+   "score": 7.178,
    "also": []
   },
   "1efedb5228": {
@@ -924,7 +955,22 @@
     "pharma",
     "salud"
    ],
-   "score": 7.214,
+   "score": 7.154,
+   "also": []
+  },
+  "98c6b87180": {
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-15T19:48:51+00:00",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 7.126,
    "also": []
   },
   "01fa330c48": {
@@ -940,22 +986,7 @@
     "ia",
     "marketing"
    ],
-   "score": 7.161,
-   "also": []
-  },
-  "98c6b87180": {
-   "title": "AI agents are running into a busywork problem",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-15T19:48:51+00:00",
-   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 7.157,
+   "score": 7.11,
    "also": []
   },
   "99df1628a0": {
@@ -972,7 +1003,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 7.142,
+   "score": 7.086,
    "also": []
   },
   "cf2ab45d17": {
@@ -988,7 +1019,22 @@
     "ia",
     "marketing"
    ],
-   "score": 7.019,
+   "score": 6.968,
+   "also": []
+  },
+  "82f32c909e": {
+   "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-16T15:02:45+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 6.95,
    "also": []
   },
   "9e930199d1": {
@@ -1004,7 +1050,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 6.964,
+   "score": 6.945,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1013,21 +1059,6 @@
      "title": "Angel Receives FDA Clearance for SuperElastic Aligner Material"
     }
    ]
-  },
-  "82f32c909e": {
-   "title": "Micron, Apple sign $8.5 billion deal for US-made memory chips",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-16T14:38:36+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 6.934,
-   "also": []
   },
   "466db88afb": {
    "title": "Making data security an advantage in the AI era",
@@ -1041,7 +1072,23 @@
    "topics": [
     "ia"
    ],
-   "score": 6.92,
+   "score": 6.865,
+   "also": []
+  },
+  "bcee35b286": {
+   "title": "Acumbamail lanza un asistente de IA y un servidor MCP para crear campañas de email",
+   "url": "https://www.marketingdirecto.com/digital-general/digital/acumbamail-lanza-asistente-ia-servidor-mcp-crear-campanas-email",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-15T13:06:52+00:00",
+   "summary": "La plataforma española incorpora AI Studio, que prepara campañas en tres pasos, y permite conectar asistentes como Claude, ChatGPT o Cursor a la cuenta del usuario La entrada Acumbamail lanza un asistente de IA y un servidor MCP para crear campañas de email se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "marketing"
+   ],
+   "score": 6.864,
    "also": []
   },
   "ef962209b1": {
@@ -1056,7 +1103,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.913,
+   "score": 6.853,
    "also": []
   },
   "ff3b946f60": {
@@ -1072,7 +1119,7 @@
     "tech",
     "ia"
    ],
-   "score": 6.891,
+   "score": 6.843,
    "also": []
   },
   "11156bd4b6": {
@@ -1089,23 +1136,7 @@
     "negocios",
     "salud"
    ],
-   "score": 6.887,
-   "also": []
-  },
-  "bcee35b286": {
-   "title": "Acumbamail lanza un asistente de IA y un servidor MCP para crear campañas de email",
-   "url": "https://www.marketingdirecto.com/digital-general/digital/acumbamail-lanza-asistente-ia-servidor-mcp-crear-campanas-email",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-15T13:06:52+00:00",
-   "summary": "La plataforma española incorpora AI Studio, que prepara campañas en tres pasos, y permite conectar asistentes como Claude, ChatGPT o Cursor a la cuenta del usuario La entrada Acumbamail lanza un asistente de IA y un servidor MCP para crear campañas de email se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "marketing"
-   ],
-   "score": 6.886,
+   "score": 6.837,
    "also": []
   },
   "918c823da1": {
@@ -1120,7 +1151,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.756,
+   "score": 6.708,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -1142,7 +1173,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.674,
+   "score": 6.621,
    "also": []
   },
   "6f037882cb": {
@@ -1158,7 +1189,7 @@
     "negocios",
     "espana"
    ],
-   "score": 6.644,
+   "score": 6.589,
    "also": []
   },
   "cf1e7a870d": {
@@ -1174,7 +1205,7 @@
     "medtech",
     "optica"
    ],
-   "score": 6.605,
+   "score": 6.564,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1183,22 +1214,6 @@
      "title": "Johnson & Johnson Reports Leadership Transitions in MedTech and Executive Committee"
     }
    ]
-  },
-  "f6880cc001": {
-   "title": "Navidad 2026. Cuando la inteligencia artificial empieza a decidir qué regalamos",
-   "url": "https://ipmark.com/inteligencia-artificial-compras-navidad-2026/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-16T08:00:00+00:00",
-   "summary": "Casi el 57% de los usuarios de asistentes de IA encuestados prevé recurrir a ellos para elegir sus regalos navideños. La tecnología está transformando el descubrimiento, la comparación y la decisión de compra, y obliga a las marcas a replantear cómo construyen su relevancia. La entrada Navidad 2026. Cuando la inteligencia artificial empieza a decidir qué regalamos se publicó primero en IPMARK | Información de valor…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "marketing"
-   ],
-   "score": 6.561,
-   "also": []
   },
   "c879994d87": {
    "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
@@ -1213,7 +1228,7 @@
     "salud",
     "ia"
    ],
-   "score": 6.523,
+   "score": 6.5,
    "also": []
   },
   "fd1030eebc": {
@@ -1229,7 +1244,7 @@
     "negocios",
     "medtech"
    ],
-   "score": 6.457,
+   "score": 6.449,
    "also": [
     {
      "source_id": "healthcaredive",
@@ -1260,7 +1275,7 @@
     "optica",
     "pharma"
    ],
-   "score": 6.349,
+   "score": 6.296,
    "also": []
   },
   "b3bd4da336": {
@@ -1276,7 +1291,7 @@
     "optica",
     "negocios"
    ],
-   "score": 6.203,
+   "score": 6.189,
    "also": [
     {
      "source_id": "healthcaredive",
@@ -1299,23 +1314,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.167,
-   "also": []
-  },
-  "04ab6a9f45": {
-   "title": "Andalucía aprueba una oferta de empleo público de 4.867 plazas para reforzar su sanidad",
-   "url": "https://www.consalud.es/autonomias/andalucia/andalucia-aprueba-una-oferta-de-empleo-publico-de-4867-plazas-para-reforzar-su-sanidad.html",
-   "source": "ConSalud",
-   "source_id": "consalud",
-   "published": "2026-12-16T14:58:06+00:00",
-   "summary": "andalucía: Andalucía aprueba una oferta de empleo público de 4.867 plazas para reforzar su sanidad",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "economia"
-   ],
-   "score": 6.12,
+   "score": 6.115,
    "also": []
   },
   "a8305c18b6": {
@@ -1331,22 +1330,23 @@
     "salud",
     "espana"
    ],
-   "score": 6.119,
+   "score": 6.069,
    "also": []
   },
-  "a87c694392": {
-   "title": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
-   "url": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-16T11:49:40+00:00",
-   "summary": "Vencían el 10 de enero pero, tras pedir el Ejecutivo en funciones que no se tratasen durante el último Consejo de Asuntos Exteriores, existía el riesgo de que decayesen. El próximo CAE será el 25 de enero Leer",
+  "04ab6a9f45": {
+   "title": "Andalucía aprueba una oferta de empleo público de 4.867 plazas para reforzar su sanidad",
+   "url": "https://www.consalud.es/autonomias/andalucia/andalucia-aprueba-una-oferta-de-empleo-publico-de-4867-plazas-para-reforzar-su-sanidad.html",
+   "source": "ConSalud",
+   "source_id": "consalud",
+   "published": "2026-12-16T14:58:06+00:00",
+   "summary": "andalucía: Andalucía aprueba una oferta de empleo público de 4.867 plazas para reforzar su sanidad",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974214723274.jpg",
+   "image": null,
    "topics": [
-    "espana"
+    "salud",
+    "economia"
    ],
-   "score": 6.093,
+   "score": 6.069,
    "also": []
   },
   "4c8e7aa07b": {
@@ -1362,7 +1362,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.051,
+   "score": 6.024,
    "also": [
     {
      "source_id": "reuters",
@@ -1385,23 +1385,7 @@
     "salud",
     "espana"
    ],
-   "score": 6.004,
-   "also": []
-  },
-  "9b25f58622": {
-   "title": "Urbaser gana el Premio QSIA España 2026 en la categoría de Gran Empresa por Circular Biocarbon",
-   "url": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/urbaser-gana-premio-qsia-espana-2026-categoria-gran-empresa-circular-biocarbon",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-16T12:51:02+00:00",
-   "summary": "Como ganadora nacional, la compañía representará a España en la fase internacional de los premios en 2027, compitiendo con proyectos de una veintena de países La entrada Urbaser gana el Premio QSIA España 2026 en la categoría de Gran Empresa por Circular Biocarbon se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios",
-    "marketing"
-   ],
-   "score": 5.745,
+   "score": 5.957,
    "also": []
   },
   "1198aa0adc": {
@@ -1418,7 +1402,23 @@
     "ia",
     "tech"
    ],
-   "score": 5.743,
+   "score": 5.722,
+   "also": []
+  },
+  "9b25f58622": {
+   "title": "Urbaser gana el Premio QSIA España 2026 en la categoría de Gran Empresa por Circular Biocarbon",
+   "url": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/urbaser-gana-premio-qsia-espana-2026-categoria-gran-empresa-circular-biocarbon",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-16T12:51:02+00:00",
+   "summary": "Como ganadora nacional, la compañía representará a España en la fase internacional de los premios en 2027, compitiendo con proyectos de una veintena de países La entrada Urbaser gana el Premio QSIA España 2026 en la categoría de Gran Empresa por Circular Biocarbon se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "marketing"
+   ],
+   "score": 5.699,
    "also": []
   },
   "28d2633928": {
@@ -1433,7 +1433,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.68,
+   "score": 5.642,
    "also": []
   },
   "3c253ef029": {
@@ -1448,7 +1448,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.671,
+   "score": 5.628,
    "also": []
   },
   "fde2f90fd7": {
@@ -1465,7 +1465,22 @@
     "salud",
     "optica"
    ],
-   "score": 5.627,
+   "score": 5.61,
+   "also": []
+  },
+  "ce737a0ed3": {
+   "title": "Fed survey shows CFOs expect higher inflation in 2027",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTY3emtxamRPMUg3cV91ZlZWOFppSS0xWTU5dkZGQ0dMaTRkTHkybFptTU5QeHduNjBOWFZ4S1BPMGVwYnF4ajdmQlYwcnFPUmpTdEhWRjYyR285WGNfU2tZX3JnTXl0S1kyYmNCRk9ieEdhU1d1dkZWbVRpaEJJaWJCYU0wYWhkbzlBdGtSdlNoZklGRWNiXzdwdw?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-16T13:15:53+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 5.529,
    "also": []
   },
   "21eb40548b": {
@@ -1480,7 +1495,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 5.509,
+   "score": 5.48,
    "also": []
   },
   "3bf88fa16f": {
@@ -1495,7 +1510,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.458,
+   "score": 5.45,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1517,7 +1532,59 @@
    "topics": [
     "optica"
    ],
-   "score": 5.395,
+   "score": 5.388,
+   "also": []
+  },
+  "77159dd23f": {
+   "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-16T03:32:02+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 5.367,
+   "also": []
+  },
+  "fdf2e2dcfb": {
+   "title": "Medtronic completes Contego Medical tuck-in",
+   "url": "https://www.medtechdive.com/news/medtronic-completes-contego-medical-tuck-in/877240/",
+   "source": "MedTech Dive",
+   "source_id": "medtechdive",
+   "published": "2026-12-14T16:34:29+00:00",
+   "summary": "The $380 million deal expands Medtronic’s portfolio of treatments for carotid artery disease and is the latest in a series of investments aimed at strengthening core business lines.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/8hRa8ccyqK4EhEh4oXaIz1XS7XE4MZBhJhutfBJVSSU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzUyMzcxMjg5LmpwZw==.webp",
+   "topics": [
+    "medtech"
+   ],
+   "score": 5.352,
+   "also": [
+    {
+     "source_id": "medtech_search",
+     "source": "MedTech Dive",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2syR1hzM3g0VmlGMlczSDVxclV1U3ZiWHlyaDcxRDNuYWk4eVdIWEZEVGFfR1Z5Z1puLWF2Nm9ielpZVTVUcUJWT2JyRFlRb3d0UU5hR1RQcDdwNFRqOHZkSk1KaGVialZFTnNrN0tFck9ieS10anJ0YmtBbGpQdTZxdUFEVE44Y01zdg?oc=5",
+     "title": "Medtronic completes Contego Medical tuck-in"
+    }
+   ]
+  },
+  "a0cdbc6fbd": {
+   "title": "Izaguirre y Carral (Havas Creative): “Las emociones no es que funcionen, es que son imprescindibles”",
+   "url": "https://ipmark.com/havas-creative-espana-entrevista-emociones-publicidad/",
+   "source": "IPMARK",
+   "source_id": "ipmark",
+   "published": "2026-12-16T11:41:55+00:00",
+   "summary": "¿Qué tienen en común la distancia emocional que separa a dos personas que comparten colchón y un David Bisbal cantando “Gulería, Gulería”? Más de lo que cabría pensar. José Izaguirre y Félix Carral, directores creativos ejecutivos de Havas Creative España, firman dos de las campañas más populares de esta Navidad, las de El Almendro y La Gula del Norte. Y tienen muy claro el papel que juegan las emociones en la…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 5.318,
    "also": []
   },
   "81191e2de0": {
@@ -1533,67 +1600,8 @@
     "optica",
     "ia"
    ],
-   "score": 5.36,
+   "score": 5.315,
    "also": []
-  },
-  "a0cdbc6fbd": {
-   "title": "Izaguirre y Carral (Havas Creative): “Las emociones no es que funcionen, es que son imprescindibles”",
-   "url": "https://ipmark.com/havas-creative-espana-entrevista-emociones-publicidad/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-16T11:41:55+00:00",
-   "summary": "¿Qué tienen en común la distancia emocional que separa a dos personas que comparten colchón y un David Bisbal cantando “Gulería, Gulería”? Más de lo que cabría pensar. José Izaguirre y Félix Carral, directores creativos ejecutivos de Havas Creative España, firman dos de las campañas más populares de esta Navidad, las de El Almendro y La Gula del Norte. Y tienen muy claro el papel que juegan las emociones en la…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 5.359,
-   "also": []
-  },
-  "fdf2e2dcfb": {
-   "title": "Medtronic completes Contego Medical tuck-in",
-   "url": "https://www.medtechdive.com/news/medtronic-completes-contego-medical-tuck-in/877240/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-14T16:34:29+00:00",
-   "summary": "The $380 million deal expands Medtronic’s portfolio of treatments for carotid artery disease and is the latest in a series of investments aimed at strengthening core business lines.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/8hRa8ccyqK4EhEh4oXaIz1XS7XE4MZBhJhutfBJVSSU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzUyMzcxMjg5LmpwZw==.webp",
-   "topics": [
-    "medtech"
-   ],
-   "score": 5.358,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "MedTech Dive",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2syR1hzM3g0VmlGMlczSDVxclV1U3ZiWHlyaDcxRDNuYWk4eVdIWEZEVGFfR1Z5Z1puLWF2Nm9ielpZVTVUcUJWT2JyRFlRb3d0UU5hR1RQcDdwNFRqOHZkSk1KaGVialZFTnNrN0tFck9ieS10anJ0YmtBbGpQdTZxdUFEVE44Y01zdg?oc=5",
-     "title": "Medtronic completes Contego Medical tuck-in"
-    }
-   ]
-  },
-  "601f33cdb5": {
-   "title": "Stryker and ACCESS join forces for cardiac device reprocessing initiative",
-   "url": "https://www.medicaldevice-network.com/news/stryker-access-cardiac-device-reprocessing-initiative/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-14T18:02:03+00:00",
-   "summary": "This marks ACCESS’ fourth industry partnership as the organisation looks to improve access to electrophysiology devices for smaller, independent clinics. The post Stryker and ACCESS join forces for cardiac device reprocessing initiative appeared first on Medical Device Network .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 5.335,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "Medical Device Network",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFBqZmhjaUtDdEFXX1lmSGZ3bDNKX1dWdlFzZUV3VTM2SmNDQ2xjYkxzeVpaVTNaVm9JMXZ2bDFEMFA3UDlSZGI2M1VwRTFkT3h2MWpvZHByOFlUbFJBSWJzdVIwYXl3YWFRMUZDWGZieVVaYVRQbkhJNmlmU3IxcjBqRjk5Tm9LMThvNF9xaWNkSlVMMHdaeW11bi0wZw?oc=5",
-     "title": "Stryker and ACCESS join forces for cardiac device reprocessing initiative"
-    }
-   ]
   },
   "b3bf46ab31": {
    "title": "PP y Vox tumban la iniciativa legislativa para blindar la sanidad pública andaluza impulsada por Marea Blanca",
@@ -1608,7 +1616,7 @@
     "espana",
     "salud"
    ],
-   "score": 5.253,
+   "score": 5.235,
    "also": []
   },
   "727ffae949": {
@@ -1623,7 +1631,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.175,
+   "score": 5.139,
    "also": []
   },
   "56a8a213c3": {
@@ -1638,7 +1646,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.04,
+   "score": 5.022,
    "also": []
   },
   "378c3c341d": {
@@ -1654,7 +1662,22 @@
     "economia",
     "negocios"
    ],
-   "score": 4.978,
+   "score": 4.948,
+   "also": []
+  },
+  "f2f644887b": {
+   "title": "La comida devora a la cena en las celebraciones de empresa: “La gente prefiere el tardeo”",
+   "url": "https://elpais.com/gastronomia/2026-12-16/la-comida-devora-a-la-cena-en-las-celebraciones-de-empresa-la-gente-prefiere-el-tardeo.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-16T04:25:00+00:00",
+   "summary": "Las comidas de empresa se imponen a las cenas navideñas y cada vez son más los que prefieren el formato cóctel",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/GNU6D25WSFHLVCY7D6MBNFSATU.jpg?auth=b505ee6d76b6657da71011227dc59525fcb6364e7e02a3cd7eab1f6c043e6e61",
+   "topics": [
+    "negocios"
+   ],
+   "score": 4.85,
    "also": []
   },
   "55bb1109f8": {
@@ -1669,7 +1692,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.837,
+   "score": 4.798,
    "also": []
   },
   "7653d03b8d": {
@@ -1684,7 +1707,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.81,
+   "score": 4.789,
    "also": []
   },
   "319a8f6e37": {
@@ -1699,7 +1722,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.653,
+   "score": 4.625,
    "also": []
   },
   "74f3f974e3": {
@@ -1714,7 +1737,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.649,
+   "score": 4.62,
    "also": []
   },
   "e646ff9238": {
@@ -1729,22 +1752,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.515,
-   "also": []
-  },
-  "7b57bd05b0": {
-   "title": "Incision-free FLIGHT procedure shows 5-year results in patients with open-angle glaucoma",
-   "url": "https://www.optometrytimes.com/view/incision-free-flight-procedure-5-year-results-in-patients-glaucoma",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-16T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.391,
+   "score": 4.499,
    "also": []
   },
   "3698809199": {
@@ -1760,7 +1768,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.343,
+   "score": 4.33,
    "also": []
   },
   "329b9a832e": {
@@ -1775,22 +1783,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.3,
-   "also": []
-  },
-  "389fc7a534": {
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-16T15:34:04+00:00",
-   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 4.266,
+   "score": 4.263,
    "also": []
   },
   "297ef864f5": {
@@ -1805,7 +1798,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.243,
+   "score": 4.23,
    "also": [
     {
      "source_id": "elmundo",
@@ -1828,7 +1821,7 @@
     "medtech",
     "economia"
    ],
-   "score": 4.073,
+   "score": 4.047,
    "also": []
   },
   "26cf15c2bf": {
@@ -1845,7 +1838,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.012,
+   "score": 4.009,
    "also": []
   },
   "60af47c0f3": {
@@ -1861,7 +1854,7 @@
     "salud",
     "espana"
    ],
-   "score": 3.719,
+   "score": 3.705,
    "also": []
   },
   "69110530ef": {
@@ -1876,7 +1869,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.635,
+   "score": 3.632,
    "also": []
   },
   "7eee6cdc70": {
@@ -1908,7 +1901,7 @@
     "economia",
     "espana"
    ],
-   "score": 2.758,
+   "score": 2.741,
    "also": []
   },
   "cba2daff7e": {
@@ -1923,22 +1916,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.691,
-   "also": []
-  },
-  "81d463049e": {
-   "title": "Descubren una fortificación de 4.500 años de antigüedad y una vivienda de la Edad del Bronce en un yacimiento de Granada",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQlNTZklGMnFQdkQ1b2FMMmhYM29Ka1NWTlNMTmFOMW9xengzMFRmaXY3M1lHdDhia0tQS0owQ2YzWjI1MjdLQndlalVDNjdvQm9qOE1Yc1hiYUplaG9YejFVbHN1aUdvNHhuZTJzNExoM3M4OG1IMFduV291ZkgzQm8wZ2E4NE5HOWNVS2FDTDY2TmFhN1ZrcUdUclp0cTYwZzltNGJMd2hESWpQTnYyY0kzUGw5SEZzWDhDblFVbC1iODNLUUd6LXppeEdLbjNTVUZya2wtczBqVUtXQ09pZlRLUUdnaldwMmVFNlVSSTVHWS1xajFmZWxZOEgzNDBnNWZyM2N3dU01YkliR2owTXdwRy13dw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-16T09:12:01+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.527,
+   "score": 2.67,
    "also": []
   },
   "47143438cd": {
@@ -1954,7 +1932,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.032,
+   "score": 5.015,
    "also": []
   },
   "9f23f0f431": {
@@ -1970,7 +1948,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.754,
+   "score": 4.742,
    "also": []
   },
   "0c889e49a0": {
@@ -1987,7 +1965,7 @@
     "marketing",
     "tech"
    ],
-   "score": 4.666,
+   "score": 4.649,
    "also": []
   },
   "e20b5cbdec": {
@@ -2003,7 +1981,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.236,
+   "score": 4.232,
    "also": []
   },
   "f6e2587af5": {
@@ -2036,7 +2014,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.053,
+   "score": 1.052,
    "also": []
   }
  },
@@ -2045,7 +2023,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 219,
+   "count": 218,
    "ok": true,
    "errors": []
   },
@@ -2167,11 +2145,9 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "count": 55,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "marketingdirecto",
@@ -2257,7 +2233,7 @@
    "id": "mmm",
    "name": "MM+M",
    "via": "google-news",
-   "count": 18,
+   "count": 17,
    "ok": true,
    "errors": []
   },
@@ -2265,7 +2241,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 24,
+   "count": 25,
    "ok": true,
    "errors": []
   },
