@@ -1,6 +1,462 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "file": "2026-12-16.mp3",
+   "title": "La Mañana: Aprobaciones de la FDA, contingencia sanitaria e IA en el mercado",
+   "duration": 625,
+   "bytes": 5002907,
+   "published": "2026-12-16T01:21:46.557020+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "bc07f19516",
+    "070f569efc",
+    "dfc8f650e3",
+    "9e930199d1",
+    "56a8a213c3",
+    "809a3077f8",
+    "98c6b87180",
+    "4db0570211",
+    "bcee35b286",
+    "47143438cd",
+    "0c889e49a0"
+   ],
+   "story_items": [
+    {
+     "id": "bc07f19516",
+     "relevance": 100,
+     "title": "FDA approves ianalumab as first targeted therapy for Sjögren’s",
+     "url": "https://www.healio.com/news/rheumatology/20261215/fda-approves-ianalumab-as-first-targeted-therapy-for-sjgrens-disease",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-15T18:32:32+00:00",
+     "summary": "The FDA has approved ianalumab as the first-ever targeted therapy for adults with severe Sjögren’s disease, according to a press release from the manufacturer. Ianalumab (Khondaya, Novartis) is a fully human monoclonal antibody that features a novel dual mechanism of action, depleting B cells and preventing their activation and survival by blocking the BAFF receptor. The drug received breakthrough therapy…",
+     "image": "https://www.healio.com/~/media/slack-news/generic-infographics/2023/generic-fda-news.jpg?w=300",
+     "topics": [
+      "pharma",
+      "optica"
+     ],
+     "score": 19.365,
+     "also": [
+      {
+       "source_id": "pharmaphorum",
+       "source": "pharmaphorum",
+       "url": "https://pharmaphorum.com/news/novartis-nabs-first-approval-ianalumab-sjogrens",
+       "title": "Novartis nabs first approval for ianalumab in Sjögren's"
+      },
+      {
+       "source_id": "optometrytimes",
+       "source": "Optometry Times",
+       "url": "https://www.optometrytimes.com/view/fda-approves-ianalumab-bdux-khondaya-as-first-treatment-for-severe-sj-gren-disease",
+       "title": "FDA approves ianalumab-bdux (Khondaya) as first treatment for severe Sjögren disease"
+      },
+      {
+       "source_id": "fiercepharma",
+       "source": "Fierce Pharma (marketing)",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFpHZEU3bGxTUEIzU3pYcG4zTzJDM3o0UGcxcUg4MnIwdGV5Z0xaTlEzQVhhV04yRkhGVXlvdXl5TWphVXoxVlRXMm9YMnlQN0VNbDNncGNPWnEwRmZYa081Nlc0YWNUX0tTaWNGMnllZnB6NTFZaEJoMlFYcnltY1ZUUktBSHUtcGh1MlR6QmczMU1xY0Zv?oc=5",
+       "title": "Novartis wins first FDA approval for Sjögren’s in Khondaya—with a catch"
+      },
+      {
+       "source_id": "ophthalmologytimes",
+       "source": "Ophthalmology Times",
+       "url": "https://www.ophthalmologytimes.com/view/fda-approves-ianalumab-bdux-khondaya-as-first-treatment-for-severe-sj-gren-disease",
+       "title": "FDA approves ianalumab-bdux (Khondaya) as first treatment for severe Sjögren disease"
+      },
+      {
+       "source_id": "pharmexec",
+       "source": "Pharmaceutical Executive",
+       "url": "https://www.pharmexec.com/view/fda-approves-khondaya-sj-gren-disease",
+       "title": "FDA Approves Khondaya for Sjögren's Disease"
+      }
+     ]
+    },
+    {
+     "id": "070f569efc",
+     "relevance": 53,
+     "title": "FDA approves Galleri multicancer blood test for adults over 50",
+     "url": "https://www.healio.com/news/hematology-oncology/20261215/galleri-wins-landmark-fda-approval-as-first-multicancer-blood-test-for-adults-over-50",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-15T19:55:38+00:00",
+     "summary": "The FDA has approved the first and only multicancer detection test designed to screen adults aged 50 years and older for more than 50 types of cancer. Galleri (Grail Inc.) is a prescription blood test, which uses a single blood draw to screen for cancer-associated signals in cell-free DNA, screening for those linked to approximately 100 different cancer types and subtypes, according to a manufacturer press release.…",
+     "image": "https://www.healio.com/~/media/slack-news/generic-infographics/2023/generic-fda-news.jpg?w=300",
+     "topics": [
+      "pharma",
+      "optica",
+      "salud"
+     ],
+     "score": 10.194,
+     "also": [
+      {
+       "source_id": "statnews",
+       "source": "STAT",
+       "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+       "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "Medtech Insight",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdG5oX3BCb2hGVU9KMnZoLUNZLVFYWWJENW9qdm5DYVpMTXhlVnY4RjVoS1ZGUkZLajVrMFdSODF0RzV6WU1VTDZwbHpPc0E5M0FlQVA4TzJEYTlWNlF6Wm5pWElxVEg5V09HZ21qNnRDWWUxVWFUUS1xWDZtQWR0dS0wUHp5VkZXN3JoMlpSd21qVHpzbXRNMmY2blM2NE5LU1B2emlQR0pkdkRFUHdGVngzVnlRNjdXUl9UT3NXOVhoLWxMQ3FIRy1udzhsUmpZZmNLZUNvM1JsT0lsSjZ2bnJRWVlienlqWUtSb3lhelpvZjRYVTJtY254Szd0d01EMU5KMS1B?oc=5",
+       "title": "FDA’s Tarver: Galleri Approval Marks Landmark In Multi-Cancer Screening"
+      }
+     ]
+    },
+    {
+     "id": "dfc8f650e3",
+     "relevance": 56,
+     "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón",
+     "url": "https://elglobalfarma.com/politica/sanidad-plan-contingencia-medicamentos-farmacias-receta-electronica/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-15T10:13:27+00:00",
+     "summary": "El Plan Marco de Contingencia del SNS contempla mecanismos alternativos de abastecimiento, sistemas compartidos de información sobre desabastecimientos y procedimientos para mantener la dispensación en las farmacias ante la caída de la receta electrónica The post Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón appeared first on El Globalfarma .",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/105647.jpg?p=w:1706/h:960&h=glfX7fC3",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 10.749,
+     "also": [
+      {
+       "source_id": "redaccionmedica",
+       "source": "Redacción Médica",
+       "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261215/censos-de-electrodependientes-reserva-farmacos-asi-es-el-plan-sanidad-ante-apagones/368409_0.html",
+       "title": "Censos de electrodependientes y reserva de fármacos: así es el plan de Sanidad ante apagones"
+      },
+      {
+       "source_id": "diariofarma",
+       "source": "Diariofarma",
+       "url": "https://diariofarma.com/2026/12/15/stock-de-seguridad-y-cadena-de-frio-marcan-el-plan-de-contingencia-del-sns-ante-apagones",
+       "title": "Stock de seguridad y cadena de frío marcan el Plan de Contingencia del SNS ante apagones"
+      }
+     ]
+    },
+    {
+     "id": "9e930199d1",
+     "relevance": 43,
+     "title": "Angelalign secures US FDA clearance for tri-layer aligner material",
+     "url": "https://www.medicaldevice-network.com/news/angelalign-fda-clearance-tri-layer-aligner/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-15T10:10:21+00:00",
+     "summary": "Angelalign Technology has secured 510(k) premarket notification clearance from the US FDA for its MC-SE tri-layer clear aligner material. The post Angelalign secures US FDA clearance for tri-layer aligner material appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech",
+      "pharma"
+     ],
+     "score": 8.377,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "Dentistry Today",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWlTRldWN1JNMXEzSzZ2MlR4Y1FsMjM1MFhwWHZqdlRmaVJJOTdTbmUyWXgzZHB0c3BUYkF3NDFld1ZsR0xXNHpKcXU4aDlSUTNFVDFja1FmcHdOcGtFNmZjdHpCSmRrdUVZb1NaR251cWdGSS1lbUFfdE1kN1ZndWV5OEpYeHhOanJScV9nWXJQWGRNQV83cF9n?oc=5",
+       "title": "Angel Receives FDA Clearance for SuperElastic Aligner Material"
+      }
+     ]
+    },
+    {
+     "id": "56a8a213c3",
+     "relevance": 49,
+     "title": "El 23% de los seguidores de influencers en Instagram no son legítimos",
+     "url": "https://ipmark.com/marketing-influencers-espana-eficiencia-kolsquare/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-15T15:46:52+00:00",
+     "summary": "Kolsquare e IAB Spain analizan más de 160.000 perfiles de creadores con audiencia española y ofrecen las claves para mejorar la eficiencia de las campañas de marketing de influencia en 2027. La entrada El 23% de los seguidores de influencers en Instagram no son legítimos se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 9.539,
+     "also": [
+      {
+       "source_id": "marketingdirecto",
+       "source": "Marketing Directo",
+       "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/23-seguidores-influencers-instagram-no-es-real-iab-spain-kolsquare",
+       "title": "El 23% de los seguidores de los influencers en Instagram no es real, según IAB Spain y Kolsquare"
+      }
+     ]
+    },
+    {
+     "id": "809a3077f8",
+     "relevance": 63,
+     "title": "Nvidia reportedly pauses AI chip shipments to China",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-15T15:11:14+00:00",
+     "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 12.157,
+     "also": [
+      {
+       "source_id": "reuters",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+       "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say"
+      }
+     ]
+    },
+    {
+     "id": "98c6b87180",
+     "relevance": 48,
+     "title": "AI agents are running into a busywork problem",
+     "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-15T19:48:51+00:00",
+     "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 9.385,
+     "also": []
+    },
+    {
+     "id": "4db0570211",
+     "relevance": 44,
+     "title": "Qué es Skydive y cuándo llegará a España: la nueva aplicación de IA que Sam Altman define como \"el momento iPhone de OpenAI\"",
+     "url": "https://www.elconfidencial.com/tecnologia/2026-12-15/skydive-espana-app-ia-openai-momento-iphone-1qrt_4484544/",
+     "source": "El Confidencial",
+     "source_id": "elconfidencial",
+     "published": "2026-12-15T10:15:00+00:00",
+     "summary": "Skydive, la nueva función de ChatGPT, permite controlar el ordenador mediante instrucciones de voz, aunque OpenAI todavía no ha anunciado cuándo estará disponible en España",
+     "image": "https://images.ecestaticos.com/rSQVyaHEXg3TKZ_S1VGeJi-3jl4=/0x0:1600x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7be%2F210%2F11c%2F7be21011cd1b322c7a453d6742ba6145.jpg",
+     "topics": [
+      "ia"
+     ],
+     "score": 8.603,
+     "also": []
+    },
+    {
+     "id": "bcee35b286",
+     "relevance": 44,
+     "title": "Acumbamail lanza un asistente de IA y un servidor MCP para crear campañas de email",
+     "url": "https://www.marketingdirecto.com/digital-general/digital/acumbamail-lanza-asistente-ia-servidor-mcp-crear-campanas-email",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-15T13:06:52+00:00",
+     "summary": "La plataforma española incorpora AI Studio, que prepara campañas en tres pasos, y permite conectar asistentes como Claude, ChatGPT o Cursor a la cuenta del usuario La entrada Acumbamail lanza un asistente de IA y un servidor MCP para crear campañas de email se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 8.486,
+     "also": []
+    },
+    {
+     "id": "47143438cd",
+     "relevance": 32,
+     "title": "Gartner Says CFOs Must Rebuild the Board of Directors’ Confidence in AI and Technology Investments",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlMyaHlYaURxSTQxNUVYamVocDhlcjloVnoxNGM4VmY0YURjakN5LW5oa1VfVS10allPd19Mak81SU9JRmtxcjhHTHJvY0QzWm9oTWFweTNqMkdiRllYcERubExqMUEyNEcxdklPb1lsT2RrTjdBeGN1V2xya1R4dXhUblZnblN1Y2NyRXczdFBUSVIwZVZLaTdsNUZzempWUWNucDZWdXJsQ2M?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-15T14:31:30+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 6.278,
+     "also": []
+    },
+    {
+     "id": "0c889e49a0",
+     "relevance": 31,
+     "title": "At CES 2027, AI Will Be Everywhere",
+     "url": "https://www.forrester.com/blogs/at-ces-2027-ai-will-be-everywhere/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-15T16:26:31+00:00",
+     "summary": "AI Everywhere! At CES, as in life, AI will be everywhere. Across the convention center’s exhibition floors and sprinkled liberally into casino conference rooms, AI will be ubiquitous — guiding John Deere combines, powering smart glasses, and upending the advertising industry. In early January, an estimated 150,000 attendees will descend upon the land of make-believe […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing",
+      "tech"
+     ],
+     "score": 5.924,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Confidencial, El Global, Forrester, Gartner, Healio (ojos), IPMARK, Marketing Directo, Medical Device Network, TechCrunch. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es miércoles 16 de diciembre de 2026 y comenzamos La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Abrimos la edición de hoy en el sector de la optometría y la reumatología. La Administración de Alimentos y Medicamentos de Estados Unidos, la FDA, ha aprobado ianalumab, comercializado como Khondaya por el laboratorio Novartis, como el primer tratamiento dirigido para adultos con síndrome de Sjögren grave."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según informa la publicación especializada Healio, en una noticia recogida también por medios como Fierce Pharma o Optometry Times, este fármaco es un anticuerpo monoclonal humano con un mecanismo de acción dual: agota las células B y bloquea el receptor BAFF para impedir su activación y supervivencia."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta aprobación se fundamenta en los datos de los ensayos clínicos de fase tres NEPTUNUS-1 y NEPTUNUS-2, publicados en The New England Journal of Medicine. En ambos estudios, la administración subcutánea mensual de 300 miligramos del fármaco mostró reducciones significativas en la actividad de la enfermedad a las 48 semanas en comparación con el placebo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Para detallar las cifras de los ensayos, en el NEPTUNUS-1 participaron 275 pacientes divididos a partes iguales entre fármaco y placebo, mientras que el NEPTUNUS-2 incluyó a 504 personas. La diferencia entre grupos en el índice de actividad ESSDAI a la semana 48 fue de 1,3 puntos en el primer ensayo y de 1 punto en el segundo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sin embargo, los datos reflejan que no se observaron diferencias significativas en la respuesta ESSDAI global ni en los diarios de síntomas de los pacientes a la semana 48. La incidencia de efectos adversos graves fue similar entre el fármaco y el placebo, aunque las reacciones locales en el punto de inyección fueron más comunes con ianalumab."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Janet Church, presidenta de la Sjögren’s Foundation, ha valorado en Healio que disponer de un tratamiento sistémico específico supone un cambio fundamental para la gestión de esta enfermedad autoinmune grave y refuerza la necesidad de abordarla con atención multidisciplinar."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos en el ámbito regulatorio estadounidense con otra importante novedad. La FDA ha concedido la aprobación a Galleri, desarrollado por la compañía Grail, convirtiéndolo en el primer test de detección precoz de múltiples tipos de cáncer mediante análisis de sangre para mayores de 50 años."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Como detalla Healio, en una información compartida por publicaciones como STAT y Medtech Insight, este análisis por prescripción médica detecta señales asociadas al cáncer en el ADN libre circulante a partir de una sola extracción de sangre, abarcando más de 50 tipos y 100 subtipos de cáncer."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La decisión del organismo regulador se apoya en dos grandes estudios. El ensayo PATHFINDER 2, con unos 35.000 adultos en Estados Unidos y Canadá, detectó el 35% de los cánceres con un 99,85% de resultados negativos correctos en personas sanas, lo que supone una tasa de falsos positivos de solo el 0,15%."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El segundo estudio, NHS-Galleri, realizado con 140.000 participantes en el Reino Unido, mostró una detección del 31,6% de los cánceres y un 0,26% de falsos positivos. Aunque este estudio no alcanzó su objetivo primario de reducir los diagnósticos combinados en estadios tres y cuatro, sus análisis secundarios reflejaron un aumento en la detección de tumores en fases tempranas uno y dos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Además, las pruebas anuales de este test quadruplicaron los cánceres detectados por cribado y redujeron un 25% los diagnósticos en urgencias. El comité asesor de la FDA respaldó el perfil de beneficio y riesgo con 7 votos a favor, 2 en contra y una abstención, y votó por unanimidad su seguridad."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos al ámbito sanitario español. El Ministerio de Sanidad ha finalizado el Plan Marco de Contingencia del Sistema Nacional de Salud ante la falta de suministros esenciales, redactado a raíz del apagón eléctrico sufrido el 28 de abril de 2025."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según informa El Global, medio que ha accedido al documento junto a Diariofarma y Redacción Médica, el plan garantiza la dispensación de medicamentos en las farmacias comunitarias incluso si fallan las telecomunicaciones y no es posible consultar la tarjeta sanitaria o la receta electrónica."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El documento analiza 61 procesos críticos, 122 escenarios de riesgo y reúne 333 medidas de actuación. Sanidad ha diseñado un primer bloque de 84 medidas operativas que incluyen actuaciones específicas para la farmacia, la gestión de medicamentos críticos y la conservación de los fármacos termolábiles."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Estas medidas operativas incluyen mecanismos alternativos de abastecimiento, información colaborativa sobre disponibilidad y criterios homogéneos de priorización. Las comunidades autónomas disponen ya de las guías para incorporar estas actuaciones de forma progresiva y voluntaria a sus planes locales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector de los dispositivos médicos, la empresa Angelalign Technology ha obtenido la autorización 510(k) de la FDA para comercializar en Estados Unidos su nuevo material de tres capas para alineadores transparentes, denominado SuperElastic MC-SE."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según reporta Medical Device Network, estos alineadores están clasificados como dispositivos médicos de Clase II. El director comercial de la firma, Richard Hirschland, ha destacado que la aprobación permite ofrecer este avance diseñado para casos complejos tras siete años de investigación de materiales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El material incorpora una capa de poliamida de grado médico para aportar resistencia estructural y durabilidad. En las pruebas de flexión a tres puntos con un 8% de deformación, las muestras recuperaron por completo su forma plana, a diferencia de los materiales PETG convencionales."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En materia de marketing y publicidad, un estudio elaborado por Kolsquare e IAB Spain revela que el 23% de los seguidores de creadores de contenido en Instagram con audiencia española no son legítimos, debido a la presencia de bots, cuentas falsas y seguidores comprados."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Como recoge IPMARK, la investigación analizó más de 160.000 perfiles en Instagram y TikTok. Este hallazgo coincide con una previsión donde el 92,9% de los profesionales españoles del sector prevé aumentar su inversión en marketing de influencia en los próximos doce meses."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El informe señala que de cada 100 seguidores declarados en Instagram, 77 son reales, pero cada publicación llega de media a 10 personas y genera dos interacciones. Además, estima que el valor mediático equivalente de un reel de un microinfluencer se sitúa en 92 euros por cada mil seguidores legítimos, frente a los 39 euros en megainfluencers."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el terreno de la inteligencia artificial, la multinacional Nvidia ha paralizado los envíos de varios de sus chips de IA a China, según ha informado Reuters y recoge TechCrunch, a pesar de que la legislación estadounidense actual permite su venta."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta decisión coincide con las investigaciones abiertas sobre su consejero delegado, Jensen Huang, acusado de haber desviado chips de alta potencia al mercado chino. Esto ocurre dos semanas después de que Huang defendiera públicamente que la venta controlada a China era la mejor estrategia para mantener el liderazgo estadounidense."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Nvidia ha suspendido la venta de cuatro modelos de chips, entre ellos los L20, RTX Pro 5000 y RTX Pro 6000D. También ha cancelado las entregas del RTX Pro 5500 previstas para diciembre, lo que afecta a gigantes tecnológicos chinos como ByteDance, Alibaba y Tencent, que habían preparado más de 35.000 millones de dólares para estos componentes."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en el ámbito de la inteligencia artificial con un informe interno publicado por la firma Anthropic y divulgado por TechCrunch. En octubre, la compañía registraba unos 43.000 agentes de IA funcionando en paralelo en su principal plataforma, frente a una plantilla de 5.300 empleados humanos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los datos del estudio muestran una fuerte evolución en la comunicación interna. En marzo, el 97% de los mensajes en canales públicos incluía la participación de una persona, mientras que en octubre más del 99% correspondía a interacciones entre agentes o con agentes."
+    },
+    {
+     "speaker": "Álex",
+     "text": "No obstante, la investigación detectó problemas de burocracia en estos sistemas. Un equipo de agentes llegó a solicitar 61.435 permisos en un solo día para tareas sencillas y sumó 11 agentes adicionales exclusivamente para tramitar documentación interna, reduciendo su eficiencia."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En esta misma línea, un experimento publicado por Alana Goyal, fundadora de Basecase Capital, concluye que los equipos o enjambres de agentes no lograron superar el rendimiento de un único agente como Codex en la resolución de problemas matemáticos complejos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por su parte, OpenAI ha presentado Skydive, una nueva función para ChatGPT que permite controlar el ordenador mediante instrucciones de voz y texto. El consejero delegado de la compañía, Sam Altman, ha comparado esta tecnología con la aparición del iPhone en 2007."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según explica El Confidencial, Skydive puede interpretar el contenido de la pantalla, mover el cursor y ejecutar acciones entre aplicaciones. Su desarrollo ha sido liderado por Ari Weinstein, procedente de la empresa Software Applications Inc., adquirida recientemente por OpenAI."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El despliegue de esta función comenzó el 14 de diciembre para los suscriptores de las cuentas ChatGPT Pro y Business Premium. Sin embargo, España y los países del Espacio Económico Europeo han quedado excluidos de esta fase inicial y la empresa no ha fijado una fecha para su llegada a la región."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector del software nacional, la plataforma de email marketing Acumbamail, con sede en Ciudad Real, ha presentado un asistente de inteligencia artificial llamado AI Studio y un servidor MCP para la gestión de campañas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según informa Marketing Directo, AI Studio está disponible en las tarifas Pro y Enterprise y permite generar borradores de campañas en tres pasos a partir de una descripción. Por su parte, el servidor MCP conecta asistentes externos como Claude o Cursor con la cuenta del usuario mediante permisos de lectura o de escritura."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Turno ahora para el análisis de mercado. Según un estudio publicado por la consultora Gartner, los directores financieros deben trabajar activamente en reconstruir la confianza de los consejos de administración respecto a las inversiones en tecnología e inteligencia artificial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Cerramos con una previsión de la consultora Forrester de cara al evento CES 2027 en Las Vegas, donde prevé que la inteligencia artificial se integrará de forma masiva en sectores como la maquinaria agrícola, la publicidad y los dispositivos portátiles."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El análisis de Forrester destaca que Meta concentró cerca del 80% de los envíos mundiales de gafas con IA en la primera mitad de 2026 gracias a su alianza con EssilorLuxottica, mientras que Google ha lanzado dispositivos con el modelo Gemini junto a Warby Parker y Gentle Monster."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esto es todo por hoy, mañana volvemos con más actualidad explicada al detalle aquí, en La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "file": "2026-12-15.mp3",
    "title": "La Mañana: Actualidad farmacéutica, tecnológica y de mercados",
