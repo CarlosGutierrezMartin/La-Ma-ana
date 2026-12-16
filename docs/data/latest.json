@@ -1,11 +1,11 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T01:17:05.338732+00:00",
+ "generated_at": "2026-12-16T01:36:45.188635+00:00",
  "stats": {
-  "fetched": 1931,
-  "fresh": 917,
-  "stories": 813,
-  "selected": 98
+  "fetched": 1932,
+  "fresh": 914,
+  "stories": 811,
+  "selected": 99
  },
  "brief": null,
  "ai_model": null,
@@ -42,8 +42,8 @@
     "4db0570211",
     "bcee35b286",
     "dd7b110826",
-    "614ef976e2",
     "3d0dfa0d47",
+    "614ef976e2",
     "a2ac17c78d",
     "08c32917c5",
     "fde2f90fd7",
@@ -62,7 +62,6 @@
     "c36edd6a11",
     "809a3077f8",
     "f1100d64f1",
-    "91f91bd975",
     "4c8e7aa07b",
     "fdce5ad6bc",
     "dd7b110826",
@@ -70,7 +69,8 @@
     "6a791c0fc4",
     "26cf15c2bf",
     "3698809199",
-    "1198aa0adc"
+    "1198aa0adc",
+    "7eee6cdc70"
    ]
   },
   {
@@ -84,12 +84,12 @@
     "d8f63f78c8",
     "8279748e70",
     "5f1da228be",
-    "cca6f28a45",
     "1e2b863492",
     "1479f393c9",
     "68235a73a1",
     "10c4045d8c",
-    "c661d4ca21"
+    "c661d4ca21",
+    "767e088a84"
    ]
   },
   {
@@ -221,7 +221,8 @@
   "e20b5cbdec",
   "26cf15c2bf",
   "f6e2587af5",
-  "6175ba3a97"
+  "6175ba3a97",
+  "ee64e20ae7"
  ],
  "items": {
   "bc07f19516": {
@@ -237,7 +238,7 @@
     "pharma",
     "optica"
    ],
-   "score": 19.365,
+   "score": 19.223,
    "also": [
     {
      "source_id": "pharmaphorum",
@@ -284,7 +285,7 @@
     "ia",
     "tech"
    ],
-   "score": 12.157,
+   "score": 12.077,
    "also": [
     {
      "source_id": "reuters",
@@ -307,7 +308,7 @@
     "pharma",
     "salud"
    ],
-   "score": 10.749,
+   "score": 10.69,
    "also": [
     {
      "source_id": "redaccionmedica",
@@ -337,7 +338,7 @@
     "optica",
     "salud"
    ],
-   "score": 10.194,
+   "score": 10.116,
    "also": [
     {
      "source_id": "statnews",
@@ -347,9 +348,9 @@
     },
     {
      "source_id": "medtech_search",
-     "source": "Medtech Insight",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdG5oX3BCb2hGVU9KMnZoLUNZLVFYWWJENW9qdm5DYVpMTXhlVnY4RjVoS1ZGUkZLajVrMFdSODF0RzV6WU1VTDZwbHpPc0E5M0FlQVA4TzJEYTlWNlF6Wm5pWElxVEg5V09HZ21qNnRDWWUxVWFUUS1xWDZtQWR0dS0wUHp5VkZXN3JoMlpSd21qVHpzbXRNMmY2blM2NE5LU1B2emlQR0pkdkRFUHdGVngzVnlRNjdXUl9UT3NXOVhoLWxMQ3FIRy1udzhsUmpZZmNLZUNvM1JsT0lsSjZ2bnJRWVlienlqWUtSb3lhelpvZjRYVTJtY254Szd0d01EMU5KMS1B?oc=5",
-     "title": "FDA’s Tarver: Galleri Approval Marks Landmark In Multi-Cancer Screening"
+     "source": "Medical Device and Diagnostic industry",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2Fhamhld0oxa0VMLXhoLWZwa1hNNGxoTHBDb2F0Tl9yUG5CeFdraHI0NDBHUEFaOEc3ZlJvelRfSC1OZG93UEdIeFptaVoxNmpxM3VFamJtMlljaUhJbTFfQlhiVVBGclpBZk9hSWZpNVVUR2tPZC1JQTNNTnZtdTdzN2wwUEVTdHlCU0JqWlFnT2puQ3hQbzQtazBiNy0xLWdnUEJyUlhqd2RSODFadDRtVzhubmlwRjlj?oc=5",
+     "title": "FDA Approves First Blood Test to Screen for Dozens of Cancers at Once"
     }
    ]
   },
@@ -365,7 +366,7 @@
    "topics": [
     "tech"
    ],
-   "score": 9.968,
+   "score": 9.911,
    "also": [
     {
      "source_id": "elmundo",
@@ -394,7 +395,7 @@
     "tech",
     "ia"
    ],
-   "score": 9.749,
+   "score": 9.706,
    "also": [
     {
      "source_id": "reuters",
@@ -416,7 +417,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 9.591,
+   "score": 9.505,
    "also": []
   },
   "56a8a213c3": {
@@ -431,7 +432,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 9.539,
+   "score": 9.475,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -453,7 +454,7 @@
    "topics": [
     "ia"
    ],
-   "score": 9.385,
+   "score": 9.313,
    "also": []
   },
   "0400cb2982": {
@@ -468,7 +469,7 @@
    "topics": [
     "espana"
    ],
-   "score": 9.124,
+   "score": 9.049,
    "also": []
   },
   "eceaec282d": {
@@ -483,22 +484,7 @@
    "topics": [
     "espana"
    ],
-   "score": 9.019,
-   "also": []
-  },
-  "614ef976e2": {
-   "title": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-16T00:17:31+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 8.759,
+   "score": 8.946,
    "also": []
   },
   "3d0dfa0d47": {
@@ -513,7 +499,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.757,
+   "score": 8.705,
    "also": [
     {
      "source_id": "reuters",
@@ -522,6 +508,21 @@
      "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp"
     }
    ]
+  },
+  "614ef976e2": {
+   "title": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-16T00:17:31+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 8.682,
+   "also": []
   },
   "4db0570211": {
    "title": "Qué es Skydive y cuándo llegará a España: la nueva aplicación de IA que Sam Altman define como \"el momento iPhone de OpenAI\"",
@@ -535,7 +536,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.603,
+   "score": 8.556,
    "also": []
   },
   "bcee35b286": {
@@ -551,7 +552,7 @@
     "ia",
     "marketing"
    ],
-   "score": 8.486,
+   "score": 8.434,
    "also": []
   },
   "64e1109877": {
@@ -567,7 +568,7 @@
     "salud",
     "pharma"
    ],
-   "score": 8.435,
+   "score": 8.387,
    "also": [
     {
      "source_id": "diariofarma",
@@ -590,7 +591,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 8.377,
+   "score": 8.331,
    "also": [
     {
      "source_id": "medtech_search",
@@ -612,7 +613,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.305,
+   "score": 8.231,
    "also": [
     {
      "source_id": "eleconomista",
@@ -635,7 +636,7 @@
     "salud",
     "ia"
    ],
-   "score": 8.233,
+   "score": 8.178,
    "also": []
   },
   "44406af5e2": {
@@ -650,7 +651,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.147,
+   "score": 8.081,
    "also": []
   },
   "6cbe369539": {
@@ -665,31 +666,8 @@
    "topics": [
     "salud"
    ],
-   "score": 8.147,
+   "score": 8.081,
    "also": []
-  },
-  "4c8e7aa07b": {
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-15T21:09:49+00:00",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 8.043,
-   "also": [
-    {
-     "source_id": "reuters",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5",
-     "title": "New York Times signs expanded AI content deal with Google"
-    }
-   ]
   },
   "60af47c0f3": {
    "title": "El Consejo General de Enfermería prorrogará sus presupuestos de 2026 quedando en 4,7 millones",
@@ -704,13 +682,36 @@
     "salud",
     "espana"
    ],
-   "score": 8.038,
+   "score": 7.981,
    "also": [
     {
      "source_id": "consalud",
      "source": "ConSalud",
      "url": "https://www.consalud.es/profesionales/enfermeria/el-cge-prorroga-sus-presupuestos-y-garantiza-mas-de-45-millones-para-el-desarrollo-profesional-enfermero.html",
      "title": "El CGE prorroga sus presupuestos y garantiza más de 4,5 millones para el desarrollo profesional enfermero"
+    }
+   ]
+  },
+  "4c8e7aa07b": {
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-15T21:09:49+00:00",
+   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 7.979,
+   "also": [
+    {
+     "source_id": "reuters",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5",
+     "title": "New York Times signs expanded AI content deal with Google"
     }
    ]
   },
@@ -727,7 +728,7 @@
     "tech",
     "marketing"
    ],
-   "score": 7.78,
+   "score": 7.725,
    "also": [
     {
      "source_id": "eleconomista",
@@ -750,7 +751,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.553,
+   "score": 7.501,
    "also": []
   },
   "1198aa0adc": {
@@ -767,7 +768,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.255,
+   "score": 7.206,
    "also": []
   },
   "b3bd4da336": {
@@ -783,7 +784,7 @@
     "optica",
     "negocios"
    ],
-   "score": 7.206,
+   "score": 7.173,
    "also": [
     {
      "source_id": "healthcaredive",
@@ -805,7 +806,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.163,
+   "score": 7.128,
    "also": []
   },
   "6a791c0fc4": {
@@ -820,7 +821,7 @@
    "topics": [
     "tech"
    ],
-   "score": 7.118,
+   "score": 7.077,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -842,7 +843,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.055,
+   "score": 7.009,
    "also": []
   },
   "6dd5899232": {
@@ -857,7 +858,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.041,
+   "score": 6.995,
    "also": []
   },
   "fd1030eebc": {
@@ -873,7 +874,7 @@
     "negocios",
     "medtech"
    ],
-   "score": 7.004,
+   "score": 6.986,
    "also": [
     {
      "source_id": "healthcaredive",
@@ -901,7 +902,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.992,
+   "score": 6.949,
    "also": []
   },
   "103eeed581": {
@@ -916,7 +917,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.972,
+   "score": 6.927,
    "also": []
   },
   "fde2f90fd7": {
@@ -933,7 +934,7 @@
     "salud",
     "optica"
    ],
-   "score": 6.914,
+   "score": 6.873,
    "also": []
   },
   "dc15cef2bc": {
@@ -951,7 +952,7 @@
     "optica",
     "marketing"
    ],
-   "score": 6.898,
+   "score": 6.857,
    "also": []
   },
   "08c32917c5": {
@@ -966,7 +967,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.859,
+   "score": 6.83,
    "also": []
   },
   "889ef3f470": {
@@ -981,7 +982,7 @@
    "topics": [
     "economia"
    ],
-   "score": 6.697,
+   "score": 6.658,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -1004,7 +1005,7 @@
     "ia",
     "economia"
    ],
-   "score": 6.684,
+   "score": 6.629,
    "also": []
   },
   "1b2322fe31": {
@@ -1019,7 +1020,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.634,
+   "score": 6.595,
    "also": []
   },
   "b3bf46ab31": {
@@ -1035,7 +1036,7 @@
     "espana",
     "salud"
    ],
-   "score": 6.621,
+   "score": 6.577,
    "also": []
   },
   "7dad4ca393": {
@@ -1051,7 +1052,7 @@
     "salud",
     "optica"
    ],
-   "score": 6.481,
+   "score": 6.429,
    "also": []
   },
   "cae1c7b263": {
@@ -1066,7 +1067,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.466,
+   "score": 6.422,
    "also": []
   },
   "34f4a0193c": {
@@ -1081,7 +1082,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.424,
+   "score": 6.389,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1103,7 +1104,7 @@
    "topics": [
     "optica"
    ],
-   "score": 6.343,
+   "score": 6.294,
    "also": []
   },
   "b72bc48bf5": {
@@ -1119,7 +1120,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 6.224,
+   "score": 6.183,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1142,7 +1143,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.158,
+   "score": 6.124,
    "also": []
   },
   "e5fb2d364a": {
@@ -1157,7 +1158,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.137,
+   "score": 6.091,
    "also": []
   },
   "b50beac44d": {
@@ -1172,7 +1173,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.096,
+   "score": 6.058,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -1181,21 +1182,6 @@
      "title": "LEGO crea una unidad de negocio específica para España y Portugal liderada por Vincent Plane"
     }
    ]
-  },
-  "a20549b35f": {
-   "title": "La deuda pública baja al 100,3% del PIB en el tercer trimestre, casi tres puntos menos que hace un año",
-   "url": "https://elpais.com/economia/2026-12-15/la-deuda-publica-baja-al-1003-del-pib-en-el-tercer-trimestre-casi-tres-puntos-menos-que-hace-un-ano.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-15T13:26:33+00:00",
-   "summary": "El nivel total de pasivo de las Administraciones alcanza los 1,76 billones de euros en septiembre tras crecer un 3,4% en variación anual",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/QMTYBPIZRZGKZPAHYIGZHEIIOU.JPG?auth=d054617f4057bc06af5c29774f1b8f993667f96d4c911c3e49330831e1ac47c5",
-   "topics": [
-    "economia"
-   ],
-   "score": 6.072,
-   "also": []
   },
   "32b9f60d5f": {
    "title": "Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer",
@@ -1209,7 +1195,22 @@
    "topics": [
     "ia"
    ],
-   "score": 6.067,
+   "score": 6.038,
+   "also": []
+  },
+  "a20549b35f": {
+   "title": "La deuda pública baja al 100,3% del PIB en el tercer trimestre, casi tres puntos menos que hace un año",
+   "url": "https://elpais.com/economia/2026-12-15/la-deuda-publica-baja-al-1003-del-pib-en-el-tercer-trimestre-casi-tres-puntos-menos-que-hace-un-ano.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-15T13:26:33+00:00",
+   "summary": "El nivel total de pasivo de las Administraciones alcanza los 1,76 billones de euros en septiembre tras crecer un 3,4% en variación anual",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/QMTYBPIZRZGKZPAHYIGZHEIIOU.JPG?auth=d054617f4057bc06af5c29774f1b8f993667f96d4c911c3e49330831e1ac47c5",
+   "topics": [
+    "economia"
+   ],
+   "score": 6.034,
    "also": []
   },
   "3bf88fa16f": {
@@ -1224,7 +1225,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.038,
+   "score": 6.019,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1246,7 +1247,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.031,
+   "score": 5.991,
    "also": []
   },
   "5a209fe2d7": {
@@ -1261,7 +1262,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.96,
+   "score": 5.942,
    "also": []
   },
   "b952842c18": {
@@ -1276,7 +1277,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.958,
+   "score": 5.923,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -1299,22 +1300,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.938,
-   "also": []
-  },
-  "9239cbd7cd": {
-   "title": "Farmaindustria y el ISCIII avanzan en su colaboración para impulsar la medicina de precisión en España",
-   "url": "https://elglobalfarma.com/industria/farmaindustria-isciii-colaboracion-medicina-precision-espana/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-15T11:16:34+00:00",
-   "summary": "Ambas entidades celebran un encuentro para acercar las capacidades de la Infraestructura de Medicina de Precisión asociada a la Ciencia y la Tecnología (IMPaCT) a la industria farmacéutica innovadora The post Farmaindustria y el ISCIII avanzan en su colaboración para impulsar la medicina de precisión en España appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 5.837,
+   "score": 5.907,
    "also": []
   },
   "601f33cdb5": {
@@ -1329,7 +1315,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.822,
+   "score": 5.806,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1338,6 +1324,21 @@
      "title": "Stryker and ACCESS join forces for cardiac device reprocessing initiative"
     }
    ]
+  },
+  "9239cbd7cd": {
+   "title": "Farmaindustria y el ISCIII avanzan en su colaboración para impulsar la medicina de precisión en España",
+   "url": "https://elglobalfarma.com/industria/farmaindustria-isciii-colaboracion-medicina-precision-espana/",
+   "source": "El Global",
+   "source_id": "elglobal",
+   "published": "2026-12-15T11:16:34+00:00",
+   "summary": "Ambas entidades celebran un encuentro para acercar las capacidades de la Infraestructura de Medicina de Precisión asociada a la Ciencia y la Tecnología (IMPaCT) a la industria farmacéutica innovadora The post Farmaindustria y el ISCIII avanzan en su colaboración para impulsar la medicina de precisión en España appeared first on El Globalfarma .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 5.804,
+   "also": []
   },
   "fdf2e2dcfb": {
    "title": "Medtronic completes Contego Medical tuck-in",
@@ -1351,7 +1352,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.812,
+   "score": 5.798,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1374,7 +1375,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.77,
+   "score": 5.736,
    "also": []
   },
   "d8f63f78c8": {
@@ -1390,7 +1391,7 @@
     "espana",
     "negocios"
    ],
-   "score": 5.731,
+   "score": 5.696,
    "also": []
   },
   "e646ff9238": {
@@ -1405,7 +1406,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.675,
+   "score": 5.637,
    "also": []
   },
   "bf95dce0c9": {
@@ -1420,7 +1421,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.632,
+   "score": 5.595,
    "also": []
   },
   "68235a73a1": {
@@ -1437,7 +1438,7 @@
     "negocios",
     "salud"
    ],
-   "score": 5.56,
+   "score": 5.523,
    "also": []
   },
   "b5dbf31722": {
@@ -1452,7 +1453,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.531,
+   "score": 5.504,
    "also": [
     {
      "source_id": "elmundo",
@@ -1475,23 +1476,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.285,
-   "also": []
-  },
-  "cca6f28a45": {
-   "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-16T00:46:13+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 5.25,
+   "score": 5.254,
    "also": []
   },
   "1e2b863492": {
@@ -1507,7 +1492,7 @@
     "tech",
     "negocios"
    ],
-   "score": 5.094,
+   "score": 5.06,
    "also": []
   },
   "771c30494b": {
@@ -1522,23 +1507,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.068,
-   "also": []
-  },
-  "1479f393c9": {
-   "title": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
-   "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-15T19:16:46+00:00",
-   "summary": "La presidenta encargada llama a consultas a su embajador ante la Unión Europea",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/7MNEVMW5PJJCJEQX3ALPNTY6JM.jpg?auth=970b150f05a132e725aae2a427eb0468ce6aed0f519add6103ec43331ad6744e",
-   "topics": [
-    "negocios",
-    "espana"
-   ],
-   "score": 5.063,
+   "score": 5.041,
    "also": []
   },
   "49ac47b237": {
@@ -1553,7 +1522,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.045,
+   "score": 5.035,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1562,6 +1531,22 @@
      "title": "Siemens Healthineers reaches agreement to become fully independent"
     }
    ]
+  },
+  "1479f393c9": {
+   "title": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+   "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-15T19:16:46+00:00",
+   "summary": "La presidenta encargada llama a consultas a su embajador ante la Unión Europea",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/7MNEVMW5PJJCJEQX3ALPNTY6JM.jpg?auth=970b150f05a132e725aae2a427eb0468ce6aed0f519add6103ec43331ad6744e",
+   "topics": [
+    "negocios",
+    "espana"
+   ],
+   "score": 5.025,
+   "also": []
   },
   "595781eb81": {
    "title": "Exterior Plus gana el concurso para gestionar la publicidad de los aeropuertos de Baleares",
@@ -1575,7 +1560,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.039,
+   "score": 5.011,
    "also": []
   },
   "55ba81d6f1": {
@@ -1591,7 +1576,7 @@
     "salud",
     "economia"
    ],
-   "score": 4.924,
+   "score": 4.896,
    "also": []
   },
   "085daa8490": {
@@ -1606,7 +1591,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.903,
+   "score": 4.886,
    "also": []
   },
   "402c944351": {
@@ -1621,7 +1606,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.86,
+   "score": 4.845,
    "also": []
   },
   "2e83efd724": {
@@ -1636,22 +1621,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.74,
-   "also": []
-  },
-  "91f91bd975": {
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-14T19:32:28+00:00",
-   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 4.504,
+   "score": 4.709,
    "also": []
   },
   "a39752a9cf": {
@@ -1667,7 +1637,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.482,
+   "score": 4.472,
    "also": []
   },
   "8279748e70": {
@@ -1684,7 +1654,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 4.402,
+   "score": 4.395,
    "also": []
   },
   "ff483681d1": {
@@ -1701,7 +1671,7 @@
     "economia",
     "pharma"
    ],
-   "score": 4.346,
+   "score": 4.32,
    "also": []
   },
   "5f1da228be": {
@@ -1717,7 +1687,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 4.289,
+   "score": 4.26,
    "also": []
   },
   "26cf15c2bf": {
@@ -1734,7 +1704,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.265,
+   "score": 4.257,
    "also": []
   },
   "33ee065c0b": {
@@ -1749,7 +1719,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.251,
+   "score": 4.215,
    "also": []
   },
   "bbfc6cd9ec": {
@@ -1764,7 +1734,23 @@
    "topics": [
     "optica"
    ],
-   "score": 4.088,
+   "score": 4.086,
+   "also": []
+  },
+  "767e088a84": {
+   "title": "Vital Medtech welcomes CJ Medical to the group following acquisition by Fannin UK, a Vital Medtech company",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZS1NR1NKZWUtNWpsc2xvajUyMFptVWxRSkc2TlpobGpkTWNGam9WYmxCb0JXS1lseTFROXREN2ZMbG5ENVdfOXVSdUtXUkZxODhMWV9TLWxjczk0TUdSVWdWb0k4Slp1QTlmMmlxYktjXzg1M3NmM0xwUF9UOVhhTUJiU0Zmdm5ldXppRW9FenNONXhPMExGUzJBRklJdnQ0RWVwMW50bVhyMVo2Vk5ISzQ4ZlBoX3RDZ1puQTEtR0FKUm5ISGhqVG01WGZXb21oWG1sbTVVLXF6NXBZQ3NzMkFzRnh0QndKVEhrZFZiQ0xlRVF2Nmc?oc=5",
+   "source": "StreetInsider",
+   "source_id": "medtech_search",
+   "published": "2026-12-15T12:53:38+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "negocios"
+   ],
+   "score": 3.914,
    "also": []
   },
   "69110530ef": {
@@ -1779,7 +1765,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.806,
+   "score": 3.8,
    "also": []
   },
   "60bec00d54": {
@@ -1794,7 +1780,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.793,
+   "score": 3.773,
    "also": []
   },
   "20b524ed22": {
@@ -1809,7 +1795,23 @@
    "topics": [
     "economia"
    ],
-   "score": 3.663,
+   "score": 3.642,
+   "also": []
+  },
+  "7eee6cdc70": {
+   "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 Las Vegas: Day 2 Highlights",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa2xPTWZRRFZkNmY0VXVYc0JWY2dSWUlOWEktbWlZaDJ4YlpQajU1Qjk1bU9leTRoM2dWamx1VGFNbFJ1cW5PQndHVkhnc1NiV194NXZUcVJESjZWZGZPUHEtd2lGNlpDT3U4ZjBEQUEtZ1B3QlB4cTZ1VHBaR0VzeklXWWE0SU1aTXFWeG9yanQzYy0zRzlFYlRicEJtaVNOYkZVQkZELVRCaHRvM3JKbjVINU82OGlaeDJzRGtGOTktem1vSlhreW5VMkxMSjRzY1Z5a3dqc3BGZVNCUHdfMA?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-10T00:52:05+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech",
+    "ia"
+   ],
+   "score": 3.376,
    "also": []
   },
   "10c4045d8c": {
@@ -1824,7 +1826,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.141,
+   "score": 3.124,
    "also": []
   },
   "4752597a84": {
@@ -1839,7 +1841,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.039,
+   "score": 3.02,
    "also": []
   },
   "c661d4ca21": {
@@ -1854,7 +1856,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.893,
+   "score": 2.881,
    "also": []
   },
   "eed854bb30": {
@@ -1869,7 +1871,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.682,
+   "score": 2.661,
    "also": []
   },
   "47143438cd": {
@@ -1885,7 +1887,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.278,
+   "score": 6.237,
    "also": []
   },
   "0c889e49a0": {
@@ -1902,7 +1904,7 @@
     "marketing",
     "tech"
    ],
-   "score": 5.924,
+   "score": 5.883,
    "also": []
   },
   "9f23f0f431": {
@@ -1918,7 +1920,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.646,
+   "score": 5.617,
    "also": []
   },
   "87b9828ab5": {
@@ -1934,7 +1936,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.708,
+   "score": 4.696,
    "also": []
   },
   "e20b5cbdec": {
@@ -1950,7 +1952,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.471,
+   "score": 4.463,
    "also": []
   },
   "f6e2587af5": {
@@ -1983,7 +1985,22 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.12,
+   "score": 1.118,
+   "also": []
+  },
+  "ee64e20ae7": {
+   "title": "Why Discounters Are Winning in Mexico",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xNDF4azk3V0pIaTh5ZzdXTXlpYWZ3eE1od3pLVjl0dWVxNkR5VEd2SEJtRWlxNXE3bFpFLUZ4THYxT0xwWWZDV2hYa2tuZHVxMnhscEdoTTFleWlGSlljOFhoS3NRaGhRZU1sWU82cnJVVUptNlI2aTZONE5nUQ?oc=5",
+   "source": "Euromonitor",
+   "source_id": "euromonitor",
+   "published": "2026-12-09T05:19:10+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 1.0,
    "also": []
   }
  },
@@ -2306,11 +2323,9 @@
    "id": "euromonitor",
    "name": "Euromonitor",
    "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "count": 1,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "nicholashall",
