@@ -1,10 +1,10 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T11:43:39.733623+00:00",
+ "generated_at": "2026-12-17T11:57:02.619814+00:00",
  "stats": {
-  "fetched": 1974,
-  "fresh": 1002,
-  "stories": 884,
+  "fetched": 1912,
+  "fresh": 940,
+  "stories": 824,
   "selected": 100
  },
  "brief": null,
@@ -15,19 +15,19 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
+    "4777812243",
     "5d5f694a88",
-    "8982aacb6f",
     "a1e0afd28c",
     "908976bf4d",
-    "20425e3f56",
     "3169a38e83",
-    "021a98b37f",
     "b58f395e0b",
+    "021a98b37f",
     "b6f9e3c248",
     "9445614e71",
-    "31701372e8",
+    "8982aacb6f",
     "0da16b7927",
     "4b1b66ebae",
+    "bc07f19516",
     "2b25643c79",
     "e24a7e8949"
    ]
@@ -78,9 +78,9 @@
    "name": "Empresas y negocios",
    "short": "Negocios",
    "items": [
-    "e00669ceae",
     "2b25643c79",
     "82faf3d302",
+    "fb06724e52",
     "3471427c91",
     "91d29fa77f",
     "5b3a66aeff",
@@ -89,7 +89,7 @@
     "0cd86c4995",
     "99df1628a0",
     "4fdc286bf7",
-    "22c8091d98"
+    "7bbf39706a"
    ]
   },
   {
@@ -100,10 +100,10 @@
     "f1a8cc3117",
     "19da4ad206",
     "e33d10c6e0",
-    "c3a7956ef6",
     "44f31f7dea",
     "de03a641d3",
     "a04ac32add",
+    "c3a7956ef6",
     "36a2ed01bc",
     "79156c1bbf",
     "cacb9a1446"
@@ -116,14 +116,14 @@
    "items": [
     "021a98b37f",
     "0da16b7927",
-    "8982aacb6f",
     "10686826de",
+    "8982aacb6f",
     "41436e9f6f",
-    "31701372e8",
     "fc4acb9c01",
     "7322b786ad",
     "70bc8dd35b",
-    "c92364474f"
+    "c92364474f",
+    "92653b9aff"
    ]
   },
   {
@@ -139,7 +139,7 @@
     "bc07f19516",
     "16ea57dfe3",
     "70030e4128",
-    "61e5fde4db",
+    "39eab4af46",
     "319a8f6e37"
    ]
   },
@@ -150,11 +150,11 @@
    "items": [
     "4b1b66ebae",
     "a1e0afd28c",
-    "c3a7956ef6",
     "b4e26c15d3",
     "ff19a6166f",
-    "c5b1d73d3a",
+    "c3a7956ef6",
     "1198aa0adc",
+    "c5b1d73d3a",
     "e646ff9238",
     "2b25643c79",
     "dd155c9016"
@@ -165,16 +165,16 @@
    "name": "Industria y marketing farmacéutico",
    "short": "Pharma",
    "items": [
-    "20425e3f56",
+    "4777812243",
     "0429eb9966",
     "dcd394abdc",
-    "8982aacb6f",
-    "31701372e8",
+    "ce2ff2fd66",
     "1540cc53cd",
     "bc07f19516",
+    "8982aacb6f",
     "7a2deb776d",
-    "493f6f11ce",
-    "1efedb5228"
+    "1efedb5228",
+    "733e0046a8"
    ]
   },
   {
@@ -199,16 +199,16 @@
    "name": "Salud y healthcare",
    "short": "Salud",
    "items": [
+    "4777812243",
     "3169a38e83",
     "e24a7e8949",
     "733e0046a8",
     "c879994d87",
-    "8982aacb6f",
     "e33d10c6e0",
     "c5e392a30c",
     "e5def04ab7",
     "a1ae526e0c",
-    "50df0e2cce"
+    "307f0f129f"
    ]
   }
  ],
@@ -224,6 +224,22 @@
   "6175ba3a97"
  ],
  "items": {
+  "4777812243": {
+   "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+   "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
+   "source": "STAT",
+   "source_id": "statnews",
+   "published": "2026-12-17T11:45:00+00:00",
+   "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
+   "ai_summary": null,
+   "image": "https://www.statnews.com/wp-content/uploads/2024/03/AdobeStock_421143532_Editorial_Use_Only-1024x576.jpeg",
+   "topics": [
+    "salud",
+    "pharma"
+   ],
+   "score": 14.917,
+   "also": []
+  },
   "5d5f694a88": {
    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -236,44 +252,8 @@
    "topics": [
     "ia"
    ],
-   "score": 12.409,
+   "score": 12.356,
    "also": []
-  },
-  "8982aacb6f": {
-   "title": "Rovi nombra consejera independiente a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261216/rovi-nombra-consejera-independiente-la-exvicepresidenta-del-gobierno-soraya-saenz-de-santamaria/368627_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-16T18:22:50+00:00",
-   "summary": "La exvicepresidenta del Gobierno cubre la vacante dejada por Fátima Báñez tras su fallecimiento en el accidente ferroviario de Urda La compañía farmacéutica ha comunicado a la CNMV el nombramiento por cooptación, que deberá ser ratificado en la próxima junta general de accionistas Y además: Muere a los 59 años Fátima Báñez: la economista que fue ministra de Sanidad interina por unos meses",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/12167.jpg?p=w:1706/h:960&h=4-BY4A31",
-   "topics": [
-    "pharma",
-    "espana",
-    "salud"
-   ],
-   "score": 12.122,
-   "also": [
-    {
-     "source_id": "elglobal",
-     "source": "El Global",
-     "url": "https://elglobalfarma.com/industria/rovi-incorpora-soraya-saenz-santamaria-consejera-independiente/",
-     "title": "ROVI incorpora a Soraya Sáenz de Santamaría como consejera independiente"
-    },
-    {
-     "source_id": "elmundo",
-     "source": "El Mundo",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22d00ffdddff19468b456f.html",
-     "title": "Rovi nombra consejera a la ex vicepresidenta Soraya Sáenz de Santamaría para reemplazar a Fátima Báñez"
-    },
-    {
-     "source_id": "eleconomista",
-     "source": "elEconomista",
-     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNeGFFano1VDhIZVBwVlZaTWlsS3hrQjBERnF5SlAybGhRTThaSkZrV0FOZU03dXBtNFViaUtfMXd3LThtbDh5RXREYVpXM214OURCbndXUl8taGNGTjVVSmIzYW5NTWg2b1dnMG9fZUFIUnhua1BzRVdPdURWOWRsZWRockx6cDRIaEp2NW9kRXRva1hiNDhIaXlSdHNsSWdJd1BBRmM5UWF0V3o1eFNLOGVyRndSVWUyckZLdDlwajVYWG1QMXlfTmhmSC1XdVFPMlF4TnRpb0NnNUpGSGwwektrWVd2SXNWUVQ2SU9jSWNNeUlIVGVhZE82RGUtZnVhZUltVG5QM3Zsb0JKbE5yWk9BRWwxaXRtbklVZXYxUDNCVEZLZnhJYkV3V0lTdDFic3hpTWVab3R0ODY2ZVJCeGJfN05rMXBacDZWVkR6VHNtNFFETVNxYzloV19tQVZkNEFOVTJqR2ZFX3ZvaldnNWM5Y29xclHSAeICQVVfeXFMT3RQQ0FTRGswNDdoOVNmc2pOc0JnVm9ON1RoNHhuQ01RbTA1Z0MxLVhHWFFUd0M1MFVvZkZhNzdVXy1kUXdaaWxQQjU4VFBDcnctdnAyRmVDcVhkM2JmUlI2eGFpeUwyQy0tdGZkT3lxNGpxRUNvbzBGNnVUWHNfUnZUSmFvdDMyWFhIVHB2NUNrVkxjT3p2VUoxb0l0RDJJbjBnSFNCRHZpTzdVZ290LXpHQldfdHJHUmRRRnBCaVhfc1ZyaVV3VUdreWItME5FSDlYaS1aTVRScGxqY1UwbWhzT2lGWW5MN3ZyWVZoOUp2NDZmdVR0OHBKeW5DYURhSERKRDI5cXYzbGM3N3dJTWRLQXd1eWlZMi1JSFJCaDEtNnktUFZKN1ZwOWNueHBHSmc4YzNTUTZ5RHNFa3JFc3F1WnF4eW13M3FPQ1o1bGw4V21wTW9YQ3Y0WE1UUkdBV3hB?oc=5",
-     "title": "Soraya Sáenz de Santamaría ocupa el sillón de la fallecida Fátima Báñez en Rovi: la exvicepresidenta entra en el consejo de la farmacéutica un día después de la condena a Fernández Díaz"
-    }
-   ]
   },
   "a1e0afd28c": {
    "title": "Yoigo eleva su ROAS un 73% con una estrategia de Search impulsada por AI Max y liderada por Cosmo5",
@@ -288,7 +268,7 @@
     "ia",
     "marketing"
    ],
-   "score": 11.856,
+   "score": 11.787,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -310,7 +290,7 @@
    "topics": [
     "optica"
    ],
-   "score": 10.222,
+   "score": 10.17,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -319,21 +299,6 @@
      "title": "How eye care providers expanded access outside the clinic in 2026"
     }
    ]
-  },
-  "20425e3f56": {
-   "title": "Las propuestas de Farmaindustria en compra pública de medicamentos y terapias avanzadas",
-   "url": "https://elglobalfarma.com/industria/propuestas-farmaindustria-compra-publica-medicamentos-terapias-avanzadas/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-17T11:43:25+00:00",
-   "summary": "Un documento presentado por la patronal recoge recomendaciones dirigidas a las administraciones públicas, los servicios de salud y los órganos de contratación The post Las propuestas de Farmaindustria en compra pública de medicamentos y terapias avanzadas appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 9.999,
-   "also": []
   },
   "3169a38e83": {
    "title": "Los hospitales cierran la puerta a la FP Dual en sanidad: solo el 1,4% de los técnicos sanitarios se forma en este modelo",
@@ -347,22 +312,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.924,
-   "also": []
-  },
-  "021a98b37f": {
-   "title": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
-   "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-17T04:30:01+00:00",
-   "summary": "El líder del PP sopesa opciones en función de si Vox se incorpora al Gobierno y entre veteranos con experiencia de gestión. Sobresalen figuras como Francisco Conde, Alberto Nadal, Íñigo de la Serna y Jaime Pérez Renovales",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/YKF7MAJLXFKMFJTLUBTXVM7Q4E.jpg?auth=2db428ec1490a5c04ef4244e150eb16625911d9f963755994615620ff09fd3b0",
-   "topics": [
-    "espana"
-   ],
-   "score": 9.682,
+   "score": 9.876,
    "also": []
   },
   "b58f395e0b": {
@@ -377,7 +327,22 @@
    "topics": [
     "ia"
    ],
-   "score": 9.682,
+   "score": 9.651,
+   "also": []
+  },
+  "021a98b37f": {
+   "title": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+   "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-17T04:30:01+00:00",
+   "summary": "El líder del PP sopesa opciones en función de si Vox se incorpora al Gobierno y entre veteranos con experiencia de gestión. Sobresalen figuras como Francisco Conde, Alberto Nadal, Íñigo de la Serna y Jaime Pérez Renovales",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/YKF7MAJLXFKMFJTLUBTXVM7Q4E.jpg?auth=2db428ec1490a5c04ef4244e150eb16625911d9f963755994615620ff09fd3b0",
+   "topics": [
+    "espana"
+   ],
+   "score": 9.634,
    "also": []
   },
   "b6f9e3c248": {
@@ -392,7 +357,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 9.662,
+   "score": 9.604,
    "also": [
     {
      "source_id": "medtech_search",
@@ -414,7 +379,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 9.502,
+   "score": 9.446,
    "also": [
     {
      "source_id": "medtech_search",
@@ -424,27 +389,33 @@
     }
    ]
   },
-  "31701372e8": {
-   "title": "Orgullo español ante la nominación de Lamas para dirigir la EMA",
-   "url": "https://www.diariomedico.com/farmacia/politica/orgullo-espanol-nominacion-lamas-dirigir-ema.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-17T09:58:51+00:00",
-   "summary": "Política y Normativa Lucía de Mingo Una española dirigiendo El presidente del Gobierno en funciones, Pedro Sánchez , alabó este miércoles la elección de María Jesús Lamas como nueva directora de la Agencia Europea del Medicamento (EMA), una decisión que han celebrado de forma unánime otras figuras de la política y de la comunidad científica. Lo han hecho en redes sociales tras conocerse la decisión del Consejo de…",
+  "8982aacb6f": {
+   "title": "Rovi nombra consejera independiente a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261216/rovi-nombra-consejera-independiente-la-exvicepresidenta-del-gobierno-soraya-saenz-de-santamaria/368627_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-16T18:22:50+00:00",
+   "summary": "La exvicepresidenta del Gobierno cubre la vacante dejada por Fátima Báñez tras su fallecimiento en el accidente ferroviario de Urda La compañía farmacéutica ha comunicado a la CNMV el nombramiento por cooptación, que deberá ser ratificado en la próxima junta general de accionistas Y además: Muere a los 59 años Fátima Báñez: la economista que fue ministra de Sanidad interina por unos meses",
    "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/montaje-reacciones-lamas.jpg",
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/12167.jpg?p=w:1706/h:960&h=4-BY4A31",
    "topics": [
     "pharma",
-    "salud",
-    "espana"
+    "espana",
+    "salud"
    ],
-   "score": 9.442,
+   "score": 9.328,
    "also": [
     {
-     "source_id": "elglobal",
-     "source": "El Global",
-     "url": "https://elglobalfarma.com/politica/reacciones-nominacion-maria-jesus-lamas-ema/",
-     "title": "Sanidad y representantes políticos celebran la nominación de María Jesús Lamas para dirigir la EMA"
+     "source_id": "elmundo",
+     "source": "El Mundo",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22d00ffdddff19468b456f.html",
+     "title": "Rovi nombra consejera a la ex vicepresidenta Soraya Sáenz de Santamaría para reemplazar a Fátima Báñez"
+    },
+    {
+     "source_id": "eleconomista",
+     "source": "elEconomista",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNeGFFano1VDhIZVBwVlZaTWlsS3hrQjBERnF5SlAybGhRTThaSkZrV0FOZU03dXBtNFViaUtfMXd3LThtbDh5RXREYVpXM214OURCbndXUl8taGNGTjVVSmIzYW5NTWg2b1dnMG9fZUFIUnhua1BzRVdPdURWOWRsZWRockx6cDRIaEp2NW9kRXRva1hiNDhIaXlSdHNsSWdJd1BBRmM5UWF0V3o1eFNLOGVyRndSVWUyckZLdDlwajVYWG1QMXlfTmhmSC1XdVFPMlF4TnRpb0NnNUpGSGwwektrWVd2SXNWUVQ2SU9jSWNNeUlIVGVhZE82RGUtZnVhZUltVG5QM3Zsb0JKbE5yWk9BRWwxaXRtbklVZXYxUDNCVEZLZnhJYkV3V0lTdDFic3hpTWVab3R0ODY2ZVJCeGJfN05rMXBacDZWVkR6VHNtNFFETVNxYzloV19tQVZkNEFOVTJqR2ZFX3ZvaldnNWM5Y29xclHSAeICQVVfeXFMT3RQQ0FTRGswNDdoOVNmc2pOc0JnVm9ON1RoNHhuQ01RbTA1Z0MxLVhHWFFUd0M1MFVvZkZhNzdVXy1kUXdaaWxQQjU4VFBDcnctdnAyRmVDcVhkM2JmUlI2eGFpeUwyQy0tdGZkT3lxNGpxRUNvbzBGNnVUWHNfUnZUSmFvdDMyWFhIVHB2NUNrVkxjT3p2VUoxb0l0RDJJbjBnSFNCRHZpTzdVZ290LXpHQldfdHJHUmRRRnBCaVhfc1ZyaVV3VUdreWItME5FSDlYaS1aTVRScGxqY1UwbWhzT2lGWW5MN3ZyWVZoOUp2NDZmdVR0OHBKeW5DYURhSERKRDI5cXYzbGM3N3dJTWRLQXd1eWlZMi1JSFJCaDEtNnktUFZKN1ZwOWNueHBHSmc4YzNTUTZ5RHNFa3JFc3F1WnF4eW13M3FPQ1o1bGw4V21wTW9YQ3Y0WE1UUkdBV3hB?oc=5",
+     "title": "Soraya Sáenz de Santamaría ocupa el sillón de la fallecida Fátima Báñez en Rovi: la exvicepresidenta entra en el consejo de la farmacéutica un día después de la condena a Fernández Díaz"
     }
    ]
   },
@@ -461,7 +432,7 @@
     "ia",
     "tech"
    ],
-   "score": 9.348,
+   "score": 9.317,
    "also": [
     {
      "source_id": "ft",
@@ -489,7 +460,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.901,
+   "score": 8.848,
    "also": []
   },
   "4b1b66ebae": {
@@ -504,7 +475,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 8.849,
+   "score": 8.796,
    "also": []
   },
   "bc07f19516": {
@@ -520,7 +491,7 @@
     "pharma",
     "optica"
    ],
-   "score": 8.674,
+   "score": 8.664,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -554,7 +525,7 @@
    "topics": [
     "economia"
    ],
-   "score": 8.604,
+   "score": 8.553,
    "also": [
     {
      "source_id": "elmundo",
@@ -577,7 +548,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 8.586,
+   "score": 8.537,
    "also": [
     {
      "source_id": "reasonwhy",
@@ -599,7 +570,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.51,
+   "score": 8.484,
    "also": [
     {
      "source_id": "techcrunch",
@@ -621,7 +592,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.411,
+   "score": 8.363,
    "also": []
   },
   "0429eb9966": {
@@ -637,7 +608,7 @@
     "pharma",
     "salud"
    ],
-   "score": 8.347,
+   "score": 8.3,
    "also": []
   },
   "dcd394abdc": {
@@ -653,7 +624,7 @@
     "pharma",
     "salud"
    ],
-   "score": 8.331,
+   "score": 8.281,
    "also": []
   },
   "fc4acb9c01": {
@@ -668,7 +639,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.308,
+   "score": 8.258,
    "also": [
     {
      "source_id": "elpais",
@@ -690,7 +661,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 8.271,
+   "score": 8.239,
    "also": [
     {
      "source_id": "elmundo",
@@ -720,7 +691,7 @@
     "negocios",
     "tech"
    ],
-   "score": 8.256,
+   "score": 8.231,
    "also": []
   },
   "5dc488bd8d": {
@@ -736,7 +707,7 @@
     "ia",
     "tech"
    ],
-   "score": 8.227,
+   "score": 8.186,
    "also": []
   },
   "237772adf8": {
@@ -752,7 +723,7 @@
     "ia",
     "marketing"
    ],
-   "score": 8.182,
+   "score": 8.132,
    "also": []
   },
   "c5b1d73d3a": {
@@ -767,7 +738,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 7.964,
+   "score": 7.915,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -791,7 +762,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 7.788,
+   "score": 7.769,
    "also": [
     {
      "source_id": "medtech_search",
@@ -814,7 +785,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 7.701,
+   "score": 7.679,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -830,29 +801,6 @@
     }
    ]
   },
-  "c3a7956ef6": {
-   "title": "Dentsu amplía su acuerdo con Glovo y gestionará sus medios ‘offline’ en 21 mercados de EMEA",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/dentsu-amplia-acuerdo-glovo-gestionara-medios-offline-21-mercados-emea",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-16T12:55:51+00:00",
-   "summary": "La colaboración, de tres años de duración y vigente desde enero de 2027, estará liderada por Carat en España con la televisión como uno de sus principales ejes estratégicos. La entrada Dentsu amplía su acuerdo con Glovo y gestionará sus medios ‘offline’ en 21 mercados de EMEA se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing",
-    "economia"
-   ],
-   "score": 7.691,
-   "also": [
-    {
-     "source_id": "ipmark",
-     "source": "IPMARK",
-     "url": "https://ipmark.com/glovo-renueva-y-amplia-cuenta-de-medios-a-dentsu/",
-     "title": "Glovo renueva y amplía su cuenta de medios a Dentsu"
-    }
-   ]
-  },
   "c5e392a30c": {
    "title": "La marca Good American, de Khloé Kardashian, condenada a pagar 8,4 millones por despedir a una empleada tras su diagnóstico de cáncer",
    "url": "https://elpais.com/gente/2026-12-17/la-marca-good-american-de-khloe-kardashian-condenada-a-pagar-84-millones-por-despedir-a-una-empleada-tras-su-diagnostico-de-cancer.html",
@@ -865,7 +813,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.635,
+   "score": 7.59,
    "also": []
   },
   "5ceae9e81c": {
@@ -880,7 +828,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.597,
+   "score": 7.559,
    "also": []
   },
   "b4e26c15d3": {
@@ -895,7 +843,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 7.445,
+   "score": 7.421,
    "also": [
     {
      "source_id": "adweek",
@@ -919,7 +867,7 @@
     "tech",
     "economia"
    ],
-   "score": 7.44,
+   "score": 7.414,
    "also": []
   },
   "1e966d1e24": {
@@ -935,7 +883,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.388,
+   "score": 7.358,
    "also": []
   },
   "1540cc53cd": {
@@ -951,7 +899,7 @@
     "pharma",
     "salud"
    ],
-   "score": 7.359,
+   "score": 7.314,
    "also": []
   },
   "7322b786ad": {
@@ -967,13 +915,35 @@
     "espana",
     "salud"
    ],
-   "score": 7.297,
+   "score": 7.255,
    "also": [
     {
      "source_id": "consalud",
      "source": "ConSalud",
      "url": "https://www.consalud.es/profesionales/umyf-pide-reunirse-con-feijoo-y-abascal-para-impulsar-un-ambito-de-negociacion-y-un-estatuto-propio-para-los-medicos.html",
      "title": "UMYF pide reunirse con Feijóo y Abascal para impulsar un ámbito de negociación y un estatuto propio para los médicos"
+    }
+   ]
+  },
+  "fb06724e52": {
+   "title": "Repsol se alía con las indias Reliance y ONGC Videsh para reactivar las operaciones petroleras en Venezuela",
+   "url": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-16T18:53:43+00:00",
+   "summary": "La empresa española detalla que el acuerdo le permitirá elevar la producción bruta de crudo en el país en un 50% en un año y triplicarla en un periodo de tres años",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/EDOG4IO4XRLENL4JRGAYFGCMDQ.jpg?auth=29e583f28f3c524ed0ea969e4dbc70fc92380e4897cb88bb1eae55e3865515df",
+   "topics": [
+    "negocios"
+   ],
+   "score": 7.216,
+   "also": [
+    {
+     "source_id": "reuters",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEF0Y3JJVzI4S1pKRm0yVlRqbXdEZzZjeEdQMmpZd2dMUWtYeEFpckN2d2l1NE5xODJSSVZLY0lzaFlsU2lRT3BlRm9GbExmY2xIWVVtbGxmcjhnckYta3djUU9rc2dfQ2FSZHFBZkhPVlhJQ09kS01ORjlIM3lhNDJ1UEtvOFJQUHg5cmNOcVRFbVFFTzUzdENZM2w5WU1sUVVJNlZNdVJTZkFfaHRlTVNfYXg4NXJHRUNDZFJVak00dw?oc=5",
+     "title": "India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela"
     }
    ]
   },
@@ -990,7 +960,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 7.106,
+   "score": 7.083,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1013,7 +983,7 @@
     "medtech",
     "salud"
    ],
-   "score": 7.077,
+   "score": 7.037,
    "also": []
   },
   "c08d0e268c": {
@@ -1029,7 +999,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.998,
+   "score": 6.979,
    "also": [
     {
      "source_id": "reuters",
@@ -1038,21 +1008,6 @@
      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight"
     }
    ]
-  },
-  "10686826de": {
-   "title": "La última cena de Sánchez en Bruselas: una foto firmada por Costa, una cumbre absurdamente corta y la excusa \"constitucional\" para no negociar los presupuestos",
-   "url": "https://www.elmundo.es/espana/2026/12/17/6b23963bfdddff61138b4582.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-17T08:29:05+00:00",
-   "summary": "El presidente saliente del Gobierno dio un discurso ante el resto de líderes en el que pidió que mantengan la fe en las instituciones europeas y fue despedido entre \"aplausos y abrazos\" Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974949828048.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 6.974,
-   "also": []
   },
   "1a01897a96": {
    "title": "Mustafa Suleyman, jefe de IA de Microsoft, carga contra Dario Amodei: \"Le vendría bien algo de humildad\"",
@@ -1067,7 +1022,22 @@
     "ia",
     "tech"
    ],
-   "score": 6.957,
+   "score": 6.936,
+   "also": []
+  },
+  "10686826de": {
+   "title": "La última cena de Sánchez en Bruselas: una foto firmada por Costa, una cumbre absurdamente corta y la excusa \"constitucional\" para no negociar los presupuestos",
+   "url": "https://www.elmundo.es/espana/2026/12/17/6b23963bfdddff61138b4582.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-17T08:29:05+00:00",
+   "summary": "El presidente saliente del Gobierno dio un discurso ante el resto de líderes en el que pidió que mantengan la fe en las instituciones europeas y fue despedido entre \"aplausos y abrazos\" Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974949828048.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 6.934,
    "also": []
   },
   "dd155c9016": {
@@ -1083,7 +1053,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.838,
+   "score": 6.797,
    "also": []
   },
   "e33d10c6e0": {
@@ -1099,7 +1069,7 @@
     "salud",
     "economia"
    ],
-   "score": 6.81,
+   "score": 6.777,
    "also": []
   },
   "2927164913": {
@@ -1115,7 +1085,7 @@
     "ia",
     "salud"
    ],
-   "score": 6.781,
+   "score": 6.765,
    "also": []
   },
   "ff19a6166f": {
@@ -1130,7 +1100,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.496,
+   "score": 6.459,
    "also": []
   },
   "e5def04ab7": {
@@ -1145,23 +1115,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.409,
-   "also": []
-  },
-  "50df0e2cce": {
-   "title": "NICE backs two AIs to guide prostate cancer diagnosis",
-   "url": "https://pharmaphorum.com/news/nice-backs-two-ais-guide-prostate-cancer-diagnosis",
-   "source": "pharmaphorum",
-   "source_id": "pharmaphorum",
-   "published": "2026-12-17T10:48:23+00:00",
-   "summary": "Phil.Taylor Thu, 17/12/2026 - 10:48 Phil.Taylor Thu, 17/12/2026 - 10:48",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "pharma"
-   ],
-   "score": 6.338,
+   "score": 6.373,
    "also": []
   },
   "3c253ef029": {
@@ -1176,7 +1130,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.276,
+   "score": 6.26,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1198,22 +1152,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.274,
-   "also": []
-  },
-  "e00669ceae": {
-   "title": "La empresa que logró la fusión con un proyectil hipersónico alcanza un hito que puede traer energía comercial para 2035",
-   "url": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-16/fusion-nuclear-first-light-flare-simulacion-llama-vela-proyectil_4486147/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-16T19:41:00+00:00",
-   "summary": "First Light Fusion ha dado un paso clave en un tipo de fusión nuclear que, según la empresa, daría más de 1.000 veces la energía que recibe el combustible y abarataría su producción comercial",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/1McAbZq1kX0IJIsEsFoQ7a6jzN4=/0x0:2272x1421/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F734%2F354%2F05b%2F73435405b4103a4d2f9491f99e253cbd.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 6.204,
+   "score": 6.243,
    "also": []
   },
   "ea7daf6e72": {
@@ -1229,7 +1168,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.2,
+   "score": 6.179,
    "also": [
     {
      "source_id": "techcrunch",
@@ -1251,24 +1190,37 @@
    "topics": [
     "economia"
    ],
-   "score": 6.013,
+   "score": 5.995,
    "also": []
   },
-  "22c8091d98": {
-   "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-17T10:19:25+00:00",
-   "summary": "",
+  "307f0f129f": {
+   "title": "La brecha salarial neta en médicos jóvenes de Primaria roza el 52%: de 2.325 euros al mes en Asturias a 3.527 en Murcia",
+   "url": "https://www.redaccionmedica.com/profesionales/medicina/20261217/la-brecha-salarial-neta-en-medicos-jovenes-de-primaria-roza-el-euros-al-mes-asturias-murcia/368439_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-17T04:05:00+00:00",
+   "summary": "La brecha retributiva entre médicos jóvenes alcanza el 57%: de 2.325 euros al mes en Asturias a 3.527 en Murcia La disparidad salarial y la precariedad inicial empujan a las nuevas promociones hacia la sanidad privada y el extranjero Y además : El código postal dicta el sueldo médico: 13 euros de brecha por hora de guardia en la sanidad pública",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/66600.jpg?p=w:1706/h:960&h=XuCn75kz",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.761,
+   "also": []
+  },
+  "ce2ff2fd66": {
+   "title": "AstraZeneca to acquire Rhythm Pharma in deal worth up to $11.2bn",
+   "url": "https://pmlive.com/pharma_news/astrazeneca-to-acquire-rhythm-pharma-in-deal-worth-up-to-11-2bn/",
+   "source": "PMLiVE",
+   "source_id": "pmlive",
+   "published": "2026-12-16T12:27:08+00:00",
+   "summary": "The deal adds a new rare obesity franchise to the Alexion, AstraZeneca Rare Disease platform",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia",
-    "tech",
-    "negocios"
+    "pharma"
    ],
-   "score": 5.991,
+   "score": 5.72,
    "also": []
   },
   "6d95fbf0f2": {
@@ -1283,7 +1235,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.676,
+   "score": 5.648,
    "also": []
   },
   "e668c34c88": {
@@ -1298,23 +1250,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.652,
-   "also": []
-  },
-  "19da4ad206": {
-   "title": "El valor de la bolsa española iguala por primera vez desde 2014 a toda la economía nacional",
-   "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/17/6b22a68ee85ece4b718b45bd.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-16T23:01:13+00:00",
-   "summary": "Las familias poseen menos del 17% de las empresas cotizadas, frente a los inversores extranjeros que son propietarios de más de la mitad. El gestor de la bolsa subraya la importancia de la creación de la 'Cuenta de ahorro e inversión' del Gobierno para favorecer la participación de los ciudadanos Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974358739883.jpg",
-   "topics": [
-    "economia",
-    "negocios"
-   ],
-   "score": 5.638,
+   "score": 5.627,
    "also": []
   },
   "c879994d87": {
@@ -1330,7 +1266,23 @@
     "salud",
     "ia"
    ],
-   "score": 5.626,
+   "score": 5.621,
+   "also": []
+  },
+  "19da4ad206": {
+   "title": "El valor de la bolsa española iguala por primera vez desde 2014 a toda la economía nacional",
+   "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/17/6b22a68ee85ece4b718b45bd.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-16T23:01:13+00:00",
+   "summary": "Las familias poseen menos del 17% de las empresas cotizadas, frente a los inversores extranjeros que son propietarios de más de la mitad. El gestor de la bolsa subraya la importancia de la creación de la 'Cuenta de ahorro e inversión' del Gobierno para favorecer la participación de los ciudadanos Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974358739883.jpg",
+   "topics": [
+    "economia",
+    "negocios"
+   ],
+   "score": 5.616,
    "also": []
   },
   "ff3b946f60": {
@@ -1346,7 +1298,7 @@
     "tech",
     "ia"
    ],
-   "score": 5.584,
+   "score": 5.567,
    "also": []
   },
   "f1b77bf4fe": {
@@ -1362,7 +1314,7 @@
     "medtech",
     "ia"
    ],
-   "score": 5.584,
+   "score": 5.565,
    "also": []
   },
   "33cf2f552e": {
@@ -1377,7 +1329,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.529,
+   "score": 5.507,
    "also": []
   },
   "3e457bc640": {
@@ -1392,7 +1344,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.388,
+   "score": 5.374,
    "also": []
   },
   "cacb9a1446": {
@@ -1407,7 +1359,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.354,
+   "score": 5.331,
    "also": [
     {
      "source_id": "elpais",
@@ -1429,7 +1381,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.291,
+   "score": 5.273,
    "also": []
   },
   "7a2deb776d": {
@@ -1444,7 +1396,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.189,
+   "score": 5.17,
    "also": []
   },
   "3bf88fa16f": {
@@ -1459,74 +1411,30 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.153,
+   "score": 5.151,
    "also": [
     {
      "source_id": "medtech_search",
-     "source": "Fierce Biotech",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1dka3NhSElGajZRR0tlWnY1X3JFMEVCdElBNGltYUMtLW9nVTNHVlB0enlLeWYtV3QxSm9ia2pGQkJ1blJ4eDh3alItUGZRU080VnBqenE3cWxMS0ZSN3JJcnd5Slh5a240eDNaWTlKbElEWnVfa0xhZDVfMGhjUExydnZNTFV5di1wbTI0U2N4cGZJSUJrQ3ZlVko?oc=5",
-     "title": "Big changes at Johnson & Johnson MedTech as chair Tim Schmid exits"
+     "source": "Medical Product Outsourcing",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZW1YemlfaFhiUVJwSjZrNlk0QUEtOXl3TFNXaVJCSmRCSUN5bWNFeUNfR1p1aFhvSGhyY2F0aU9yU0hxRXNLd2R1bG9ERDl2MWlUbFdvdGpVdE4tdVNTRHM5Qm5ZTEZ5dVhJY1k4bFI4S2tVZ2FlclIweXAyOWhBeElFNVIxdHdrY1hOcnJMYjQtaU0?oc=5",
+     "title": "Johnson & Johnson MedTech Chief Tim Schmid to Retire"
     }
    ]
   },
-  "de03a641d3": {
-   "title": "El BCE volverá a subir los tipos de interés, pero el petróleo empieza a poner en duda el alza que descuenta el mercado para 2027",
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQa3pHcmdYWTJ4dEY2Z0pSU21nZ2c5NHRlVF9aaEZRaWFqVnBkcTdhRm9NQ3lSdXkyMTJLRTZCUV9FbFhFck5jTnZPY3lwWmZSbXhrZlhybHJDQ3dCOTJ4N2tJakpZZ1VydDR0OGEwRndnQzkyaDQyWjlxaWc1T2pybE5KTEYwZWZYU0Y1dmpNekNYV0lnMmRIMkQ3Z0FwTWdPSWNneTY3dVB2VGg4M2NxYzM1UmFPS01kWUxqT2xiOGJ5YVpQX1FwNm8wd1VUQkpvblYzbXdZZWJ6aTZYYjhvd0Y2VnRTM0Etc0djRkluUUdMSGR2dUM0RnZieV8tbWF4WjFrbVF5OGhKNi16RGtVaDNoZWtRaHBDWmYtdjE4VGlkVUZ1d3JNaS1xLWhGV1U?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-17T05:30:00+00:00",
-   "summary": "",
+  "c3a7956ef6": {
+   "title": "Dentsu amplía su acuerdo con Glovo y gestionará sus medios ‘offline’ en 21 mercados de EMEA",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/dentsu-amplia-acuerdo-glovo-gestionara-medios-offline-21-mercados-emea",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-16T12:55:51+00:00",
+   "summary": "La colaboración, de tres años de duración y vigente desde enero de 2027, estará liderada por Carat en España con la televisión como uno de sus principales ejes estratégicos. La entrada Dentsu amplía su acuerdo con Glovo y gestionará sus medios ‘offline’ en 21 mercados de EMEA se publicó primero en Marketing Directo .",
    "ai_summary": null,
    "image": null,
    "topics": [
+    "marketing",
     "economia"
    ],
-   "score": 5.123,
-   "also": []
-  },
-  "53935561e6": {
-   "title": "EssilorLuxottica to Take Two Percent Stake in Giorgio Armani, Extends Licensing Agreement to 2042",
-   "url": "http://www.visionmonday.com/latest-news/article/essilorluxottica-to-take-two-percent-stake-in-giorgio-armani-extends-licensing-agreement-to-2042-1/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-17T05:27:00+00:00",
-   "summary": "MILAN— Fondazione Giorgio Armani has announced that it will sell a 15 percent stake in Giorgio Armani S.p.A. , for an undisclosed amount, including a two percent stake to EssilorLuxottica . The foundation, established in 2016 to ensure continuity in the company’s future, holds bare ownership of 100 percent of share capital. It will sell a 10 percent stake to cosmetics group L’Oréal , while Armani heirs will acquire…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 5.117,
-   "also": []
-  },
-  "6ee0222499": {
-   "title": "Linda Farrow and Europa Eyewear Partner for Exclusive North American Distribution",
-   "url": "http://www.visionmonday.com/business/article/linda-farrow-and-europa-eyewear-partner-for-exclusive-north-american-distribution/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-17T05:21:00+00:00",
-   "summary": "LONDON and VERNON HILLS, Ill.— Europa Eyewear and Linda Farrow have announced a strategic partnership in which Europa is now the exclusive distribution partner for Linda Farrow eyewear in the United States and Canada. Effective December 15, 2026, this partnership unites what the companies said were Linda Farrow’s rich heritage of pioneering design and craftsmanship with Europa’s more than four decades of experience…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 5.105,
-   "also": []
-  },
-  "493f6f11ce": {
-   "title": "AstraZeneca to acquire Rhythm Pharma in deal worth up to $11.2bn",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZENRcDBtUkNWd1pJVHR4S3JuSUE5SkdnUHpqZWZGdS1pc2RnVFlwb1lmM0JpZlpoXzJLVm15YkdRYmpYbklpNFVpSmc5WTIwTkZDM0xHb0VWSWw5X1F1QXFEaGg0UWFLbmdtSTNEbUFjM2p4bGhhQ0VNSWRsMDdFcU90bVZuZVY3OU5EaTByOG1yblVqZ2EzTlNTMA?oc=5",
-   "source": "PMLiVE",
-   "source_id": "pmlive",
-   "published": "2026-12-16T12:29:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 5.1,
+   "score": 5.113,
    "also": []
   },
   "5a209fe2d7": {
@@ -1541,7 +1449,52 @@
    "topics": [
     "optica"
    ],
-   "score": 5.099,
+   "score": 5.097,
+   "also": []
+  },
+  "de03a641d3": {
+   "title": "El BCE volverá a subir los tipos de interés, pero el petróleo empieza a poner en duda el alza que descuenta el mercado para 2027",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQa3pHcmdYWTJ4dEY2Z0pSU21nZ2c5NHRlVF9aaEZRaWFqVnBkcTdhRm9NQ3lSdXkyMTJLRTZCUV9FbFhFck5jTnZPY3lwWmZSbXhrZlhybHJDQ3dCOTJ4N2tJakpZZ1VydDR0OGEwRndnQzkyaDQyWjlxaWc1T2pybE5KTEYwZWZYU0Y1dmpNekNYV0lnMmRIMkQ3Z0FwTWdPSWNneTY3dVB2VGg4M2NxYzM1UmFPS01kWUxqT2xiOGJ5YVpQX1FwNm8wd1VUQkpvblYzbXdZZWJ6aTZYYjhvd0Y2VnRTM0Etc0djRkluUUdMSGR2dUM0RnZieV8tbWF4WjFrbVF5OGhKNi16RGtVaDNoZWtRaHBDWmYtdjE4VGlkVUZ1d3JNaS1xLWhGV1U?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-17T05:30:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 5.096,
+   "also": []
+  },
+  "53935561e6": {
+   "title": "EssilorLuxottica to Take Two Percent Stake in Giorgio Armani, Extends Licensing Agreement to 2042",
+   "url": "http://www.visionmonday.com/latest-news/article/essilorluxottica-to-take-two-percent-stake-in-giorgio-armani-extends-licensing-agreement-to-2042-1/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-17T05:27:00+00:00",
+   "summary": "MILAN— Fondazione Giorgio Armani has announced that it will sell a 15 percent stake in Giorgio Armani S.p.A. , for an undisclosed amount, including a two percent stake to EssilorLuxottica . The foundation, established in 2016 to ensure continuity in the company’s future, holds bare ownership of 100 percent of share capital. It will sell a 10 percent stake to cosmetics group L’Oréal , while Armani heirs will acquire…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 5.091,
+   "also": []
+  },
+  "6ee0222499": {
+   "title": "Linda Farrow and Europa Eyewear Partner for Exclusive North American Distribution",
+   "url": "http://www.visionmonday.com/business/article/linda-farrow-and-europa-eyewear-partner-for-exclusive-north-american-distribution/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-17T05:21:00+00:00",
+   "summary": "LONDON and VERNON HILLS, Ill.— Europa Eyewear and Linda Farrow have announced a strategic partnership in which Europa is now the exclusive distribution partner for Linda Farrow eyewear in the United States and Canada. Effective December 15, 2026, this partnership unites what the companies said were Linda Farrow’s rich heritage of pioneering design and craftsmanship with Europa’s more than four decades of experience…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 5.079,
    "also": []
   },
   "36a2ed01bc": {
@@ -1556,7 +1509,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.074,
+   "score": 5.06,
    "also": [
     {
      "source_id": "elmundo",
@@ -1579,22 +1532,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 5.037,
-   "also": []
-  },
-  "79156c1bbf": {
-   "title": "El BCE llega a la penúltima reunión de Lagarde con los deberes hechos y una subida de tipos",
-   "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-17T04:30:01+00:00",
-   "summary": "El banco rehace sus previsiones de cara a 2027, a medio camino entre el enfriamiento económico y una inflación que está por encima del 3,5%",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691",
-   "topics": [
-    "economia"
-   ],
-   "score": 5.008,
+   "score": 5.007,
    "also": []
   },
   "99df1628a0": {
@@ -1611,7 +1549,22 @@
     "negocios",
     "marketing"
    ],
-   "score": 5.002,
+   "score": 4.988,
+   "also": []
+  },
+  "79156c1bbf": {
+   "title": "El BCE llega a la penúltima reunión de Lagarde con los deberes hechos y una subida de tipos",
+   "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-17T04:30:01+00:00",
+   "summary": "El banco rehace sus previsiones de cara a 2027, a medio camino entre el enfriamiento económico y una inflación que está por encima del 3,5%",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.983,
    "also": []
   },
   "70bc8dd35b": {
@@ -1626,7 +1579,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.971,
+   "score": 4.951,
    "also": []
   },
   "1198aa0adc": {
@@ -1643,7 +1596,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.949,
+   "score": 4.944,
    "also": []
   },
   "0c28c6a721": {
@@ -1659,7 +1612,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.947,
+   "score": 4.918,
    "also": []
   },
   "1efedb5228": {
@@ -1675,7 +1628,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.909,
+   "score": 4.895,
    "also": []
   },
   "82faf3d302": {
@@ -1690,22 +1643,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.902,
-   "also": []
-  },
-  "70030e4128": {
-   "title": "Cantabria da categoría propia a los ópticos-optometristas y crea un mapa con sus competencias",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlhqOTJfd3A2eS1vWFZscjNVbzlZZFgyZUZrbmNYNFVfRnRJZ0s3ZnlZT0dkQkFTMGdZNWdyODlqWlU4aUdPUHJ0ZFpGVXREN3N4TzVzSzRsb3BJX0FwUnBDZ19uVzdLUVpad3BZWmF0UUtpRkhIQTNVVzdVeFU0ZXNJem1uMmFMaTJ5OEltR3ZEXzF3dkMtWDBMdHp2Sll6dUNOQlJfV0Z3UnhPX19kN0J0XzBIeWprd09XdkJlM1pqMUU0YnRyOGhhb09makFZX1N4dlE0UWdKUW4wY3ZnbFZvMW1KZ2dXOFVz0gHwAUFVX3lxTFA5SGJWd1FRWkpHUFNJWWRSMjZmVWU5RGloaGVkVENjWndfdzZGc3dxalQ0UmpDTjZZcFZOZXRZNUpyeVNyYkM2R19SMWhrV2VSTER3WVV1YTI3eWZwTE85TWxvelFJcEVESUk3UmlIWUd6TnNrbEVTMldic3licGhJM05mQ281b0dEVEJxc2dRZS0tOTR4bGt2eVF2MkpYSXFNMWhPdGVRd2NubWVEUlNvWVEyVVpmYkZSUEhCREEzUzRGOWtvU1kwOUVfazRWUXNZN1kyT194OEtrbDVUX1BpUmIxM2pWR0hEOUwyOVZGaQ?oc=5",
-   "source": "Redacción Médica",
-   "source_id": "optica_es",
-   "published": "2026-12-17T10:37:46+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.852,
+   "score": 4.889,
    "also": []
   },
   "a1ae526e0c": {
@@ -1721,7 +1659,7 @@
     "salud",
     "medtech"
    ],
-   "score": 4.848,
+   "score": 4.837,
    "also": []
   },
   "82f32c909e": {
@@ -1736,22 +1674,37 @@
    "topics": [
     "tech"
    ],
-   "score": 4.841,
+   "score": 4.826,
    "also": []
   },
-  "61e5fde4db": {
-   "title": "Realizarán controles oftalmológicos gratuitos en diferentes puntos de Salta",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdUFwZE8yMmkwZC1SYnB2RkdzSV9zSGpZdDhUdzlCSzh1V1FWM2hDVUFPejZxU3pyNnh4MHZrMFpRX3QyMmMwVGNYWVBJdlAxclRUOUtpRDBpVEVZV0pQR2VyZUR1cjhhQmUzN3FaUGdoZ2xCYkt4RWRpaDRTVHNoN0FLd2RsWkRkRUw1cDNYSVFqWlMzbzAzSVYweFBDTkoxNURxNUxDNjZkTjJwRXJHR3ZaLUNBeEpZZU14TmtTWHQya0JPVV9XbFAwU3JhSllB?oc=5",
-   "source": "Salta Comparativa",
+  "70030e4128": {
+   "title": "Cantabria da categoría propia a los ópticos-optometristas y crea un mapa con sus competencias",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlhqOTJfd3A2eS1vWFZscjNVbzlZZFgyZUZrbmNYNFVfRnRJZ0s3ZnlZT0dkQkFTMGdZNWdyODlqWlU4aUdPUHJ0ZFpGVXREN3N4TzVzSzRsb3BJX0FwUnBDZ19uVzdLUVpad3BZWmF0UUtpRkhIQTNVVzdVeFU0ZXNJem1uMmFMaTJ5OEltR3ZEXzF3dkMtWDBMdHp2Sll6dUNOQlJfV0Z3UnhPX19kN0J0XzBIeWprd09XdkJlM1pqMUU0YnRyOGhhb09makFZX1N4dlE0UWdKUW4wY3ZnbFZvMW1KZ2dXOFVz0gHwAUFVX3lxTFA5SGJWd1FRWkpHUFNJWWRSMjZmVWU5RGloaGVkVENjWndfdzZGc3dxalQ0UmpDTjZZcFZOZXRZNUpyeVNyYkM2R19SMWhrV2VSTER3WVV1YTI3eWZwTE85TWxvelFJcEVESUk3UmlIWUd6TnNrbEVTMldic3licGhJM05mQ281b0dEVEJxc2dRZS0tOTR4bGt2eVF2MkpYSXFNMWhPdGVRd2NubWVEUlNvWVEyVVpmYkZSUEhCREEzUzRGOWtvU1kwOUVfazRWUXNZN1kyT194OEtrbDVUX1BpUmIxM2pWR0hEOUwyOVZGaQ?oc=5",
+   "source": "Redacción Médica",
    "source_id": "optica_es",
-   "published": "2026-12-17T10:06:56+00:00",
+   "published": "2026-12-17T10:37:46+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "optica"
    ],
-   "score": 4.786,
+   "score": 4.823,
+   "also": []
+  },
+  "39eab4af46": {
+   "title": "Gustavo Sáenz impulsa controles oftalmológicos gratuitos en los 60 municipios de Salta - Voces Criticas",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLVpmVTB4aWExbzFWeThjWEpnMGJYNnNjY0dCU3FHdjhZTk9ySDNNZlNjUU9aSmVXYUh0bWpqX2dOdDhOSDFNQ2IwaE16S21jNUhGUkNkb2xsb296YXV1REtKb2VmaVRDZ2h0YkhvY2llMTlMN0haV1FtaDM3Ti04OFBZWVRNTWppRlQ0N1RZUGJseEdnYWdFeVdJVGZSZWxvMVFaWEtmNEdiQlVxcEYxZXlmTmhBaHpWcWRveTFaRGR5c29ibE94UWRTMkZnTkloZWt5cmF3SDVsNTjSAeABQVVfeXFMTXRqdU5sa1pKaDk0ZHdJLXVNZFZ6TnVRdHZ6WHpjQzVvdWNhYlpGMlA4NFBNMGxfUE5ubXA1U0o1d1pLd2xuN1hfZDRvNUxyVjhmVjNYWUk4R2ZES01zbm96bjgxeExaQzBYM3l1QW1mVV9aN2pBWFQ4MEhUbE1jREkyZFpJZ0NncXNuNUtxYVdGeGJkZ3p5VWk4MTZ4OFlDQjd3SWZlRUlJMTY1cUpFeVplcDl3MG9DdGxWMl9jS1dTVlpELVA1ejhYWnc2WjdSUVdJeWJBaEcydjFOYXlkeHo?oc=5",
+   "source": "Voces Criticas - Salta",
+   "source_id": "optica_es",
+   "published": "2026-12-17T10:13:46+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.772,
    "also": []
   },
   "c92364474f": {
@@ -1766,7 +1719,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.644,
+   "score": 4.629,
    "also": []
   },
   "b397192e6f": {
@@ -1781,7 +1734,23 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.629,
+   "score": 4.616,
+   "also": []
+  },
+  "7bbf39706a": {
+   "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+   "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
+   "source": "STAT",
+   "source_id": "statnews",
+   "published": "2026-12-17T09:30:00+00:00",
+   "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
+   "ai_summary": null,
+   "image": "https://www.statnews.com/wp-content/uploads/2022/12/Bad-Comp-2022_1-1024x576.jpg",
+   "topics": [
+    "negocios",
+    "salud"
+   ],
+   "score": 4.588,
    "also": []
   },
   "e5198463e2": {
@@ -1796,7 +1765,22 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.591,
+   "score": 4.568,
+   "also": []
+  },
+  "92653b9aff": {
+   "title": "Así es Ainhoa García, la portavoz de Vox y madre de dos hijos encargada de explicar las negociaciones con el PP y que exige disculpas a Borja Semper",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNTjZuc0VvemdzbldFTFB3a000SUctVU14V2hkRUQ1UGtiYURqTWVPeFMzSGxVU19mZ2taWVF6WEh5bjluUDRFdHpJWVBXelZSLUlKYVQtT1drNHFYWER4aVAwdEVJZjRKRkZ4ZThxYjNxdGhPZWsyLW5uWlMtQ2kybHZWa1ZnbkxrczFVRnc4Vk03amVuQ1pyOEdnZDJ4dFdvOVNxX3JpS19oOTZnTXZLcGdVM1NVWE1VZTk3b3dwNTgyYUxzV3RaTkJfelRsNnNZb2Q2TVRPVzk0LU1zQjc1ZUJTdVdFcVd3Z1JwZXUwaXNTSHRnYXJXb2Z3UEJ5Qmt1eUpDZmtWUlo2NjVUMXlNbmM1RlhEdnYxaUVqM1JUdEhqY2RXRnBKbUtYV1J6dnBvSld2YldkN1QydFUtTEJRdjZvQ20yZ9IBsAJBVV95cUxOM0poLVo0QnVDTnpSZng0YnBTNnhnQXF3T0xpeGkyc0dJbDYtZUh5M1hmSW10MTV6Qzk0YkpXR1pzMnloZ2c2V29qQkxQbGMxbkNia203NXhSR09zLUcxRmhJVlNiTFBRNm9IdkZXMjFneVRLSG0wZkFvMmROY1pqeEoyczUtNXB6TndjT1g3bnBkeExlSmZVaUprS0lZcHAxdGFxNzRLcXFEX0ctam1ET0FtcDdMMDlxOG9RdG9kbzF4ZGx3aUI4bXlvUnpSaFEtWDRoTnMzaklHa3VGcy0zc1R5elFHQXB3TEZxUS1UN3UxbGFpbVZtci1Ya2xaX2xXbzNQZXFETWhYT2tXZnpuRUVIWWlobklaTnd0cTJZOWlSZ3dCS3doZ21ZQkliQXNN?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-17T08:18:13+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 4.36,
    "also": []
   },
   "7653d03b8d": {
@@ -1811,7 +1795,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.005,
+   "score": 4.0,
    "also": []
   },
   "9b25f58622": {
@@ -1827,7 +1811,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 4.002,
+   "score": 3.991,
    "also": []
   },
   "e646ff9238": {
@@ -1842,7 +1826,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.906,
+   "score": 3.902,
    "also": []
   },
   "319a8f6e37": {
@@ -1857,7 +1841,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.553,
+   "score": 3.547,
    "also": []
   },
   "16ea57dfe3": {
@@ -1872,7 +1856,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.226,
+   "score": 3.225,
    "also": []
   },
   "a3b95b009f": {
@@ -1888,7 +1872,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.678,
+   "score": 6.645,
    "also": []
   },
   "47143438cd": {
@@ -1904,7 +1888,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.379,
+   "score": 4.375,
    "also": []
   },
   "87b9828ab5": {
@@ -1920,7 +1904,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.147,
+   "score": 4.146,
    "also": []
   },
   "e20b5cbdec": {
@@ -1936,7 +1920,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.112,
+   "score": 4.111,
    "also": []
   },
   "0c889e49a0": {
@@ -1953,7 +1937,7 @@
     "marketing",
     "tech"
    ],
-   "score": 4.007,
+   "score": 4.003,
    "also": []
   },
   "0969d2da39": {
@@ -1970,7 +1954,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.955,
+   "score": 3.94,
    "also": []
   },
   "c15be76cd8": {
@@ -1986,7 +1970,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.63,
+   "score": 3.611,
    "also": []
   },
   "6175ba3a97": {
@@ -2018,7 +2002,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 78,
+   "count": 77,
    "ok": true,
    "errors": []
   },
@@ -2187,10 +2171,12 @@
   {
    "id": "elglobal",
    "name": "El Global",
-   "via": "rss",
-   "count": 10,
-   "ok": true,
-   "errors": []
+   "via": "google-news",
+   "count": 0,
+   "ok": false,
+   "errors": [
+    "https://elglobal.es/feed/: URLError: <urlopen error timed out>"
+   ]
   },
   {
    "id": "pharmaphorum",
@@ -2203,12 +2189,10 @@
   {
    "id": "pmlive",
    "name": "PMLiVE",
-   "via": "google-news",
-   "count": 61,
+   "via": "rss",
+   "count": 10,
    "ok": true,
-   "errors": [
-    "https://www.pmlive.com/rss: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "errors": []
   },
   {
    "id": "pharmexec",
