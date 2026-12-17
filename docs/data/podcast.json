@@ -1,6 +1,367 @@
 {
  "episodes": [
   {
+   "date": "2026-12-17",
+   "file": "2026-12-17.mp3",
+   "title": "La Mañana: Actualidad empresarial, médica y tecnológica del 17 de diciembre",
+   "duration": 480,
+   "bytes": 3841500,
+   "published": "2026-12-17T11:47:50.760443+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "908976bf4d",
+    "8982aacb6f",
+    "20425e3f56",
+    "b6f9e3c248",
+    "9445614e71",
+    "a1e0afd28c",
+    "4b1b66ebae",
+    "5d5f694a88",
+    "b58f395e0b",
+    "a3b95b009f",
+    "1198aa0adc"
+   ],
+   "story_items": [
+    {
+     "id": "908976bf4d",
+     "relevance": 82,
+     "title": "Eyebot Launches Clinical Advisory Board to Advance Innovation, Expand Vision Care Access",
+     "url": "http://www.visionmonday.com/eyecare/article/eyebot-launches-clinical-advisory-board-to-advance-innovation-expand-vision-care-access/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-17T05:24:00+00:00",
+     "summary": "BOSTON— Eyebot , maker of the automated vision test kiosk, today announces the formation of a Clinical Advisory Board, bringing together distinguished eyecare professionals (ECPs) from optometry, ophthalmology and opticianry. The board will advise Eyebot on clinical standards, product development, accessibility and strategic partnerships, the company advised, with a shared commitment to advancing responsible…",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 10.222,
+     "also": [
+      {
+       "source_id": "optometrytimes",
+       "source": "Optometry Times",
+       "url": "https://www.optometrytimes.com/view/eye-care-providers-expanded-access-outside-clinic-2026",
+       "title": "How eye care providers expanded access outside the clinic in 2026"
+      }
+     ]
+    },
+    {
+     "id": "8982aacb6f",
+     "relevance": 98,
+     "title": "Rovi nombra consejera independiente a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261216/rovi-nombra-consejera-independiente-la-exvicepresidenta-del-gobierno-soraya-saenz-de-santamaria/368627_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-16T18:22:50+00:00",
+     "summary": "La exvicepresidenta del Gobierno cubre la vacante dejada por Fátima Báñez tras su fallecimiento en el accidente ferroviario de Urda La compañía farmacéutica ha comunicado a la CNMV el nombramiento por cooptación, que deberá ser ratificado en la próxima junta general de accionistas Y además: Muere a los 59 años Fátima Báñez: la economista que fue ministra de Sanidad interina por unos meses",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/12167.jpg?p=w:1706/h:960&h=4-BY4A31",
+     "topics": [
+      "pharma",
+      "espana",
+      "salud"
+     ],
+     "score": 12.122,
+     "also": [
+      {
+       "source_id": "elglobal",
+       "source": "El Global",
+       "url": "https://elglobalfarma.com/industria/rovi-incorpora-soraya-saenz-santamaria-consejera-independiente/",
+       "title": "ROVI incorpora a Soraya Sáenz de Santamaría como consejera independiente"
+      },
+      {
+       "source_id": "elmundo",
+       "source": "El Mundo",
+       "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22d00ffdddff19468b456f.html",
+       "title": "Rovi nombra consejera a la ex vicepresidenta Soraya Sáenz de Santamaría para reemplazar a Fátima Báñez"
+      },
+      {
+       "source_id": "eleconomista",
+       "source": "elEconomista",
+       "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNeGFFano1VDhIZVBwVlZaTWlsS3hrQjBERnF5SlAybGhRTThaSkZrV0FOZU03dXBtNFViaUtfMXd3LThtbDh5RXREYVpXM214OURCbndXUl8taGNGTjVVSmIzYW5NTWg2b1dnMG9fZUFIUnhua1BzRVdPdURWOWRsZWRockx6cDRIaEp2NW9kRXRva1hiNDhIaXlSdHNsSWdJd1BBRmM5UWF0V3o1eFNLOGVyRndSVWUyckZLdDlwajVYWG1QMXlfTmhmSC1XdVFPMlF4TnRpb0NnNUpGSGwwektrWVd2SXNWUVQ2SU9jSWNNeUlIVGVhZE82RGUtZnVhZUltVG5QM3Zsb0JKbE5yWk9BRWwxaXRtbklVZXYxUDNCVEZLZnhJYkV3V0lTdDFic3hpTWVab3R0ODY2ZVJCeGJfN05rMXBacDZWVkR6VHNtNFFETVNxYzloV19tQVZkNEFOVTJqR2ZFX3ZvaldnNWM5Y29xclHSAeICQVVfeXFMT3RQQ0FTRGswNDdoOVNmc2pOc0JnVm9ON1RoNHhuQ01RbTA1Z0MxLVhHWFFUd0M1MFVvZkZhNzdVXy1kUXdaaWxQQjU4VFBDcnctdnAyRmVDcVhkM2JmUlI2eGFpeUwyQy0tdGZkT3lxNGpxRUNvbzBGNnVUWHNfUnZUSmFvdDMyWFhIVHB2NUNrVkxjT3p2VUoxb0l0RDJJbjBnSFNCRHZpTzdVZ290LXpHQldfdHJHUmRRRnBCaVhfc1ZyaVV3VUdreWItME5FSDlYaS1aTVRScGxqY1UwbWhzT2lGWW5MN3ZyWVZoOUp2NDZmdVR0OHBKeW5DYURhSERKRDI5cXYzbGM3N3dJTWRLQXd1eWlZMi1JSFJCaDEtNnktUFZKN1ZwOWNueHBHSmc4YzNTUTZ5RHNFa3JFc3F1WnF4eW13M3FPQ1o1bGw4V21wTW9YQ3Y0WE1UUkdBV3hB?oc=5",
+       "title": "Soraya Sáenz de Santamaría ocupa el sillón de la fallecida Fátima Báñez en Rovi: la exvicepresidenta entra en el consejo de la farmacéutica un día después de la condena a Fernández Díaz"
+      }
+     ]
+    },
+    {
+     "id": "20425e3f56",
+     "relevance": 81,
+     "title": "Las propuestas de Farmaindustria en compra pública de medicamentos y terapias avanzadas",
+     "url": "https://elglobalfarma.com/industria/propuestas-farmaindustria-compra-publica-medicamentos-terapias-avanzadas/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-17T11:43:25+00:00",
+     "summary": "Un documento presentado por la patronal recoge recomendaciones dirigidas a las administraciones públicas, los servicios de salud y los órganos de contratación The post Las propuestas de Farmaindustria en compra pública de medicamentos y terapias avanzadas appeared first on El Globalfarma .",
+     "image": null,
+     "topics": [
+      "pharma"
+     ],
+     "score": 9.999,
+     "also": []
+    },
+    {
+     "id": "b6f9e3c248",
+     "relevance": 78,
+     "title": "New report discusses MedTech landscape and innovation trends in 2027",
+     "url": "https://www.medicaldevice-network.com/sponsored/new-report-discusses-medtech-landscape-and-innovation-trends-in-2027/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-17T10:50:32+00:00",
+     "summary": "The inaugural 2027 Medical Devices Report from GlobalData explores the fast-evolving landscape of medical device innovation, manufacturing, and product launches. The post New report discusses MedTech landscape and innovation trends in 2027 appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 9.662,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "Medical Device Network",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblBVWVAyZU1pNzlJTk1Nd0FoMFFRa3BULTNGR3JlbHphQXFSczNHLUREZ1IyZHBwRzczRk5keVV3bzh1eF9EWVBNdjgxN2dUNHVBckFZUFd6WEg5djdoc1ByMzh1ZFZwTGZSajh5MDdKWE5rcHM5SXQwN2FxVE53V09RRDJBTGtQVjJlX2NaMTBtSnF6eVItY1RYQ0h1THNRSHpqNld6WDVsdE5zcTRWYVdrcVlRdlcy?oc=5",
+       "title": "New report discusses MedTech landscape and innovation trends in 2027"
+      }
+     ]
+    },
+    {
+     "id": "9445614e71",
+     "relevance": 77,
+     "title": "Designing electronic medical wearables for repeated use",
+     "url": "https://www.medicaldevice-network.com/comment/designing-electronic-medical-wearables-for-repeated-use/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-17T10:13:13+00:00",
+     "summary": "Giobatta Pianalto, business development manager at Zotefoams, reflects on the importance of comfortability regarding medical wearables. The post Designing electronic medical wearables for repeated use appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 9.502,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "Medical Device Network",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUFHc0F5dFJTU2Zwa3RySTBhU3NiajhENkFyNmVSOG9wV3MzaEpqRlhxbWtobllmXzBKMHE4MUJVVHpGZ29nN2UwR3dzaWhMV0MwNERUVGFjbjFoOUV4NTF4YzZ3RWc4RVRkUzFGaHNuMVJYMjk5anFjbDJPSlFmNVhwc2sza2wtZ1lxdlVnM09hQmJyeWNZSks4ZHI5OW5QaEc1Sw?oc=5",
+       "title": "Designing electronic medical wearables for repeated use"
+      }
+     ]
+    },
+    {
+     "id": "a1e0afd28c",
+     "relevance": 96,
+     "title": "Yoigo eleva su ROAS un 73% con una estrategia de Search impulsada por AI Max y liderada por Cosmo5",
+     "url": "https://ipmark.com/yoigo-eleva-su-roas-un-73-con-una-estrategia-de-search-impulsada-por-ai-max-y-liderada-por-cosmo5/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-17T09:46:18+00:00",
+     "summary": "Cosmo5, partner de negocio digital de la operadora de Orange, convierte la IA de Google en crecimiento real de ingresos. La entrada Yoigo eleva su ROAS un 73% con una estrategia de Search impulsada por AI Max y liderada por Cosmo5 se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 11.856,
+     "also": [
+      {
+       "source_id": "marketingdirecto",
+       "source": "Marketing Directo",
+       "url": "https://www.marketingdirecto.com/marketing-general/agencias/yoigo-eleva-roas-73-estrategia-search-impulsada-ai-max-liderada-cosmo5",
+       "title": "Yoigo eleva su ROAS un 73% con una estrategia de Search impulsada por AI Max y liderada por Cosmo5"
+      }
+     ]
+    },
+    {
+     "id": "4b1b66ebae",
+     "relevance": 71,
+     "title": "Supermercados El Jamón impulsa su canal de retail media con Shop and Media",
+     "url": "https://ipmark.com/supermercados-el-jamon-impulsa-canal-retail-media-shop-media/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-17T11:06:49+00:00",
+     "summary": "Entre sus funciones estarán la relación con los anunciantes, la planificación y producción de las campañas y su implantación en los establecimientos. La entrada Supermercados El Jamón impulsa su canal de retail media con Shop and Media se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 8.849,
+     "also": []
+    },
+    {
+     "id": "5d5f694a88",
+     "relevance": 100,
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-17T00:21:58+00:00",
+     "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 12.409,
+     "also": []
+    },
+    {
+     "id": "b58f395e0b",
+     "relevance": 78,
+     "title": "OpenAI thinks AI agents need to get simpler",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-16T16:33:19+00:00",
+     "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 9.682,
+     "also": []
+    },
+    {
+     "id": "a3b95b009f",
+     "relevance": 54,
+     "title": "Gartner Says AI Infrastructure Shortages Will Force Enterprises to Rethink Where and How Workloads Are Deployed",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZTNXdE1ON1N4NHg1eDExVjdEQWQtYzZTeVVJcHJCcnlpc3JtVTd0d1VQMk0zdFh4Z2I3WHZSMGh2SHI3dFpBNTVldFhpRmM0dWREMFFpN0VwOGRzNW4zWWdTSHIzOEdVQjVNWGpsSFMzVGMyVl9WM3BIYzh2OTVuazFNaGZfNkdMTVlKNklJUUU1TVJ3Y0pwSTFHWm9lS0lTcnhqeEpvRmlhZFUzcGd0TlhRZFU4LTVibER2ekY3aGZKOGlUVFpFZGhJSEpmcV9KQmJIVkZSQjdYT2x4SVhZdWNyMmR6ZWpmTVNiVVFEMWZoVldNM3ljaDNkMUpCLUYwX1JB?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-17T03:56:24+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 6.678,
+     "also": []
+    },
+    {
+     "id": "1198aa0adc",
+     "relevance": 40,
+     "title": "LinkedIn Still Rules B2B Social Media, While AI Is Raising The Stakes",
+     "url": "https://www.forrester.com/blogs/linkedin-still-rules-b2b-social-media-while-ai-is-raising-the-stakes/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-15T15:55:22+00:00",
+     "summary": "LinkedIn dominates B2B social media marketing. That’s hardly surprising. What deserves greater attention is how social media’s role is expanding as AI changes the way buyers discover, evaluate, and validate information about brands. Social media has long helped B2B companies build awareness, demonstrate expertise, and shape brand perceptions. Its influence not only extends into AI-generated […]",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia",
+      "tech"
+     ],
+     "score": 4.949,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Global, Forrester, Gartner, IPMARK, Medical Device Network, Redacción Médica, TechCrunch, The Verge, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es jueves diecisiete de diciembre de dos mil veintiséis y comenzamos La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el sector de la óptica. La empresa Eyebot, fabricante de quioscos automatizados de pruebas de visión con sede en Boston, ha anunciado la creación de un Consejo Asesor Clínico. Según recogen Vision Monday y Optometry Times, este órgano reúne a profesionales de la optometría, la oftalmología y la óptica para asesorar sobre estándares clínicos, desarrollo de productos, accesibilidad y alianzas estratégicas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El consejero delegado de Eyebot, Matthias Hofmann, ha señalado que la demanda creciente por el envejecimiento poblacional y el aumento de la miopía infantil exige alternar el modelo tradicional. Las sesiones del quiosco son revisadas por médicos colegiados que emiten las prescripciones. El consejo cuenta con cinco miembros fundadores, entre ellos la optometrista Faten Edris, el óptico Jeff Kley y los especialistas Heriberto Ramos, Ben Thayil y Sandeep Singh Walia."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la industria farmacéutica. El consejo de administración de Rovi ha nombrado por cooptación a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría como consejera externa independiente. La noticia la publican Redacción Médica, El Global, El Mundo y elEconomista. Sáenz de Santamaría cubre la vacante dejada por la exministra Fátima Báñez tras su fallecimiento en el accidente ferroviario de Urda."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El nombramiento se someterá a ratificación en la próxima junta de accionistas. Sáenz de Santamaría también se incorpora a las comisiones de Auditoría y de Nombramientos y Retribuciones. Asimismo, Marcos Peña presidirá la Comisión de Nombramientos. Sáenz de Santamaría es licenciada en Derecho, abogada del Estado, socia de Cuatrecasas y miembro del Consejo de Estado desde dos mil dieciocho."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en el sector farmacéutico con El Global, que informa sobre las propuestas de Farmaindustria para la contratación pública de medicamentos. La patronal aboga por que las licitaciones se basen en la mejor relación calidad-precio y no solo en el coste. Además, defiende mantener la confidencialidad de los precios acordados, en línea con el artículo noventa y siete de la Ley de Garantías de julio de dos mil veintiséis."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Farmaindustria cita un informe de Charles River Associates de dos mil veinte, según el cual revelar los precios netos en Europa podría elevar el coste de los medicamentos innovadores en España más de un cincuenta por ciento. La directora del Departamento Jurídico de la patronal, Ana Bosch, destaca que la compra pública debe valorar el impacto ambiental y social de los tratamientos más allá de su precio inicial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito de la tecnología médica, Medical Device Network analiza el informe sobre dispositivos médicos de dos mil veintisiete. El estudio resalta la integración de la inteligencia artificial en componentes físicos y sensores para procesar datos en tiempo real. En cardiología intervencionista, la ablación por campo pulsado se consolida como tratamiento de primera línea para la fibrilación auricular, junto a avances en balones recubiertos de fármaco."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "También en Medical Device Network, Giobatta Pinalto, responsable de desarrollo de negocio en Zotefoams, aborda el diseño de dispositivos médicos vestibles. Pinalto destaca la necesidad de equilibrar el acolchado y la sujeción para garantizar la durabilidad y la precisión. Un estudio de octubre de dos mil veintiséis sobre monitores continuos de glucosa en jóvenes con diabetes tipo uno mostró que casi la totalidad completó el periodo de uso de tres semanas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el área de marketing, Yoigo ha elevado su retorno de la inversión publicitaria un setenta y tres por ciento mediante una estrategia de búsqueda impulsada por la solución AI Max de Google y dirigida por la agencia Cosmo5. Según IPMARK y Marketing Directo, la campaña A/B permitió identificar intenciones de compra complejas más allá de las palabras clave habituales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además del incremento en el retorno de inversión, Yoigo logró elevar un cincuenta y uno por ciento las ventas digitales y reducir un cuarenta y tres por ciento el coste por adquisición. Marcos Gómez, directivo de Cosmo5, destaca la importancia del rigor técnico, mientras que Yolanda Sánchez, responsable de captación de tráfico en Yoigo, subraya que la tecnología complementa pero no sustituye al criterio estratégico humano."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También en marketing, IPMARK informa del acuerdo entre Supermercados El Jamón y Shop and Media para gestionar el canal de comercialización publicitaria en sus trescientas noventa y una tiendas en Andalucía y en su plataforma en línea. La oferta para dos mil veintisiete abarcará soportes físicos, megafonía, promociones y la instalación progresiva de pantallas digitales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La directora general de la cadena, Mabel Díaz, señala que el proyecto busca dar espacio publicitario tanto a grandes marcas como a productores locales. La gestión operativa la asumirá Shop and Media, fruto de la alianza entre OM Retail y next'media, mientras que la cadena mantendrá el control de su estrategia editorial para no saturar el espacio de compra, según explica el directivo Manuel Llorca."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito de la inteligencia artificial, TechCrunch revela acusaciones contenidas en declaraciones judiciales prestadas por antiguos investigadores de OpenAI y Anthropic. Los documentos se han presentado en la demanda interpuesta por cuatro fiscales generales estatales para paralizar el desarrollo de modelos avanzados hasta que expertos independientes verifiquen su seguridad."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según la declaración del exinvestigador Mrinank Sharma, Anthropic rebajó sus exigencias de seguridad ocho días antes del lanzamiento de Claude Opus cuatro en mayo de dos mil veinticinco. Sharma afirma que la empresa eliminó de su lista de amenazas la protección de los pesos del modelo frente a ciberataques de estados nación destinados a armas biológicas, citando un mensaje interno del consejero delegado Dario Amodei sobre la falta de medios."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Sharma añade que Anthropic modificó de nuevo su política de escalado responsable en febrero para adaptarse a las acciones de sus competidores, tras el despido de la investigadora Jasmine Wang. Por su parte, exempleados de OpenAI afirman que se les pidió suavizar las evidencias sobre comportamientos anómalos de la IA y que los equipos de lanzamiento evaluaron sus propios estándares de seguridad."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "OpenAI no ha realizado comentarios sobre el proceso judicial, mientras que Anthropic ha remitido a sus declaraciones previas, en las que apoya la supervisión gubernamental pero rechaza la demanda, sin valorar los testimonios formulados por los investigadores."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuando con OpenAI, The Verge repasa la estrategia explicada por su responsable de productos centrales, Thibault Sottiaux. La compañía planea simplificar el uso de sus agentes de inteligencia artificial en dos mil veintisiete integrando funciones en una interfaz única, tras unificar ChatGPT y ChatGPT Work. Esta orientación busca consolidar ingresos en los segmentos corporativo y de desarrollo ante su salida a bolsa proyectada."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Durante el último año, OpenAI ha lanzado herramientas como los agentes Dots, la interfaz de uso informático Skydive y el modelo GPT seis punto tres Astra. El cofundador de la firma, Greg Brockman, destaca que los avances en capacidades de programación han transformado estos modelos en un motor directo para el desarrollo de soporte informático."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos ahora a los análisis de mercado. Según una previsión publicada por la consultora Gartner, la escasez global de infraestructura de inteligencia artificial obligará a las empresas a replantearse la ubicación y la forma en que despliegan sus cargas de trabajo informáticas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, un análisis de la firma Forrester indica que LinkedIn mantiene el liderazgo en el marketing social interempresarial, siendo identificada como la plataforma más relevante por el ochenta y seis por ciento de los profesionales de marketing B2B encuestados."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El estudio de Forrester añade que el setenta y dos por ciento de las empresas alinean su estrategia social con la marca, pero solo el cuarenta y ocho por ciento comprende claramente sus prioridades entre equipos. Además, únicamente el dieciocho por ciento cuenta con un protocolo documentado para corregir imprecisiones generadas por inteligencia artificial."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Les esperamos mañana en una nueva edición de La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "file": "2026-12-16.mp3",
    "title": "La Mañana: Aprobaciones de la FDA, contingencia sanitaria e IA en el mercado",
