@@ -1,6 +1,375 @@
 {
  "episodes": [
   {
+   "date": "2026-12-18",
+   "file": "2026-12-18.mp3",
+   "title": "La Mañana: Noticias de tecnología, salud y mercado del 18 de diciembre de 2026",
+   "duration": 740,
+   "bytes": 5918942,
+   "published": "2026-12-18T11:29:53.119391+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "26f5cec939",
+    "4777812243",
+    "12c4a4eb1d",
+    "1331b7290a",
+    "a84a320457",
+    "cdc82afe44",
+    "c87db7c8c8",
+    "687bc979a3",
+    "51ece29d8d",
+    "921dbd4ee8",
+    "d9eaeff9fd"
+   ],
+   "story_items": [
+    {
+     "id": "26f5cec939",
+     "relevance": 48,
+     "title": "Zeiss Group Reports Revenue Growth for 2025/26, Keeps Focus on Long-Term Competitiveness",
+     "url": "http://www.visionmonday.com/eyecare/article/zeiss-group-reports-revenue-growth-for-2025-26-keeps-focus-on-long-term-competitiveness/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-18T05:27:00+00:00",
+     "summary": "OBERKOCHEN, Germany—The Zeiss Group yesterday reported fiscal year 2025/26 revenue of €13.067 billion, compared €11.896 billion in the prior year, marking a 10 percent increase despite enduring what the company called a challenging market environment. Earnings before interest and taxes (EBIT) reached €2.076 billion for fiscal year 2025/26, representing a 34 percent increase from the previous year's €1.552 billion.…",
+     "image": null,
+     "topics": [
+      "optica",
+      "negocios"
+     ],
+     "score": 6.337,
+     "also": []
+    },
+    {
+     "id": "4777812243",
+     "relevance": 91,
+     "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+     "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-17T11:45:00+00:00",
+     "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
+     "image": "https://www.statnews.com/wp-content/uploads/2024/03/AdobeStock_421143532_Editorial_Use_Only-1024x576.jpeg",
+     "topics": [
+      "salud",
+      "pharma"
+     ],
+     "score": 12.053,
+     "also": [
+      {
+       "source_id": "reuters",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
+       "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise"
+      }
+     ]
+    },
+    {
+     "id": "12c4a4eb1d",
+     "relevance": 75,
+     "title": "La sostenibilidad de la industria farmacéutica empieza en su cadena de suministro",
+     "url": "https://elglobalfarma.com/industria/rsc-mas/sostenibilidad-industria-farmaceutica-empieza-cadena-suministro/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-18T11:14:22+00:00",
+     "summary": "ROVI refuerza la evaluación de sus proveedores con criterios ambientales, sociales y éticos, un ámbito cada vez más relevante para que las compañías farmacéuticas extiendan sus compromisos de sostenibilidad The post La sostenibilidad de la industria farmacéutica empieza en su cadena de suministro appeared first on El Globalfarma .",
+     "image": null,
+     "topics": [
+      "pharma"
+     ],
+     "score": 9.955,
+     "also": []
+    },
+    {
+     "id": "1331b7290a",
+     "relevance": 67,
+     "title": "Medtronic steps into IVL space with $80m Spectrumedics investment",
+     "url": "https://www.medicaldevice-network.com/news/medtronic-steps-into-ivl-space-with-80m-spectrumedics-investment/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-17T15:21:39+00:00",
+     "summary": "Under the strategic agreement, Medtronic will have the option to acquire Spectrumedics in future pending certain conditions being met. The post Medtronic steps into IVL space with $80m Spectrumedics investment appeared first on Medical Device Network .",
+     "image": "https://imgproxy.divecdn.com/i8A5VqMEYsHuXAjTLjF66dOSUaYqdgaHljwPz_Sz7zk/g:nowe:0:29/c:1000:564/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NZWR0cm9uaWMuNC4yNi4yNC43XzEwMDAuanBn.webp",
+     "topics": [
+      "medtech"
+     ],
+     "score": 8.967,
+     "also": [
+      {
+       "source_id": "medtechdive",
+       "source": "MedTech Dive",
+       "url": "https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/",
+       "title": "Medtronic invests in IVL firm Spectrumedics"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "Medical Device Network",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZklGMHB2N0ZrWEx4eGJBSVh6Q2RyVkJ1d0ZvN0ZQQ0J4TlNJQ0h4VkpOMV9VSy0tQVdUcEZnTnAzTGFWWF9Xa09mdXZKVTlyTVFzek5fMmZmSVpoT2ltQzRGVXdES0QtOE16MElrR2Q2SUZrZTZGUlNUdlN1akwzdjBYQmxIWDhvdnRsSk1jX0V0UDZLbWh0VmszVHJTSGE0RGdDQ2xFR0dEQlFK?oc=5",
+       "title": "Medtronic steps into IVL space with $80m Spectrumedics investment"
+      }
+     ]
+    },
+    {
+     "id": "a84a320457",
+     "relevance": 80,
+     "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+     "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-18T09:30:00+00:00",
+     "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
+     "image": "https://www.statnews.com/wp-content/uploads/2026/12/STAT-10-Dec-Draft-1-1024x576.jpg",
+     "topics": [
+      "salud",
+      "marketing"
+     ],
+     "score": 10.686,
+     "also": []
+    },
+    {
+     "id": "cdc82afe44",
+     "relevance": 78,
+     "title": "Meggane Grand (CA Sports Part of Havas): «El reto no es estar en el deporte, sino convertir esa inversión en resultados»",
+     "url": "https://ipmark.com/meggane-grand-ca-sports-havas-patrocinio-deportivo/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-18T10:09:07+00:00",
+     "summary": "Meggane Grand, 'strategy director' en CA Sports part of Havas. La entrada Meggane Grand (CA Sports Part of Havas): «El reto no es estar en el deporte, sino convertir esa inversión en resultados» se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "negocios",
+      "marketing"
+     ],
+     "score": 10.438,
+     "also": []
+    },
+    {
+     "id": "c87db7c8c8",
+     "relevance": 100,
+     "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+     "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+     "source": "STAT",
+     "source_id": "statnews",
+     "published": "2026-12-18T09:30:00+00:00",
+     "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
+     "image": "https://www.statnews.com/wp-content/uploads/2026/12/PXL_20261210_011300479-1024x576.jpg",
+     "topics": [
+      "ia",
+      "salud"
+     ],
+     "score": 13.298,
+     "also": []
+    },
+    {
+     "id": "687bc979a3",
+     "relevance": 80,
+     "title": "The shocking methane math of the data center boom",
+     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+     "source": "MIT Technology Review",
+     "source_id": "mittr",
+     "published": "2026-12-18T10:00:00+00:00",
+     "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 10.684,
+     "also": []
+    },
+    {
+     "id": "51ece29d8d",
+     "relevance": 63,
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "source": "The Verge",
+     "source_id": "theverge",
+     "published": "2026-12-18T02:01:55+00:00",
+     "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 8.417,
+     "also": []
+    },
+    {
+     "id": "921dbd4ee8",
+     "relevance": 45,
+     "title": "AI Gives Japan A Path To Legacy Modernization And Manufacturing Reinvention",
+     "url": "https://www.forrester.com/blogs/ai-gives-japan-a-path-to-legacy-modernization-and-manufacturing-reinvention/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-18T04:58:48+00:00",
+     "summary": "AI is making long-deferred modernization more achievable for Japanese enterprises. That was one of my key takeaways from a week of meetings with technology companies in Japan, including Infosys’s Enterprise AI World Tour in Tokyo, which I attended at the company’s invitation. A year ago, I wrote about Japan’s second digital awakening and argued that […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 6.035,
+     "also": []
+    },
+    {
+     "id": "d9eaeff9fd",
+     "relevance": 10,
+     "title": "Euromonitor’s Monthly Roundup: December 2026",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmhIVFVYdzFFU3ZCSElFbWY1ZE9wTmJ3bWpHUXdpeHdTejdCdjM2TEtpUnJQMWY0dnhHcm1ZNDZKZ3ZwbWJEVjJjRHJzT2VDa3dlTkJfYjd6Q3NrRjdxYklqRVJWYXZHLVoxX1N0alV1dDNfREVOSGZsaElEOVhOZVp3T0E?oc=5",
+     "source": "Euromonitor",
+     "source_id": "euromonitor",
+     "published": "2026-12-17T18:23:44+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 1.389,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Global, Euromonitor, Forrester, IPMARK, MIT Technology Review, Medical Device Network, STAT, The Verge, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es viernes, 18 de diciembre de 2026."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos con los resultados financieros del grupo Zeiss correspondientes al ejercicio fiscal 2025/2026, recogidos por el medio Vision Monday. La compañía alemana facturó 13.067 millones de euros, lo que supone un crecimiento del 10 por ciento frente a los 11.896 millones del ejercicio previo. Su beneficio antes de intereses e impuestos se situó en 2.076 millones de euros, un 34 por ciento más que el año anterior, impulsado por ingresos extraordinarios y el área de semiconductores."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Ese negocio de tecnología para semiconductores creció un 22 por ciento. En cambio, los segmentos dirigidos directamente al mercado tuvieron un comportamiento dispar: mercados de consumo subió un 4 por ciento, calidad industrial e investigación avanzó un 2 por ciento y tecnología médica cayó un 1 por ciento. Su consejero delegado, Andreas Pecher, y el director financiero, Stefan Müller, señalaron que la alta dependencia de los semiconductores supone un riesgo estructural."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Para corregirlo, Zeiss anunció que simplificará y optimizará su estructura organizativa entre divisiones, administración central y filiales por países, buscando ganar eficiencia. La empresa destinó 1.718 millones de euros a investigación y desarrollo, lo que equivale al 13 por ciento de sus ingresos, una cifra que sitúan por encima de la media de la industria óptica y tecnológica."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la industria farmacéutica. Según publica STAT, en una información recogida también por Reuters, Merck y Moderna han comunicado los primeros indicios de eficacia de su vacuna contra el cáncer basada en ARN mensajero en pacientes con cáncer de vejiga. Se trata del tratamiento intismeran autogene, que a principios de este año ya había presentado resultados positivos en fase tres contra el melanoma."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En un ensayo con 210 pacientes diagnosticados con cáncer urotelial con invasión muscular de alto riesgo, los participantes fueron asignados de forma aleatoria para recibir intismeran combinado con la inmunoterapia Keytruda, o bien Keytruda en monoterapia. La combinación superó los resultados de Keytruda administrado en solitario. Marjorie Green, vicepresidenta sénior y responsable de desarrollo clínico oncológico en Merck, destacó a STAT que este avance respalda la aplicación de esta tecnología más allá de un único tumor."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Ambas compañías señalaron que intismeran cumplió los criterios fijados para expandir su programa clínico, aunque por el momento no ofrecieron más detalles concretos sobre los datos numéricos de la investigación."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En España, el periódico El Global informa sobre la gestión de la cadena de suministro en Laboratorios Farmacéuticos ROVI. La compañía ha reforzado el seguimiento de sus proveedores incorporando criterios ambientales, sociales y de buen gobierno mediante la plataforma EcoVadis, que utiliza desde el año 2020. Esta herramienta evalúa a las empresas colaboradoras en cuatro áreas: medioambiente, derechos humanos y prácticas laborales, ética y compras sostenibles."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Durante el ejercicio 2025, ROVI evaluó al 41,27 por ciento de sus proveedores con este sistema, superando el 30,27 por ciento registrado el año anterior. Según su Estado de Información No Financiera Consolidado de 2025, ninguno de los evaluados fue clasificado como de alto riesgo. Además, el protocolo establece que a los proveedores con una calificación inferior a 25 puntos sobre 100 se les aplica un plan de acción con seguimiento continuo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El informe añade un dato de contexto sobre la cadena de valor: el 97,41 por ciento de los proveedores de ROVI se encuentran ubicados en Europa, un territorio regido por un marco normativo consolidado en derechos laborales y humanos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el ámbito del equipamiento médico, Medtronic ha entrado en el segmento de la litotricia intravascular tras acordar una inversión de hasta 80 millones de dólares en Spectrumedics, según publica Medical Device Network, noticia difundida también por MedTech Dive. Medtronic asumirá la distribución internacional del sistema coronario de esta empresa con sede en Singapur y se reserva una opción de compra sujeta a determinados hitos predefinidos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El dispositivo de Spectrumedics, denominado Sonico-CX, utiliza ondas de presión acústica para tratar lesiones coronarias calcificadas. Obtuvo el marcado CE europeo en enero de 2026 y cuenta con autorizaciones en Latinoamérica y Asia-Pacífico, aunque en Estados Unidos sigue clasificado como dispositivo en investigación pendiente de la aprobación de la FDA. El acuerdo también abarca su cartera en desarrollo para enfermedad arterial periférica."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Con esta operación, Medtronic busca competir directamente con otras grandes firmas en litotricia intravascular. Stryker entró en este mercado en abril de 2026 al adquirir AVS por hasta 835 millones de dólares, logrando la autorización de la FDA el 10 de diciembre para lesiones periféricas. Además, compiten Shockwave Medical, filial de Johnson and Johnson, y Boston Scientific, que recibió el visto bueno de la FDA para su sistema Seismiq 4CE este mismo mes de diciembre."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En marketing y comunicación pública, la revista STAT analiza cómo una investigación académica legítima fue manipulada en redes sociales para difundir que los protectores solares causan cáncer. La polémica surgió a partir de un estudio revisado por pares de la Universidad McGill de Montreal, publicado en 2023 en la revista Cancer Epidemiology, Biomarkers and Prevention por el investigador Ivan Litvinov. El artículo original detectaba una correlación estadística entre un mayor uso de crema solar y tasas más elevadas de cáncer cutáneo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La difusión comenzó el 9 de junio, cuando una cuenta anónima en la red social X citó un comunicado universitario y acusó a la Administración de Alimentos y Medicamentos de Estados Unidos de retirar la defensa natural del cuerpo. Esa misma tarde, Nicolas Hulscher, epidemiólogo vinculado a la Fundación McCullough, amplificó el mensaje afirmando que el estudio demostraba que el protector solar causaba cáncer. Hulscher difundió esta tesis a sus 325.000 seguidores en X y 141.000 suscriptores en Substack."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Investigadores de desinformación sanitaria como Timothy Caulfield, de la Universidad de Alberta, explican a STAT que los creadores de contenido aprovechan los matices de la ciencia para generar confusión. STAT destaca que la investigación de McGill no pretendía cuestionar la eficacia del fotoprotector, y advierte de cómo la comunicación institucional de universidades y científicos puede facilitar involuntariamente la manipulación interesada en plataformas digitales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector del patrocinio y la publicidad, la revista IPMARK publica una entrevista con Meggane Grand, directora de estrategia de CA Sports, la división de marketing deportivo del grupo Havas. Grand defiende que el deporte ha dejado de ser una simple plataforma de visibilidad publicitaria para convertirse en un instrumento orientado a objetivos de negocio, recuerdo de marca y segmentación de audiencias cualificadas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En su análisis, Grand subraya que la estrategia de una marca debe preceder a la oportunidad comercial de patrocinio. Muchas compañías cometen el error de evaluar propuestas sobrevenidas sin haber definido antes su papel dentro del negocio. Según Grand, es necesario analizar el mercado, la evolución de los públicos, los movimientos de la competencia y las alternativas existentes para decidir si conviene asociarse a una competición, a un deportista individual o a creadores de contenido."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el terreno de la inteligencia artificial, STAT informa sobre los límites actuales de los agentes de software en la investigación científica. Durante la conferencia internacional sobre aprendizaje automático celebrada en Sídney, la investigadora Natasha Latysheva, científica de Google DeepMind especializada en genómica, presentó ante el público un supuesto descubrimiento en genética que relacionaba el gen OR6A2 con la enfermedad de Alzheimer, una afirmación que provocó risas entre los asistentes antes de mostrar su diapositiva."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La publicación de STAT detalla que distintos experimentos evidencian que los agentes de inteligencia artificial carecen en la actualidad de la capacidad necesaria para razonar sobre problemas científicos complejos. Pese a las expectativas en torno a su aplicación directa en el sector biomédico, los modelos no disponen de mecanismos fiables de razonamiento científico autónomo según las evaluaciones presentadas en este foro técnico."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Sobre la infraestructura técnica que alimenta la inteligencia artificial, MIT Technology Review alerta sobre el impacto de las emisiones de metano generadas por los centros de datos. Empresas como Anthropic, Google, Meta y OpenAI proyectan abastecer sus instalaciones mediante motores de combustión interna alternativos o de pistón, debido a la imposibilidad de conectarse con rapidez a la red eléctrica o adquirir turbinas convencionales de gas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según datos de octubre de la firma Cleanview, estos motores emiten cantidades significativas de metano no quemado debido al fenómeno conocido como escape de metano, donde el combustible queda atrapado fuera de la llama o se fuga entre válvulas. El climatólogo Zeke Hausfather calcula que los centros que utilicen esta tecnología pueden generar un 70 por ciento más de gases de efecto invernadero por megavatio hora que las instalaciones conectadas a la red eléctrica promedio estadounidense."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Hausfather advierte de que, si todos los proyectos en marcha operan a plena capacidad, generarán cientos de millones de toneladas de contaminación adicional al año. El mayor proyecto planificado fuera de la red corresponde a la británica Nscale en Virginia Occidental, con hasta ocho gigavatios de potencia para dar soporte a Anthropic, con quien cerró un acuerdo de 45.000 millones de dólares. Nscale prevé emplear más de 850 motores de Caterpillar, aunque ha frenado temporalmente las obras para cerrar su financiación."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Siguiendo con la energía para la computación, The Verge informa sobre la disputa regulatoria en Luisiana por el centro de datos de Meta en Richland Parish. La Comisión de Servicios Públicos del estado aprobó el miércoles la construcción de siete nuevas centrales eléctricas de gas por parte de la empresa eléctrica local Entergy. Se trata del primer examen a la ley federal aprobada este mes por Donald Trump para regular las autorizaciones energéticas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esa norma, conocida como Ley Bipartidista de Empleo y Asequibilidad Estadounidense o BAAJA, exige que los costes de las infraestructuras creadas para centros de datos no recaigan en las tarifas residenciales. La organización ecologista Sierra Club y el comisario Davante Lewis votaron en contra y sostienen que el plan es ilegal. En cambio, los comisarios favorables y el portavoz de Meta, Francis Brennan, defienden que el acuerdo a 20 años cubre todos los gastos de infraestructura."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según Entergy, el pacto generará 4.000 millones de dólares en beneficios netos para los usuarios, lo que podría reducir las facturas en unos 100 dólares anuales por cliente, e incluye un fondo de tres millones de dólares al año aportado por Meta para ayudar a pagar el recibo eléctrico de familias vulnerables."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos al análisis de mercados tecnológicos. Según un análisis publicado por la consultora Forrester tras participar en Tokio en el evento Enterprise AI World Tour de Infosys, la inteligencia artificial abre una vía para que las empresas japonesas modernicen sus sistemas heredados y renueven su industria manufacturera. Japón arrastra una severa escasez de talento informático para actualizar infraestructuras corporativas críticas cuyos programadores originales ya se han retirado."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Forrester divide el mercado de servicios de inteligencia artificial corporativa en cuatro segmentos: trabajo, ingeniería, ciberseguridad y negocio. La consultora destaca que la inteligencia artificial para ingeniería permite reconstruir reglas de negocio y dependencias a partir de código antiguo. Citan datos del Ministerio de Economía, Comercio e Industria de Japón, que reflejan que el 74 por ciento de los profesionales tecnológicos del país trabajan en consultoras o empresas de servicios, frente al 35 por ciento en Estados Unidos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por este motivo, el análisis de Forrester concluye que las corporaciones niponas dependen extraordinariamente de proveedores externos de tecnología para acometer su transición técnica sin comprometer la continuidad de sus operaciones operativas básicas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Cerramos este repaso con la consultora Euromonitor, que acaba de publicar su resumen mensual de tendencias y consumo correspondiente a diciembre de 2026."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esto ha sido todo por hoy en La Mañana, gracias por escucharnos."
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "file": "2026-12-17.mp3",
    "title": "La Mañana: Actualidad empresarial, médica y tecnológica del 17 de diciembre",
