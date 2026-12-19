@@ -1,6 +1,348 @@
 {
  "episodes": [
   {
+   "date": "2026-12-19",
+   "file": "2026-12-19.mp3",
+   "title": "La Mañana (19/12/2026): Anthropic lanza Claude Conjectures y el MIR e IA",
+   "duration": 532,
+   "bytes": 4259479,
+   "published": "2026-12-19T10:55:06.199591+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "684cf12682",
+    "2f91acd0de",
+    "a9576928e9",
+    "13efd73668",
+    "680036c481",
+    "aa0f9257f6",
+    "1cd4dcffd5",
+    "3b736d11ac",
+    "0f84f919db",
+    "1dcfd951dc",
+    "2ca3efb03f"
+   ],
+   "story_items": [
+    {
+     "id": "684cf12682",
+     "relevance": 26,
+     "title": "Bausch + Lomb Shares Organizational Updates, Reaffirms 2026 Guidance",
+     "url": "http://www.visionmonday.com/eyecare/article/bausch-lomb-shares-organizational-updates-reaffirms-2026-guidance/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-18T05:21:00+00:00",
+     "summary": "VAUGHAN, Ontario— Bausch + Lomb Corporation (NYSE/TSX: BLCO) has announced organizational changes it says are designed to simplify its structure, strengthen alignment across businesses and functions, and support more agile decision-making.",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 3.583,
+     "also": []
+    },
+    {
+     "id": "2f91acd0de",
+     "relevance": 53,
+     "title": "Rob Davis (MSD) será el nuevo presidente de la IFPMA a partir de febrero de 2027",
+     "url": "https://elglobalfarma.com/industria/rob-davis-msd-presidente-ifpma-febrero-2027/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-18T08:45:13+00:00",
+     "summary": "Tras conocerse su nombramiento, Davis ha defendido el papel de la industria farmacéutica como socio de los gobiernos The post Rob Davis (MSD) será el nuevo presidente de la IFPMA a partir de febrero de 2027 appeared first on El Globalfarma .",
+     "image": "https://diariofarma.com/wp-content/uploads/2026/12/RobDavis_1x1-1.webp",
+     "topics": [
+      "pharma"
+     ],
+     "score": 7.409,
+     "also": [
+      {
+       "source_id": "diariofarma",
+       "source": "Diariofarma",
+       "url": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027",
+       "title": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027"
+      }
+     ]
+    },
+    {
+     "id": "a9576928e9",
+     "relevance": 50,
+     "title": "GE HealthCare and Tufts Medical form Care Alliance pact",
+     "url": "https://www.medicaldevice-network.com/news/ge-healthcare-and-tufts-medical-form-care-alliance-pact/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-18T10:53:51+00:00",
+     "summary": "The strategic partnership will initially focus on standardising imaging technologies across Tufts' health system. The post GE HealthCare and Tufts Medical form Care Alliance pact appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech",
+      "salud"
+     ],
+     "score": 6.971,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "Medical Device Network",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSndlNldKRi0tbjBjVHdnRkxydWNuQTEybXk5Ni1FbTNVeFBudm5mTXh3b3BTcWpOdVU0QWNkNVRuejB2eG12Mlp0aDdxUjRwMDBTMy02YlhCZFBmNUM0TThPWnlKNkZUMzQ5VjVPZzdFWnhXd3pBRWl6RGtpRC1NRTVhVThfcG1oN1BBclN2b0h6NzJqOU5YQ1Q5cndETVFu?oc=5",
+       "title": "GE HealthCare and Tufts Medical form Care Alliance pact"
+      }
+     ]
+    },
+    {
+     "id": "13efd73668",
+     "relevance": 56,
+     "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department",
+     "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+     "source": "Adweek",
+     "source_id": "adweek",
+     "published": "2026-12-18T12:00:11+00:00",
+     "summary": "OpenAI is pitching ChatGPT as the place where campaigns get planned, launching a marketing product that ties into dozens of tools marketers already use.",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 7.784,
+     "also": []
+    },
+    {
+     "id": "680036c481",
+     "relevance": 45,
+     "title": "Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/scroll-experiencia-real-tendencias-marcaran-campanas-marketing-2027",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-19T06:30:00+00:00",
+     "summary": "La escucha activa de las comunidades digitales, la participación de los creadores desde las primeras fases creativas y la conexión entre redes sociales y experiencias presenciales marcarán la evolución. La entrada Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027 se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 6.252,
+     "also": []
+    },
+    {
+     "id": "aa0f9257f6",
+     "relevance": 37,
+     "title": "Melissa Hobley deja Tinder tras cuatro años como CMO global",
+     "url": "https://ipmark.com/melissa-hobley-abandona-tinder-cuatro-anos-cmo-global/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-18T13:08:00+00:00",
+     "summary": "La directiva cierra una etapa marcada por la renovación de la marca, el acercamiento a la generación Z y la recuperación del crecimiento de usuarios. La entrada Melissa Hobley deja Tinder tras cuatro años como CMO global se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 5.198,
+     "also": []
+    },
+    {
+     "id": "1cd4dcffd5",
+     "relevance": 37,
+     "title": "Ac2ality llega a la publicidad exterior: las «5 cosas de hoy» en más de 2.000 pantallas digitales",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/ac2ality-llega-publicidad-exterior-5-cosas-hoy-2-000-pantallas-digitales",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-18T12:52:23+00:00",
+     "summary": "El medio informativo se alía con Amvia para trasladar sus contenidos de actualidad, cultura, ciencia y entretenimiento de las redes sociales al entorno urbano. La entrada Ac2ality llega a la publicidad exterior: las «5 cosas de hoy» en más de 2.000 pantallas digitales se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 5.181,
+     "also": []
+    },
+    {
+     "id": "3b736d11ac",
+     "relevance": 100,
+     "title": "Anthropic lanza Claude Conjectures: ¿puede la IA acelerar la validación de hipótesis en biología?",
+     "url": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261219/anthropic-lanza-claude-conjectures-puede-la-ia-acelerar-validacion-de-hipotesis-en-biologia/368887_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-19T09:10:13+00:00",
+     "summary": "La compañía tecnológica anuncia un programa con el que quiere revolucionar cómo se generan, financian y confirman las hipótesis científicas. Financiará con hasta 100 millones de dólares investigaciones dentro de un catálogo cerrado de ocho capítulos, definido por la tecnológica. Los participantes elegidos deberán emplear su modelo y comunicar resultados en 6 meses para optar a más financiación. Y además: Nature: la…",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161825.jpg?p=w:1706/h:960&h=PY_nDe4P",
+     "topics": [
+      "ia",
+      "negocios",
+      "salud"
+     ],
+     "score": 13.909,
+     "also": []
+    },
+    {
+     "id": "0f84f919db",
+     "relevance": 77,
+     "title": "ChatGPT acierta 199 de 200 preguntas en el MIR: \"Es un grave error concluir que la IA puede ser un médico\"",
+     "url": "https://www.redaccionmedica.com/formacion/estudiantes/20261219/chatgpt-acierta-de-preguntas-en-el-mir-es-un-grave-error-concluir-que-la-ia-puede-ser-medico/368338_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-19T04:01:00+00:00",
+     "summary": "El modelo de OpenAI superó a profesores y aspirantes, pero \"aprobar un test no equivale a tener competencia clínica\" Otros aspectos como la presión, el tiempo y el cansancio son otros factores a tener en cuenta Y además: Sanidad admite que pilló a un médico con gafas de IA en el examen MIR 2026",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161560.png?p=w:1706/h:960&h=LOOPxWOD",
+     "topics": [
+      "ia",
+      "salud"
+     ],
+     "score": 10.741,
+     "also": []
+    },
+    {
+     "id": "1dcfd951dc",
+     "relevance": 35,
+     "title": "AI Is Destroying Your Budget — Now What?",
+     "url": "https://www.forrester.com/blogs/ai-is-destroying-your-budget-now-what/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-18T16:30:34+00:00",
+     "summary": "AI spending is becoming harder to track, justify, and control as costs spread across licenses, applications, and custom solutions. Discover how a structured approach to cost management can help organizations improve visibility, accountability, and business value.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 4.833,
+     "also": []
+    },
+    {
+     "id": "2ca3efb03f",
+     "relevance": 13,
+     "title": "Voice of the Customer Publication Calendar",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ2RIWkhDLVNETzAxLUFtMG9GX0F1Y202UGEzQ1djbDZlWl9xX3NtTVdXVm1Fb2V0emo2TGoxRWNWb1JnUU5ONEF4eGFScGFZR1RVU3ZjYlN6TUZPTENFbDVhTXJ3N09lSS1pNTk1ZDMzeWVCalVjOGtYOXlGWmItRTFZZ1dreTc1cTZOZ1lmYU9OR01jcVRDR29NVU1RcVRmMDBv?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-16T13:46:42+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 1.839,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Adweek, El Global, Forrester, Gartner, IPMARK, Marketing Directo, Medical Device Network, Redacción Médica, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es sábado 19 de diciembre de 2026 y comenzamos con la actualidad económica y tecnológica de la jornada."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Empezamos en el sector de la óptica y la optometría. Según informa Vision Monday, Bausch + Lomb ha anunciado cambios organizativos orientados a simplificar su estructura y acelerar la toma de decisiones. Estos cambios conllevan la salida de varios directivos, entre ellos Bob Bailey, director jurídico; Yehia Hashad, director médico y de investigación y desarrollo; y Andrew Stewart, presidente de farmacéutica global y consumo internacional."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Al mismo tiempo, la empresa ha reafirmado sus previsiones para 2026, con ingresos proyectados entre 5.450 y 5.550 millones de dólares y un EBITDA ajustado de hasta 1.140 millones. Thomas Appio, presidente e interino de Bausch + Lomb y primer ejecutivo de Bausch Health, asume la gestión tras el rechazo de la junta de Vanda Pharmaceuticals a la oferta de adquisición planteada por Bausch Health."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la industria farmacéutica. Según informan El Global y Diariofarma, la Federación Internacional de Fabricantes y Asociaciones Farmacéuticas, la IFPMA, ha nombrado a Rob Davis como su próximo presidente a partir del 17 de febrero de 2027. Davis, que actualmente es presidente y consejero delegado de MSD, encabezará la organización durante el mandato 2027-2028 y presidirá también el Biopharmaceutical CEO Roundtable."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La nueva directiva contará con Shashank Deshpande, de Boehringer Ingelheim, y Osamu Okuda, de Chugai Pharmaceutical, como vicepresidentes. Davis sustituirá a Thomas Schinecker, consejero delegado de Roche Group. El nuevo equipo apoyará marcos políticos para impulsar la innovación farmacéutica y el acceso a tratamientos, reforzando la colaboración de la industria con los gobiernos en salud, desarrollo económico y seguridad sanitaria."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En tecnología médica, Medical Device Network detalla la alianza estratégica de diez años entre GE HealthCare y Tufts Medicine, denominada Care Alliance. Esta iniciativa busca estandarizar la tecnología de imagen médica en todo el sistema sanitario de Tufts, abarcando áreas como tomografía computarizada, resonancia magnética, ecografía, rayos X, imagen intervencionista y cardiología diagnóstica."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La implantación arrancará en los tres primeros años en radiología, cardiología y neurología, e incluirá herramientas digitales como ViewPoint para ecografías y MUSE para electrocardiogramas. Erika Werner, directiva de Tufts Medicine, señala que la estandarización mejorará los flujos clínicos. GE HealthCare suma así una nueva alianza tras las firmadas con el Centro Médico de la Universidad de Rochester, UCSF Health y Catholic Health."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de marketing y publicidad, Adweek publica el lanzamiento de ChatGPT for Marketing por parte de OpenAI. Esta herramienta permite a los equipos subir guías de marca, plantillas y trabajos previos para crear un perfil unificado. El sistema conecta con cerca de 50 aplicaciones de investigación, diseño y correo electrónico, integrando plataformas como Adobe, Canva, HubSpot, Salesforce, Mailchimp o Runway."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "OpenAI posiciona este producto como un centro integral de planificación de campañas y no solo como una herramienta de redacción, compitiendo potencialmente con plataformas de tecnología publicitaria y agencias. Por ejemplo, la firma Taboola redujo el tiempo de creación de campañas de dos horas a menos de diez minutos usando su complemento. En cuentas Plus y Pro, OpenAI podría utilizar datos integrados para entrenar sus modelos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos en marketing. Según recoge Marketing Directo a partir de previsiones de la agencia mexicana The Campaign Co., en 2027 la audiencia pasará a tener un rol activo en las campañas. Las conversaciones espontáneas en plataformas como TikTok funcionarán como punto de partida para detectar intereses y necesidades de los consumidores antes de iniciar la producción creativa."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El análisis señala tres grandes tendencias: usar las opiniones en redes sociales como herramienta de análisis previo, incorporar a los creadores de contenido desde las fases iniciales de diseño de la campaña para aprovechar su conocimiento de las comunidades, y priorizar la creación de experiencias reales y participativas frente al consumo pasivo de contenidos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito publicitario, IPMARK informa de que Melissa Hobley deja la dirección global de marketing de Tinder tras más de cuatro años en el cargo. Hobley se incorporó en agosto de 2022 y durante su gestión impulsó la primera renovación de marca de Tinder en una década, recuperando el crecimiento interanual de usuarios activos diarios y registrando seis trimestres consecutivos de mejoras en usuarios mensuales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Antes de su etapa en Tinder, Hobley ejerció como directora global de marketing de OkCupid entre 2017 y 2022. Por el momento, la directiva no ha desvelado su próximo destino profesional y Match Group tampoco ha anunciado quién asumirá la dirección global de marketing de la aplicación tras su salida."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En medios y publicidad, Marketing Directo señala que la plataforma informativa Ac2ality ha alcanzado un acuerdo con Amvia para emitir sus contenidos en más de 2.000 pantallas digitales de publicidad exterior distribuidas por España. El acuerdo llevará el formato visual Las cinco cosas de hoy al entorno urbano mediante piezas breves sobre actualidad, cultura, ciencia y deportes."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Ac2ality, que cuenta con más de siete millones de seguidores en redes sociales, traslada así su modelo de información rápida al espacio público. Pedro Fernández, director de marketing de Amvia, destaca que enriquecer las pantallas con información relevante busca incrementar la atención ciudadana y generar nuevas oportunidades de conexión para las marcas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la noticia más destacada del día en inteligencia artificial. Según publican Redacción Médica, The Verge y Reuters, Anthropic ha lanzado el proyecto Claude Conjectures para probar si su modelo puede acelerar la validación experimental en biología. Tras revisar bases de datos públicas, los agentes de inteligencia artificial generaron una lista de propuestas que fueron filtradas por científicos humanos hasta seleccionar 270 hipótesis concretas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "De esas 270 hipótesis, el laboratorio interno de Anthropic encontró una confirmación bioquímica preliminar en cuatro casos. Sin embargo, la propia compañía aclara que estos cuatro resultados no permiten calcular una tasa general de acierto, puesto que la inmensa mayoría de las conjeturas formuladas no llegaron a ser analizadas en el laboratorio."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El estudio de Anthropic tampoco especifica si las hipótesis eran inéditas o si redescubrían hallazgos científicos ya conocidos, ni detalla el ahorro de tiempo y dinero frente a los métodos de investigación tradicionales. El éxito real del proyecto dependerá de si laboratorios independientes logran confirmar de forma externa estas hipótesis."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La publicación se enmarca en la promesa expresada por Dario Amodei, director de Anthropic, quien afirmó que la inteligencia artificial podría curar el cáncer en diez años. Sin embargo, la comunidad científica recuerda que, como ha analizado la revista Nature, los modelos actuales encuentran patrones, pero se necesita un investigador humano para elegir la prueba adecuada y validar el resultado."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También en sanidad e inteligencia artificial, según informa Redacción Médica, un estudio publicado en la Revista Española de Educación Médica ha evaluado la eficacia de varios chatbots en el examen MIR de 2026. El modelo GPT-5.2 de OpenAI logró responder correctamente a 199 de las 200 preguntas de la prueba, alcanzando un 99,5 por ciento de aciertos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El análisis comparó los resultados de varios modelos con los exámenes corregidos por 51 profesores de la academia AMIR y por aspirantes reales. Gemini 3 Flash obtuvo un 99 por ciento de aciertos, superando el 97 por ciento del equipo docente y el 65,7 por ciento de los opositores humanos. En un estudio previo sobre las pruebas EIR, PIR y FIR, GPT-5.2 acertó 795 de 839 preguntas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "A pesar de estos elevados porcentajes de acierto, los autores del trabajo, Clemente García-Hidalgo y Manuel Carpio Salmerón, advierten de que resolver un examen tipo test no equivale a saber ejercer la medicina. La prueba no mide habilidades fundamentales como la empatía en la comunicación, el trabajo bajo presión o la toma de decisiones clínicas ante casos complejos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el área de análisis de mercado, según un informe de la consultora Forrester elaborado a partir de entrevistas a 48 directores de tecnología, la gestión de costes de inteligencia artificial se ha convertido en un problema prioritario. El análisis examina tres partidas principales: la IA para empleados, la IA embebida en software existente y el desarrollo de IA a medida."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Forrester advierte de que la IA embebida es la más difícil de gestionar por estar oculta en licencias y consumos, mientras que los desarrollos a medida generan costes operativos permanentes. La consultora recomienda asignar licencias según el valor real generado y auditar de forma continua el uso de cada función."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Para terminar, según un análisis de la consultora Gartner sobre su calendario de publicaciones, la firma ha fijado las fechas de lanzamiento de sus informes Voice of the Customer. Estos documentos evaluarán las valoraciones y la experiencia de uso de soluciones tecnológicas por parte de los clientes corporativos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Hasta aquí la información de hoy, les esperamos mañana con una nueva edición de La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "file": "2026-12-18.mp3",
    "title": "La Mañana: Noticias de tecnología, salud y mercado del 18 de diciembre de 2026",
