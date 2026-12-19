@@ -1,11 +1,11 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T10:49:51.754507+00:00",
+ "generated_at": "2026-12-19T11:03:36.376953+00:00",
  "stats": {
-  "fetched": 1889,
-  "fresh": 795,
-  "stories": 730,
-  "selected": 102
+  "fetched": 1879,
+  "fresh": 773,
+  "stories": 711,
+  "selected": 99
  },
  "brief": null,
  "ai_model": null,
@@ -15,20 +15,20 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
+    "2328096687",
     "3b736d11ac",
     "4cf71af6f7",
-    "0f84f919db",
     "1ba46ef9b4",
     "d0fdc9636d",
-    "2f91acd0de",
     "1331b7290a",
     "6aa4700af6",
     "4b088fd048",
     "a84a320457",
     "a9576928e9",
     "cdc82afe44",
-    "12c4a4eb1d",
+    "ebc7921147",
     "908976bf4d",
+    "6b881faa8f",
     "680036c481"
    ]
   },
@@ -37,6 +37,7 @@
    "name": "Inteligencia artificial",
    "short": "IA",
    "items": [
+    "2328096687",
     "3b736d11ac",
     "4cf71af6f7",
     "2d01740fb7",
@@ -46,7 +47,6 @@
     "13efd73668",
     "687bc979a3",
     "2eef5e54d0",
-    "9e24cc8425",
     "9bb84b8c0c",
     "0e05bf1abf",
     "c2bb7938f8",
@@ -59,6 +59,7 @@
    "name": "Tecnología y big tech",
    "short": "Tech",
    "items": [
+    "2328096687",
     "cb404a98b3",
     "0b177ea636",
     "f08c2ed29e",
@@ -69,8 +70,7 @@
     "687bc979a3",
     "cf81f9302b",
     "d891bbd36a",
-    "fc1ca7dc86",
-    "1ed14052e0"
+    "fc1ca7dc86"
    ]
   },
   {
@@ -81,15 +81,15 @@
     "3b736d11ac",
     "cdc82afe44",
     "4b088fd048",
-    "7c5e9424b9",
     "26f5cec939",
     "97ce61aecb",
     "76b4150519",
+    "7c5e9424b9",
+    "cdd18f0b2d",
     "6a0cb817e8",
     "fe2f0ba465",
     "521d684114",
-    "c686986191",
-    "2f3e5b4e2d"
+    "c686986191"
    ]
   },
   {
@@ -102,11 +102,11 @@
     "d6311658d5",
     "3b9b5cee30",
     "15afda3ab1",
+    "00f186e0ee",
     "aa07a14a4f",
     "30341d96d4",
     "a692831244",
-    "772c6d9ef0",
-    "f155722a48"
+    "772c6d9ef0"
    ]
   },
   {
@@ -165,16 +165,16 @@
    "name": "Industria y marketing farmacéutico",
    "short": "Pharma",
    "items": [
-    "12c4a4eb1d",
-    "2f91acd0de",
     "76b4150519",
     "eb8ad93dcc",
     "5d735e5aed",
-    "7db160596e",
-    "a9e02639ef",
+    "12285cdbe2",
     "ef692a8c0e",
     "fb6148d475",
-    "073b64126b"
+    "073b64126b",
+    "09a51bca30",
+    "5867093d25",
+    "687e951e1a"
    ]
   },
   {
@@ -184,14 +184,14 @@
    "items": [
     "1331b7290a",
     "a9576928e9",
-    "b6f9e3c248",
     "4b088fd048",
     "91fb78cb46",
     "e3c66fc6d6",
     "6a0cb817e8",
     "fc1ca7dc86",
     "836e2c76f7",
-    "4fdc286bf7"
+    "4fdc286bf7",
+    "073b64126b"
    ]
   },
   {
@@ -226,6 +226,29 @@
   "8654d2ce38"
  ],
  "items": {
+  "2328096687": {
+   "title": "Dimite uno de los investigadores principales de Google DeepMind y advierte del riesgo de \"un Chernóbil de la IA\"",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-19T10:48:24+00:00",
+   "summary": "Neel Nanda alerta de la extrema competencia en la que han entrado las compañías de IA, que desarrollan la tecnología sin terminar de entenderla Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976772741914.jpg",
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 17.278,
+   "also": [
+    {
+     "source_id": "elconfidencial",
+     "source": "El Confidencial",
+     "url": "https://www.elconfidencial.com/tecnologia/2026-12-19/inteligencia-artificial-google-deepmind-riesgos-chernobil_4488308/",
+     "title": "Un investigador principal de Google DeepMind abandona la compañía y alerta de \"un Chernóbil de la IA\""
+    }
+   ]
+  },
   "3b736d11ac": {
    "title": "Anthropic lanza Claude Conjectures: ¿puede la IA acelerar la validación de hipótesis en biología?",
    "url": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261219/anthropic-lanza-claude-conjectures-puede-la-ia-acelerar-validacion-de-hipotesis-en-biologia/368887_0.html",
@@ -240,7 +263,7 @@
     "negocios",
     "salud"
    ],
-   "score": 13.909,
+   "score": 13.825,
    "also": []
   },
   "4cf71af6f7": {
@@ -255,7 +278,7 @@
    "topics": [
     "ia"
    ],
-   "score": 11.72,
+   "score": 11.657,
    "also": []
   },
   "0f84f919db": {
@@ -271,7 +294,7 @@
     "ia",
     "salud"
    ],
-   "score": 10.741,
+   "score": 10.686,
    "also": []
   },
   "1ba46ef9b4": {
@@ -286,7 +309,7 @@
    "topics": [
     "espana"
    ],
-   "score": 9.212,
+   "score": 9.179,
    "also": [
     {
      "source_id": "eleconomista",
@@ -309,7 +332,7 @@
     "ia",
     "salud"
    ],
-   "score": 8.714,
+   "score": 8.692,
    "also": []
   },
   "d62a01499d": {
@@ -325,7 +348,7 @@
     "ia",
     "economia"
    ],
-   "score": 8.534,
+   "score": 8.5,
    "also": []
   },
   "d0fdc9636d": {
@@ -340,7 +363,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.836,
+   "score": 7.795,
    "also": []
   },
   "2d01740fb7": {
@@ -355,7 +378,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.784,
+   "score": 7.762,
    "also": []
   },
   "13efd73668": {
@@ -371,30 +394,8 @@
     "ia",
     "marketing"
    ],
-   "score": 7.784,
+   "score": 7.762,
    "also": []
-  },
-  "2f91acd0de": {
-   "title": "Rob Davis (MSD) será el nuevo presidente de la IFPMA a partir de febrero de 2027",
-   "url": "https://elglobalfarma.com/industria/rob-davis-msd-presidente-ifpma-febrero-2027/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-18T08:45:13+00:00",
-   "summary": "Tras conocerse su nombramiento, Davis ha defendido el papel de la industria farmacéutica como socio de los gobiernos The post Rob Davis (MSD) será el nuevo presidente de la IFPMA a partir de febrero de 2027 appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/12/RobDavis_1x1-1.webp",
-   "topics": [
-    "pharma"
-   ],
-   "score": 7.409,
-   "also": [
-    {
-     "source_id": "diariofarma",
-     "source": "Diariofarma",
-     "url": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027",
-     "title": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027"
-    }
-   ]
   },
   "1331b7290a": {
    "title": "Medtronic steps into IVL space with $80m Spectrumedics investment",
@@ -408,7 +409,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 7.353,
+   "score": 7.346,
    "also": [
     {
      "source_id": "medtechdive",
@@ -437,7 +438,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.238,
+   "score": 7.2,
    "also": []
   },
   "6aa4700af6": {
@@ -452,7 +453,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.233,
+   "score": 7.192,
    "also": []
   },
   "4b088fd048": {
@@ -469,7 +470,7 @@
     "negocios",
     "salud"
    ],
-   "score": 7.153,
+   "score": 7.129,
    "also": [
     {
      "source_id": "medtech_search",
@@ -492,7 +493,7 @@
     "salud",
     "marketing"
    ],
-   "score": 7.002,
+   "score": 6.985,
    "also": []
   },
   "a9576928e9": {
@@ -508,7 +509,7 @@
     "medtech",
     "salud"
    ],
-   "score": 6.971,
+   "score": 6.953,
    "also": [
     {
      "source_id": "medtech_search",
@@ -531,7 +532,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.947,
+   "score": 6.929,
    "also": []
   },
   "f6dae382e4": {
@@ -546,7 +547,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.814,
+   "score": 6.778,
    "also": []
   },
   "cdc82afe44": {
@@ -562,7 +563,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 6.771,
+   "score": 6.753,
    "also": []
   },
   "9bb84b8c0c": {
@@ -577,7 +578,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.614,
+   "score": 6.587,
    "also": []
   },
   "20aee9f9c5": {
@@ -592,7 +593,7 @@
    "topics": [
     "tech"
    ],
-   "score": 6.602,
+   "score": 6.579,
    "also": [
     {
      "source_id": "elmundo",
@@ -601,6 +602,21 @@
      "title": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios"
     }
    ]
+  },
+  "ebc7921147": {
+   "title": "Enfermería recuerda a los médicos que su autonomía profesional está reconocida por ley y no requiere tutela médica",
+   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261218/enfermeria-recuerda-los-medicos-que-su-autonomia-profesional-esta-reconocida-por-ley-no-requiere-tutela-medica/368854_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-18T12:51:24+00:00",
+   "summary": "Florentino Pérez Raya remarca que la profesión \"no necesita el permiso de la medicina para avanzar\" tras el comunicado de los médicos sobre la Enfermería de Práctica Avanzada. La organización enfermera defiende que la Enfermería de Práctica Avanzada no invade competencias médicas y pide centrar el debate en el beneficio para el paciente. Y además: Los médicos rechazan el marco de Enfermería de Práctica Avanzada y…",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/50524.jpg?p=c:558:314:nowe:39:8/w:1706/h:960&h=8WeXSg5w",
+   "topics": [
+    "salud"
+   ],
+   "score": 6.456,
+   "also": []
   },
   "97ce61aecb": {
    "title": "¿Quién es Daniela Amodei? La hermana del CEO de Anthropic que acaba de convertirse en la mujer más rica de EEUU amasando su propia fortuna",
@@ -615,22 +631,7 @@
     "ia",
     "negocios"
    ],
-   "score": 6.481,
-   "also": []
-  },
-  "ebc7921147": {
-   "title": "Enfermería recuerda a los médicos que su autonomía profesional está reconocida por ley y no requiere tutela médica",
-   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261218/enfermeria-recuerda-los-medicos-que-su-autonomia-profesional-esta-reconocida-por-ley-no-requiere-tutela-medica/368854_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-18T12:51:24+00:00",
-   "summary": "Florentino Pérez Raya remarca que la profesión \"no necesita el permiso de la medicina para avanzar\" tras el comunicado de los médicos sobre la Enfermería de Práctica Avanzada. La organización enfermera defiende que la Enfermería de Práctica Avanzada no invade competencias médicas y pide centrar el debate en el beneficio para el paciente. Y además: Los médicos rechazan el marco de Enfermería de Práctica Avanzada y…",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/50524.jpg?p=c:558:314:nowe:39:8/w:1706/h:960&h=8WeXSg5w",
-   "topics": [
-    "salud"
-   ],
-   "score": 6.475,
+   "score": 6.442,
    "also": []
   },
   "9a374e5f81": {
@@ -645,7 +646,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.473,
+   "score": 6.439,
    "also": []
   },
   "0e05bf1abf": {
@@ -661,7 +662,7 @@
     "ia",
     "salud"
    ],
-   "score": 6.416,
+   "score": 6.395,
    "also": []
   },
   "2eef5e54d0": {
@@ -676,22 +677,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.385,
-   "also": []
-  },
-  "12c4a4eb1d": {
-   "title": "La sostenibilidad de la industria farmacéutica empieza en su cadena de suministro",
-   "url": "https://elglobalfarma.com/industria/rsc-mas/sostenibilidad-industria-farmaceutica-empieza-cadena-suministro/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-18T11:14:22+00:00",
-   "summary": "ROVI refuerza la evaluación de sus proveedores con criterios ambientales, sociales y éticos, un ámbito cada vez más relevante para que las compañías farmacéuticas extiendan sus compromisos de sostenibilidad The post La sostenibilidad de la industria farmacéutica empieza en su cadena de suministro appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 6.348,
+   "score": 6.364,
    "also": []
   },
   "b494060ef0": {
@@ -706,7 +692,7 @@
    "topics": [
     "economia"
    ],
-   "score": 6.331,
+   "score": 6.314,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -728,13 +714,35 @@
    "topics": [
     "optica"
    ],
-   "score": 6.308,
+   "score": 6.304,
    "also": [
     {
      "source_id": "optometrytimes",
      "source": "Optometry Times",
      "url": "https://www.optometrytimes.com/view/eye-care-providers-expanded-access-outside-clinic-2026",
      "title": "How eye care providers expanded access outside the clinic in 2026"
+    }
+   ]
+  },
+  "6b881faa8f": {
+   "title": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+   "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-18T21:53:52+00:00",
+   "summary": "Alfonso Carreto, elegido diputado por Cádiz para la nueva legislatura y ex asesor del partido en Europa, es una de las personas cuya contratación se estudia Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976260551145.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 6.222,
+   "also": [
+    {
+     "source_id": "elpais",
+     "source": "El País",
+     "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
+     "title": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox"
     }
    ]
   },
@@ -750,45 +758,8 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.252,
+   "score": 6.217,
    "also": []
-  },
-  "9e24cc8425": {
-   "title": "Anthropic debates whether AI chatbot might deserve rights",
-   "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-18T05:00:04+00:00",
-   "summary": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 6.251,
-   "also": []
-  },
-  "6b881faa8f": {
-   "title": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
-   "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-18T21:53:52+00:00",
-   "summary": "Alfonso Carreto, elegido diputado por Cádiz para la nueva legislatura y ex asesor del partido en Europa, es una de las personas cuya contratación se estudia Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976260551145.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 6.247,
-   "also": [
-    {
-     "source_id": "elpais",
-     "source": "El País",
-     "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
-     "title": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox"
-    }
-   ]
   },
   "3ff4d2d677": {
    "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
@@ -802,7 +773,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.224,
+   "score": 6.209,
    "also": []
   },
   "c2bb7938f8": {
@@ -817,7 +788,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.108,
+   "score": 6.088,
    "also": []
   },
   "2f76b66fad": {
@@ -832,7 +803,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.017,
+   "score": 5.989,
    "also": []
   },
   "76b4150519": {
@@ -848,7 +819,7 @@
     "pharma",
     "negocios"
    ],
-   "score": 5.85,
+   "score": 5.832,
    "also": []
   },
   "0501faa4f3": {
@@ -863,7 +834,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.825,
+   "score": 5.795,
    "also": []
   },
   "cb404a98b3": {
@@ -879,7 +850,7 @@
     "tech",
     "espana"
    ],
-   "score": 5.799,
+   "score": 5.775,
    "also": []
   },
   "0b177ea636": {
@@ -895,7 +866,7 @@
     "tech",
     "ia"
    ],
-   "score": 5.723,
+   "score": 5.703,
    "also": []
   },
   "dc293877e5": {
@@ -910,30 +881,23 @@
    "topics": [
     "salud"
    ],
-   "score": 5.367,
+   "score": 5.349,
    "also": []
   },
-  "b6f9e3c248": {
-   "title": "New report discusses MedTech landscape and innovation trends in 2027",
-   "url": "https://www.medicaldevice-network.com/sponsored/new-report-discusses-medtech-landscape-and-innovation-trends-in-2027/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-17T10:50:32+00:00",
-   "summary": "The inaugural 2027 Medical Devices Report from GlobalData explores the fast-evolving landscape of medical device innovation, manufacturing, and product launches. The post New report discusses MedTech landscape and innovation trends in 2027 appeared first on Medical Device Network .",
+  "cdd18f0b2d": {
+   "title": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+   "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-19T10:55:19+00:00",
+   "summary": "Envían al juez facturas por 1.081.740€ entre 2020 y 2026 de las firmas que habrían pagado comisiones por el rescate de Plus Ultra Leer",
    "ai_summary": null,
-   "image": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976166338209.jpg",
    "topics": [
-    "medtech"
+    "negocios"
    ],
-   "score": 5.294,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "Medical Device Network",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblBVWVAyZU1pNzlJTk1Nd0FoMFFRa3BULTNGR3JlbHphQXFSczNHLUREZ1IyZHBwRzczRk5keVV3bzh1eF9EWVBNdjgxN2dUNHVBckFZUFd6WEg5djdoc1ByMzh1ZFZwTGZSajh5MDdKWE5rcHM5SXQwN2FxVE53V09RRDJBTGtQVjJlX2NaMTBtSnF6eVItY1RYQ0h1THNRSHpqNld6WDVsdE5zcTRWYVdrcVlRdlcy?oc=5",
-     "title": "New report discusses MedTech landscape and innovation trends in 2027"
-    }
-   ]
+   "score": 5.28,
+   "also": []
   },
   "cf81f9302b": {
    "title": "Renfe sufre un ciberataque con \"exfiltración\" de datos de usuarios registrados en su página web",
@@ -947,7 +911,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.247,
+   "score": 5.229,
    "also": [
     {
      "source_id": "eleconomista",
@@ -969,7 +933,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.198,
+   "score": 5.183,
    "also": []
   },
   "1cd4dcffd5": {
@@ -984,7 +948,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.181,
+   "score": 5.166,
    "also": []
   },
   "eb8ad93dcc": {
@@ -999,7 +963,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.136,
+   "score": 5.117,
    "also": []
   },
   "4c72c07150": {
@@ -1014,7 +978,22 @@
    "topics": [
     "optica"
    ],
-   "score": 5.058,
+   "score": 5.045,
+   "also": []
+  },
+  "1093c9a0b1": {
+   "title": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
+   "url": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-18T21:53:14+00:00",
+   "summary": "El Banco de España revisa al alza tres veces un año su estimación de déficit público y la AIReF proyecta un incumplimiento amplio de la regla de gasto Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976154147077.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.036,
    "also": []
   },
   "6a0cb817e8": {
@@ -1030,22 +1009,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 5.057,
-   "also": []
-  },
-  "1093c9a0b1": {
-   "title": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
-   "url": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-18T21:53:14+00:00",
-   "summary": "El Banco de España revisa al alza tres veces un año su estimación de déficit público y la AIReF proyecta un incumplimiento amplio de la regla de gasto Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976154147077.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.056,
+   "score": 5.027,
    "also": []
   },
   "5d735e5aed": {
@@ -1061,7 +1025,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.973,
+   "score": 4.945,
    "also": []
   },
   "a14625d7cf": {
@@ -1076,7 +1040,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.929,
+   "score": 4.917,
    "also": []
   },
   "073b64126b": {
@@ -1092,7 +1056,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 4.917,
+   "score": 4.905,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1116,7 +1080,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 4.867,
+   "score": 4.866,
    "also": []
   },
   "0c9d9d2aa4": {
@@ -1132,7 +1096,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.858,
+   "score": 4.837,
    "also": []
   },
   "fc1ca7dc86": {
@@ -1148,7 +1112,7 @@
     "medtech",
     "tech"
    ],
-   "score": 4.801,
+   "score": 4.774,
    "also": []
   },
   "9c31e1ab7c": {
@@ -1164,22 +1128,7 @@
     "tech",
     "salud"
    ],
-   "score": 4.792,
-   "also": []
-  },
-  "7c5e9424b9": {
-   "title": "Las empresas españolas apuestan por EE UU para crecer, pese a la incertidumbre geopolítica",
-   "url": "https://elpais.com/economia/2026-12-18/las-empresas-espanolas-apuestan-por-ee-uu-para-crecer-pese-a-la-incertidumbre-geopolitica.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-18T08:51:12+00:00",
-   "summary": "Una compañía que solo opera en casa limita su potencial de crecimiento. Sin embargo, las pymes españolas muestran una vocación internacional superior a la media europea, particularmente hacia Estados Unidos y Reino Unido. Son algunas de las conclusiones del ‘Santander Global Trade Barometer 2026’",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/F7K35DIQIBCQZNZJEZRFCXPLDI.jpg?auth=a74d098eb93d796bea26bc5676801c885d0839d975a36a803a1d9f4625677396",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.636,
+   "score": 4.765,
    "also": []
   },
   "fe2f0ba465": {
@@ -1194,7 +1143,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.514,
+   "score": 4.491,
    "also": []
   },
   "7b156f6b29": {
@@ -1210,7 +1159,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.492,
+   "score": 4.478,
    "also": []
   },
   "836e2c76f7": {
@@ -1227,7 +1176,7 @@
     "ia",
     "pharma"
    ],
-   "score": 4.433,
+   "score": 4.416,
    "also": []
   },
   "26f5cec939": {
@@ -1243,7 +1192,7 @@
     "optica",
     "negocios"
    ],
-   "score": 4.408,
+   "score": 4.399,
    "also": []
   },
   "a357368d1f": {
@@ -1258,7 +1207,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.357,
+   "score": 4.346,
    "also": []
   },
   "f49e95e05a": {
@@ -1273,7 +1222,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.349,
+   "score": 4.338,
    "also": []
   },
   "15afda3ab1": {
@@ -1288,23 +1237,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.259,
-   "also": []
-  },
-  "1ed14052e0": {
-   "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-19T00:21:18+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 4.209,
+   "score": 4.236,
    "also": []
   },
   "f08c2ed29e": {
@@ -1320,7 +1253,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.206,
+   "score": 4.202,
    "also": []
   },
   "bd18328226": {
@@ -1336,7 +1269,7 @@
     "optica",
     "salud"
    ],
-   "score": 4.134,
+   "score": 4.118,
    "also": []
   },
   "d6311658d5": {
@@ -1351,7 +1284,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.076,
+   "score": 4.063,
    "also": []
   },
   "3b9b5cee30": {
@@ -1366,23 +1299,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.069,
-   "also": []
-  },
-  "2f3e5b4e2d": {
-   "title": "AI: The CEO View",
-   "url": "https://www.ft.com/content/2427d882-a192-47e1-87e0-8da450b3a1a4?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-18T05:02:01+00:00",
-   "summary": "This series features conversations between FT journalists and chief executives about AI, its benefits, disadvantages and how it is affecting their companies and sectors. In the first instalment, Axa boss Thomas Buberl talks about why using Chinese models is ‘unavoidable’",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 4.064,
+   "score": 4.055,
    "also": []
   },
   "91fb78cb46": {
@@ -1397,7 +1314,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.002,
+   "score": 3.997,
    "also": []
   },
   "ef692a8c0e": {
@@ -1413,7 +1330,7 @@
     "salud",
     "pharma"
    ],
-   "score": 3.967,
+   "score": 3.962,
    "also": []
   },
   "fb6148d475": {
@@ -1429,7 +1346,7 @@
     "salud",
     "pharma"
    ],
-   "score": 3.925,
+   "score": 3.922,
    "also": []
   },
   "e3c66fc6d6": {
@@ -1444,7 +1361,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.908,
+   "score": 3.898,
    "also": []
   },
   "292ba51d10": {
@@ -1460,37 +1377,38 @@
     "marketing",
     "tech"
    ],
-   "score": 3.88,
+   "score": 3.876,
    "also": []
   },
-  "7db160596e": {
-   "title": "Una puerta abierta en la EMA",
-   "url": "https://elglobalfarma.com/opinion/editorial/puerta-abierta-ema/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-18T12:43:24+00:00",
-   "summary": "La relevancia de su nominación al frente de la EMA ha quedado patente en la respuesta que ha suscitado, con muestras de reconocimiento tanto desde las distintas administraciones públicas como desde el conjunto del sector sanitario The post Una puerta abierta en la EMA appeared first on El Globalfarma .",
+  "12285cdbe2": {
+   "title": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027",
+   "url": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-18T11:51:01+00:00",
+   "summary": "La federación internacional renueva su cúpula directiva para el periodo 2027-2028 con el relevo de Thomas Schinecker (Roche) y el foco en el acceso, la innovación y la colaboración con los gobiernos.",
    "ai_summary": null,
-   "image": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/RobDavis_1x1-1.webp",
    "topics": [
     "pharma"
    ],
-   "score": 3.878,
+   "score": 3.826,
    "also": []
   },
-  "a9e02639ef": {
-   "title": "¿Cuánto tardan en estar disponibles los nuevos medicamentos en España frente a otros países?",
-   "url": "https://elglobalfarma.com/politica/disponibles-medicamentos-espana-paises/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-18T12:25:48+00:00",
-   "summary": "Un informe de IQVIA examina las diferencias en acceso a nuevas terapias en EEUU, la Unión Europea, Japón y China entre 2015 y 2024 The post ¿Cuánto tardan en estar disponibles los nuevos medicamentos en España frente a otros países? appeared first on El Globalfarma .",
+  "5867093d25": {
+   "title": "Rx Rundown: AstraZeneca, Grail, Bausch Health and more",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc2M4SU5ONVJjVF9oR3RwQ1ZLVVZWZmhFZHczTGZvRnlldnZxN2d2TUx6WGlaV0VnM1NiMUJQS09IMTdkdGUxV1RKTjBPVVBCMDlUU0c3WlZsQmNEOExGQUE2eDVYQ0lNeGpTLTZ1X2VIb2JjdTJnX25jVk9lTEpIMkZZVF9XS3Z3WldOUw?oc=5",
+   "source": "MM+M",
+   "source_id": "mmm",
+   "published": "2026-12-18T14:02:34+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "pharma"
+    "pharma",
+    "optica"
    ],
-   "score": 3.864,
+   "score": 3.769,
    "also": []
   },
   "d891bbd36a": {
@@ -1506,7 +1424,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.747,
+   "score": 3.737,
    "also": []
   },
   "347e55ae2b": {
@@ -1522,7 +1440,7 @@
     "salud",
     "espana"
    ],
-   "score": 3.618,
+   "score": 3.607,
    "also": []
   },
   "684cf12682": {
@@ -1537,7 +1455,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.583,
+   "score": 3.576,
    "also": []
   },
   "c06f864d70": {
@@ -1552,7 +1470,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.582,
+   "score": 3.574,
    "also": []
   },
   "019645d957": {
@@ -1567,7 +1485,22 @@
    "topics": [
     "optica"
    ],
-   "score": 3.43,
+   "score": 3.426,
+   "also": []
+  },
+  "7c5e9424b9": {
+   "title": "Las empresas españolas apuestan por EE UU para crecer, pese a la incertidumbre geopolítica",
+   "url": "https://elpais.com/economia/2026-12-18/las-empresas-espanolas-apuestan-por-ee-uu-para-crecer-pese-a-la-incertidumbre-geopolitica.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-18T08:51:12+00:00",
+   "summary": "Una compañía que solo opera en casa limita su potencial de crecimiento. Sin embargo, las pymes españolas muestran una vocación internacional superior a la media europea, particularmente hacia Estados Unidos y Reino Unido. Son algunas de las conclusiones del ‘Santander Global Trade Barometer 2026’",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/F7K35DIQIBCQZNZJEZRFCXPLDI.jpg?auth=a74d098eb93d796bea26bc5676801c885d0839d975a36a803a1d9f4625677396",
+   "topics": [
+    "negocios"
+   ],
+   "score": 3.391,
    "also": []
   },
   "ea1e329cdb": {
@@ -1582,23 +1515,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.387,
-   "also": []
-  },
-  "521d684114": {
-   "title": "La facultad con los mejores resultados MIR: \"No aspiramos a tener al número uno, sino al rendimiento del conjunto\"",
-   "url": "https://www.redaccionmedica.com/formacion/mir/20261218/la-facultad-con-los-mejores-resultados-mir-no-aspiramos-tener-al-numero-uno-sino-rendimiento-del-conjunto/368722_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-18T17:01:16+00:00",
-   "summary": "Sus egresados obtuvieron la mejor puntuación media en el examen de 2026, presentando una escasa dispersión entre los mejores y los peores que prueba la solidez de su formación Su decana, Pilar López, analiza los factores detrás de estos resultados, al tiempo que resalta la importancia de una formación en competencias más allá del conocimiento teórico Y además : La facultad de Medicina con mejores notas en el examen…",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161763.jpg?p=w:1706/h:960&h=7DpaURnH",
-   "topics": [
-    "negocios",
-    "salud"
-   ],
-   "score": 3.361,
+   "score": 3.376,
    "also": []
   },
   "4fdc286bf7": {
@@ -1614,7 +1531,38 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.358,
+   "score": 3.357,
+   "also": []
+  },
+  "521d684114": {
+   "title": "La facultad con los mejores resultados MIR: \"No aspiramos a tener al número uno, sino al rendimiento del conjunto\"",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20261218/la-facultad-con-los-mejores-resultados-mir-no-aspiramos-tener-al-numero-uno-sino-rendimiento-del-conjunto/368722_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-18T17:01:16+00:00",
+   "summary": "Sus egresados obtuvieron la mejor puntuación media en el examen de 2026, presentando una escasa dispersión entre los mejores y los peores que prueba la solidez de su formación Su decana, Pilar López, analiza los factores detrás de estos resultados, al tiempo que resalta la importancia de una formación en competencias más allá del conocimiento teórico Y además : La facultad de Medicina con mejores notas en el examen…",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161763.jpg?p=w:1706/h:960&h=7DpaURnH",
+   "topics": [
+    "negocios",
+    "salud"
+   ],
+   "score": 3.349,
+   "also": []
+  },
+  "687e951e1a": {
+   "title": "How a ‘game changer’ mindset can disrupt traditional pharma categories",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmNmUE9GTHp6YVBiZDdsR0xuTVpuLW9OY3ktQWRpVjUxMjVpU3JYdWVSX1l5VTdlZUdGeE5vTTFDblozN3BJMTVqUm1OdkRvcm9mZVVqNndseFpJOVVZZGhGUUxnNEZNSUVwajFSQTBxS3lkZUdwbWMtcW1zUlhFeXFDX3VfRGFHLW52c1UzQktfdDVabl81OUYyRzJQbXJPQUQ3bTZVNy1sUWJHbUtETA?oc=5",
+   "source": "MM+M",
+   "source_id": "mmm",
+   "published": "2026-12-18T15:00:53+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 3.321,
    "also": []
   },
   "c686986191": {
@@ -1630,7 +1578,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 3.279,
+   "score": 3.271,
    "also": []
   },
   "14fc9d91ff": {
@@ -1645,7 +1593,22 @@
    "topics": [
     "espana"
    ],
-   "score": 3.13,
+   "score": 3.121,
+   "also": []
+  },
+  "00f186e0ee": {
+   "title": "Santiago Niño Becerra, economista: \"Durante 70 años ningún gobierno ha favorecido la construcción de vivienda pública en alquiler social\"",
+   "url": "https://www.elconfidencial.com/economia/2026-12-19/nino-becerra-vivienda-publica-alquiler_4485733/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-19T11:00:00+00:00",
+   "summary": "El catedrático atribuye el colapso del acceso a un techo al modelo de propietarios nacido en 1956, ve la crisis \"incorregible\" y defiende ahorrar todo lo posible ante el deterioro del Estado del bienestar",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/VRd8Y1071uq7G3T-nVr0hhZxpJI=/0x0:964x542/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Fd06%2F6a3%2Fe25%2Fd066a3e25a2083cea6d5d97a4f872fa3.png",
+   "topics": [
+    "economia"
+   ],
+   "score": 2.995,
    "also": []
   },
   "aa07a14a4f": {
@@ -1660,7 +1623,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.842,
+   "score": 2.825,
    "also": []
   },
   "f22e486377": {
@@ -1675,7 +1638,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.769,
+   "score": 2.768,
    "also": []
   },
   "30341d96d4": {
@@ -1690,7 +1653,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.437,
+   "score": 2.425,
    "also": []
   },
   "a692831244": {
@@ -1705,7 +1668,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.274,
+   "score": 2.264,
    "also": []
   },
   "772c6d9ef0": {
@@ -1721,22 +1684,7 @@
     "economia",
     "negocios"
    ],
-   "score": 2.21,
-   "also": []
-  },
-  "f155722a48": {
-   "title": "Mañueco reafirma el compromiso de la Junta con la igualdad efectiva y la promoción del empleo femenino",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPV09ET2JvN1l2eHlIamU5c2E3V2hJNFJIVUNYQUp2LTlmSFh5TjFGR0JldGlhTnlWd3FDYjdZb1pPdGhNanpxNl9kNjdYaXFaX3lkcWd6RkFRY1c3RkFCT2F0RHZ4ZHFnSkw2RlRtS185V2p3LWF2amI1WWFsM3JPUVg1NHpsaUc2a0ZCUG1UcFNuMGhBUDRibHBCUGZoMTdjRWIwc3V6LWt1MEVGTGxVRENHNWVGN3V1Vnkyb3RCYk1zdEpFa3dGTEo1MGRqT2NtSUFMaWt1dDJscmFqQUhCMW41U1JidE4zbHQyNUhDRVl0dXZxZ0dDWXZyRlc?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-18T19:21:15+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.135,
+   "score": 2.205,
    "also": []
   },
   "1dcfd951dc": {
@@ -1753,7 +1701,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.833,
+   "score": 4.817,
    "also": []
   },
   "ac448aa24d": {
@@ -1770,7 +1718,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.252,
+   "score": 4.248,
    "also": []
   },
   "a3b95b009f": {
@@ -1786,7 +1734,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.242,
+   "score": 4.239,
    "also": []
   },
   "921dbd4ee8": {
@@ -1803,7 +1751,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.226,
+   "score": 4.218,
    "also": []
   },
   "47143438cd": {
@@ -1835,7 +1783,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.055,
+   "score": 4.054,
    "also": []
   },
   "d9eaeff9fd": {
@@ -1850,7 +1798,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.816,
+   "score": 3.806,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1873,7 +1821,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.839,
+   "score": 1.838,
    "also": []
   },
   "6175ba3a97": {
@@ -2089,10 +2037,12 @@
   {
    "id": "elglobal",
    "name": "El Global",
-   "via": "rss",
-   "count": 10,
-   "ok": true,
-   "errors": []
+   "via": "google-news",
+   "count": 0,
+   "ok": false,
+   "errors": [
+    "https://elglobal.es/feed/: URLError: <urlopen error timed out>"
+   ]
   },
   {
    "id": "pharmaphorum",
