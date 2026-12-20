@@ -1,11 +1,11 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T11:14:33.893977+00:00",
+ "generated_at": "2026-12-20T12:54:44.272313+00:00",
  "stats": {
-  "fetched": 1816,
-  "fresh": 564,
-  "stories": 468,
-  "selected": 94
+  "fetched": 1805,
+  "fresh": 571,
+  "stories": 482,
+  "selected": 96
  },
  "brief": null,
  "ai_model": null,
@@ -15,21 +15,21 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
+    "3b736d11ac",
+    "80ace88089",
     "0b12c4e270",
     "f61f81209b",
     "95e7237746",
     "7ee4761eb6",
     "7b58af4113",
     "194c5cb494",
-    "96bfb734e9",
     "ae201d8a10",
     "f416c776fc",
-    "0ebdc07249",
-    "e4260daf46",
     "4b088fd048",
-    "d4cc06ff5c",
-    "93a973dad6",
-    "0e4011ab5a"
+    "e4260daf46",
+    "a5a9a36f45",
+    "1c31c427e2",
+    "d4cc06ff5c"
    ]
   },
   {
@@ -37,21 +37,21 @@
    "name": "Inteligencia artificial",
    "short": "IA",
    "items": [
+    "3b736d11ac",
     "a064e79973",
     "7b58af4113",
     "96bfb734e9",
     "24e723e6db",
     "f61f81209b",
     "95e7237746",
+    "c42d354102",
     "dd816909f8",
-    "a9bed58e2a",
+    "d5361e4f9f",
     "a3b95b009f",
+    "47143438cd",
     "e20b5cbdec",
-    "50b486ad2b",
-    "e58e06988c",
-    "97ce61aecb",
-    "feedbdf0e7",
-    "ec58ed4a7e"
+    "a9bed58e2a",
+    "50b486ad2b"
    ]
   },
   {
@@ -78,18 +78,18 @@
    "name": "Empresas y negocios",
    "short": "Negocios",
    "items": [
+    "3b736d11ac",
     "26f5cec939",
     "4b088fd048",
     "76b4150519",
-    "c6898b4044",
     "b11a862d66",
     "97ce61aecb",
-    "ac13064b42",
     "747483c154",
-    "b2d7bf22d1",
-    "130eb6a70d",
-    "cf06088075",
-    "06bef573ab"
+    "0a3709c63f",
+    "d8649ffc85",
+    "a49fde98f9",
+    "78140b1a74",
+    "b2d7bf22d1"
    ]
   },
   {
@@ -97,13 +97,14 @@
    "name": "Economía y mercados",
    "short": "Economía",
    "items": [
-    "24e723e6db",
     "80ace88089",
+    "24e723e6db",
     "a3739b11e4",
     "c066ed0a73",
+    "eedc2e9427",
+    "fbc18bb058",
     "1006b2fb70",
     "c7fba8369f",
-    "16128f7d41",
     "00f186e0ee",
     "3fb13781dc"
    ]
@@ -114,12 +115,12 @@
    "short": "España",
    "items": [
     "f416c776fc",
+    "1c31c427e2",
     "0e4011ab5a",
     "efda1d5937",
     "53e90506c7",
     "a3739b11e4",
     "bd160561dd",
-    "2e24e42868",
     "7af0666e41",
     "feabb0ab61"
    ]
@@ -147,7 +148,6 @@
    "short": "Marketing",
    "items": [
     "95e7237746",
-    "680036c481",
     "ac448aa24d",
     "7b156f6b29",
     "dd816909f8",
@@ -155,6 +155,7 @@
     "e58e06988c",
     "f08c2ed29e",
     "1dcfd951dc",
+    "899ff28c51",
     "d9eaeff9fd"
    ]
   },
@@ -181,11 +182,11 @@
    "short": "MedTech",
    "items": [
     "7ee4761eb6",
-    "2a1c505c69",
     "4b088fd048",
     "e6f4e21594",
     "f03a52f1d8",
     "747483c154",
+    "836e2c76f7",
     "183a2ab3f3",
     "2551d95f19",
     "31a10d73eb"
@@ -198,19 +199,20 @@
    "items": [
     "0b12c4e270",
     "0ebdc07249",
-    "2d970d97e0",
     "6aa4700af6",
+    "c797764ca5",
     "e4260daf46",
     "fd42b017d8",
     "f6b6dfa5fa",
     "38e8006974",
-    "689dc4508f",
-    "4b088fd048"
+    "3fc771bb6c",
+    "689dc4508f"
    ]
   }
  ],
  "analysis": [
   "a3b95b009f",
+  "47143438cd",
   "e20b5cbdec",
   "ac448aa24d",
   "f08c2ed29e",
@@ -218,11 +220,49 @@
   "921dbd4ee8",
   "d9eaeff9fd",
   "2ca3efb03f",
-  "efbe6e8497",
   "6175ba3a97",
   "8654d2ce38"
  ],
  "items": {
+  "3b736d11ac": {
+   "title": "Anthropic lanza Claude Conjectures: ¿puede la IA acelerar la validación de hipótesis en biología?",
+   "url": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261219/anthropic-lanza-claude-conjectures-puede-la-ia-acelerar-validacion-de-hipotesis-en-biologia/368887_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-19T09:10:13+00:00",
+   "summary": "La compañía tecnológica anuncia un programa con el que quiere revolucionar cómo se generan, financian y confirman las hipótesis científicas. Financiará con hasta 100 millones de dólares investigaciones dentro de un catálogo cerrado de ocho capítulos, definido por la tecnológica. Los participantes elegidos deberán emplear su modelo y comunicar resultados en 6 meses para optar a más financiación. Y además: Nature: la…",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161825.jpg?p=w:1706/h:960&h=PY_nDe4P",
+   "topics": [
+    "ia",
+    "negocios",
+    "salud"
+   ],
+   "score": 8.833,
+   "also": []
+  },
+  "80ace88089": {
+   "title": "Muere una mujer de 82 años en un incendio en una vivienda en Pamplona",
+   "url": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-20T09:25:00+00:00",
+   "summary": "Un fuego registrado en Pamplona deja víctima mortal y causa intoxicaciones por humo entre vecinos del edificio, mientras los bomberos rescatan a varios residentes",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/VVH1-rLDYH654PdaWrecJisbJEs=/0x0:679x457/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F100%2Ff14%2F73b%2F100f1473bd78b2d0b8578eb914fe188e.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 8.206,
+   "also": [
+    {
+     "source_id": "elmundo",
+     "source": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/20/6b27cb40fc6c832f3e8b457b.html",
+     "title": "Una mujer muerta, un herido grave y siete atendidos en Urgencias por un incendio en un piso de Pamplona"
+    }
+   ]
+  },
   "0b12c4e270": {
    "title": "La sanidad privada redefine su mapa de especialidades ante la falta de médicos y el envejecimiento",
    "url": "https://www.redaccionmedica.com/empresas/sanidad-privada/20261220/la-sanidad-privada-redefine-su-mapa-de-especialidades-ante-la-falta-medicos-el-envejecimiento/368324_0.html",
@@ -235,7 +275,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.344,
+   "score": 8.047,
    "also": []
   },
   "f61f81209b": {
@@ -244,14 +284,14 @@
    "source": "El Mundo",
    "source_id": "elmundo",
    "published": "2026-12-20T08:40:59+00:00",
-   "summary": "En el último trimestre, la IA habría resuelto ya tres de los Problemas del Milenio, transformando para siempre esta disciplina. En caso de verificarse este logro tendría un impacto profundo en la teoría de números y en aplicaciones tecnológicas como la ciberseguridad Leer",
+   "summary": "En el último trimestre, la IA habría resuelto ya tres de los Problemas del Milenio. En caso de verificarse este último, tendría un impacto profundo en la teoría de números y en aplicaciones tecnológicas como la ciberseguridad Leer",
    "ai_summary": null,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977551969734.jpg",
    "topics": [
     "ia",
     "tech"
    ],
-   "score": 8.03,
+   "score": 7.7,
    "also": []
   },
   "95e7237746": {
@@ -267,7 +307,7 @@
     "marketing",
     "ia"
    ],
-   "score": 8.002,
+   "score": 7.67,
    "also": []
   },
   "7ee4761eb6": {
@@ -282,7 +322,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 7.627,
+   "score": 7.389,
    "also": []
   },
   "7b58af4113": {
@@ -298,7 +338,7 @@
     "ia",
     "pharma"
    ],
-   "score": 7.615,
+   "score": 7.361,
    "also": []
   },
   "194c5cb494": {
@@ -314,7 +354,7 @@
     "pharma",
     "salud"
    ],
-   "score": 7.608,
+   "score": 7.31,
    "also": []
   },
   "96bfb734e9": {
@@ -330,7 +370,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.206,
+   "score": 7.006,
    "also": []
   },
   "ae201d8a10": {
@@ -345,7 +385,7 @@
    "topics": [
     "optica"
    ],
-   "score": 7.152,
+   "score": 6.837,
    "also": []
   },
   "f416c776fc": {
@@ -360,7 +400,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.088,
+   "score": 6.832,
    "also": []
   },
   "a064e79973": {
@@ -375,7 +415,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.762,
+   "score": 6.582,
    "also": []
   },
   "0ebdc07249": {
@@ -390,7 +430,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.7,
+   "score": 6.461,
    "also": []
   },
   "24e723e6db": {
@@ -406,20 +446,35 @@
     "ia",
     "economia"
    ],
-   "score": 6.299,
+   "score": 6.173,
    "also": []
   },
-  "e4260daf46": {
-   "title": "El reto de convertir el avance científico en realidad de salud pública",
-   "url": "https://www.diariomedico.com/opinion/reto-convertir-avance-cientifico-realidad-salud-publica.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-20T10:19:07+00:00",
-   "summary": "Opinión Lucía de Mingo GeSIDA La nueva legislatura ofrece a España la oportunidad de dar un salto cualitativo en el control del VIH . Coincide, además, con los años decisivos para avanzar hacia el objetivo internacional de eliminar esta infección como problema de salud pública en 2030. Y, a diferencia de lo que sucedía hace algunas décadas, para conseguirlo no necesitamos esperar a que la ciencia nos proporcione…",
+  "c797764ca5": {
+   "title": "Diana Morant agradece la labor de la sanidad pública tras su ingreso por problemas digestivos: \"Es un tesoro\"",
+   "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261220/diana-morant-agradece-la-labor-de-sanidad-publica-tras-su-ingreso-por-problemas-digestivos-es-un-tesoro/368894_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-20T12:01:46+00:00",
+   "summary": "A través de una publicación en Instagram, la política valenciana confirma que se encuentra \"bien y cuidada\" tras unos días \"complicados\" Ha aprovechado para reivindicar el trabajo diario del personal sanitario público tras vivir el proceso en primera persona Y además: Morant anuncia un plan para \"duplicar\" homologaciones médicas en 2025",
    "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/maria-velasco.jpg",
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/102593.jpg?p=c:846:477:nowe:51:18/w:1706/h:960&h=9Oo41h8i",
    "topics": [
     "salud"
+   ],
+   "score": 5.856,
+   "also": []
+  },
+  "c42d354102": {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "The Verge",
+   "source_id": "theverge",
+   "published": "2026-12-20T11:59:15+00:00",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
    ],
    "score": 5.85,
    "also": []
@@ -438,13 +493,63 @@
     "negocios",
     "salud"
    ],
-   "score": 5.768,
+   "score": 5.725,
    "also": [
     {
      "source_id": "medtech_search",
      "source": "MedTech Dive",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORVhjS3NpUWFjOXYwb1JMZjhxNDh1YUUwOVc3TkdUNThobDkxLU9UdmI4cGNybzF1QUR0RTNRLUE4b3RxNFRJMkkybEJFalZwdVhqcm9XQmFKaExXcEhrc1Rpc2JqXzNYTEFEd0JHMXRGYkJhUFZnOENEYkY2ME5QSjVqeGo5bjVJOXhuMmVORVkyQQ?oc=5",
      "title": "GE HealthCare names CEO of MR and women’s health"
+    }
+   ]
+  },
+  "d5361e4f9f": {
+   "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+   "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-20T11:00:01+00:00",
+   "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 5.698,
+   "also": []
+  },
+  "e4260daf46": {
+   "title": "El reto de convertir el avance científico en realidad de salud pública",
+   "url": "https://www.diariomedico.com/opinion/reto-convertir-avance-cientifico-realidad-salud-publica.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-20T10:19:07+00:00",
+   "summary": "Opinión Lucía de Mingo GeSIDA La nueva legislatura ofrece a España la oportunidad de dar un salto cualitativo en el control del VIH . Coincide, además, con los años decisivos para avanzar hacia el objetivo internacional de eliminar esta infección como problema de salud pública en 2030. Y, a diferencia de lo que sucedía hace algunas décadas, para conseguirlo no necesitamos esperar a que la ciencia nos proporcione…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/maria-velasco.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.597,
+   "also": []
+  },
+  "a5a9a36f45": {
+   "title": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
+   "url": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-20T09:33:58+00:00",
+   "summary": "El fuerte oleaje arranca unos 60 metros del espaldón de hormigón y deja un hueco a través del cual el agua ha rebasado la estructura",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/FSCGBGBGG5B4FCQWNCVZ2OIQIE.jpg?auth=910b83e79e7f5d3a4c614e8dd27b27b44092e347dc5a6bbf8b22baa050cb7ae5",
+   "topics": [],
+   "score": 5.491,
+   "also": [
+    {
+     "source_id": "elmundo",
+     "source": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
+     "title": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane"
     }
    ]
   },
@@ -460,7 +565,22 @@
    "topics": [
     "ia"
    ],
-   "score": 5.718,
+   "score": 5.477,
+   "also": []
+  },
+  "1c31c427e2": {
+   "title": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', el 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a desestabilizar la negociación\"",
+   "url": "https://www.elmundo.es/espana/2026/12/19/6b26cd45fdddff29138b456e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-19T21:37:59+00:00",
+   "summary": "Las conversaciones para un pacto de Gobierno están resultando más accidentadas de lo previsto Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17977050712078.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.426,
    "also": []
   },
   "d4cc06ff5c": {
@@ -473,33 +593,13 @@
    "ai_summary": null,
    "image": "https://images.ecestaticos.com/jYBuV7B82YwuZvVhPAhlUdIt_wg=/0x0:2272x1392/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd22%2F57f%2F2a3%2Fd2257f2a3b964068885ba55808122952.jpg",
    "topics": [],
-   "score": 5.612,
+   "score": 5.381,
    "also": [
     {
      "source_id": "eleconomista",
      "source": "elEconomista",
      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPMk1SMTVHd2VyZ1R6TWVJb0gwWk9Welk2YVFtVHljajFTeW9XRWdya2JhOXZHU1RsUFdyQ0pyVVpLNGdyYW9NWGhLblFMeml3NmRwc1lRa3d3NUE2S21NT3RIUUNOSHNiNF9Ba19ONldpNUtJWmMyeHVhdFJTYnppZUJYdnFOdFNnQUZJU0VVVzJtUWZRRVNFbWRDdW45bHZtZlZSSXV3UlZVYV9OM1p2SHNtREtRNzAzQk95SkZvU0I4SUo4WEdQTE1XN0xnaU5URlVnRmJOdV9wMkoxaWtSRkpVSy1tMVJGVnI2T2ItVGNzUDc1TWk4X0hmeE4yUnJVaU4tMjdmczJEazBrbFpBNnFOYU1hcDhlLUNzajl5SEFZWEJpc205RktR0gGUAkFVX3lxTE1qSGJlSDkzaWllUl9BUUFlZWhrWFB2VTZJbUwtbjhGUHRyR3lhekppZERSTmpodTNKdEQzVXR4MXdPUDVnSUZfWTg3SF9ENFBtdEFrZlJnNWt2S2N0aThPaEUxdHFvVEdRc1ZKSEZ0bnk5M2NQNm1pRXNYZkF0WElHaGZmby1wN1pZOTdnb2d1cTlueWtVSEdhUDdGdmp2NEFleHlYNkVQS0ZxSFgwTklNcHM5RFNmTnhhQllPMTVNcmZsOVh5Mm4zaW9FV0pob0M5Q1dWYmdNdDFaMEk0QS10cVY0a0paQkh0Tm92eFJ6QTFodURWOFFtNGZmSHFFTmQ2X1B3Y2dYUk1JMkc2MEs3Ulg5Uw?oc=5",
      "title": "Aviso de la AEMET a toda España: la borrasca Diane traerá abundantes lluvias y un fuerte temporal con alerta roja en cuatro comunidades"
-    }
-   ]
-  },
-  "93a973dad6": {
-   "title": "Cinco heridos, uno de ellos grave por presunta arma de fuego, en un bar en el distrito Latina",
-   "url": "https://www.elconfidencial.com/espana/madrid/2026-12-20/cinco-heridos-disparo-bar-latina-1tna-1tps_4488587/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-20T08:14:00+00:00",
-   "summary": "Los servicios de Emergencias atendieron a varias víctimas durante la noche; dos requirieron traslado hospitalario y la Policía Nacional investiga el suceso",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/7w0ejcw1lHk5Cj0a_ci9GyGwtUk=/0x0:1920x1440/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4ae%2F2ac%2F795%2F4ae2ac79574168c8eb345da7ad366e4d.jpg",
-   "topics": [],
-   "score": 5.538,
-   "also": [
-    {
-     "source_id": "elmundo",
-     "source": "El Mundo",
-     "url": "https://www.elmundo.es/madrid/2026/12/20/6b276b87fdddffe1218b4571.html",
-     "title": "Un tiroteo en un bar de Latina deja cinco heridos, uno de ellos grave con un disparo en la cara"
     }
    ]
   },
@@ -516,7 +616,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.465,
+   "score": 5.346,
    "also": []
   },
   "feedbdf0e7": {
@@ -532,7 +632,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.437,
+   "score": 5.283,
    "also": []
   },
   "f6b6dfa5fa": {
@@ -547,7 +647,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.37,
+   "score": 5.16,
    "also": []
   },
   "0e4011ab5a": {
@@ -562,22 +662,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.063,
-   "also": []
-  },
-  "2d970d97e0": {
-   "title": "Madrid destinará cerca de 42 millones de euros al mantenimiento de equipos de electromedicina y a la compra de ropa hospitalaria",
-   "url": "https://www.redaccionmedica.com/autonomias/madrid/20261219/madrid-destinara-cerca-de-millones-euros-al-mantenimiento-equipos-electromedicina-la-compra-ropa-hospitalaria/368890_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-19T11:21:53+00:00",
-   "summary": "Incluye la conservación de aparatos de diagnóstico, sistemas de radioterapia, desfibriladores y dispositivos de rehabilitación, entre otros El Servicio Madrileño de Salud adquirirá cerca de 2,8 millones de prendas y uniformes para pacientes y profesionales de 22 hospitales públicos Y además: Madrid creará seis nuevas categorías sanitarias, entre ellas investigador clínico e ingeniero biomédico",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/86735.jpg?p=w:1706/h:960&h=1RaXCNvd",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.062,
+   "score": 4.88,
    "also": []
   },
   "50b486ad2b": {
@@ -592,7 +677,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.006,
+   "score": 4.828,
    "also": []
   },
   "0d87b63c05": {
@@ -608,7 +693,7 @@
     "tech",
     "ia"
    ],
-   "score": 4.999,
+   "score": 4.819,
    "also": []
   },
   "6aa4700af6": {
@@ -623,7 +708,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.833,
+   "score": 4.759,
    "also": []
   },
   "76b4150519": {
@@ -639,22 +724,7 @@
     "pharma",
     "negocios"
    ],
-   "score": 4.783,
-   "also": []
-  },
-  "80ace88089": {
-   "title": "Muere una mujer de 82 años en un incendio en una vivienda en Pamplona",
-   "url": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-20T09:25:00+00:00",
-   "summary": "Un fuego registrado en Pamplona deja víctima mortal y causa intoxicaciones por humo entre vecinos del edificio, mientras los bomberos rescatan a varios residentes",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/VVH1-rLDYH654PdaWrecJisbJEs=/0x0:679x457/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F100%2Ff14%2F73b%2F100f1473bd78b2d0b8578eb914fe188e.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.759,
+   "score": 4.75,
    "also": []
   },
   "c2909a3643": {
@@ -669,7 +739,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.743,
+   "score": 4.571,
    "also": []
   },
   "a3739b11e4": {
@@ -685,7 +755,7 @@
     "economia",
     "espana"
    ],
-   "score": 4.725,
+   "score": 4.555,
    "also": []
   },
   "2551d95f19": {
@@ -701,7 +771,7 @@
     "tech",
     "medtech"
    ],
-   "score": 4.506,
+   "score": 4.465,
    "also": [
     {
      "source_id": "medtech_search",
@@ -711,19 +781,19 @@
     }
    ]
   },
-  "c6898b4044": {
-   "title": "Dario Regattieri, el suizo que fabrica emociones desde Sevilla: “Somos los guiris que se han convertido en los grandes jugadores de la industria de los eventos”",
-   "url": "https://elpais.com/gente/2026-12-20/dario-regattieri-el-suizo-que-fabrica-emociones-desde-sevilla-somos-los-guiris-que-se-han-convertido-en-los-grandes-jugadores-de-la-industria-de-los-eventos.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-20T04:30:00+00:00",
-   "summary": "El arquitecto es el cofundador y CEO de beon. Worldwide, la mayor empresa de eventos y musicales de España, que no para de crecer sin inversión extranjera. Establecida en la pequeña localidad de Mairena del Aljarafe desde 2002, hoy tienen oficinas en Madrid, Barcelona, París, Stuttgart, Roma, Lisboa, Dubái y Miami",
+  "fd42b017d8": {
+   "title": "Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261219/sanidad-anuncia-un-desabastecimiento-indefinido-que-afecta-conocido-tratamiento-de-la-hipertension/368826_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-19T11:43:18+00:00",
+   "summary": "La Aemps fijó el inicio del problema el pasado 14 de diciembre, pero no hay fecha para su restablecimiento. El tratamiento se utiliza principalmente en casos de hipertensión esencial y prevención de eventos cardiovasculares en pacientes de riesgo. Y además: Sanidad anuncia 6 meses de desabastecimiento para uno de los tratamientos más usados en hipertensión",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/2QJ2U5AR5FHJRMVTMQEOSMQGLA.jpg?auth=b1ad27bb344b33be49ae52baa32e4c3e340cf37182ad6a9befe49ae4c2f827e0",
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161799.jpg?p=g:fp:0.66:0.64/w:1706/h:960&h=HXW_JdUa",
    "topics": [
-    "negocios"
+    "salud"
    ],
-   "score": 4.472,
+   "score": 4.364,
    "also": []
   },
   "b11a862d66": {
@@ -738,37 +808,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.472,
-   "also": []
-  },
-  "fd42b017d8": {
-   "title": "Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión",
-   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261219/sanidad-anuncia-un-desabastecimiento-indefinido-que-afecta-conocido-tratamiento-de-la-hipertension/368826_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-19T11:43:18+00:00",
-   "summary": "La Aemps fijó el inicio del problema el pasado 14 de diciembre, pero no hay fecha para su restablecimiento. El tratamiento se utiliza principalmente en casos de hipertensión esencial y prevención de eventos cardiovasculares en pacientes de riesgo. Y además: Sanidad anuncia 6 meses de desabastecimiento para uno de los tratamientos más usados en hipertensión",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161799.jpg?p=g:fp:0.66:0.64/w:1706/h:960&h=HXW_JdUa",
-   "topics": [
-    "salud"
-   ],
-   "score": 4.447,
-   "also": []
-  },
-  "efda1d5937": {
-   "title": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
-   "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-20T04:30:01+00:00",
-   "summary": "La jefa de gabinete del líder del PP ha mantenido un perfil discreto durante dos décadas. De familia humilde, es periodista y adquiere un papel político de primer nivel con el traspaso de poderes tras una legislatura como diputada de perfil bajo",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/BZ26HZ7MPNAODDF6E2EVXATOUI.jpg?auth=ca30e5ceba2136478d815bab333b7096495075c8177548fd6f1a4787995627d5",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.388,
+   "score": 4.311,
    "also": []
   },
   "4c72c07150": {
@@ -783,7 +823,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.273,
+   "score": 4.248,
    "also": []
   },
   "183a2ab3f3": {
@@ -798,7 +838,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.258,
+   "score": 4.235,
    "also": [
     {
      "source_id": "medtech_search",
@@ -808,20 +848,19 @@
     }
    ]
   },
-  "e58e06988c": {
-   "title": "En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA",
-   "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/brutal-campana-padres-madres-hablan-hijos-fueran-desalmados-chatbots-ia",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-19T11:00:00+00:00",
-   "summary": "Child First Policy Centre y BBH USA han alumbrado una campaña que muestra las demoledoras consecuencias de las interacciones de los menores con la IA. La entrada En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA se publicó primero en Marketing Directo .",
+  "efda1d5937": {
+   "title": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
+   "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-20T04:30:01+00:00",
+   "summary": "La jefa de gabinete del líder del PP ha mantenido un perfil discreto durante dos décadas. De familia humilde, es periodista y adquiere un papel político de primer nivel con el traspaso de poderes tras una legislatura como diputada de perfil bajo",
    "ai_summary": null,
-   "image": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/BZ26HZ7MPNAODDF6E2EVXATOUI.jpg?auth=ca30e5ceba2136478d815bab333b7096495075c8177548fd6f1a4787995627d5",
    "topics": [
-    "ia",
-    "marketing"
+    "espana"
    ],
-   "score": 4.253,
+   "score": 4.229,
    "also": []
   },
   "a14625d7cf": {
@@ -836,22 +875,23 @@
    "topics": [
     "optica"
    ],
-   "score": 4.239,
+   "score": 4.218,
    "also": []
   },
-  "680036c481": {
-   "title": "Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/scroll-experiencia-real-tendencias-marcaran-campanas-marketing-2027",
+  "e58e06988c": {
+   "title": "En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA",
+   "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/brutal-campana-padres-madres-hablan-hijos-fueran-desalmados-chatbots-ia",
    "source": "Marketing Directo",
    "source_id": "marketingdirecto",
-   "published": "2026-12-19T06:30:00+00:00",
-   "summary": "La escucha activa de las comunidades digitales, la participación de los creadores desde las primeras fases creativas y la conexión entre redes sociales y experiencias presenciales marcarán la evolución. La entrada Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027 se publicó primero en Marketing Directo .",
+   "published": "2026-12-19T11:00:00+00:00",
+   "summary": "Child First Policy Centre y BBH USA han alumbrado una campaña que muestra las demoledoras consecuencias de las interacciones de los menores con la IA. La entrada En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA se publicó primero en Marketing Directo .",
    "ai_summary": null,
    "image": null,
    "topics": [
+    "ia",
     "marketing"
    ],
-   "score": 4.209,
+   "score": 4.175,
    "also": []
   },
   "97ce61aecb": {
@@ -867,7 +907,7 @@
     "ia",
     "negocios"
    ],
-   "score": 4.203,
+   "score": 4.133,
    "also": []
   },
   "a3b95b009f": {
@@ -883,7 +923,23 @@
     "ia",
     "tech"
    ],
-   "score": 4.099,
+   "score": 4.095,
+   "also": []
+  },
+  "47143438cd": {
+   "title": "Gartner Says CFOs Must Rebuild the Board of Directors’ Confidence in AI and Technology Investments",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlMyaHlYaURxSTQxNUVYamVocDhlcjloVnoxNGM4VmY0YURjakN5LW5oa1VfVS10allPd19Mak81SU9JRmtxcjhHTHJvY0QzWm9oTWFweTNqMkdiRllYcERubExqMUEyNEcxdklPb1lsT2RrTjdBeGN1V2xya1R4dXhUblZnblN1Y2NyRXczdFBUSVIwZVZLaTdsNUZzempWUWNucDZWdXJsQ2M?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-15T14:31:30+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 4.056,
    "also": []
   },
   "e20b5cbdec": {
@@ -902,52 +958,6 @@
    "score": 4.051,
    "also": []
   },
-  "f03a52f1d8": {
-   "title": "APR Launches Medicube MAXTRI Aesthetic Medical Device",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JSy1ZTmZ1bGEyMHZfOTQzQXRBeWtYdUJsb1ZhZklzWEJDTVdiRlBlRTZBZWg4eEdGdGpEUHFIZHFkbER4eGJuUEFWZkdYSnlHb1ktcExCanlMVkVZSmFOaDVDR0FUZ0lIMGIxVmtrRm5oZw?oc=5",
-   "source": "TechnoSports Media Group",
-   "source_id": "medtech_search",
-   "published": "2026-12-20T07:03:34+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 4.033,
-   "also": []
-  },
-  "9732e04038": {
-   "title": "Ciberataques en salud: un nuevo rol para la Agencia de Protección de Datos",
-   "url": "https://www.redaccionmedica.com/opinion/20261220/ciberataques-en-salud-un-nuevo-rol-para-la-agencia-de-proteccion-datos/368893_14.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-20T10:26:37+00:00",
-   "summary": "El Editorial de Redacción Médica",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/96188.jpg?p=c:889:501:nowe:24:24/w:1706/h:960&h=-FJPcO-d",
-   "topics": [
-    "tech",
-    "salud"
-   ],
-   "score": 4.011,
-   "also": []
-  },
-  "53e90506c7": {
-   "title": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
-   "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-20T00:08:35+00:00",
-   "summary": "La capacidad de influencia de Abascal en el rumbo de La Moncloa diluye algunas barreras a sus planes en materia de extranjeros, pero no todas Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971871237032.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.003,
-   "also": []
-  },
   "ac448aa24d": {
    "title": "US Retail In 2031: E-Commerce Drives Growth As AI Reshapes Shopping",
    "url": "https://www.forrester.com/blogs/us-retail-in-2031-e-commerce-drives-growth-as-ai-reshapes-shopping/",
@@ -962,7 +972,7 @@
     "ia",
     "tech"
    ],
-   "score": 3.963,
+   "score": 3.954,
    "also": []
   },
   "f08c2ed29e": {
@@ -978,38 +988,53 @@
     "tech",
     "marketing"
    ],
-   "score": 3.942,
+   "score": 3.934,
    "also": []
   },
-  "1c60a67483": {
-   "title": "Centro Nacional de Oftalmología realiza feria médica para reducir listas de espera",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3AtX2FDRkJ3VXBacTNJRTV3UWpqTTZFcGpfX2JqY0RoWVd5QldmVTNXZ2NCUV84M3c3YzMwUWtMUW5paHZpVFZtUWxGdU5MMldOOWdxT2dyeHpESjZSdi1sVks1QXRDWWRuTXpiaGVLUEg3OEx5bGxWeXdBVDQ5eXdoLU9oT1B4ZHdDTExxX0xNaUFXWkU4VzdFSEtvSGxPenpCekRERjhlVWhfQWUtdkVDYThIMW5kdjVmN2RFYnpxM28?oc=5",
-   "source": "radiolaprimerisima.com",
-   "source_id": "optica_es",
-   "published": "2026-12-19T17:20:47+00:00",
+  "53e90506c7": {
+   "title": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+   "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-20T00:08:35+00:00",
+   "summary": "La capacidad de influencia de Abascal en el rumbo de La Moncloa diluye algunas barreras a sus planes en materia de extranjeros, pero no todas Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971871237032.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.879,
+   "also": []
+  },
+  "f03a52f1d8": {
+   "title": "APR Launches Medicube MAXTRI Aesthetic Medical Device",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JSy1ZTmZ1bGEyMHZfOTQzQXRBeWtYdUJsb1ZhZklzWEJDTVdiRlBlRTZBZWg4eEdGdGpEUHFIZHFkbER4eGJuUEFWZkdYSnlHb1ktcExCanlMVkVZSmFOaDVDR0FUZ0lIMGIxVmtrRm5oZw?oc=5",
+   "source": "TechnoSports Media Group",
+   "source_id": "medtech_search",
+   "published": "2026-12-20T07:03:34+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "optica",
-    "salud"
+    "medtech"
    ],
-   "score": 3.939,
+   "score": 3.875,
    "also": []
   },
-  "ec58ed4a7e": {
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-19T20:43:28+00:00",
-   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "26f5cec939": {
+   "title": "Zeiss Group Reports Revenue Growth for 2025/26, Keeps Focus on Long-Term Competitiveness",
+   "url": "http://www.visionmonday.com/eyecare/article/zeiss-group-reports-revenue-growth-for-2025-26-keeps-focus-on-long-term-competitiveness/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-18T05:27:00+00:00",
+   "summary": "OBERKOCHEN, Germany—The Zeiss Group yesterday reported fiscal year 2025/26 revenue of €13.067 billion, compared with €11.896 billion in the prior year, marking a 10 percent increase despite enduring what the company called a challenging market environment. Earnings before interest and taxes (EBIT) reached €2.076 billion for fiscal year 2025/26, representing a 34 percent increase from the previous year's €1.552…",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia"
+    "optica",
+    "negocios"
    ],
-   "score": 3.905,
+   "score": 3.857,
    "also": []
   },
   "1dcfd951dc": {
@@ -1026,38 +1051,39 @@
     "tech",
     "marketing"
    ],
-   "score": 3.881,
+   "score": 3.851,
    "also": []
   },
-  "26f5cec939": {
-   "title": "Zeiss Group Reports Revenue Growth for 2025/26, Keeps Focus on Long-Term Competitiveness",
-   "url": "http://www.visionmonday.com/eyecare/article/zeiss-group-reports-revenue-growth-for-2025-26-keeps-focus-on-long-term-competitiveness/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-18T05:27:00+00:00",
-   "summary": "OBERKOCHEN, Germany—The Zeiss Group yesterday reported fiscal year 2025/26 revenue of €13.067 billion, compared with €11.896 billion in the prior year, marking a 10 percent increase despite enduring what the company called a challenging market environment. Earnings before interest and taxes (EBIT) reached €2.076 billion for fiscal year 2025/26, representing a 34 percent increase from the previous year's €1.552…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica",
-    "negocios"
-   ],
-   "score": 3.873,
-   "also": []
-  },
-  "2a1c505c69": {
-   "title": "Healthium Medtech Secures US Patent for Orthopaedic Implant Designed for Ligament Reconstruction",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVTlUWC03ZjlaMFp1MVNqVGNhS1pyMFNjQnRtcUxQbEthOGNTcTZWelhlX0lmdWJIdW0wX3lZN1h6bGNVQWtaQkdtTVlYTGVKeFVBcjl2M2ZhNUwwS05Da2I1bEpzc3RxNnVubFdub3NpRm90WjdKZkRpdldDVDdxYUwxVlJabVhjVHNBNEdiaU4zMW9YQ0lfQkN6anRaTGJweXVJTlZJNTh4enktckltTnBVQmdKWHFSbnBLak9KM2tFUFdHQmJ2OGI3RQ?oc=5",
-   "source": "The Indian Practitioner",
-   "source_id": "medtech_search",
-   "published": "2026-12-18T12:50:31+00:00",
+  "1c60a67483": {
+   "title": "Centro Nacional de Oftalmología realiza feria médica para reducir listas de espera",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3AtX2FDRkJ3VXBacTNJRTV3UWpqTTZFcGpfX2JqY0RoWVd5QldmVTNXZ2NCUV84M3c3YzMwUWtMUW5paHZpVFZtUWxGdU5MMldOOWdxT2dyeHpESjZSdi1sVks1QXRDWWRuTXpiaGVLUEg3OEx5bGxWeXdBVDQ5eXdoLU9oT1B4ZHdDTExxX0xNaUFXWkU4VzdFSEtvSGxPenpCekRERjhlVWhfQWUtdkVDYThIMW5kdjVmN2RFYnpxM28?oc=5",
+   "source": "radiolaprimerisima.com",
+   "source_id": "optica_es",
+   "published": "2026-12-19T17:20:47+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "medtech"
+    "optica",
+    "salud"
    ],
-   "score": 3.873,
+   "score": 3.845,
+   "also": []
+  },
+  "9732e04038": {
+   "title": "Ciberataques en salud: un nuevo rol para la Agencia de Protección de Datos",
+   "url": "https://www.redaccionmedica.com/opinion/20261220/ciberataques-en-salud-un-nuevo-rol-para-la-agencia-de-proteccion-datos/368893_14.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-20T10:26:37+00:00",
+   "summary": "El Editorial de Redacción Médica",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/96188.jpg?p=c:889:501:nowe:24:24/w:1706/h:960&h=-FJPcO-d",
+   "topics": [
+    "tech",
+    "salud"
+   ],
+   "score": 3.837,
    "also": []
   },
   "77ed534c3f": {
@@ -1073,7 +1099,7 @@
     "pharma",
     "optica"
    ],
-   "score": 3.835,
+   "score": 3.827,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -1082,21 +1108,6 @@
      "title": "Isociclosporin HCl earns FDA Breakthrough Therapy Designation for AKC"
     }
    ]
-  },
-  "90a3b6eb5c": {
-   "title": "Entrega Fanny Arreola más de 400 lentes gratuitos en campaña de salud visual en Apatzingán",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnRlLVQ0QmM2ZXQyUUcyMnBiSlh6VEEtYWhZbWoycl92T0ltN21HRkpwYVJoNUpaelo5bHByT01DajVFeUNaRzdiTWY1Z2MydEFwNGQ0MkpCZlpDdDVjdF9VNEx2c1lsTGl4SXZsVVNKd01vYlp6Skd0Z0dMM2gtSlFocV9TbktaVnU4T0RWRDhMRE1NVzMxUmZta1plNzBLeXVWalVSUHducE9WaHpTZTVNNk9fVTE4Mmowb0hUVVZYTVk?oc=5",
-   "source": "Tiempo de Michoacán",
-   "source_id": "optica_es",
-   "published": "2026-12-19T21:58:34+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.696,
-   "also": []
   },
   "7b156f6b29": {
    "title": "Marketing salaries reflect AI premium: What the numbers say",
@@ -1111,7 +1122,37 @@
     "ia",
     "marketing"
    ],
-   "score": 3.663,
+   "score": 3.637,
+   "also": []
+  },
+  "90a3b6eb5c": {
+   "title": "Entrega Fanny Arreola más de 400 lentes gratuitos en campaña de salud visual en Apatzingán",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnRlLVQ0QmM2ZXQyUUcyMnBiSlh6VEEtYWhZbWoycl92T0ltN21HRkpwYVJoNUpaelo5bHByT01DajVFeUNaRzdiTWY1Z2MydEFwNGQ0MkpCZlpDdDVjdF9VNEx2c1lsTGl4SXZsVVNKd01vYlp6Skd0Z0dMM2gtSlFocV9TbktaVnU4T0RWRDhMRE1NVzMxUmZta1plNzBLeXVWalVSUHducE9WaHpTZTVNNk9fVTE4Mmowb0hUVVZYTVk?oc=5",
+   "source": "Tiempo de Michoacán",
+   "source_id": "optica_es",
+   "published": "2026-12-19T21:58:34+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.59,
+   "also": []
+  },
+  "38e8006974": {
+   "title": "¿Eres farmacéutico hospitalario? La SEFH te ayuda a renovar tu acreditación en oncohematología",
+   "url": "https://www.diariomedico.com/farmacia/hospitalaria/farmaceutico-hospitalario-sefh-ayuda-renovar-acreditacion-oncohematologia.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-19T07:00:00+00:00",
+   "summary": "Farmacia Hospitalaria Lucía de Mingo Especialización La Sociedad Española de Farmacia Hospitalaria (SEFH) y Roche Farma España han suscrito un acuerdo para convocar una tercera edición de becas para que los farmacéuticos hospitalarios especialistas en oncohematología puedan obtener la necesaria recertificación de la agencia estadounidense Board of Pharmacy Specialties en Oncology Pharmacy (BCOP-BPS). Las ayudas irán…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/261215_np_sefh_recertificacion.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 3.569,
    "also": []
   },
   "747483c154": {
@@ -1127,22 +1168,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.658,
-   "also": []
-  },
-  "38e8006974": {
-   "title": "¿Eres farmacéutico hospitalario? La SEFH te ayuda a renovar tu acreditación en oncohematología",
-   "url": "https://www.diariomedico.com/farmacia/hospitalaria/farmaceutico-hospitalario-sefh-ayuda-renovar-acreditacion-oncohematologia.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-19T07:00:00+00:00",
-   "summary": "Farmacia Hospitalaria Lucía de Mingo Especialización La Sociedad Española de Farmacia Hospitalaria (SEFH) y Roche Farma España han suscrito un acuerdo para convocar una tercera edición de becas para que los farmacéuticos hospitalarios especialistas en oncohematología puedan obtener la necesaria recertificación de la agencia estadounidense Board of Pharmacy Specialties en Oncology Pharmacy (BCOP-BPS). Las ayudas irán…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/261215_np_sefh_recertificacion.jpg",
-   "topics": [
-    "salud"
-   ],
-   "score": 3.625,
+   "score": 3.566,
    "also": []
   },
   "836e2c76f7": {
@@ -1159,7 +1185,7 @@
     "ia",
     "pharma"
    ],
-   "score": 3.439,
+   "score": 3.408,
    "also": []
   },
   "31a10d73eb": {
@@ -1174,7 +1200,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.41,
+   "score": 3.387,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1196,7 +1222,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.395,
+   "score": 3.316,
    "also": []
   },
   "3ea91c1324": {
@@ -1212,22 +1238,38 @@
     "medtech",
     "tech"
    ],
-   "score": 3.304,
+   "score": 3.246,
    "also": []
   },
-  "bd160561dd": {
-   "title": "Viaje al cerebro de los primeros españoles que consiguen ralentizar el alzhéimer con tratamientos que no financia el Gobierno",
-   "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-19T21:37:29+00:00",
-   "summary": "Por primera vez, algunos enfermos de alzhéimer pueden ralentizar el avance de una enfermedad que hasta ahora parecía imparable. Dos medicamentos, donanemab y lecanemab, consiguen eliminar las placas tóxicas que se acumulan en el cerebro y retrasar el deterioro cognitivo... Leer",
+  "0a3709c63f": {
+   "title": "El sevillano que vistió a Zendaya gana el premio de Vogue e Inditex",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNamVZQXM5Mm9HVjhnX19yelotT0xxelAteElpOXhnN1lUSVpWaVFWc1cwMnpiOFIxMWFyNjFqM3VuaWRUcmlONkNQUDBMWDR1Y1V6X1VkLXp6ZzlpZlQycU9JUklZOU8tU1A3c1QzWEphX2hOVlFZY0hQN2wtUXIyTHRFODlnVmxELU1ObGFlX3Z0OU5HTnNheFdjXzFjcERSZV9ldTM3emkyV0liaFR2bXlraGpJQVJDM01JbTBVRURMM0d3MVMxME5RTEFLbWdlR0tNRFBiYnBxWFXSAcYBQVVfeXFMTndyOWhWeGk2Qmc2eURuSnE5NjlCcVlrTk1WUmtnUkVQUXBURGVuTnlrdXJwNXBESk05YzhRUF9HVnZJNHc1WlFCaGx5RlJjc2FrdHNnVTlHYThlR1FZTlgxellDTTBnbUNFS1loLW1lWXdGcTAtLWs0Yk5Ud3p6dGZfcUtqVURhSjZpdU1VTFV6UFZkem1yZC0taFUtZHd0NlZUa1YtZnVyc2ZDNHBKemJwZXRzMWpOcmJPaU9sRmhxcFNud0J3?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-20T12:14:57+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976041416249.jpg",
+   "image": null,
    "topics": [
-    "espana"
+    "negocios"
    ],
-   "score": 3.232,
+   "score": 3.24,
+   "also": []
+  },
+  "3fc771bb6c": {
+   "title": "Thirona’s LungQ 5 receives CE marking for lung cancer treatment",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWs1YmZSSnpKZHV6OWo0cVRJdmQ2ZzV3U0g1WDFhc3FwWDdZM3ZzRUhxYjVocnVBcUhFWW8xUFlNbndLMWRqdUtrN3g0SkE4eEJMX2xUaTJyeDZoSkIwMWdCcUk3RkZGdm43dkFHZEFrTVpaRHZkZnRYaS1jdVVrSUgtRV9JTFgybXp6UExNTW8zaVU?oc=5",
+   "source": "IO+",
+   "source_id": "medtech_search",
+   "published": "2026-12-18T20:36:03+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "salud",
+    "medtech"
+   ],
+   "score": 3.237,
    "also": []
   },
   "019645d957": {
@@ -1242,7 +1284,23 @@
    "topics": [
     "optica"
    ],
-   "score": 3.222,
+   "score": 3.216,
+   "also": []
+  },
+  "eedc2e9427": {
+   "title": "El colapso sanitario de Marruecos amenaza su economía y su intención de convertirse en una potencia regional",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdjFuMTgxazJYZWxIenp1SDZXTDU5a2gzb3ZLT3UyT3RRTEwwWU50Q1FDblRaRF90LW5KR3hnT3A2R2pXYTlZdmRtMl9ucDJnNDI2NHc4b0VfcERKWHJLR0JGQjJaR1h5VlFabUQ0OHdCbDAyQ2V4Rkl3WXpPLUt4SlBLQkxKMzhmcUFjQ3hNbElmc2drcEdITmpjV20xbUl6dm1FNDZLNTVHTHluSWUxejllUUJURzlLTWlaampoaWRDVFBSQzU2R3ppQ1ZCRk0tWjYtb2ItaWNyLU9talBFN3NlalZDT0NPQ1J6UklCVEF3UTlWdzB3ei15SVFmaHJyeU1Qdg?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-20T06:40:47+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia",
+    "salud"
+   ],
+   "score": 3.201,
    "also": []
   },
   "d9eaeff9fd": {
@@ -1257,7 +1315,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.21,
+   "score": 3.192,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1280,7 +1338,22 @@
     "medtech",
     "tech"
    ],
-   "score": 3.208,
+   "score": 3.159,
+   "also": []
+  },
+  "bd160561dd": {
+   "title": "Viaje al cerebro de los primeros españoles que consiguen ralentizar el alzhéimer con tratamientos que no financia el Gobierno",
+   "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-19T21:37:29+00:00",
+   "summary": "Por primera vez, algunos enfermos de alzhéimer pueden ralentizar el avance de una enfermedad que hasta ahora parecía imparable. Dos medicamentos, donanemab y lecanemab, consiguen eliminar las placas tóxicas que se acumulan en el cerebro y retrasar el deterioro cognitivo... Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976041416249.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.141,
    "also": []
   },
   "684cf12682": {
@@ -1295,7 +1368,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.15,
+   "score": 3.137,
    "also": []
   },
   "c06f864d70": {
@@ -1310,7 +1383,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.15,
+   "score": 3.137,
    "also": []
   },
   "08841e3fb1": {
@@ -1325,7 +1398,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.15,
+   "score": 3.093,
    "also": []
   },
   "5867093d25": {
@@ -1341,7 +1414,7 @@
     "pharma",
     "optica"
    ],
-   "score": 3.108,
+   "score": 3.088,
    "also": []
   },
   "e6f4e21594": {
@@ -1356,22 +1429,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.074,
-   "also": []
-  },
-  "ac13064b42": {
-   "title": "José Elías, empresario: \"Tengo mis dudas de si es razonable que me gaste 6 millones en un barco y me gaste 600.000 euros manteniéndolo al año\"",
-   "url": "https://www.elconfidencial.com/economia/2026-12-19/jose-elias-barco-6-millones-roca-project_4486535/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-19T18:00:00+00:00",
-   "summary": "El presidente de Audax Renovables y dueño de La Sirena cifra su patrimonio empresarial en 700 u 800 millones, pero admite en el pódcast Roca Project que su cabeza va \"por detrás\" de su capacidad de gasto",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/vQEVcRbOE0EV-U6wdteH1N1cSL8=/0x0:1000x562/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd63%2Fd00%2Ff68%2Fd63d00f683fc65a7d81122b85ba9fda3.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 3.044,
+   "score": 3.067,
    "also": []
   },
   "128a34ccfa": {
@@ -1387,7 +1445,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.026,
+   "score": 3.019,
    "also": []
   },
   "689dc4508f": {
@@ -1402,7 +1460,22 @@
    "topics": [
     "salud"
    ],
-   "score": 2.932,
+   "score": 2.912,
+   "also": []
+  },
+  "fbc18bb058": {
+   "title": "El inversor regresa a la 'trinchera' europea mientras sostiene un paragüas: así ven los analistas los mercados en 2027",
+   "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/20/6b227fe221efa0a9368b4589.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-20T11:39:29+00:00",
+   "summary": "La apuesta por la IA continúa de manera selectiva. De Europa se valora la mayor inversión alemana y el ciclo positivo liderado por España. El bono al 5% eleva el 'listón' Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976144073523.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 2.899,
    "also": []
   },
   "e7ef78adc3": {
@@ -1418,7 +1491,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 2.925,
+   "score": 2.895,
    "also": []
   },
   "c1f0620d6f": {
@@ -1434,7 +1507,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 2.906,
+   "score": 2.877,
    "also": []
   },
   "7a3b0487d8": {
@@ -1451,22 +1524,37 @@
     "pharma",
     "medtech"
    ],
-   "score": 2.885,
+   "score": 2.858,
    "also": []
   },
-  "1006b2fb70": {
-   "title": "Primicia: MoraBanc emprenderá acciones judiciales contra Borja Thyssen reclamando una deuda de 5 millones de euros",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNaW5iYV92SXhSSGRqWFk0ZUNUNklFUy1kMzBCaUM2YkxTemg5dlU5T2FwMElNTE1MRG1OTml4OUpldlJiT1VNUW1pdlg2c0NCMVQ1cnNWSG1qWURvOTRrMWkyZ25jbjUzOFR1VGdrdHlYUFU1RFFZMjB4NWY0OVdSLWFKYXZQekJLT0FiRzRYT3hxVjRKbFFSZS1CajdGS1Z0cFMxU2RtTWc1NXBpVjk2ZXZBVV9RVzBjRjlnWG9VbHNxR3BBR0RWT3hIRjVmNlhYdVYycTU4dWd6cm44LXA5cVV5dkpyMVoycjFDU0NCQUM2dVBBYmlSVzRsLWVfT21icGJkanZ2UW9IT0FYSjZPYi1wSHVqMUda0gGDAkFVX3lxTFBveUhIQ0lsQ2t4SEh6c2tWakVqSDd0MFV3OUpkaEdaTmhUOWduNWNfb3NXN0tJcHEtRkdXc2RrTDRpYS1JU1kxQTVsQXZoQm5qWjNHbmRIUEtVVlVsWUJZYWlxRy1lYWNrdEJObGhIcEZIaVlaUE9neHZlOEFFSVVYSDh3eEI0MC1WU3lfczRDdGk1c2k5QnVpRGZCZXh4Nm9PckpERGcxQzdFbUZ1bG1uTFhocGVaUWt4d19SNnJ3QlNmdFRsWWpyZGZWRjRhYl9xY0xvUnN4QzhlMXRjRjJjTGM3TzY0ZGg5Wkg3VzMyWnNmNXhkVThmc1JJS2dUUHNCLVU?oc=5",
+  "d8649ffc85": {
+   "title": "Portada Resultados de la Busqueda Noticias",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FBQmJrSXBLb2dMZGowVm4tdE5kUTBkTDdaYkZYM0xuUU9SWlhOdjNNM0VOTk5iT1RlZ0ZIU2p3R1ZfWFNjUlZaOUxpMjVZS0VMWHhKZDdDUS13djE0YnRyVTdETGo3U1hST0NlWmtlYTBlMG1JT0t1Z0k5eTh1b1FJZ0tKTVJOckZRM3Ywd1NRdUlmcHp3Umd6WDFqTEZhYm45aXgycThLX2Zn?oc=5",
    "source": "elEconomista",
    "source_id": "eleconomista",
-   "published": "2026-12-20T07:57:17+00:00",
+   "published": "2026-12-20T06:47:24+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "economia"
+    "negocios"
    ],
-   "score": 2.75,
+   "score": 2.824,
+   "also": []
+  },
+  "a49fde98f9": {
+   "title": "Resultados de monaco",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGs2SjAySlVxMWFvaDlzOVltS0VRRWhCLVZaZHo3dHRGSUc1LXlRNXBieGVENmRBNHBjdkJUaDE5VjA3VDJfc2RLODd1QTRnM1J4R3F3Z2N1bHNyUy1tNWRPT0NFWmZnemphb2duWGNKRzJlNHFKV1JzNDdUVjJVQ192bF9EbW91MnJDbHBuU2tJeXQtUjRzX0gtdTZkOERGQW1JWGVrSVA?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-20T05:47:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.76,
    "also": []
   },
   "687e951e1a": {
@@ -1481,7 +1569,52 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.714,
+   "score": 2.695,
+   "also": []
+  },
+  "1006b2fb70": {
+   "title": "Primicia: MoraBanc emprenderá acciones judiciales contra Borja Thyssen reclamando una deuda de 5 millones de euros",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNaW5iYV92SXhSSGRqWFk0ZUNUNklFUy1kMzBCaUM2YkxTemg5dlU5T2FwMElNTE1MRG1OTml4OUpldlJiT1VNUW1pdlg2c0NCMVQ1cnNWSG1qWURvOTRrMWkyZ25jbjUzOFR1VGdrdHlYUFU1RFFZMjB4NWY0OVdSLWFKYXZQekJLT0FiRzRYT3hxVjRKbFFSZS1CajdGS1Z0cFMxU2RtTWc1NXBpVjk2ZXZBVV9RVzBjRjlnWG9VbHNxR3BBR0RWT3hIRjVmNlhYdVYycTU4dWd6cm44LXA5cVV5dkpyMVoycjFDU0NCQUM2dVBBYmlSVzRsLWVfT21icGJkanZ2UW9IT0FYSjZPYi1wSHVqMUda0gGDAkFVX3lxTFBveUhIQ0lsQ2t4SEh6c2tWakVqSDd0MFV3OUpkaEdaTmhUOWduNWNfb3NXN0tJcHEtRkdXc2RrTDRpYS1JU1kxQTVsQXZoQm5qWjNHbmRIUEtVVlVsWUJZYWlxRy1lYWNrdEJObGhIcEZIaVlaUE9neHZlOEFFSVVYSDh3eEI0MC1WU3lfczRDdGk1c2k5QnVpRGZCZXh4Nm9PckpERGcxQzdFbUZ1bG1uTFhocGVaUWt4d19SNnJ3QlNmdFRsWWpyZGZWRjRhYl9xY0xvUnN4QzhlMXRjRjJjTGM3TzY0ZGg5Wkg3VzMyWnNmNXhkVThmc1JJS2dUUHNCLVU?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-20T07:57:17+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 2.639,
+   "also": []
+  },
+  "78140b1a74": {
+   "title": "Resultados de ibex",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPam50dDhiWkQ2Q0hzc2tSeGZQNFQxa2hPQTdhYVY0SlgtenBHc0p4QVNSbkM4N2FrMEM4UFBlYXZNdGNKclYwT2FqRWh6YnhMVEEyd21HOC1iaV9MX2JaUjFRd3ZTTk9GOUNEQzByTTluWUszSzVJTWNXNER2dG9CYkx5dU4yeFByNWQ4QXNPMEpkaHR1MjJSdTR5TlVzQ2F3Q3VPbDNB?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-20T02:46:04+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.589,
+   "also": []
+  },
+  "899ff28c51": {
+   "title": "Mattel lanza una nueva Barbie inspirada en Fortuna, la diosa romana de la suerte y la prosperidad",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/mattel-lanza-nueva-barbie-inspirada-fortuna-diosa-romana-suerte-prosperidad",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-20T06:30:00+00:00",
+   "summary": "Barbie Fantastical Realms Fortuna Doll, perteneciente a la colección Gold Label, llega con un diseño renovado tras las críticas recibidas por su primera versión. La entrada Mattel lanza una nueva Barbie inspirada en Fortuna, la diosa romana de la suerte y la prosperidad se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 2.55,
    "also": []
   },
   "c7fba8369f": {
@@ -1496,7 +1629,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.632,
+   "score": 2.532,
    "also": []
   },
   "b2d7bf22d1": {
@@ -1512,68 +1645,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 2.579,
-   "also": []
-  },
-  "16128f7d41": {
-   "title": "Antolin logra un acuerdo clave con bonistas y banca para reestructurar su deuda",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbHhEcDdYYnA3Z05IVWs1LWJkZUFILUprVnVOTDdTYnBraERuQlNCTTVIMVdzSXJYU0RucWFUb1I1UTdjMlBMUGdTcnNjdlE0VEZqMHJEdFZIcEd6aGNHTjhJeFFHTlVDZkM3bHBzVWFDT19nYm1paVQ2UGN5dnlGRFZuZXJJWFBOYVp6SVAtVHlacUV5a2xhNlphNHNZdWIxNDZDcE9kbXpnbFpTRDNOUV9hZThKSG5lalpEMkdCX28wT3hsSGx4QmljMkx3VS0yMU9EVVlSVGhHdEdjMGw3cDgyRWNhMDUwWUNrV2dpUdIB2gFBVV95cUxNNURoaXE1U1pIUHB5YlV5MlcyaW51cl95Rzl4NGZBeVN5MXFVWWhLZDVabnNGLUhXcVRBc28tUXE0d2pDMEZpNjZKb282NWNZdGdjYzBrQlhKdms3NGNTMFRFRzJqaUloRkJ0cXFlcVhSZ1pvdmJ1TnI5VjEwWTRLNl9rcTRCRlQ2Sm9fbUZra0JTS2RRWEFyc0VoOGJrRGxCOGUwQXlRVjFDanVkTWJyOWtYSVF3NGFmUm5DSnVqY2ZUWWE2QVhSSzlnS1RzVmZSdVdZby1rVGZudw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-20T05:15:40+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.576,
-   "also": []
-  },
-  "130eb6a70d": {
-   "title": "Perú adjudica cuatro proyectos eléctricos a la empresa española Celeo por 157 millones",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWmwxOW0zelZaTVJKZ3lQZGpnTjFiSzFwbG9uZG44WjFYdkZTbWgzcU9DSHl4cXZTMzJQQzhDZ0lQV29ybXJmUlUyVHVGaUU1TkpCM0FueElfbFZibDVob0gxYlp1ajlVeFVydmVXZlNFX0pLMTdDRTBSd0tHWDNOb0FrOUlpdkh1WHhrV3NZTVZETVhTcEg2MlVVS1VTWFUwakVHc2dnYUdXWkdsejFDTXpzUmNMVVczRk0yN01WTlRaMDhRZ3FNenlRY0dkSnhNZG9abXh2ZE9EOE44TG5zR1JidUlrZ9IB0AFBVV95cUxNVjdYelozRVc2X1lUSDZicHhRUEtRU1ZQaWJHanJNQUFaRmZJUWVQczZSZ0d5T2pHaVBvZXR6MzlaWnlSQUE0NWx0NXZuZ2p6TVlhTVRhU3V3Z0VIOGVBOTU1SHhfMVRyX2hVclhBaERPTVpTd2hmUlZJY25hd2VRb3loZG5sdHdfQUx5S05fd21NVWl3QVZEdlgtS3pTd3MzS0t1ejdwbFpfYmRNMDRaTTNyT00yQ191UHoyQ242QkgxSUx5a01pZ2tHNGdtak1F?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-19T18:48:30+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.312,
-   "also": []
-  },
-  "cf06088075": {
-   "title": "OrbusNeich gets $740 million take-private bid—with an IPO-price sting",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OZnZoZ3FkUXpFVTFYNXhwSUFvSDJqNnZndjB0X1hLS2NiQmEtVk9OYkZRcFlfdDV0R1oxenZkT2ZpYnp4T2xqTGVpdzcwaF95ZXc?oc=5",
-   "source": "Digg",
-   "source_id": "medtech_search",
-   "published": "2026-12-19T14:54:12+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios",
-    "medtech"
-   ],
-   "score": 2.262,
-   "also": []
-  },
-  "06bef573ab": {
-   "title": "Metrovacesa suscribe con BBVA un préstamo de 9,55 millones para un proyecto residencial en Sevilla",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVXhiVUQtUUVKOHRxb1BYbF9FbG0xSnkxVlpEZVVXVjh5dFV1M0c2SU9iVGFCdlpjcU1oTGxXTjVRMGNrUGVYeDRWejRYdEhITGhXWDYtS1RzRFFnN3NKOWx5TzNGRXo2c2F4V2JTX3pSdVUxNzdUcjIzelByd0l2SUV2Nk5ZRlNBbUQ4MXNrME9KNmlUNGVOMFpzV2NoOS1BUG9VSnhQNFpfZDQtMXBGdl92VVpaQ2xtMkgzWGE2TVEyaWdIbWQyUGRzbTI3bVhsMmJNMFZYMFNzUU1jRXM4UWc3ZkZ2QW9Nakt4TTNtV085R2hSVWhWSjFIMGtINXd6S0FIUXZFTdIB8gFBVV95cUxNWVAtZUhnNndIVXhJdUpFakJDMXMyWVNlVDBRNzJUM2pPdVVORmJqOXBBWThvbV84R1NJTHFwMUtZZnVaUVhPRXpqZWxSbzdLQnJ1Rkd3TUFfMGhmVjYzLWIzNkdCeFdydzBfVjNkMzREVEhZQXVJR0NVLVN1bDZtQWVjUXZaNkFhZzlqZFlwRkNYUGVTSVZrdHdsT21XZzZSX0IydTR3VmljcFJRcE9SYmdHbEZOcXlDVlgySXpmNkh3TjdPVDYxRnR6WFFJUVdzeVhxRkR2OWpqc18tWWFaOHZBWlBTSnBLV2VWQmZFYlJnZw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-19T14:10:14+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.162,
+   "score": 2.53,
    "also": []
   },
   "00f186e0ee": {
@@ -1588,7 +1660,7 @@
    "topics": [
     "economia"
    ],
-   "score": 1.89,
+   "score": 1.856,
    "also": []
   },
   "3fb13781dc": {
@@ -1604,22 +1676,7 @@
     "economia",
     "optica"
    ],
-   "score": 1.822,
-   "also": []
-  },
-  "2e24e42868": {
-   "title": "Josep Santacana niega haberse quedado con el dinero de Arantxa Sánchez Vicario",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeGpmX2lzbFpxSjVzYzk1SlRIS0ctdF9WRC1Xd0IycFpUZ2R1dWZrTHlCODdVM09wR1lLbEx2eF9TampHVDJkV2djOGRsNnZ1SFB4Z3FNellGajdSaThySWZIVVgzNVZ2RDlJSTd5LTd2ZEFhQU1fT0hkWTI3ZHNUNW9IcHhZSDNhYy1IdlVqdXd3VFJUZ0VWS1lKSnFSYjNpeTMxNDBZLV9PSFRQWHEzcE1qNmVUSVQzcmR6OW1ZQTZ5dTNHWFA0MEdwNTFMNWRkNEQtTnZkLWpnTWlPRTE4Y1RRNUpTUmdWdVHSAdQBQVVfeXFMT3FTSXdrSC1iZ1haV0drRWY5N21vcFhuREZfcVhSUWlJaGVyT1RMUk9LdTlJTGZ5LWFmYlhoa0NqbnNRZFVCUDRnckE4YUFYbmd0Z0pQMk9NQVoyYUVKbmlrYUZjSnpwMl96VF84TlNUazFNZjNwUzdONWVodmlBTWFzTEF6cmJNbjE5X3hjd2ZoaEhxbjFOZVFWRktMZWQxVldNU2ZCY1c1RUxXakE2V3BISWlQZGxGTVYxdl9iQW5VaXhVb2EzZWVuSmhzeHowM3NibDU?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-19T12:25:27+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "espana"
-   ],
-   "score": 1.538,
+   "score": 1.816,
    "also": []
   },
   "7af0666e41": {
@@ -1634,7 +1691,7 @@
    "topics": [
     "espana"
    ],
-   "score": 1.481,
+   "score": 1.456,
    "also": []
   },
   "feabb0ab61": {
@@ -1649,7 +1706,7 @@
    "topics": [
     "espana"
    ],
-   "score": 0.995,
+   "score": 0.978,
    "also": []
   },
   "921dbd4ee8": {
@@ -1666,7 +1723,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.724,
+   "score": 3.709,
    "also": []
   },
   "2ca3efb03f": {
@@ -1682,23 +1739,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.81,
-   "also": []
-  },
-  "efbe6e8497": {
-   "title": "High-Performing Corporate Communications Strategy",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEI4Z24yY3Y4ck9FZmFCUVNWMUFfRHJ3XzdFV2Y5QmVuMHhxaWJBVUh4QTQzd1ZiRWphNzNBbmRMb2JadHlOVE5lVUI1VjFpcDR2R1Y3OEpCdjQyTHh3eEsxbk1PMmhVeFFzcE9vTjVnclA5X2hFWFR6aVFCa292UTl4aVZFRzVXQUtYT3ZIOExHZC0xWkpz?oc=5",
-   "source": "Gartner",
-   "source_id": "gartner",
-   "published": "2026-12-14T20:24:33+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 1.801,
+   "score": 1.809,
    "also": []
   },
   "6175ba3a97": {
@@ -1737,7 +1778,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 209,
+   "count": 206,
    "ok": true,
    "errors": []
   },
@@ -1745,7 +1786,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 77,
+   "count": 75,
    "ok": true,
    "errors": []
   },
@@ -1874,10 +1915,12 @@
   {
    "id": "ipmark",
    "name": "IPMARK",
-   "via": "rss",
-   "count": 10,
-   "ok": true,
-   "errors": []
+   "via": "google-news",
+   "count": 0,
+   "ok": false,
+   "errors": [
+    "https://www.ipmark.com/feed/: URLError: <urlopen error [Errno 111] Connection refused>"
+   ]
   },
   {
    "id": "reasonwhy",
@@ -1955,7 +1998,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 8,
+   "count": 9,
    "ok": true,
    "errors": []
   },
@@ -1979,7 +2022,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 56,
+   "count": 58,
    "ok": true,
    "errors": []
   },
@@ -2035,7 +2078,7 @@
    "id": "gartner",
    "name": "Gartner",
    "via": "google-news",
-   "count": 7,
+   "count": 8,
    "ok": true,
    "errors": []
   },
