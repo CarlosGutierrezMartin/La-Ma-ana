@@ -1,11 +1,11 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T10:53:24.834435+00:00",
+ "generated_at": "2026-12-20T11:14:33.893977+00:00",
  "stats": {
-  "fetched": 1811,
-  "fresh": 577,
-  "stories": 473,
-  "selected": 96
+  "fetched": 1816,
+  "fresh": 564,
+  "stories": 468,
+  "selected": 94
  },
  "brief": null,
  "ai_model": null,
@@ -19,17 +19,17 @@
     "f61f81209b",
     "95e7237746",
     "7ee4761eb6",
+    "7b58af4113",
     "194c5cb494",
     "96bfb734e9",
+    "ae201d8a10",
     "f416c776fc",
-    "a064e79973",
     "0ebdc07249",
     "e4260daf46",
-    "a9576928e9",
     "4b088fd048",
     "d4cc06ff5c",
     "93a973dad6",
-    "18c6ef472a"
+    "0e4011ab5a"
    ]
   },
   {
@@ -38,12 +38,12 @@
    "short": "IA",
    "items": [
     "a064e79973",
+    "7b58af4113",
     "96bfb734e9",
     "24e723e6db",
     "f61f81209b",
     "95e7237746",
     "dd816909f8",
-    "93f7606366",
     "a9bed58e2a",
     "a3b95b009f",
     "e20b5cbdec",
@@ -64,13 +64,13 @@
     "f61f81209b",
     "0d87b63c05",
     "feedbdf0e7",
-    "93f7606366",
     "c2909a3643",
     "2551d95f19",
     "9732e04038",
     "3ea91c1324",
     "fc1ca7dc86",
-    "128a34ccfa"
+    "128a34ccfa",
+    "a3b95b009f"
    ]
   },
   {
@@ -86,10 +86,10 @@
     "97ce61aecb",
     "ac13064b42",
     "747483c154",
-    "a49fde98f9",
     "b2d7bf22d1",
-    "f885583fba",
-    "130eb6a70d"
+    "130eb6a70d",
+    "cf06088075",
+    "06bef573ab"
    ]
   },
   {
@@ -129,11 +129,11 @@
    "name": "Óptica y optometría",
    "short": "Óptica",
    "items": [
+    "ae201d8a10",
     "4c72c07150",
     "a14625d7cf",
     "019645d957",
     "26f5cec939",
-    "6613d9dce2",
     "684cf12682",
     "c06f864d70",
     "1c60a67483",
@@ -165,9 +165,9 @@
    "items": [
     "194c5cb494",
     "76b4150519",
+    "7b58af4113",
     "5867093d25",
     "687e951e1a",
-    "046db00161",
     "77ed534c3f",
     "836e2c76f7",
     "e7ef78adc3",
@@ -181,7 +181,6 @@
    "short": "MedTech",
    "items": [
     "7ee4761eb6",
-    "a9576928e9",
     "2a1c505c69",
     "4b088fd048",
     "e6f4e21594",
@@ -204,9 +203,9 @@
     "e4260daf46",
     "fd42b017d8",
     "f6b6dfa5fa",
-    "a9576928e9",
-    "194c5cb494",
-    "689dc4508f"
+    "38e8006974",
+    "689dc4508f",
+    "4b088fd048"
    ]
   }
  ],
@@ -236,7 +235,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.41,
+   "score": 8.344,
    "also": []
   },
   "f61f81209b": {
@@ -252,7 +251,7 @@
     "ia",
     "tech"
    ],
-   "score": 8.104,
+   "score": 8.03,
    "also": []
   },
   "95e7237746": {
@@ -268,7 +267,7 @@
     "marketing",
     "ia"
    ],
-   "score": 8.076,
+   "score": 8.002,
    "also": []
   },
   "7ee4761eb6": {
@@ -283,7 +282,23 @@
    "topics": [
     "medtech"
    ],
-   "score": 7.679,
+   "score": 7.627,
+   "also": []
+  },
+  "7b58af4113": {
+   "title": "Cato AI Security Protecting Anthropic AI, Free Cato Networks White Paper",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdndLVm5ESE4yTC13NU1OcWVYbzZFNnB4VnZEZTF2SkZtY0FZdWJCOWd6bG5zMmMtTVVPYXZwRDhzTVBlaHNfLVE3bC1BWFdSUHR0WUhkeENwMkpHcFZCaENpaGxLbjFmS2RoMW1vMUF4NlZleklEaW9Kb2dFZ2haMHdOMFVkeGFhRXhtRGliMDVMR25GVjBxVmplU3RkOU5saVEwX2lCQk1NVTA1WGNKdjBqam9DMFY2T09tU25B?oc=5",
+   "source": "MM+M",
+   "source_id": "mmm",
+   "published": "2026-12-20T02:08:33+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "pharma"
+   ],
+   "score": 7.615,
    "also": []
   },
   "194c5cb494": {
@@ -299,7 +314,7 @@
     "pharma",
     "salud"
    ],
-   "score": 7.674,
+   "score": 7.608,
    "also": []
   },
   "96bfb734e9": {
@@ -315,7 +330,22 @@
     "ia",
     "tech"
    ],
-   "score": 7.25,
+   "score": 7.206,
+   "also": []
+  },
+  "ae201d8a10": {
+   "title": "Essilor Stellest 2.0 lenses: 6-month interim data in childhood myopia",
+   "url": "https://www.ophthalmologytimes.com/view/floretina-2026-stellest-lenses-myopia-olga-prenat",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-12-20T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 7.152,
    "also": []
   },
   "f416c776fc": {
@@ -330,7 +360,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.145,
+   "score": 7.088,
    "also": []
   },
   "a064e79973": {
@@ -345,7 +375,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.802,
+   "score": 6.762,
    "also": []
   },
   "0ebdc07249": {
@@ -360,7 +390,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.753,
+   "score": 6.7,
    "also": []
   },
   "24e723e6db": {
@@ -376,7 +406,7 @@
     "ia",
     "economia"
    ],
-   "score": 6.327,
+   "score": 6.299,
    "also": []
   },
   "e4260daf46": {
@@ -391,31 +421,8 @@
    "topics": [
     "salud"
    ],
-   "score": 5.906,
+   "score": 5.85,
    "also": []
-  },
-  "a9576928e9": {
-   "title": "GE HealthCare and Tufts Medical form Care Alliance pact",
-   "url": "https://www.medicaldevice-network.com/news/ge-healthcare-and-tufts-medical-form-care-alliance-pact/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-18T10:53:51+00:00",
-   "summary": "The strategic partnership will initially focus on standardising imaging technologies across Tufts' health system. The post GE HealthCare and Tufts Medical form Care Alliance pact appeared first on Medical Device Network .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "salud"
-   ],
-   "score": 5.896,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "Medical Device Network",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSndlNldKRi0tbjBjVHdnRkxydWNuQTEybXk5Ni1FbTNVeFBudm5mTXh3b3BTcWpOdVU0QWNkNVRuejB2eG12Mlp0aDdxUjRwMDBTMy02YlhCZFBmNUM0TThPWnlKNkZUMzQ5VjVPZzdFWnhXd3pBRWl6RGtpRC1NRTVhVThfcG1oN1BBclN2b0h6NzJqOU5YQ1Q5cndETVFu?oc=5",
-     "title": "GE HealthCare and Tufts Medical form Care Alliance pact"
-    }
-   ]
   },
   "4b088fd048": {
    "title": "GE HealthCare names CEO of MR and women’s health",
@@ -431,7 +438,7 @@
     "negocios",
     "salud"
    ],
-   "score": 5.778,
+   "score": 5.768,
    "also": [
     {
      "source_id": "medtech_search",
@@ -453,7 +460,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.772,
+   "score": 5.718,
    "also": []
   },
   "d4cc06ff5c": {
@@ -466,7 +473,7 @@
    "ai_summary": null,
    "image": "https://images.ecestaticos.com/jYBuV7B82YwuZvVhPAhlUdIt_wg=/0x0:2272x1392/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd22%2F57f%2F2a3%2Fd2257f2a3b964068885ba55808122952.jpg",
    "topics": [],
-   "score": 5.664,
+   "score": 5.612,
    "also": [
     {
      "source_id": "eleconomista",
@@ -486,7 +493,7 @@
    "ai_summary": null,
    "image": "https://images.ecestaticos.com/7w0ejcw1lHk5Cj0a_ci9GyGwtUk=/0x0:1920x1440/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4ae%2F2ac%2F795%2F4ae2ac79574168c8eb345da7ad366e4d.jpg",
    "topics": [],
-   "score": 5.588,
+   "score": 5.538,
    "also": [
     {
      "source_id": "elmundo",
@@ -509,7 +516,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.491,
+   "score": 5.465,
    "also": []
   },
   "feedbdf0e7": {
@@ -525,7 +532,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.471,
+   "score": 5.437,
    "also": []
   },
   "f6b6dfa5fa": {
@@ -540,28 +547,8 @@
    "topics": [
     "salud"
    ],
-   "score": 5.417,
+   "score": 5.37,
    "also": []
-  },
-  "18c6ef472a": {
-   "title": "Estados Unidos atribuye al espionaje ruso las explosiones que arrasaron la fábrica de TNT en Serbia",
-   "url": "https://www.elmundo.es/internacional/2026/12/19/6b26dc6a21efa0e1678b457a.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-20T06:17:34+00:00",
-   "summary": "El GRU habría destruido una de las mayores fábricas de explosivos de Europa, atacando en un país que suministra munición a Ucrania a través de intermediarios Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17977094676241.jpg",
-   "topics": [],
-   "score": 5.324,
-   "also": [
-    {
-     "source_id": "elpais",
-     "source": "El País",
-     "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
-     "title": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia"
-    }
-   ]
   },
   "0e4011ab5a": {
    "title": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
@@ -575,7 +562,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.104,
+   "score": 5.063,
    "also": []
   },
   "2d970d97e0": {
@@ -590,7 +577,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.083,
+   "score": 5.062,
    "also": []
   },
   "50b486ad2b": {
@@ -605,7 +592,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.046,
+   "score": 5.006,
    "also": []
   },
   "0d87b63c05": {
@@ -621,23 +608,7 @@
     "tech",
     "ia"
    ],
-   "score": 5.04,
-   "also": []
-  },
-  "93f7606366": {
-   "title": "How AI is warping the job market for software developers",
-   "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-19T05:00:13+00:00",
-   "summary": "Coders capable of using AI agents can command much higher salaries, according to recruitment data",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 4.998,
+   "score": 4.999,
    "also": []
   },
   "6aa4700af6": {
@@ -652,22 +623,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.849,
-   "also": []
-  },
-  "80ace88089": {
-   "title": "Muere una mujer de 82 años en un incendio en una vivienda en Pamplona",
-   "url": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-20T09:25:00+00:00",
-   "summary": "Un fuego registrado en Pamplona deja víctima mortal y causa intoxicaciones por humo entre vecinos del edificio, mientras los bomberos rescatan a varios residentes",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/VVH1-rLDYH654PdaWrecJisbJEs=/0x0:679x457/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F100%2Ff14%2F73b%2F100f1473bd78b2d0b8578eb914fe188e.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.803,
+   "score": 4.833,
    "also": []
   },
   "76b4150519": {
@@ -683,7 +639,22 @@
     "pharma",
     "negocios"
    ],
-   "score": 4.79,
+   "score": 4.783,
+   "also": []
+  },
+  "80ace88089": {
+   "title": "Muere una mujer de 82 años en un incendio en una vivienda en Pamplona",
+   "url": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-20T09:25:00+00:00",
+   "summary": "Un fuego registrado en Pamplona deja víctima mortal y causa intoxicaciones por humo entre vecinos del edificio, mientras los bomberos rescatan a varios residentes",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/VVH1-rLDYH654PdaWrecJisbJEs=/0x0:679x457/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F100%2Ff14%2F73b%2F100f1473bd78b2d0b8578eb914fe188e.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.759,
    "also": []
   },
   "c2909a3643": {
@@ -698,7 +669,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.782,
+   "score": 4.743,
    "also": []
   },
   "a3739b11e4": {
@@ -714,30 +685,8 @@
     "economia",
     "espana"
    ],
-   "score": 4.763,
+   "score": 4.725,
    "also": []
-  },
-  "6613d9dce2": {
-   "title": "How eye care providers expanded access outside the clinic in 2026",
-   "url": "https://www.optometrytimes.com/view/eye-care-providers-expanded-access-outside-clinic-2026",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-17T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.583,
-   "also": [
-    {
-     "source_id": "medtech_search",
-     "source": "Modern Healthcare",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZTZLZnFJb1B5SEJzZ1hVT1AyOFpZU204LVRsM1JwZEtMdktnT0Q2bFdmYlRCd193akt0VFFXQzFXU3h5TmRZZ1ItaEVtbGE4SlJXejlLSG1hakRHNUlveTNiWEdidktVdHJFdGZKWEExWlJ1SHJTS2tSUEhCcmsyQ2hTMVFwcUs0UmtrMTlmX0lwNEVEWFA4UmhXLXdWbTFwb2M1a2NpVQ?oc=5",
-     "title": "How autonomous ultrasounds could expand access to care"
-    }
-   ]
   },
   "2551d95f19": {
    "title": "Quest scales up consumer push with lab tests on Apple Health",
@@ -752,7 +701,7 @@
     "tech",
     "medtech"
    ],
-   "score": 4.515,
+   "score": 4.506,
    "also": [
     {
      "source_id": "medtech_search",
@@ -774,7 +723,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.508,
+   "score": 4.472,
    "also": []
   },
   "b11a862d66": {
@@ -789,7 +738,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.508,
+   "score": 4.472,
    "also": []
   },
   "fd42b017d8": {
@@ -804,7 +753,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.466,
+   "score": 4.447,
    "also": []
   },
   "efda1d5937": {
@@ -819,7 +768,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.423,
+   "score": 4.388,
    "also": []
   },
   "4c72c07150": {
@@ -834,23 +783,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.278,
-   "also": []
-  },
-  "e58e06988c": {
-   "title": "En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA",
-   "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/brutal-campana-padres-madres-hablan-hijos-fueran-desalmados-chatbots-ia",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-19T11:00:00+00:00",
-   "summary": "Child First Policy Centre y BBH USA han alumbrado una campaña que muestra las demoledoras consecuencias de las interacciones de los menores con la IA. La entrada En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "marketing"
-   ],
-   "score": 4.27,
+   "score": 4.273,
    "also": []
   },
   "183a2ab3f3": {
@@ -865,7 +798,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.263,
+   "score": 4.258,
    "also": [
     {
      "source_id": "medtech_search",
@@ -874,6 +807,22 @@
      "title": "Nyra Medical raises $77M to develop mitral valve repair device"
     }
    ]
+  },
+  "e58e06988c": {
+   "title": "En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA",
+   "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/brutal-campana-padres-madres-hablan-hijos-fueran-desalmados-chatbots-ia",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-19T11:00:00+00:00",
+   "summary": "Child First Policy Centre y BBH USA han alumbrado una campaña que muestra las demoledoras consecuencias de las interacciones de los menores con la IA. La entrada En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "marketing"
+   ],
+   "score": 4.253,
+   "also": []
   },
   "a14625d7cf": {
    "title": "El Colegio de Ópticos de Cataluña moviliza a las ópticas con una nueva edición de ‘La milla contra la miopía’",
@@ -887,7 +836,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.244,
+   "score": 4.239,
    "also": []
   },
   "680036c481": {
@@ -902,7 +851,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.223,
+   "score": 4.209,
    "also": []
   },
   "97ce61aecb": {
@@ -918,7 +867,7 @@
     "ia",
     "negocios"
    ],
-   "score": 4.219,
+   "score": 4.203,
    "also": []
   },
   "a3b95b009f": {
@@ -934,22 +883,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.1,
-   "also": []
-  },
-  "f03a52f1d8": {
-   "title": "APR Launches Medicube MAXTRI Aesthetic Medical Device",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JSy1ZTmZ1bGEyMHZfOTQzQXRBeWtYdUJsb1ZhZklzWEJDTVdiRlBlRTZBZWg4eEdGdGpEUHFIZHFkbER4eGJuUEFWZkdYSnlHb1ktcExCanlMVkVZSmFOaDVDR0FUZ0lIMGIxVmtrRm5oZw?oc=5",
-   "source": "TechnoSports Media Group",
-   "source_id": "medtech_search",
-   "published": "2026-12-20T07:03:34+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 4.069,
+   "score": 4.099,
    "also": []
   },
   "e20b5cbdec": {
@@ -968,6 +902,21 @@
    "score": 4.051,
    "also": []
   },
+  "f03a52f1d8": {
+   "title": "APR Launches Medicube MAXTRI Aesthetic Medical Device",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JSy1ZTmZ1bGEyMHZfOTQzQXRBeWtYdUJsb1ZhZklzWEJDTVdiRlBlRTZBZWg4eEdGdGpEUHFIZHFkbER4eGJuUEFWZkdYSnlHb1ktcExCanlMVkVZSmFOaDVDR0FUZ0lIMGIxVmtrRm5oZw?oc=5",
+   "source": "TechnoSports Media Group",
+   "source_id": "medtech_search",
+   "published": "2026-12-20T07:03:34+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 4.033,
+   "also": []
+  },
   "9732e04038": {
    "title": "Ciberataques en salud: un nuevo rol para la Agencia de Protección de Datos",
    "url": "https://www.redaccionmedica.com/opinion/20261220/ciberataques-en-salud-un-nuevo-rol-para-la-agencia-de-proteccion-datos/368893_14.html",
@@ -981,7 +930,7 @@
     "tech",
     "salud"
    ],
-   "score": 4.05,
+   "score": 4.011,
    "also": []
   },
   "53e90506c7": {
@@ -996,7 +945,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.031,
+   "score": 4.003,
    "also": []
   },
   "ac448aa24d": {
@@ -1013,23 +962,7 @@
     "ia",
     "tech"
    ],
-   "score": 3.965,
-   "also": []
-  },
-  "1c60a67483": {
-   "title": "Centro Nacional de Oftalmología realiza feria médica para reducir listas de espera",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3AtX2FDRkJ3VXBacTNJRTV3UWpqTTZFcGpfX2JqY0RoWVd5QldmVTNXZ2NCUV84M3c3YzMwUWtMUW5paHZpVFZtUWxGdU5MMldOOWdxT2dyeHpESjZSdi1sVks1QXRDWWRuTXpiaGVLUEg3OEx5bGxWeXdBVDQ5eXdoLU9oT1B4ZHdDTExxX0xNaUFXWkU4VzdFSEtvSGxPenpCekRERjhlVWhfQWUtdkVDYThIMW5kdjVmN2RFYnpxM28?oc=5",
-   "source": "radiolaprimerisima.com",
-   "source_id": "optica_es",
-   "published": "2026-12-19T17:20:47+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica",
-    "salud"
-   ],
-   "score": 3.96,
+   "score": 3.963,
    "also": []
   },
   "f08c2ed29e": {
@@ -1045,7 +978,23 @@
     "tech",
     "marketing"
    ],
-   "score": 3.944,
+   "score": 3.942,
+   "also": []
+  },
+  "1c60a67483": {
+   "title": "Centro Nacional de Oftalmología realiza feria médica para reducir listas de espera",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3AtX2FDRkJ3VXBacTNJRTV3UWpqTTZFcGpfX2JqY0RoWVd5QldmVTNXZ2NCUV84M3c3YzMwUWtMUW5paHZpVFZtUWxGdU5MMldOOWdxT2dyeHpESjZSdi1sVks1QXRDWWRuTXpiaGVLUEg3OEx5bGxWeXdBVDQ5eXdoLU9oT1B4ZHdDTExxX0xNaUFXWkU4VzdFSEtvSGxPenpCekRERjhlVWhfQWUtdkVDYThIMW5kdjVmN2RFYnpxM28?oc=5",
+   "source": "radiolaprimerisima.com",
+   "source_id": "optica_es",
+   "published": "2026-12-19T17:20:47+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica",
+    "salud"
+   ],
+   "score": 3.939,
    "also": []
   },
   "ec58ed4a7e": {
@@ -1060,7 +1009,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.929,
+   "score": 3.905,
    "also": []
   },
   "1dcfd951dc": {
@@ -1077,22 +1026,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.887,
-   "also": []
-  },
-  "2a1c505c69": {
-   "title": "Healthium Medtech Secures US Patent for Orthopaedic Implant Designed for Ligament Reconstruction",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVTlUWC03ZjlaMFp1MVNqVGNhS1pyMFNjQnRtcUxQbEthOGNTcTZWelhlX0lmdWJIdW0wX3lZN1h6bGNVQWtaQkdtTVlYTGVKeFVBcjl2M2ZhNUwwS05Da2I1bEpzc3RxNnVubFdub3NpRm90WjdKZkRpdldDVDdxYUwxVlJabVhjVHNBNEdiaU4zMW9YQ0lfQkN6anRaTGJweXVJTlZJNTh4enktckltTnBVQmdKWHFSbnBLak9KM2tFUFdHQmJ2OGI3RQ?oc=5",
-   "source": "The Indian Practitioner",
-   "source_id": "medtech_search",
-   "published": "2026-12-18T12:50:31+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 3.879,
+   "score": 3.881,
    "also": []
   },
   "26f5cec939": {
@@ -1108,7 +1042,22 @@
     "optica",
     "negocios"
    ],
-   "score": 3.877,
+   "score": 3.873,
+   "also": []
+  },
+  "2a1c505c69": {
+   "title": "Healthium Medtech Secures US Patent for Orthopaedic Implant Designed for Ligament Reconstruction",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVTlUWC03ZjlaMFp1MVNqVGNhS1pyMFNjQnRtcUxQbEthOGNTcTZWelhlX0lmdWJIdW0wX3lZN1h6bGNVQWtaQkdtTVlYTGVKeFVBcjl2M2ZhNUwwS05Da2I1bEpzc3RxNnVubFdub3NpRm90WjdKZkRpdldDVDdxYUwxVlJabVhjVHNBNEdiaU4zMW9YQ0lfQkN6anRaTGJweXVJTlZJNTh4enktckltTnBVQmdKWHFSbnBLak9KM2tFUFdHQmJ2OGI3RQ?oc=5",
+   "source": "The Indian Practitioner",
+   "source_id": "medtech_search",
+   "published": "2026-12-18T12:50:31+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 3.873,
    "also": []
   },
   "77ed534c3f": {
@@ -1124,7 +1073,7 @@
     "pharma",
     "optica"
    ],
-   "score": 3.836,
+   "score": 3.835,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -1146,23 +1095,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.72,
-   "also": []
-  },
-  "747483c154": {
-   "title": "Cyril Amarchand Mangaldas advises Integris Medtech on ₹1,113 crore IPO",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamtEQ1J3Tmo5X0xaZzQtOXg2UWFtVjVmelBGVmNfZXhmUUdsMWU4eEhveUxxZzVDZXd4dWFrSmpzMTQwaTc2LXZWLUtlZnNFOFNBS2NUZzBYSW5nUHlEeGVrcElKaXFnWW5UWWFtd3UxUGdoZTF0QTRueGNBVzVFRGU3T0lyQ2VXRVFDc1FHZ09Id200R1ZKeVJQai1uanYxSWdkakVLVVdSenJKcEZkWXBrd2x2NndsaDJkTVRFWWk3b2NWYVE2ZndvWHZRaE1KRVlIS2FmOGFlbXZ4cGfSAeMBQVVfeXFMTjJMTFFMTkFJS3luclpUSVV6dTVsT280QWRpVHJndnRzbVJJMkZaSFVIX2VIMDlwQ1A3R1BvNVdfU21uQkQtTUpkUWFBYlY2eTItZTBJeTliemo0X0lYVzVqRWIxNU5yaGVlMHE2a0pPNlB5SXZCdXpCVG9BTTNLTHozRDBQM1hFRzY4YU9EY3pHOWRadVlNa3lVR2t4R0ozRHR6WjNWOVVDdzlzaFQzbkcyYVVFTUVlUDh1MU1ERUVwMW1pQlBwc1V3YUdYSDdhT0RqSzlpRE43bEV6VDZaOXcwNmc?oc=5",
-   "source": "ETLegalWorld",
-   "source_id": "medtech_search",
-   "published": "2026-12-19T18:32:49+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "negocios"
-   ],
-   "score": 3.679,
+   "score": 3.696,
    "also": []
   },
   "7b156f6b29": {
@@ -1178,7 +1111,38 @@
     "ia",
     "marketing"
    ],
-   "score": 3.669,
+   "score": 3.663,
+   "also": []
+  },
+  "747483c154": {
+   "title": "Cyril Amarchand Mangaldas advises Integris Medtech on ₹1,113 crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamtEQ1J3Tmo5X0xaZzQtOXg2UWFtVjVmelBGVmNfZXhmUUdsMWU4eEhveUxxZzVDZXd4dWFrSmpzMTQwaTc2LXZWLUtlZnNFOFNBS2NUZzBYSW5nUHlEeGVrcElKaXFnWW5UWWFtd3UxUGdoZTF0QTRueGNBVzVFRGU3T0lyQ2VXRVFDc1FHZ09Id200R1ZKeVJQai1uanYxSWdkakVLVVdSenJKcEZkWXBrd2x2NndsaDJkTVRFWWk3b2NWYVE2ZndvWHZRaE1KRVlIS2FmOGFlbXZ4cGfSAeMBQVVfeXFMTjJMTFFMTkFJS3luclpUSVV6dTVsT280QWRpVHJndnRzbVJJMkZaSFVIX2VIMDlwQ1A3R1BvNVdfU21uQkQtTUpkUWFBYlY2eTItZTBJeTliemo0X0lYVzVqRWIxNU5yaGVlMHE2a0pPNlB5SXZCdXpCVG9BTTNLTHozRDBQM1hFRzY4YU9EY3pHOWRadVlNa3lVR2t4R0ozRHR6WjNWOVVDdzlzaFQzbkcyYVVFTUVlUDh1MU1ERUVwMW1pQlBwc1V3YUdYSDdhT0RqSzlpRE43bEV6VDZaOXcwNmc?oc=5",
+   "source": "ETLegalWorld",
+   "source_id": "medtech_search",
+   "published": "2026-12-19T18:32:49+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "negocios"
+   ],
+   "score": 3.658,
+   "also": []
+  },
+  "38e8006974": {
+   "title": "¿Eres farmacéutico hospitalario? La SEFH te ayuda a renovar tu acreditación en oncohematología",
+   "url": "https://www.diariomedico.com/farmacia/hospitalaria/farmaceutico-hospitalario-sefh-ayuda-renovar-acreditacion-oncohematologia.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-19T07:00:00+00:00",
+   "summary": "Farmacia Hospitalaria Lucía de Mingo Especialización La Sociedad Española de Farmacia Hospitalaria (SEFH) y Roche Farma España han suscrito un acuerdo para convocar una tercera edición de becas para que los farmacéuticos hospitalarios especialistas en oncohematología puedan obtener la necesaria recertificación de la agencia estadounidense Board of Pharmacy Specialties en Oncology Pharmacy (BCOP-BPS). Las ayudas irán…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/261215_np_sefh_recertificacion.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 3.625,
    "also": []
   },
   "836e2c76f7": {
@@ -1195,7 +1159,7 @@
     "ia",
     "pharma"
    ],
-   "score": 3.446,
+   "score": 3.439,
    "also": []
   },
   "31a10d73eb": {
@@ -1210,7 +1174,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.415,
+   "score": 3.41,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1232,7 +1196,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.413,
+   "score": 3.395,
    "also": []
   },
   "3ea91c1324": {
@@ -1248,7 +1212,7 @@
     "medtech",
     "tech"
    ],
-   "score": 3.317,
+   "score": 3.304,
    "also": []
   },
   "bd160561dd": {
@@ -1263,7 +1227,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.253,
+   "score": 3.232,
    "also": []
   },
   "019645d957": {
@@ -1278,23 +1242,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.223,
-   "also": []
-  },
-  "fc1ca7dc86": {
-   "title": "Epicenter’s ZeroTo510 Accelerator 2026 finishes with medtech startup pitches",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXE2ZkJfQTB4OGtiMGpQbUlHdUlGZmdOTksxQ1pTbV9yOFpPeHVxVnFlUW44U3JmWXZDWHNrVV9MbkFzc1Z2cDk1OUs0NXpxYzFuRFRFZHpOUGVDNUFRME84Y0ktVWVoRVh0NF9oNXFEUVIyd2FSa1p0d2lIQy1Ra1UybXdrWU5mQm1zRUNrNFpjbGI4OUZFSzBEUEpLVTBWMi1sTm1aNGhRaXdYalB3UVVuU0Rfb1hM?oc=5",
-   "source": "Today's Medical Developments",
-   "source_id": "medtech_search",
-   "published": "2026-12-19T07:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "tech"
-   ],
-   "score": 3.219,
+   "score": 3.222,
    "also": []
   },
   "d9eaeff9fd": {
@@ -1309,7 +1257,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.214,
+   "score": 3.21,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1319,19 +1267,20 @@
     }
    ]
   },
-  "08841e3fb1": {
-   "title": "Takeaways from this week in optometry: December 14-18",
-   "url": "https://www.optometrytimes.com/view/takeaways-this-week-in-optometry-december-14-18",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-19T11:00:00+00:00",
+  "fc1ca7dc86": {
+   "title": "Epicenter’s ZeroTo510 Accelerator 2026 finishes with medtech startup pitches",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXE2ZkJfQTB4OGtiMGpQbUlHdUlGZmdOTksxQ1pTbV9yOFpPeHVxVnFlUW44U3JmWXZDWHNrVV9MbkFzc1Z2cDk1OUs0NXpxYzFuRFRFZHpOUGVDNUFRME84Y0ktVWVoRVh0NF9oNXFEUVIyd2FSa1p0d2lIQy1Ra1UybXdrWU5mQm1zRUNrNFpjbGI4OUZFSzBEUEpLVTBWMi1sTm1aNGhRaXdYalB3UVVuU0Rfb1hM?oc=5",
+   "source": "Today's Medical Developments",
+   "source_id": "medtech_search",
+   "published": "2026-12-19T07:00:00+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "optica"
+    "medtech",
+    "tech"
    ],
-   "score": 3.163,
+   "score": 3.208,
    "also": []
   },
   "684cf12682": {
@@ -1346,7 +1295,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.153,
+   "score": 3.15,
    "also": []
   },
   "c06f864d70": {
@@ -1361,7 +1310,22 @@
    "topics": [
     "optica"
    ],
-   "score": 3.153,
+   "score": 3.15,
+   "also": []
+  },
+  "08841e3fb1": {
+   "title": "Takeaways from this week in optometry: December 14-18",
+   "url": "https://www.optometrytimes.com/view/takeaways-this-week-in-optometry-december-14-18",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-19T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.15,
    "also": []
   },
   "5867093d25": {
@@ -1377,7 +1341,7 @@
     "pharma",
     "optica"
    ],
-   "score": 3.113,
+   "score": 3.108,
    "also": []
   },
   "e6f4e21594": {
@@ -1392,7 +1356,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.075,
+   "score": 3.074,
    "also": []
   },
   "ac13064b42": {
@@ -1407,7 +1371,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.061,
+   "score": 3.044,
    "also": []
   },
   "128a34ccfa": {
@@ -1423,7 +1387,7 @@
     "marketing",
     "tech"
    ],
-   "score": 3.027,
+   "score": 3.026,
    "also": []
   },
   "689dc4508f": {
@@ -1438,7 +1402,7 @@
    "topics": [
     "salud"
    ],
-   "score": 2.937,
+   "score": 2.932,
    "also": []
   },
   "e7ef78adc3": {
@@ -1454,7 +1418,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 2.931,
+   "score": 2.925,
    "also": []
   },
   "c1f0620d6f": {
@@ -1470,22 +1434,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 2.912,
-   "also": []
-  },
-  "a49fde98f9": {
-   "title": "Resultados de monaco",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGs2SjAySlVxMWFvaDlzOVltS0VRRWhCLVZaZHo3dHRGSUc1LXlRNXBieGVENmRBNHBjdkJUaDE5VjA3VDJfc2RLODd1QTRnM1J4R3F3Z2N1bHNyUy1tNWRPT0NFWmZnemphb2duWGNKRzJlNHFKV1JzNDdUVjJVQ192bF9EbW91MnJDbHBuU2tJeXQtUjRzX0gtdTZkOERGQW1JWGVrSVA?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-20T05:47:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.892,
+   "score": 2.906,
    "also": []
   },
   "7a3b0487d8": {
@@ -1502,7 +1451,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 2.891,
+   "score": 2.885,
    "also": []
   },
   "1006b2fb70": {
@@ -1517,7 +1466,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.774,
+   "score": 2.75,
    "also": []
   },
   "687e951e1a": {
@@ -1532,22 +1481,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.718,
-   "also": []
-  },
-  "046db00161": {
-   "title": "Five things for pharma marketers to know for Friday, December 18, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0tuUS1HRTN4SXVESjFNS0d6SVhVRG1KNENnMDBSTEZhNURzQ1gxQy03OUpWa1VtUExTZUQydG45Zkhrdk14cTJqLUdCM0R4aE95X0JOeTdxUWFHay11azlGNHFlVDlmRno2akZWMlctRE5lQTBCbGs0blIwSnhnLUxpUnRpckV6OThndFd1SHlBblc2RzM4R1k2bVRsdDRxcE5r?oc=5",
-   "source": "MM+M",
-   "source_id": "mmm",
-   "published": "2026-12-18T11:02:18+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 2.675,
+   "score": 2.714,
    "also": []
   },
   "c7fba8369f": {
@@ -1562,22 +1496,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.654,
-   "also": []
-  },
-  "16128f7d41": {
-   "title": "Antolin logra un acuerdo clave con bonistas y banca para reestructurar su deuda",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbHhEcDdYYnA3Z05IVWs1LWJkZUFILUprVnVOTDdTYnBraERuQlNCTTVIMVdzSXJYU0RucWFUb1I1UTdjMlBMUGdTcnNjdlE0VEZqMHJEdFZIcEd6aGNHTjhJeFFHTlVDZkM3bHBzVWFDT19nYm1paVQ2UGN5dnlGRFZuZXJJWFBOYVp6SVAtVHlacUV5a2xhNlphNHNZdWIxNDZDcE9kbXpnbFpTRDNOUV9hZThKSG5lalpEMkdCX28wT3hsSGx4QmljMkx3VS0yMU9EVVlSVGhHdEdjMGw3cDgyRWNhMDUwWUNrV2dpUdIB2gFBVV95cUxNNURoaXE1U1pIUHB5YlV5MlcyaW51cl95Rzl4NGZBeVN5MXFVWWhLZDVabnNGLUhXcVRBc28tUXE0d2pDMEZpNjZKb282NWNZdGdjYzBrQlhKdms3NGNTMFRFRzJqaUloRkJ0cXFlcVhSZ1pvdmJ1TnI5VjEwWTRLNl9rcTRCRlQ2Sm9fbUZra0JTS2RRWEFyc0VoOGJrRGxCOGUwQXlRVjFDanVkTWJyOWtYSVF3NGFmUm5DSnVqY2ZUWWE2QVhSSzlnS1RzVmZSdVdZby1rVGZudw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-20T05:15:40+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 2.597,
+   "score": 2.632,
    "also": []
   },
   "b2d7bf22d1": {
@@ -1593,22 +1512,22 @@
     "negocios",
     "pharma"
    ],
-   "score": 2.59,
+   "score": 2.579,
    "also": []
   },
-  "f885583fba": {
-   "title": "PCIVF.PK Stock Analysis: Prediction, Earnings, Dividend",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RbzNPNGsyMllwQjcwekJYVEVQNFhHNDNLbDNCaUtBZExiV2dHMFpxRzBlZjJSUFQwX04zcXNLbkwtaUtiNmo2MG5ObDM4QnN1bmE5dm4tekt4LXdKRUpkQTB5Sm1vRndJMUVVN3c1dUc?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-19T19:05:25+00:00",
+  "16128f7d41": {
+   "title": "Antolin logra un acuerdo clave con bonistas y banca para reestructurar su deuda",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbHhEcDdYYnA3Z05IVWs1LWJkZUFILUprVnVOTDdTYnBraERuQlNCTTVIMVdzSXJYU0RucWFUb1I1UTdjMlBMUGdTcnNjdlE0VEZqMHJEdFZIcEd6aGNHTjhJeFFHTlVDZkM3bHBzVWFDT19nYm1paVQ2UGN5dnlGRFZuZXJJWFBOYVp6SVAtVHlacUV5a2xhNlphNHNZdWIxNDZDcE9kbXpnbFpTRDNOUV9hZThKSG5lalpEMkdCX28wT3hsSGx4QmljMkx3VS0yMU9EVVlSVGhHdEdjMGw3cDgyRWNhMDUwWUNrV2dpUdIB2gFBVV95cUxNNURoaXE1U1pIUHB5YlV5MlcyaW51cl95Rzl4NGZBeVN5MXFVWWhLZDVabnNGLUhXcVRBc28tUXE0d2pDMEZpNjZKb282NWNZdGdjYzBrQlhKdms3NGNTMFRFRzJqaUloRkJ0cXFlcVhSZ1pvdmJ1TnI5VjEwWTRLNl9rcTRCRlQ2Sm9fbUZra0JTS2RRWEFyc0VoOGJrRGxCOGUwQXlRVjFDanVkTWJyOWtYSVF3NGFmUm5DSnVqY2ZUWWE2QVhSSzlnS1RzVmZSdVdZby1rVGZudw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-20T05:15:40+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "negocios"
+    "economia"
    ],
-   "score": 2.336,
+   "score": 2.576,
    "also": []
   },
   "130eb6a70d": {
@@ -1623,7 +1542,38 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.325,
+   "score": 2.312,
+   "also": []
+  },
+  "cf06088075": {
+   "title": "OrbusNeich gets $740 million take-private bid—with an IPO-price sting",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OZnZoZ3FkUXpFVTFYNXhwSUFvSDJqNnZndjB0X1hLS2NiQmEtVk9OYkZRcFlfdDV0R1oxenZkT2ZpYnp4T2xqTGVpdzcwaF95ZXc?oc=5",
+   "source": "Digg",
+   "source_id": "medtech_search",
+   "published": "2026-12-19T14:54:12+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "medtech"
+   ],
+   "score": 2.262,
+   "also": []
+  },
+  "06bef573ab": {
+   "title": "Metrovacesa suscribe con BBVA un préstamo de 9,55 millones para un proyecto residencial en Sevilla",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVXhiVUQtUUVKOHRxb1BYbF9FbG0xSnkxVlpEZVVXVjh5dFV1M0c2SU9iVGFCdlpjcU1oTGxXTjVRMGNrUGVYeDRWejRYdEhITGhXWDYtS1RzRFFnN3NKOWx5TzNGRXo2c2F4V2JTX3pSdVUxNzdUcjIzelByd0l2SUV2Nk5ZRlNBbUQ4MXNrME9KNmlUNGVOMFpzV2NoOS1BUG9VSnhQNFpfZDQtMXBGdl92VVpaQ2xtMkgzWGE2TVEyaWdIbWQyUGRzbTI3bVhsMmJNMFZYMFNzUU1jRXM4UWc3ZkZ2QW9Nakt4TTNtV085R2hSVWhWSjFIMGtINXd6S0FIUXZFTdIB8gFBVV95cUxNWVAtZUhnNndIVXhJdUpFakJDMXMyWVNlVDBRNzJUM2pPdVVORmJqOXBBWThvbV84R1NJTHFwMUtZZnVaUVhPRXpqZWxSbzdLQnJ1Rkd3TUFfMGhmVjYzLWIzNkdCeFdydzBfVjNkMzREVEhZQXVJR0NVLVN1bDZtQWVjUXZaNkFhZzlqZFlwRkNYUGVTSVZrdHdsT21XZzZSX0IydTR3VmljcFJRcE9SYmdHbEZOcXlDVlgySXpmNkh3TjdPVDYxRnR6WFFJUVdzeVhxRkR2OWpqc18tWWFaOHZBWlBTSnBLV2VWQmZFYlJnZw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-19T14:10:14+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.162,
    "also": []
   },
   "00f186e0ee": {
@@ -1638,7 +1588,7 @@
    "topics": [
     "economia"
    ],
-   "score": 1.898,
+   "score": 1.89,
    "also": []
   },
   "3fb13781dc": {
@@ -1654,7 +1604,7 @@
     "economia",
     "optica"
    ],
-   "score": 1.824,
+   "score": 1.822,
    "also": []
   },
   "2e24e42868": {
@@ -1669,7 +1619,7 @@
    "topics": [
     "espana"
    ],
-   "score": 1.544,
+   "score": 1.538,
    "also": []
   },
   "7af0666e41": {
@@ -1684,7 +1634,7 @@
    "topics": [
     "espana"
    ],
-   "score": 1.487,
+   "score": 1.481,
    "also": []
   },
   "feabb0ab61": {
@@ -1699,7 +1649,7 @@
    "topics": [
     "espana"
    ],
-   "score": 0.999,
+   "score": 0.995,
    "also": []
   },
   "921dbd4ee8": {
@@ -1716,7 +1666,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.728,
+   "score": 3.724,
    "also": []
   },
   "2ca3efb03f": {
@@ -1909,7 +1859,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 46,
+   "count": 44,
    "ok": true,
    "errors": []
   },
@@ -1964,12 +1914,10 @@
   {
    "id": "elglobal",
    "name": "El Global",
-   "via": "google-news",
-   "count": 0,
-   "ok": false,
-   "errors": [
-    "https://elglobal.es/feed/: URLError: <urlopen error timed out>"
-   ]
+   "via": "rss",
+   "count": 10,
+   "ok": true,
+   "errors": []
   },
   {
    "id": "pharmaphorum",
@@ -2007,7 +1955,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 9,
+   "count": 8,
    "ok": true,
    "errors": []
   },
@@ -2031,7 +1979,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 58,
+   "count": 56,
    "ok": true,
    "errors": []
   },
