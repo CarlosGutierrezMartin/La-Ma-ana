@@ -1,6 +1,355 @@
 {
  "episodes": [
   {
+   "date": "2026-12-20",
+   "file": "2026-12-20.mp3",
+   "title": "La Mañana: IA en matemáticas, tendencias en publicidad y avances en salud",
+   "duration": 539,
+   "bytes": 4312665,
+   "published": "2026-12-20T10:58:16.017509+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "019645d957",
+    "194c5cb494",
+    "7ee4761eb6",
+    "95e7237746",
+    "dd816909f8",
+    "ac448aa24d",
+    "f61f81209b",
+    "96bfb734e9",
+    "a064e79973",
+    "f08c2ed29e",
+    "efbe6e8497"
+   ],
+   "story_items": [
+    {
+     "id": "019645d957",
+     "relevance": 40,
+     "title": "Cataract surgery linked to ischemic optic neuropathy",
+     "url": "https://www.healio.com/news/optometry/20261217/cataract-surgery-linked-to-ischemic-optic-neuropathy",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-17T15:14:15+00:00",
+     "summary": "Patients who underwent cataract surgery had significantly higher risk for ischemic optic neuropathy over the following year, according to data published in Ophthalmology. “It has long been controversial whether cataract surgery increases the risk of ischemic optic neuropathy,” Ailin (Irene) Song, MD, MHSc, ophthalmology resident at Duke University, told Healio. “Prior studies on this topic have come to conflicting…",
+     "image": "https://www.healio.com/~/media/slack-news/optometry/misc/infographics/2026/pcon1226song_graphic.jpg?w=300",
+     "topics": [
+      "optica"
+     ],
+     "score": 3.223,
+     "also": []
+    },
+    {
+     "id": "194c5cb494",
+     "relevance": 95,
+     "title": "La industria farmacéutica convierte la Navidad en motor de impacto social y local",
+     "url": "https://www.diariomedico.com/medicina/empresas/industria-farmaceutica-convierte-navidad-motor-impacto-social-local.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2026-12-20T07:00:00+00:00",
+     "summary": "Empresas cristinareal RSC En el actual escenario económico y normativo, las políticas de Responsabilidad Social Corporativa (RSC) y los criterios ambientales, sociales y de gobernanza (ESG) forman parte indivisible de la estrategia de valor de la industria farmacéutica. Durante las festividades navideñas, las multinacionales del sector en España articulan el compromiso de sus plantillas con las necesidades de sus…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/pfizer_1.jpg",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 7.674,
+     "also": []
+    },
+    {
+     "id": "7ee4761eb6",
+     "relevance": 95,
+     "title": "Swallowable \"Noodle\" Battery Powers Implanted Medical Devices in the Gut, Then Detaches and Dissolves",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uNVVwYXhTNzZkRE5rcjlBdEF4bTRVM21KX2Z2UzQ3M0lwc0tHN0F6WndfT0pYdkdIcnlod3IyX1BTb0swY19XUGdLMF9OWHI5cWowZEtwT2F2TkdxZlNYYnl2MnhYM3lISlg1UVJDQQ?oc=5",
+     "source": "XenoSpectrum",
+     "source_id": "medtech_search",
+     "published": "2026-12-20T00:10:31+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 7.679,
+     "also": []
+    },
+    {
+     "id": "95e7237746",
+     "relevance": 100,
+     "title": "Microaudiencias, creadores e IA: las claves que marcarán el futuro de la publicidad en 2027",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/microaudiencias-creadores-ia-claves-marcaran-futuro-publicidad-2027",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-20T09:00:00+00:00",
+     "summary": "LF Channel analiza los principales desafíos que deberán afrontar las empresas en un entorno cada vez más fragmentado y exigente. La entrada Microaudiencias, creadores e IA: las claves que marcarán el futuro de la publicidad en 2027 se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia"
+     ],
+     "score": 8.076,
+     "also": []
+    },
+    {
+     "id": "dd816909f8",
+     "relevance": 68,
+     "title": "La IA vuelve a engañar: el vídeo viral del supuesto espectáculo navideño de drones en Londres es falso",
+     "url": "https://www.marketingdirecto.com/actualidad/ia-vuelve-enganar-video-viral-supuesto-espectaculo-navideno-drones-londres-es-falso",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-19T15:00:00+00:00",
+     "summary": "Las imágenes, que acumulan millones de visualizaciones en redes, fueron generadas con inteligencia artificial y no corresponden a ningún evento real. La entrada La IA vuelve a engañar: el vídeo viral del supuesto espectáculo navideño de drones en Londres es falso se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 5.491,
+     "also": []
+    },
+    {
+     "id": "ac448aa24d",
+     "relevance": 49,
+     "title": "US Retail In 2031: E-Commerce Drives Growth As AI Reshapes Shopping",
+     "url": "https://www.forrester.com/blogs/us-retail-in-2031-e-commerce-drives-growth-as-ai-reshapes-shopping/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-17T17:33:28+00:00",
+     "summary": "Forrester’s new US Retail E-Commerce Forecast, 2026 To 2031 reveals that US retail e-commerce sales will reach $1.9 trillion by 2031, accounting for 30% of total retail sales. Learn more.",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia",
+      "tech"
+     ],
+     "score": 3.965,
+     "also": []
+    },
+    {
+     "id": "f61f81209b",
+     "relevance": 100,
+     "title": "OpenAI anuncia la prueba de otro de los grandes enigmas matemáticos de la historia: la conjetura de Birch y Swinnerton-Dye",
+     "url": "https://www.elmundo.es/ciencia/2026/12/20/6b279158e85ece6a088b457f.html",
+     "source": "El Mundo",
+     "source_id": "elmundo",
+     "published": "2026-12-20T08:40:59+00:00",
+     "summary": "En el último trimestre, la IA habría resuelto ya tres de los Problemas del Milenio, transformando para siempre esta disciplina. En caso de verificarse este logro tendría un impacto profundo en la teoría de números y en aplicaciones tecnológicas como la ciberseguridad Leer",
+     "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977551969734.jpg",
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 8.104,
+     "also": []
+    },
+    {
+     "id": "96bfb734e9",
+     "relevance": 89,
+     "title": "Un investigador clave de Google DeepMind renuncia y avisa de un posible \"Chernóbil de la IA\"",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxON2RoT3d3TWR4VHpJLUFJQzc5ckgzRk1nY1pDRkdVVkRpRkdBbzRtcFJjanV6NmZmdGwwTFhGMzNoQTJoUFF5TzVOaWdvYTBXYmpCZUVnZlZLY0RoVmp4VDhHNmZxOXVVSjBIMDZka0NvNVhvT0l5NGxOb0xQcGpqNzJrZjNfTTQ0U0tnX1Rzd1JHV2l2U0FLM3BjaUY0MUVGdXJtWXVKOVN2MG5BTERzVVRiU1J5dVdmRV9PMmhDSEptR2h3VTR1NnhsWk90SmJiRnBGWDJ0YU1LQkJaUFoxYVdlSFdUY1Ztc1pBS3pIOA?oc=5",
+     "source": "elEconomista",
+     "source_id": "eleconomista",
+     "published": "2026-12-19T21:05:42+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 7.25,
+     "also": []
+    },
+    {
+     "id": "a064e79973",
+     "relevance": 84,
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-19T20:05:57+00:00",
+     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 6.802,
+     "also": []
+    },
+    {
+     "id": "f08c2ed29e",
+     "relevance": 49,
+     "title": "Interact Software Says Hello To Haiilo",
+     "url": "https://www.forrester.com/blogs/interact-says-hello-to-haiilo/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-17T15:58:33+00:00",
+     "summary": "Intranet platform provider Interact Software today announced its intention to acquire its competitor Haiilo. Interact Software, headquartered in the UK, has a strong presence across the US and UK markets, with strength serving large, regulated industries. Haiilo, headquartered in Germany, has a strong presence in the DACH region but has struggled to establish a solid […]",
+     "image": null,
+     "topics": [
+      "tech",
+      "marketing"
+     ],
+     "score": 3.944,
+     "also": []
+    },
+    {
+     "id": "efbe6e8497",
+     "relevance": 22,
+     "title": "High-Performing Corporate Communications Strategy",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEI4Z24yY3Y4ck9FZmFCUVNWMUFfRHJ3XzdFV2Y5QmVuMHhxaWJBVUh4QTQzd1ZiRWphNzNBbmRMb2JadHlOVE5lVUI1VjFpcDR2R1Y3OEpCdjQyTHh3eEsxbk1PMmhVeFFzcE9vTjVnclA5X2hFWFR6aVFCa292UTl4aVZFRzVXQUtYT3ZIOExHZC0xWkpz?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-14T20:24:33+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 1.801,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diario Médico, El Mundo, Forrester, Gartner, Healio (ojos), Marketing Directo, TechCrunch, XenoSpectrum, elEconomista. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es domingo, 20 de diciembre de 2026."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el ámbito de la salud visual. La cirugía de cataratas está vinculada a un mayor riesgo de sufrir neuropatía óptica isquémica durante el año posterior a la intervención, según una investigación publicada en la revista Ophthalmology recogida por el medio especializado Healio."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El estudio lo firma la doctora Ailin Song, residente de oftalmología en la Universidad de Duke, junto a su equipo. Analizaron de forma retrospectiva más de un millón ciento cincuenta y siete mil ojos pertenecientes a más de setecientos veintisiete mil pacientes mediante la base de historiales electrónicos Epic Cosmos, utilizando un diseño de series de casos autocontrolados."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Ese método permitió controlar factores estables como antecedentes médicos, sexo o genética. Los autores evaluaron la neuropatía bajo dos definiciones: una amplia y otra aguda, referida a quienes presentaban edema del disco óptico en el mismo día o dentro de los noventa días posteriores para descartar casos previos descubiertos durante la operación."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Bajo la definición aguda, la tasa de incidencia se multiplicó por once coma cero dos durante los primeros treinta días tras la cirugía, con un pico entre los días veintidós y treinta. Con la definición amplia, la ratio fue de dos coma cuarenta y siete en ese primer mes, manteniéndose elevada entre los días ocho y sesenta."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Song explicó que el incremento de riesgo fue consistente con independencia de factores basales como diabetes, hipertensión o apnea obstructiva del sueño. Aunque consideran que es la evidencia más sólida hasta la fecha, la investigadora recalca que son datos preliminares y que los pacientes no deberían desanimarse de operarse de cataratas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la industria farmacéutica. Diario Médico titula en su edición digital que el sector convierte la Navidad en motor de impacto social y local, aunque el medio no ofrece más detalles de la información en abierto al requerir un registro profesional obligatorio para acceder al texto completo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de los dispositivos médicos, la publicación tecnológica XenoSpectrum informa de una batería ingerible con aspecto de fideo que permite alimentar dispositivos médicos implantados en el intestino, la cual se desprende y se disuelve tras cumplir su función."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Nos adentramos en el sector publicitario. De cara a 2027, las empresas deberán redefinir sus estrategias ante la fragmentación de audiencias, la polarización y el avance de la inteligencia artificial, según expone la agencia independiente LF Channel en una información publicada por Marketing Directo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Su directora ejecutiva y fundadora, Imma Folch, subraya que la comunicación y el marketing tendrán que alinearse con el lenguaje del negocio para demostrar su aportación directa al crecimiento, la reputación y la confianza de las marcas, más allá de la mera consecución de impactos cuantitativos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Entre las claves prioritarias sitúan el auge de las microaudiencias frente a las clasificaciones demográficas tradicionales. Según Folch, agrupar a los consumidores bajo etiquetas como la generación Z carece de eficacia operativa, ya que dentro de ese colectivo conviven perfiles con estilos de vida, situaciones económicas y hábitos de consumo totalmente dispares."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Para ilustrar este cambio de paradigma en la planificación de medios, citan un estudio de la consultora Fractl, recogido por Search Engine Land. Dicho análisis revela que los medios especializados logran una afinidad uno coma siete veces superior con sus públicos respecto a los medios generalistas, a pesar de registrar ciento treinta veces menos tráfico."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Seguimos en Marketing Directo, que alerta sobre un nuevo engaño generado por ordenador. Un vídeo viral que mostraba un supuesto espectáculo navideño de fuegos artificiales y drones sobre el Tower Bridge de Londres ha resultado ser completamente falso, según ha verificado el equipo de EFE Verifica."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En las imágenes se apreciaban cientos de drones formando figuras y un tren luminoso sobrevolando el Támesis. EFE Verifica identificó la marca de agua digital invisible que Meta inserta en contenidos elaborados con su tecnología, además de inconsistencias físicas como trayectorias antinaturales en la pirotecnia o la ausencia de árboles reales visibles en Google Maps."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La grabación acumulaba más de tres millones y medio de visualizaciones en la red social X desde una cuenta localizada en Pakistán llamada NatureNova. Ni la agenda oficial del puente ni el portal turístico londinense recogían evento alguno."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el plano comercial, la consultora Forrester ha presentado su previsión del comercio minorista estadounidense para el periodo 2026 a 2031. Según sus estimaciones, las ventas de comercio electrónico alcanzarán un billón novecientos mil millones de dólares en 2031, lo que representará el treinta por ciento del total de ventas del sector."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El informe de Forrester proyecta que las ventas totales pasarán de cinco coma cuatro billones de dólares en 2026 a seis coma cuatro billones en 2031, excluyendo automóviles y gasolina. Además, el canal digital generará el cincuenta y seis por ciento del crecimiento incremental durante los próximos cinco años."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entre los motores destacan la alimentación y la reforma del hogar. En los tres primeros trimestres de 2026, las ventas en línea de The Home Depot crecieron un once coma cuatro por ciento y las de Lowe's un dieciséis coma dos por ciento. En alimentación, Walmart creció en digital un veintitrés por ciento en el tercer trimestre, Kroger un dieciséis y Ahold Delhaize un catorce coma dos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pese a ello, Forrester prevé que las tiendas físicas mantendrán el setenta por ciento del volumen de ventas en 2031. Una encuesta de la firma señala que el treinta y ocho por ciento de los compradores en línea que recogen en tienda lo hacen para evitar gastos de envío y el treinta y seis por ciento para no esperar la entrega."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Damos el salto al sector de la inteligencia artificial con un anuncio de gran calado. OpenAI asegura haber demostrado la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio fijados en el año dos mil por el Instituto Clay de Matemáticas, dotado con un millón de dólares, según publica El Mundo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esta conjetura, planteada en 1965 por Bryan Birch y Peter Swinnerton-Dyer, relaciona los datos aritméticos de una curva elíptica con su comportamiento analítico. Su resolución reviste una importancia crítica, pues las curvas elípticas fundamentan la criptografía que asegura hoy transacciones bancarias, firmas digitales, criptomonedas y aplicaciones de mensajería cifrada."
+    },
+    {
+     "speaker": "Álex",
+     "text": "De confirmarse, sería el tercer Problema del Milenio resuelto por modelos informáticos en meses recientes, tras la resolución de Navier-Stokes por OpenAI y la Hipótesis de Riemann por Anthropic, dejando únicamente la conjetura de Poincaré resuelta por un humano, Grigori Perelman en 2003."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "No obstante, el anuncio difundido en X por Sam Altman se basa en un documento de investigación en bruto de casi novecientas páginas que aún no ha sido auditado de forma independiente ni validado formalmente por el Instituto Clay, un proceso que suele dilatarse en el tiempo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En esta misma industria, elEconomista destaca en su portada que un investigador clave de Google DeepMind ha presentado su dimisión advirtiendo del peligro de que se produzca un hipotético Chernóbil de la inteligencia artificial, sin que se hayan aportado más detalles en el texto."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, TechCrunch informa del malestar generado tras el anuncio de Anthropic de bloquear el uso de su futuro modelo Claude Opus para investigaciones sobre el preentrenamiento de grandes modelos lingüísticos. La medida fue comunicada el viernes por su cofundador, Sam McCandlish."
+    },
+    {
+     "speaker": "Álex",
+     "text": "McCandlish argumentó que buscan evitar multiplicadores de cómputo que permitan desarrollar modelos peligrosos con menos chips fuera del control humano, o que gobiernos autoritarios como China recorten distancias. El directivo pidió además leyes que impongan periodos de espera de entre sesenta y noventa días antes de lanzar nuevos modelos punteros."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La decisión ha desatado críticas en redes como Reddit y X, donde acusaron a la compañía de frenar la competencia. Un recuento citado por el medio cifró en doscientas noventa y una las opiniones contrarias y solo ocho favorables, si bien Anthropic sostiene que en una encuesta a más de cuatrocientos noventa mil usuarios la seguridad fue la principal demanda."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el mercado de las plataformas corporativas, un análisis de Forrester recoge el acuerdo de compra por el cual la británica Interact Software adquirirá a su competidora alemana Haiilo. La operación, respaldada por capital privado entrado en Interact en 2025, prevé cerrarse en el primer trimestre de 2027."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según Forrester, la integración creará un grupo con unos cien millones de dólares de ingresos recurrentes anuales y más de dos mil clientes. Esta operación se suma a un ciclo de consolidación del sector donde convergen la comunicación interna y el entorno laboral, tras adquisiciones previas como las de LumApps con Beekeeper o Zoom con Workvivo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por último, la consultora Gartner ha hecho público un nuevo documento de análisis enfocado en las estrategias de alto rendimiento para los departamentos de comunicación corporativa."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Hasta aquí la información de esta mañana en La Mañana, que tengan un buen día."
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "file": "2026-12-19.mp3",
    "title": "La Mañana (19/12/2026): Anthropic lanza Claude Conjectures y el MIR e IA",
