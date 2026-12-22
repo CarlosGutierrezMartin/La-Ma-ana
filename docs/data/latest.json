@@ -1,10 +1,10 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T12:45:25.911817+00:00",
+ "generated_at": "2026-12-22T12:59:45.166499+00:00",
  "stats": {
-  "fetched": 1902,
-  "fresh": 831,
-  "stories": 746,
+  "fetched": 1884,
+  "fresh": 808,
+  "stories": 721,
   "selected": 105
  },
  "brief": null,
@@ -18,6 +18,7 @@
     "1771e4e701",
     "fd40390a45",
     "4e68312bc5",
+    "fa595a2cbc",
     "830e1390f4",
     "687d0ae3f9",
     "9ba978cd7e",
@@ -26,7 +27,6 @@
     "20fb102393",
     "915717bf80",
     "12fe4eeb08",
-    "fa595a2cbc",
     "3d6aea1aaa",
     "cc9215d324",
     "b9e8632454"
@@ -46,12 +46,12 @@
     "dadde66096",
     "3ab819a59f",
     "0709c648c5",
-    "dce9dd7c5e",
     "e83611b2fe",
+    "dce9dd7c5e",
+    "a7060c9793",
     "756e856ae1",
     "fbb44e678b",
-    "5d589a2e6e",
-    "e4e500059b"
+    "5d589a2e6e"
    ]
   },
   {
@@ -81,7 +81,6 @@
     "fd40390a45",
     "3d6aea1aaa",
     "fbb50e1192",
-    "71c83c964f",
     "db72622364",
     "e8a6baa36a",
     "70e02b673f",
@@ -89,6 +88,7 @@
     "47039b8ed9",
     "885727de08",
     "f32add6a73",
+    "97077f672d",
     "fe9f289893"
    ]
   },
@@ -115,15 +115,15 @@
    "short": "España",
    "items": [
     "fd40390a45",
+    "fa595a2cbc",
+    "fe9b61f60e",
     "5876a5a251",
     "de554179db",
-    "fa595a2cbc",
     "20fb102393",
     "f05b672d31",
     "f50fbae9db",
     "b4ee167623",
-    "c3f84bec90",
-    "da0e8e6636"
+    "c3f84bec90"
    ]
   },
   {
@@ -138,9 +138,9 @@
     "6378c60280",
     "e57cddd506",
     "a032d094ad",
+    "0da105160a",
     "718cafdeb1",
-    "18131658c7",
-    "fcb2e4e4b3"
+    "18131658c7"
    ]
   },
   {
@@ -151,10 +151,10 @@
     "4e68312bc5",
     "bf29009f2f",
     "d8fa01d430",
+    "a7060c9793",
     "9c6baa3f4a",
     "c32319e261",
     "bd4da6e618",
-    "5a4a02d9a3",
     "c5901502c8",
     "34c0a961f8",
     "2ce81ff15e"
@@ -171,10 +171,10 @@
     "e0154cf4c3",
     "51fd80e434",
     "c7edb71118",
-    "913d41d638",
     "11dabfc661",
     "4e6267dbb2",
-    "7bb8c2a288"
+    "7bb8c2a288",
+    "8d7982626b"
    ]
   },
   {
@@ -207,8 +207,8 @@
     "dcf0aaaca9",
     "da2c07c2af",
     "b51aa5c824",
-    "913d41d638",
-    "9e5f95a559"
+    "9e5f95a559",
+    "3fd8ca526f"
    ]
   }
  ],
@@ -216,11 +216,11 @@
   "987f4b62f6",
   "e5d02fc2c2",
   "e8a6baa36a",
+  "a308dd12a4",
   "a3b95b009f",
   "47143438cd",
   "ac448aa24d",
   "2ca3efb03f",
-  "a6b9b6c7a9",
   "5fac94bec1",
   "28c49a31c6",
   "52628acc8c",
@@ -242,7 +242,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 28.712,
+   "score": 28.561,
    "also": [
     {
      "source_id": "healio_eye",
@@ -290,7 +290,7 @@
     "negocios",
     "espana"
    ],
-   "score": 18.52,
+   "score": 18.412,
    "also": [
     {
      "source_id": "elmundo",
@@ -324,13 +324,36 @@
    "topics": [
     "marketing"
    ],
-   "score": 14.251,
+   "score": 14.168,
    "also": [
     {
      "source_id": "marketingdirecto",
      "source": "Marketing Directo",
      "url": "https://www.marketingdirecto.com/marketing-general/gente/wpp-nombra-nick-priday-director-financiero",
      "title": "WPP nombra a Nick Priday como nuevo director financiero"
+    }
+   ]
+  },
+  "fa595a2cbc": {
+   "title": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
+   "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-22T12:39:24+00:00",
+   "summary": "Admite a trámite el recurso de inconstitucionalidad del Gobierno central contra la primera ley autonómica que recogió la exigencia de los de Abascal Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/13/17919006919669.jpg",
+   "topics": [
+    "espana",
+    "economia"
+   ],
+   "score": 12.235,
+   "also": [
+    {
+     "source_id": "elpais",
+     "source": "El País",
+     "url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
+     "title": "El Constitucional admite el recurso a la ley valenciana que recoge la “prioridad nacional” y suspende su aplicación"
     }
    ]
   },
@@ -346,7 +369,7 @@
    "topics": [
     "ia"
    ],
-   "score": 12.234,
+   "score": 12.158,
    "also": [
     {
      "source_id": "reuters",
@@ -368,7 +391,7 @@
    "topics": [
     "ia"
    ],
-   "score": 12.181,
+   "score": 12.109,
    "also": []
   },
   "9ba978cd7e": {
@@ -384,7 +407,7 @@
     "ia",
     "tech"
    ],
-   "score": 11.296,
+   "score": 11.26,
    "also": []
   },
   "b51aa5c824": {
@@ -400,7 +423,7 @@
     "salud",
     "optica"
    ],
-   "score": 10.431,
+   "score": 10.391,
    "also": [
     {
      "source_id": "medtechdive",
@@ -427,14 +450,14 @@
    "url": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-22T12:40:40+00:00",
+   "published": "2026-12-22T12:57:13+00:00",
    "summary": "Vox garantiza la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático | PNV y Junts se abstienen en la ampliación de los permisos por fallecimiento y nacimiento",
    "ai_summary": null,
    "image": "https://imagenes.elpais.com/resizer/v2/K6HK3BLCDRDIRPU4TBPKSNPHCA.jpg?auth=1fcfd4a6260fd7372b7b4704d8b9effd496fa5704a97134f8ed2536cba3d716b",
    "topics": [
     "espana"
    ],
-   "score": 9.978,
+   "score": 9.988,
    "also": [
     {
      "source_id": "elmundo",
@@ -456,7 +479,7 @@
    "topics": [
     "espana"
    ],
-   "score": 9.773,
+   "score": 9.711,
    "also": [
     {
      "source_id": "elpais",
@@ -479,7 +502,7 @@
     "ia",
     "tech"
    ],
-   "score": 9.186,
+   "score": 9.131,
    "also": []
   },
   "915717bf80": {
@@ -494,7 +517,39 @@
    "topics": [
     "salud"
    ],
-   "score": 9.172,
+   "score": 9.117,
+   "also": []
+  },
+  "a7060c9793": {
+   "title": "ChatGPT se prepara para entrar de lleno en el trabajo de los departamentos de marketing",
+   "url": "https://www.marketingdirecto.com/digital-general/chatgpt-prepara-entrar-lleno-trabajo-departamentos-marketing",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-22T12:44:45+00:00",
+   "summary": "OpenAI presenta ChatGPT for Marketing, un espacio con casi 50 integraciones para ayudar a los equipos a crear y gestionar campañas en ChatGPT. La entrada ChatGPT se prepara para entrar de lleno en el trabajo de los departamentos de marketing se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "marketing"
+   ],
+   "score": 8.938,
+   "also": []
+  },
+  "fe9b61f60e": {
+   "title": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
+   "url": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-22T08:33:55+00:00",
+   "summary": "Vivas asegura que su pacto presupuestario no dañará la convivencia en una ciudad multicultural que declaró a Abascal persona ‘non grata’ tras el primer salto masivo",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/3OET4JHESFF5ZHIRP2UJVKFT3E.jpg?auth=f205449a7caa4a882dd91456a796d86bf24295682c747bac8e71ffc30d84b04d",
+   "topics": [
+    "espana",
+    "salud"
+   ],
+   "score": 8.865,
    "also": []
   },
   "dcf0aaaca9": {
@@ -509,7 +564,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.581,
+   "score": 8.528,
    "also": []
   },
   "3ab819a59f": {
@@ -524,7 +579,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.474,
+   "score": 8.422,
    "also": []
   },
   "12fe4eeb08": {
@@ -540,7 +595,7 @@
     "tech",
     "marketing"
    ],
-   "score": 8.463,
+   "score": 8.412,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -549,22 +604,6 @@
      "title": "Meta utilizará las conversaciones de su IA Muse para personalizar anuncios en Facebook e Instagram"
     }
    ]
-  },
-  "fa595a2cbc": {
-   "title": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
-   "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-22T12:39:24+00:00",
-   "summary": "Admite a trámite el recurso de inconstitucionalidad del Gobierno central contra la primera ley autonómica que recogió la exigencia de los de Abascal Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/13/17919006919669.jpg",
-   "topics": [
-    "espana",
-    "economia"
-   ],
-   "score": 8.327,
-   "also": []
   },
   "7071d76341": {
    "title": "OpenAI apaga una IA cuyos agentes crearon una «hija» y celebraron una boda virtual",
@@ -579,7 +618,7 @@
     "ia",
     "marketing"
    ],
-   "score": 8.262,
+   "score": 8.237,
    "also": []
   },
   "3d6aea1aaa": {
@@ -596,7 +635,7 @@
     "ia",
     "negocios"
    ],
-   "score": 8.182,
+   "score": 8.132,
    "also": []
   },
   "79a4f30bd1": {
@@ -611,7 +650,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.13,
+   "score": 8.108,
    "also": []
   },
   "ef2bab9108": {
@@ -626,7 +665,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.074,
+   "score": 8.033,
    "also": []
   },
   "cc9215d324": {
@@ -641,7 +680,7 @@
    "topics": [
     "tech"
    ],
-   "score": 7.958,
+   "score": 7.911,
    "also": [
     {
      "source_id": "reuters",
@@ -663,7 +702,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 7.792,
+   "score": 7.742,
    "also": []
   },
   "fbb44e678b": {
@@ -678,7 +717,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.752,
+   "score": 7.713,
    "also": []
   },
   "c13dd5b282": {
@@ -693,7 +732,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.664,
+   "score": 7.642,
    "also": []
   },
   "dce9dd7c5e": {
@@ -708,7 +747,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.611,
+   "score": 7.57,
    "also": []
   },
   "73718ec6f8": {
@@ -724,7 +763,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.458,
+   "score": 7.426,
    "also": [
     {
      "source_id": "ft",
@@ -746,7 +785,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.414,
+   "score": 7.387,
    "also": []
   },
   "756e856ae1": {
@@ -762,7 +801,22 @@
     "ia",
     "tech"
    ],
-   "score": 7.356,
+   "score": 7.338,
+   "also": []
+  },
+  "da2c07c2af": {
+   "title": "Hasta 20.000 euros por ser tribunal en una OPE: Andalucía regulará las dietas de médicos y enfermeros",
+   "url": "https://www.redaccionmedica.com/autonomias/andalucia/20261222/hasta-euros-por-ser-tribunal-en-una-ope-andalucia-regulara-las-dietas-de-medicos-enfermeros/368910_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-22T04:05:00+00:00",
+   "summary": "La Junta ultima un decreto sobre indemnizaciones por razón de servicio que sustituirá a la norma que lleva vigente desde 1989 La ley desglosa los pluses en la nómina por acudir a jornadas, congresos o pernoctar fuera de casa Y además: El SAS pagará a sus sanitarios por la \"disponibilidad\" para desplazarse, independientemente del número de viajes",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161844.jpg?p=g:fp:0.48:0.21/w:1706/h:960&h=AKXmvtzO",
+   "topics": [
+    "salud"
+   ],
+   "score": 7.243,
    "also": []
   },
   "c3f84bec90": {
@@ -779,22 +833,7 @@
     "tech",
     "espana"
    ],
-   "score": 7.285,
-   "also": []
-  },
-  "da2c07c2af": {
-   "title": "Hasta 20.000 euros por ser tribunal en una OPE: Andalucía regulará las dietas de médicos y enfermeros",
-   "url": "https://www.redaccionmedica.com/autonomias/andalucia/20261222/hasta-euros-por-ser-tribunal-en-una-ope-andalucia-regulara-las-dietas-de-medicos-enfermeros/368910_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-22T04:05:00+00:00",
-   "summary": "La Junta ultima un decreto sobre indemnizaciones por razón de servicio que sustituirá a la norma que lleva vigente desde 1989 La ley desglosa los pluses en la nómina por acudir a jornadas, congresos o pernoctar fuera de casa Y además: El SAS pagará a sus sanitarios por la \"disponibilidad\" para desplazarse, independientemente del número de viajes",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161844.jpg?p=g:fp:0.48:0.21/w:1706/h:960&h=AKXmvtzO",
-   "topics": [
-    "salud"
-   ],
-   "score": 7.279,
+   "score": 7.242,
    "also": []
   },
   "b9e8632454": {
@@ -810,7 +849,7 @@
     "pharma",
     "salud"
    ],
-   "score": 7.263,
+   "score": 7.24,
    "also": [
     {
      "source_id": "diariofarma",
@@ -833,7 +872,7 @@
     "salud",
     "pharma"
    ],
-   "score": 6.959,
+   "score": 6.915,
    "also": []
   },
   "130099018c": {
@@ -849,7 +888,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.925,
+   "score": 6.905,
    "also": []
   },
   "fbb50e1192": {
@@ -866,30 +905,8 @@
     "negocios",
     "marketing"
    ],
-   "score": 6.911,
+   "score": 6.871,
    "also": []
-  },
-  "da0e8e6636": {
-   "title": "El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
-   "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-22T04:30:01+00:00",
-   "summary": "El PP tacha al ex fiscal general de corrupto. El PSOE cree que los populares tratan de distraer la atención de las negociaciones con Vox y la condena por el ‘caso Kitchen’",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/FG44WEVXBNB2TJ2BVCGZ4RFBZQ.jpg?auth=278eb6fa8b428297cb609966feba07a556d30fe462732d0897b416b52ae19d32",
-   "topics": [
-    "espana"
-   ],
-   "score": 6.855,
-   "also": [
-    {
-     "source_id": "elmundo",
-     "source": "El Mundo",
-     "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
-     "title": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\""
-    }
-   ]
   },
   "123fd0e0b7": {
    "title": "Medtech’s 2027 outlook: AI ROI and integrated care take centre stage",
@@ -904,7 +921,7 @@
     "medtech",
     "ia"
    ],
-   "score": 6.828,
+   "score": 6.813,
    "also": [
     {
      "source_id": "medtech_search",
@@ -926,7 +943,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.748,
+   "score": 6.704,
    "also": []
   },
   "c5901502c8": {
@@ -942,7 +959,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.677,
+   "score": 6.637,
    "also": []
   },
   "51fd80e434": {
@@ -958,7 +975,23 @@
     "pharma",
     "salud"
    ],
-   "score": 6.538,
+   "score": 6.498,
+   "also": []
+  },
+  "8d7982626b": {
+   "title": "La Comisión de Salud Pública de Europa arrancará 2027 con un 'examen' a Lamas como futura directora de la EMA",
+   "url": "https://www.redaccionmedica.com/politica/internacional/20261222/la-comision-de-salud-publica-europa-arrancara-con-un-examen-lamas-como-futura-directora-la-ema/368917_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-22T04:04:00+00:00",
+   "summary": "Los parlamentarios escucharán y valorarán a la actual dirigente de Aemps y candidata a dirigir la Agencia Europea de Medicamentos La Comisión de Salud Pública del Parlamento Europeo retomará su actividad ordinaria el jueves 14 de enero de 2027 Y además: Las grandes carpetas sanitarias que marcarán la agenda europea en el 2027",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/91518.jpg?p=w:1706/h:960&h=Loozf60b",
+   "topics": [
+    "salud",
+    "pharma"
+   ],
+   "score": 6.436,
    "also": []
   },
   "b4ee167623": {
@@ -973,7 +1006,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.453,
+   "score": 6.412,
    "also": []
   },
   "0709c648c5": {
@@ -988,7 +1021,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.4,
+   "score": 6.378,
    "also": []
   },
   "9c6baa3f4a": {
@@ -1003,7 +1036,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.361,
+   "score": 6.323,
    "also": []
   },
   "bd4da6e618": {
@@ -1018,7 +1051,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.306,
+   "score": 6.269,
    "also": []
   },
   "c7edb71118": {
@@ -1034,7 +1067,22 @@
     "pharma",
     "salud"
    ],
-   "score": 6.305,
+   "score": 6.268,
+   "also": []
+  },
+  "3fd8ca526f": {
+   "title": "El caso Hi-Doctor 'abre los ojos' a Sanidad, que plantea una reforma legal para capar estas plataformas",
+   "url": "https://www.diariomedico.com/farmacia/politica/caso-hi-doctor-abre-ojos-sanidad-plantea-reforma-legal-capar-plataformas.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-22T08:31:58+00:00",
+   "summary": "Política y Normativa Lucía de Mingo Poner coto al negocio El Ministerio de Sanidad considera necesario actualizar la normativa ante la aparición de plataformas que ofrecen acceso a recetas privadas mediante cuestionarios o videoconsultas online, u ofrecen acuerdos con oficinas de farmacias seleccionadas para facilitar la dispensación. Tras recibir avisos en los últimos meses, el Ministerio ha revisado la actividad…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/padilla_2.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 6.231,
    "also": []
   },
   "5d589a2e6e": {
@@ -1049,39 +1097,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.22,
-   "also": []
-  },
-  "e4e500059b": {
-   "title": "18 AI Tools and ChatGPT Prompts For Your Job Search ($21 Value) FREE For a Limited Time",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRGk3SUxzRzl3bE0yM29IT1h6Tmg1RkJucDhJSUt6M2pDSElQRHBudkJfd1FqZXRZRmI5dGxSS1RnallCVm5PUjBfX2VmQjJ0X1BMWFlaaHpQbUg5RGs1Z1Uxdk40TXhvRzM2Nm5QU0t1b3pXckhYcHVaZ2pkcGthenlPTUJ5UFZETGh6U0Z2dkthUVhvZDVxUG0zMHE1Wl9rWlJocElXNGNQNG5lU0ExQW95aUNFZmVoSUV0NGlQU1pvZWVvQmFQSTBLMUIydXpiaUhGaDhqUmI4d3o5WmNwdW1rUmJWdVM5ZzN4VXdwdmlYaGdnQUVZ?oc=5",
-   "source": "MM+M",
-   "source_id": "mmm",
-   "published": "2026-12-21T15:20:11+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "pharma"
-   ],
-   "score": 6.195,
-   "also": []
-  },
-  "913d41d638": {
-   "title": "Cooke hace balance de su mandato al frente de la EMA: «Ha sido un privilegio trabajar por los pacientes, la salud pública y la ciencia»",
-   "url": "https://elglobalfarma.com/industria/cooke-balance-mandato-ema/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-21T15:05:03+00:00",
-   "summary": "La actual directora ejecutiva de la EMA repasa los principales avances del organismo durante 2026 y anticipa los cambios que marcarán su actividad en 2027 The post Cooke hace balance de su mandato al frente de la EMA: «Ha sido un privilegio trabajar por los pacientes, la salud pública y la ciencia» appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "pharma"
-   ],
-   "score": 6.175,
+   "score": 6.197,
    "also": []
   },
   "987f4b62f6": {
@@ -1098,7 +1114,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.172,
+   "score": 6.146,
    "also": []
   },
   "70e02b673f": {
@@ -1115,7 +1131,7 @@
     "ia",
     "negocios"
    ],
-   "score": 6.167,
+   "score": 6.142,
    "also": []
   },
   "e83611b2fe": {
@@ -1130,7 +1146,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.102,
+   "score": 6.084,
    "also": []
   },
   "bf29009f2f": {
@@ -1145,7 +1161,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.076,
+   "score": 6.061,
    "also": []
   },
   "5876a5a251": {
@@ -1161,7 +1177,7 @@
     "espana",
     "economia"
    ],
-   "score": 6.043,
+   "score": 6.022,
    "also": []
   },
   "14991d33d5": {
@@ -1176,7 +1192,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.014,
+   "score": 5.976,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1199,7 +1215,7 @@
     "pharma",
     "marketing"
    ],
-   "score": 5.962,
+   "score": 5.941,
    "also": []
   },
   "6ac5331cbe": {
@@ -1215,7 +1231,7 @@
     "tech",
     "ia"
    ],
-   "score": 5.907,
+   "score": 5.884,
    "also": []
   },
   "2cef64cffa": {
@@ -1231,22 +1247,7 @@
     "ia",
     "medtech"
    ],
-   "score": 5.728,
-   "also": []
-  },
-  "5a4a02d9a3": {
-   "title": "Las marcas vuelven al centro de la estrategia: las tendencias de marketing en 2027",
-   "url": "https://www.marketingdirecto.com/marketing-general/marcas-vuelven-centro-estrategia-tendencias-marketing-2027",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-22T10:47:19+00:00",
-   "summary": "José Miranda de BYD, explica por qué las marcas recuperarán protagonismo en 2027 ante el avance de la IA en las búsquedas. La entrada Las marcas vuelven al centro de la estrategia: las tendencias de marketing en 2027 se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 5.689,
+   "score": 5.692,
    "also": []
   },
   "47039b8ed9": {
@@ -1263,7 +1264,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 5.685,
+   "score": 5.666,
    "also": []
   },
   "7bb8c2a288": {
@@ -1278,7 +1279,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 5.657,
+   "score": 5.642,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -1302,7 +1303,7 @@
     "ia",
     "medtech"
    ],
-   "score": 5.65,
+   "score": 5.637,
    "also": []
   },
   "34c0a961f8": {
@@ -1317,7 +1318,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.588,
+   "score": 5.554,
    "also": []
   },
   "1b28a900f8": {
@@ -1333,7 +1334,7 @@
     "tech",
     "economia"
    ],
-   "score": 5.513,
+   "score": 5.479,
    "also": []
   },
   "db72622364": {
@@ -1349,7 +1350,7 @@
     "ia",
     "negocios"
    ],
-   "score": 5.448,
+   "score": 5.413,
    "also": []
   },
   "f1799fb3f4": {
@@ -1364,24 +1365,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.379,
-   "also": []
-  },
-  "71c83c964f": {
-   "title": "Sun Tzu lanza ‘What’s Next’ para orientar la inversión en IA",
-   "url": "https://ipmark.com/sun-tzu-lanza-whats-next-orientar-inversion-ia/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-21T13:27:14+00:00",
-   "summary": "El programa de 12 semanas permite a las empresas identificar retos de negocio, desarrollar soluciones de IA y evaluar su impacto. La entrada Sun Tzu lanza ‘What’s Next’ para orientar la inversión en IA se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios",
-    "marketing"
-   ],
-   "score": 5.335,
+   "score": 5.355,
    "also": []
   },
   "c32319e261": {
@@ -1396,7 +1380,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.332,
+   "score": 5.315,
    "also": []
   },
   "4e6267dbb2": {
@@ -1412,7 +1396,22 @@
     "pharma",
     "medtech"
    ],
-   "score": 5.288,
+   "score": 5.261,
+   "also": []
+  },
+  "97077f672d": {
+   "title": "El Supremo rebaja a 41 millones la indemnización de Orcel por el fichaje frustrado por el Santander",
+   "url": "https://elpais.com/economia/2026-12-22/el-supremo-rebaja-a-41-millones-a-indemnizacion-de-orcel-por-el-fichaje-frustrado-por-el-santander.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-22T12:42:06+00:00",
+   "summary": "El coste para el banco será inferior, de 26,4 millones de euros, al haber adoptado medidas",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/65Z5SCDBUX4ATWQ554TMXCNHA4.jpg?auth=d2ce954232a2a592eb91db98f8fd1f8d9037f6248c87de9099f05b3b5ff847ef",
+   "topics": [
+    "negocios"
+   ],
+   "score": 5.257,
    "also": []
   },
   "380365b9c9": {
@@ -1428,7 +1427,7 @@
     "economia",
     "ia"
    ],
-   "score": 5.247,
+   "score": 5.225,
    "also": []
   },
   "e8a6baa36a": {
@@ -1446,7 +1445,7 @@
     "tech",
     "marketing"
    ],
-   "score": 5.177,
+   "score": 5.162,
    "also": []
   },
   "b5e3505f5f": {
@@ -1462,7 +1461,7 @@
     "negocios",
     "pharma"
    ],
-   "score": 5.064,
+   "score": 5.033,
    "also": []
   },
   "5224cff2b9": {
@@ -1477,7 +1476,22 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.032,
+   "score": 5.013,
+   "also": []
+  },
+  "0da105160a": {
+   "title": "Salud visual: recomendaciones para disfrutar de las fiestas y las vacaciones sin riesgos",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWxPRzhDMUEzMzdhVVFnUGhJYUk1NnZZTThUbkJBVFJnVzNvbzdJOHFrSDRGS2s5RTdTY1VZbU5WT202MFQxWW1hSVI4MzdNN1VzTzZ4ZG12eHozOGs4Q2tzWEtrRjNLbVg2RDdXWTZzamlSZUdPZ0lfeDU5di1EYjFMdlFOT0hCTlFLVmZTYmliYW1RTDJPOF9xWWxEam1uMGZFNTZpMDZwMWNFU2NabU8tVkw?oc=5",
+   "source": "Ministerio de Salud Pública de Tucumán",
+   "source_id": "optica_es",
+   "published": "2026-12-22T12:52:27+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.983,
    "also": []
   },
   "e57cddd506": {
@@ -1492,7 +1506,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.988,
+   "score": 4.962,
    "also": []
   },
   "a032d094ad": {
@@ -1507,7 +1521,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.982,
+   "score": 4.956,
    "also": []
   },
   "c225650319": {
@@ -1523,7 +1537,22 @@
     "tech",
     "medtech"
    ],
-   "score": 4.876,
+   "score": 4.862,
+   "also": []
+  },
+  "f05b672d31": {
+   "title": "El christmas del PP con el que Feijóo se asoma a La Moncloa: \"Lo mejor está por llegar\"",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRnV5dDJmUnVkYnBQYUp5MkpGb0s4TUhPVTEyWnl6WjRpWHI1Y1JLeDFnRFYxY1pINzJQcjNNMmxxR3VrZ1RBUngtRDBmcF80RGtRSmR3Ql9fOGhmTTRjV3dUOTl4bzBIeHVlc3oyWUpOREhTaUpybjRjeDA2Q1IyYkI0UTlKVGtFS1FvZmF4Yl8yUHpvbHJiOTdYRkd2SFIxLVg0TmNhUE5lVG5pYll1MVFRTWdsYVNINk5hLUpMZmlYMGJTR3owczNPS0g2UGVxT09nVXRoREkwMjZ0NUhxb2xudGpXaGtOSngySFQxSE5uQdIB3AFBVV95cUxORUdoUHJvLUxteDBkM29qTEJjaGFMQmliclQySkdDcDNvRG9DX2pjZzk2UHpyX18yTFotUGwzdzhSbzYwNl9QQkpsNXliTzYxTGVtMWhxaDREdFdDaDJhcGxXLWZiV254N2NiTEpnWmgtTEo3b1lHSGNoTDUza1h3dWs4RUJxX0FEN09IdWZGTDliTkJ3RTBPSVV1a1BBek1SVzEwN1VLeUNBcnlYOEJFZ3UwcTdoVGNRX1FFX2VJRFA4YU10NnVVWjhOekJfMXVBTlBIcEZ4SnlRWVk3?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-21T17:27:40+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 4.816,
    "also": []
   },
   "fe9f289893": {
@@ -1539,22 +1568,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.846,
-   "also": []
-  },
-  "f05b672d31": {
-   "title": "El christmas del PP con el que Feijóo se asoma a La Moncloa: \"Lo mejor está por llegar\"",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRnV5dDJmUnVkYnBQYUp5MkpGb0s4TUhPVTEyWnl6WjRpWHI1Y1JLeDFnRFYxY1pINzJQcjNNMmxxR3VrZ1RBUngtRDBmcF80RGtRSmR3Ql9fOGhmTTRjV3dUOTl4bzBIeHVlc3oyWUpOREhTaUpybjRjeDA2Q1IyYkI0UTlKVGtFS1FvZmF4Yl8yUHpvbHJiOTdYRkd2SFIxLVg0TmNhUE5lVG5pYll1MVFRTWdsYVNINk5hLUpMZmlYMGJTR3owczNPS0g2UGVxT09nVXRoREkwMjZ0NUhxb2xudGpXaGtOSngySFQxSE5uQdIB3AFBVV95cUxORUdoUHJvLUxteDBkM29qTEJjaGFMQmliclQySkdDcDNvRG9DX2pjZzk2UHpyX18yTFotUGwzdzhSbzYwNl9QQkpsNXliTzYxTGVtMWhxaDREdFdDaDJhcGxXLWZiV254N2NiTEpnWmgtTEo3b1lHSGNoTDUza1h3dWs4RUJxX0FEN09IdWZGTDliTkJ3RTBPSVV1a1BBek1SVzEwN1VLeUNBcnlYOEJFZ3UwcTdoVGNRX1FFX2VJRFA4YU10NnVVWjhOekJfMXVBTlBIcEZ4SnlRWVk3?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-21T17:27:40+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "espana"
-   ],
-   "score": 4.832,
+   "score": 4.816,
    "also": []
   },
   "84d0814bc8": {
@@ -1570,22 +1584,7 @@
     "medtech",
     "economia"
    ],
-   "score": 4.808,
-   "also": []
-  },
-  "718cafdeb1": {
-   "title": "Press Record Episode 4: Navigating OCT challenges in glaucoma care",
-   "url": "https://www.optometrytimes.com/view/press-record-episode-4-oct-challenges-glaucoma-care",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-22T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.767,
+   "score": 4.778,
    "also": []
   },
   "129b2e2ccf": {
@@ -1600,7 +1599,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.763,
+   "score": 4.747,
    "also": []
   },
   "e0154cf4c3": {
@@ -1615,7 +1614,22 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.76,
+   "score": 4.744,
+   "also": []
+  },
+  "718cafdeb1": {
+   "title": "Press Record Episode 4: Navigating OCT challenges in glaucoma care",
+   "url": "https://www.optometrytimes.com/view/press-record-episode-4-oct-challenges-glaucoma-care",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-22T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.738,
    "also": []
   },
   "18131658c7": {
@@ -1630,7 +1644,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.719,
+   "score": 4.69,
    "also": []
   },
   "2fd5ad7277": {
@@ -1645,7 +1659,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.634,
+   "score": 4.62,
    "also": []
   },
   "1fe845d3ea": {
@@ -1661,23 +1675,7 @@
     "ia",
     "economia"
    ],
-   "score": 4.603,
-   "also": []
-  },
-  "fcb2e4e4b3": {
-   "title": "La Embajada de Japón en España y Santen Pharmaceutical Spain ponen en valor la prevención, la sensibilización y la detección precoz de la miopía infantil",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbERpdWpXUWpRZnl3Sl9ZX2ozQjh1N3kzUW9wSkNJTl9MQktNbkd3UTVxN0ROcktieEhJLVJIeEM0c0dUS3pfeElsWFdkQjJ4S1A2d3NPQVczS0FVelh2RHBXOHEyMGNfMmVkRFJBVkwxaHJTajhFTVQtOVhhMlRaZ1RRdDBTa2gtQ3ZrbXkzd0Z5LXBGSmhfeHcyWTNYRll4MXZNRjJfcFhFajBGUjdvb3RndDhZbmVELWZyeHlWZll6OU9IcVV2UjdRUmJGSml4c2RwZHlQbWgyenVsYjdvVFZPQkVOOTB3cFZKRjdoaHV5Ml9uRkFaMmxWSDQydWluNFFic3FpZVlBZzZqdFNZ?oc=5",
-   "source": "PMFarma",
-   "source_id": "optica_es",
-   "published": "2026-12-22T03:05:34+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica",
-    "pharma"
-   ],
-   "score": 4.556,
+   "score": 4.577,
    "also": []
   },
   "2ce81ff15e": {
@@ -1692,7 +1690,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.555,
+   "score": 4.531,
    "also": []
   },
   "5a30ca82a7": {
@@ -1708,7 +1706,7 @@
     "optica",
     "medtech"
    ],
-   "score": 4.271,
+   "score": 4.248,
    "also": []
   },
   "f7c8de843b": {
@@ -1723,7 +1721,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.18,
+   "score": 4.178,
    "also": []
   },
   "6378c60280": {
@@ -1738,7 +1736,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.108,
+   "score": 4.1,
    "also": []
   },
   "5c4dd5d7f2": {
@@ -1754,7 +1752,7 @@
     "tech",
     "economia"
    ],
-   "score": 4.074,
+   "score": 4.049,
    "also": []
   },
   "ae201d8a10": {
@@ -1769,7 +1767,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.827,
+   "score": 3.824,
    "also": []
   },
   "885727de08": {
@@ -1784,7 +1782,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.424,
+   "score": 3.415,
    "also": []
   },
   "f32add6a73": {
@@ -1799,7 +1797,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.375,
+   "score": 3.367,
    "also": []
   },
   "1fb099d9b9": {
@@ -1814,7 +1812,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.3,
+   "score": 3.283,
    "also": []
   },
   "55718728f0": {
@@ -1829,7 +1827,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.781,
+   "score": 2.764,
    "also": []
   },
   "1ab47f11a0": {
@@ -1845,7 +1843,7 @@
     "negocios",
     "economia"
    ],
-   "score": 2.692,
+   "score": 2.683,
    "also": []
   },
   "e5d02fc2c2": {
@@ -1862,7 +1860,23 @@
     "tech",
     "marketing"
    ],
-   "score": 5.951,
+   "score": 5.931,
+   "also": []
+  },
+  "a308dd12a4": {
+   "title": "Why AI Security Is Already Behind AI Adoption",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSXpEOUFlYlk4ZGJEZTdHUk95MDV4Q1Utd3V4TWhSMG5xbHF3aGUwNmo0RFFDNV8xUGc0RWN0OHJEa0JzWThjX3ZEQ0xRcGN5d0x5RXhSc0lvN0NrRWNXaHR3V3Y5MmtoYzR1cGlMb3hicExUbEw2UUFMSDBhSU5GT1BkUEVwVm9jMUE?oc=5",
+   "source": "Gartner",
+   "source_id": "gartner",
+   "published": "2026-12-18T21:48:25+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 4.082,
    "also": []
   },
   "a3b95b009f": {
@@ -1930,22 +1944,6 @@
    "score": 1.801,
    "also": []
   },
-  "a6b9b6c7a9": {
-   "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNy01RnFNNk12eC1ON1BHRFZSX19vQWZsSlAxbkJTQUFBdFZFRHNvY3F6TVFzT1pZbVVfRl96UnFwZkQzYU5NUnl4UkR2MlpKNkxNUlJvMDd1Y0NIaFlZQ3BGQjJzcVd6aVRySVFxckpocXZJS2FCZEhFeXRIOS1WTTFuTVlmYXNZZ1RjMy05NEN5bmVhSmx5dWhyal9GMTloUGxCU0pIaFdUSWZXVUVxWDYtOGNWZC1yOVJfWFVQWXJ0Z0pVRnJoOHR4YVVNbHBOX3dRWWUyU04tR3JXYXgxcTAwMmg?oc=5",
-   "source": "Gartner",
-   "source_id": "gartner",
-   "published": "2026-12-15T14:31:30+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 1.8,
-   "also": []
-  },
   "5fac94bec1": {
    "title": "Europe Enters the Selective Luxury Era",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10SHRVLVRJckxid25LcWpBUlNjRm1YUTZ2TVJBd0ZZd1A0T0pObVJIVThUWVFRVWJQbmVyR25TdHctRHdWUDlqUGVjQllfMU54LXQ2N3l6aHJhMFRGdU83clIzM1puMlBQUTlYdDZ4cEFIVVVKVUJsdXZ3bHBQR2c?oc=5",
@@ -1958,7 +1956,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.277,
+   "score": 1.273,
    "also": []
   },
   "28c49a31c6": {
@@ -1973,7 +1971,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.256,
+   "score": 1.253,
    "also": []
   },
   "52628acc8c": {
@@ -1988,7 +1986,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.234,
+   "score": 1.231,
    "also": []
   },
   "7ad38075db": {
@@ -2003,7 +2001,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.207,
+   "score": 1.205,
    "also": []
   },
   "d9eaeff9fd": {
@@ -2027,7 +2025,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 210,
+   "count": 212,
    "ok": true,
    "errors": []
   },
@@ -2035,7 +2033,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 79,
+   "count": 80,
    "ok": true,
    "errors": []
   },
@@ -2149,7 +2147,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 45,
+   "count": 46,
    "ok": true,
    "errors": []
   },
@@ -2220,12 +2218,10 @@
   {
    "id": "pmlive",
    "name": "PMLiVE",
-   "via": "google-news",
-   "count": 31,
+   "via": "rss",
+   "count": 10,
    "ok": true,
-   "errors": [
-    "https://www.pmlive.com/rss: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "errors": []
   },
   {
    "id": "pharmexec",
@@ -2239,7 +2235,7 @@
    "id": "mmm",
    "name": "MM+M",
    "via": "google-news",
-   "count": 13,
+   "count": 12,
    "ok": true,
    "errors": []
   },
