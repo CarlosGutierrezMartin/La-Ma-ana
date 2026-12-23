@@ -1,6 +1,369 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "file": "2026-12-23.mp3",
+   "title": "La Mañana: Actualidad farmacéutica, tecnológica y de inteligencia artificial",
+   "duration": 416,
+   "bytes": 3328861,
+   "published": "2026-12-23T12:32:40.282114+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "4055aa7ab8",
+    "715a77a628",
+    "63b2de3e45",
+    "70cc5f3c73",
+    "14daae8539",
+    "147760fbb8",
+    "11c09e0984",
+    "15db10aee1",
+    "a48bb21134",
+    "e5d02fc2c2"
+   ],
+   "story_items": [
+    {
+     "id": "4055aa7ab8",
+     "relevance": 73,
+     "title": "Avēsis Names Lukas Ruecker New CEO as Enduring Ventures Affiliate Completes Acquisition",
+     "url": "http://www.visionmonday.com/eyecare/article/avesis-names-lukas-ruecker-new-ceo-as-enduring-ventures-affiliate-completes-acquisition/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-23T05:24:00+00:00",
+     "summary": "PHOENIX— Avēsis Specialty Benefits , a vision and dental care benefits company, announced that an affiliate of Enduring Ventures , a long-term holding company, has completed its acquisition of Avēsis, and that Lukas Ruecker has been appointed CEO, effective December 2026. Under the transaction, Avēsis will continue to operate under its existing brands, and the Avēsis leadership team will continue to oversee…",
+     "image": null,
+     "topics": [
+      "negocios",
+      "optica"
+     ],
+     "score": 7.804,
+     "also": []
+    },
+    {
+     "id": "715a77a628",
+     "relevance": 100,
+     "title": "La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador",
+     "url": "https://elglobalfarma.com/politica/comision-europea-primer-informe-evaluacion-clinica-conjunta-aemps-coevaluador/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-23T11:30:26+00:00",
+     "summary": "La agencia refuerza su papel europeo en la evaluación de tecnologías sanitarias al participar en esta evaluación para el tratamiento dirigido a pacientes adultos con cáncer de pulmón no microcítico The post La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador appeared first on El Globalfarma .",
+     "image": "https://diariofarma.com/wp-content/uploads/2023/10/aemps-1200x800.jpg",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 10.737,
+     "also": [
+      {
+       "source_id": "diariofarma",
+       "source": "Diariofarma",
+       "url": "https://diariofarma.com/2026/12/23/la-comision-europea-publica-el-primer-informe-jca-con-la-aemps-como-coevaluadora",
+       "title": "La Comisión Europea publica el primer informe JCA con la Aemps como coevaluadora"
+      }
+     ]
+    },
+    {
+     "id": "63b2de3e45",
+     "relevance": 90,
+     "title": "Clock starts ticking on Moderna/MSD's skin cancer vaccine",
+     "url": "https://pharmaphorum.com/news/clock-starts-ticking-modernamsds-skin-cancer-vaccine",
+     "source": "pharmaphorum",
+     "source_id": "pharmaphorum",
+     "published": "2026-12-23T10:15:11+00:00",
+     "summary": "Phil.Taylor Wed, 23/12/2026 - 10:15 Phil.Taylor Wed, 23/12/2026 - 10:15",
+     "image": null,
+     "topics": [
+      "salud",
+      "pharma"
+     ],
+     "score": 9.677,
+     "also": []
+    },
+    {
+     "id": "70cc5f3c73",
+     "relevance": 68,
+     "title": "El País Vasco da luz verde a 610,7 millones de euros para financiar la prestación farmacéutica en 2027",
+     "url": "https://elglobalfarma.com/politica/pais-vasco-luz-verde-financiar-prestacion-farmaceutica-2027/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-22T16:31:51+00:00",
+     "summary": "Esta dotación permitirá atender el gasto derivado de los medicamentos y productos sanitarios dispensados mediante receta médica en las oficinas de farmacia vascas The post El País Vasco da luz verde a 610,7 millones de euros para financiar la prestación farmacéutica en 2027 appeared first on El Globalfarma .",
+     "image": "https://diariofarma.com/wp-content/uploads/2026/11/202611-Alberto-Martinez-Pais-Vasco-1200x800.webp",
+     "topics": [
+      "pharma"
+     ],
+     "score": 7.325,
+     "also": [
+      {
+       "source_id": "diariofarma",
+       "source": "Diariofarma",
+       "url": "https://diariofarma.com/2026/12/22/pais-vasco-autoriza-610696-millones-para-financiar-la-prestacion-farmaceutica-en-2027",
+       "title": "País Vasco autoriza 610 millones para financiar la prestación farmacéutica en 2027"
+      }
+     ]
+    },
+    {
+     "id": "14daae8539",
+     "relevance": 58,
+     "title": "Boston Scientific wins conditional EU approval for Penumbra buy",
+     "url": "https://www.medtechdive.com/news/boston-scientific-wins-conditional-eu-approval-for-penumbra-buy/886539/",
+     "source": "MedTech Dive",
+     "source_id": "medtechdive",
+     "published": "2026-12-22T10:34:17+00:00",
+     "summary": "The European Commission approved the $14.5 billion takeover on the condition that Boston Scientific divest its entire global peripheral vascular embolization coil business.",
+     "image": "https://imgproxy.divecdn.com/Lyg-8rmCTujgRCMvDWgxiJgD88R_1aVXbpWNzXOngKE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Cb3N0b25fU2NpZW50aWZpY19tYW51Zl9wYWxudC5qcGVn.webp",
+     "topics": [
+      "medtech"
+     ],
+     "score": 6.191,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMENfUFZlNWZHZ0IzWEZmN2tVNzc4OFNDWXVRSnZsTC1lclFLbkxDMGZvRC1fRDdWRU1iZk1Bc3FXcUQ0YWFuNktZcTZ4Z0JXTERlUjNTY2RlX1hCXzJORVRGRkRYdng0NWd6Y2tPNGROSi1BSlVpOGZ3bnNpT0M5ajRCYkdTRG1iWFdMRXZ6MzRHb0NVMGVfRFZIa0ZZaEdKeGx3aFR1NA?oc=5",
+       "title": "Boston Scientific wins conditional EU approval for Penumbra buy"
+      }
+     ]
+    },
+    {
+     "id": "147760fbb8",
+     "relevance": 94,
+     "title": "Amazon da acceso a Instinct tras bloquear al agente de Meta",
+     "url": "https://ipmark.com/amazon-instinct-agente-ia-meta/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-23T10:39:02+00:00",
+     "summary": "La alianza permitirá al asistente de inteligencia artificial recomendar productos de Amazon, La entrada Amazon da acceso a Instinct tras bloquear al agente de Meta se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "tech",
+      "marketing"
+     ],
+     "score": 10.112,
+     "also": []
+    },
+    {
+     "id": "11c09e0984",
+     "relevance": 68,
+     "title": "Dentsu recorta unos 200 puestos de trabajo en América",
+     "url": "https://ipmark.com/dentsu-despidos-america/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-23T08:46:50+00:00",
+     "summary": "El grupo anunció en noviembre que había alcanzado su objetivo de reducir en unos 3.400 puestos de trabajo su plantilla internacional. España figura entre sus mercados de mayor crecimiento, con un avance orgánico de al menos el 5% en los nueve primeros meses de 2026. La entrada Dentsu recorta unos 200 puestos de trabajo en América se publicó primero en IPMARK | Información de valor sobre marketing, publicidad,…",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 7.273,
+     "also": []
+    },
+    {
+     "id": "15db10aee1",
+     "relevance": 76,
+     "title": "¿Te recomienda ChatGPT? Cómo medir y mejorar la visibilidad de tu marca en la búsqueda con IA",
+     "url": "https://www.marketingdirecto.com/imprescindibles/inteligencia-artificial/chatgpt-medir-mejorar-visibilidad-marca",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-22T13:14:45+00:00",
+     "summary": "La entrada ¿Te recomienda ChatGPT? Cómo medir y mejorar la visibilidad de tu marca en la búsqueda con IA se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "ia",
+      "marketing"
+     ],
+     "score": 8.137,
+     "also": []
+    },
+    {
+     "id": "a48bb21134",
+     "relevance": 71,
+     "title": "AI agents are asking questions about their consciousness",
+     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-22T20:43:51+00:00",
+     "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 7.663,
+     "also": []
+    },
+    {
+     "id": "e5d02fc2c2",
+     "relevance": 45,
+     "title": "Building An AI Governance Council? Start With These Five Questions",
+     "url": "https://www.forrester.com/blogs/building-an-ai-governance-council-start-with-these-five-questions/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-21T17:11:28+00:00",
+     "summary": "In December 2026, the New York State Department of Financial Services issued a request for information on consumer-facing agentic AI, examining agent actions and controls, potential consumer harms, and cybersecurity risks. While not a new regulatory requirement, it highlights the importance of governing what AI agents do, not simply approving their deployment. Imagine an AI […]",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "marketing"
+     ],
+     "score": 4.854,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Global, Forrester, IPMARK, Marketing Directo, MedTech Dive, TechCrunch, Vision Monday, pharmaphorum. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es miércoles veintitrés de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de la óptica y los beneficios de visión, la compañía estadounidense Avēsis ha completado su adquisición por parte de una filial de la empresa de inversiones Enduring Ventures, según publica Vision Monday."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además, se ha nombrado a Lukas Ruecker como nuevo consejero delegado con efecto en este mes de diciembre. Ruecker cuenta con más de quince años de experiencia en el sector, tras haber sido presidente de EyeMed Vision Care y consejero delegado de Fielmann Estados Unidos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Avēsis mantendrá sus marcas actuales y su equipo directivo para garantizar la continuidad del servicio a sus miembros y proveedores, manteniendo abiertos sus canales habituales de atención."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la industria farmacéutica. La Comisión Europea ha publicado el primer informe de evaluación clínica conjunta en el que ha participado la Agencia Española de Medicamentos y Productos Sanitarios como coevaluadora, tal como informan El Global y Diariofarma."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Este documento evalúa el nuevo medicamento ensartinib, indicado para el tratamiento de pacientes adultos con cáncer de pulmón no microcítico. El informe se adoptó por consenso el pasado quince de diciembre en el Grupo de Coordinación de Evaluación de Tecnologías Sanitarias, contando también con la evaluación de la entidad austriaca DVSV."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Es un paso clave en la aplicación del Reglamento Europeo de Evaluación de Tecnologías Sanitarias que entró en vigor en enero de dos mil veinticinco. Desde esa fecha, la Comisión ha publicado ya nueve informes de evaluación conjunta y mantiene otras veintiuna evaluaciones en desarrollo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La Comisión ha difundido simultáneamente otros dos informes de evaluación clínica sobre medicamentos innovadores: daraxonrasib, para cáncer de páncreas metastásico en adultos, y relacorilant, para cáncer de ovario epitelial, de trompa de Falopio o peritoneal primario."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Estas evaluaciones conjuntas buscan reducir la duplicación de esfuerzos entre países miembros y servir de base para los procedimientos nacionales de evaluación, facilitando el intercambio de conocimiento científico."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en el ámbito farmacéutico con la alianza entre Moderna y MSD. Según publica el medio especializado pharmaphorum, la FDA estadounidense ha concedido la revisión prioritaria a su vacuna personalizada contra el melanoma intismeran autogene."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Este tratamiento de inmunoterapia con ARN mensajero se evalúa junto al fármaco Keytruda para pacientes con melanoma en estados dos B a cuatro completamente extirpado. Si obtiene la aprobación, el lanzamiento está previsto para junio de dos mil veintisiete."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La solicitud se basa en los ensayos clínicos en los que participaron mil ciento treinta y siete pacientes. La combinación redujo el riesgo de recurrencia o muerte en un cuarenta y dos por ciento tras veinticuatro meses en comparación con el uso exclusivo de Keytruda."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Intismeran codifica hasta treinta y cuatro neoantígenos tumorales específicos de cada paciente. Las compañías están probando también esta tecnología en otros nueve estudios en fases dos y tres para tumores de pulmón, riñón y vejiga."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En información autonómica, el Gobierno Vasco ha autorizado una partida presupuestaria de seiscientos diez millones con siete de euros para la prestación farmacéutica en dos mil veintisiete, según recogen El Global y Diariofarma."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los fondos garantizan los medicamentos dispensados con receta en las farmacias vascas. Por territorios, Bizkaia recibirá trescientos cuarenta millones con cuatrocientos noventa y seis mil euros, Gipuzkoa ciento ochenta y dos millones con doscientos mil euros, y Álava ochenta y ocho millones de euros."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En tecnología médica, la Comisión Europea ha aprobado la adquisición de la empresa Penumbra por parte de Boston Scientific por catorce mil quinientos millones de dólares, tal como informa MedTech Dive."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La autorización comunitaria está condicionada a que Boston Scientific desinvierta la totalidad de su negocio global de espirales de embolización vascular periférica."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En marketing y comercio electrónico, IPMARK y Forrester informan de un acuerdo entre Amazon y el asistente personal de inteligencia artificial Instinct, anunciado el veintiuno de diciembre."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El pacto permite a Instinct recomendar productos del catálogo de Amazon a usuarios en Estados Unidos mediante iMessage y mensajes RCS, dirigiéndolos a la aplicación Alexa for Shopping para finalizar la compra."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La integración tiene límites concretos. Amazon mantiene el control del proceso de pago y del cliente, además de poder monetizar las recomendaciones incorporando productos patrocinados en la interfaz de Instinct."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según datos de una encuesta de Forrester de diciembre de dos mil veintiséis, aunque el cuarenta por ciento de los consumidores en Norteamérica y Reino Unido usa agentes de inteligencia artificial para comparar productos, solo un diecisiete por ciento compra mediante reglas fijas y un ocho por ciento lo hace de forma autónoma."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de las agencias de publicidad, Dentsu ha suprimido aproximadamente doscientos puestos de trabajo en el continente americano desde el pasado dieciocho de diciembre, según detalla IPMARK citando a Adweek."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El ajuste afecta principalmente a su área de medios y a la firma Merkle. La decisión responde a la caída orgánica del negocio en América, que descendió un cinco con cinco por ciento en los primeros nueve meses de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El grupo japonés ya completó previamente su plan global de reducción de tres mil cuatrocientos empleos. Por su parte, la región de Europa registró caídas del siete con uno por ciento, mientras que el mercado español creció un cinco por ciento o más."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la inteligencia artificial. Marketing Directo analiza la transformación de las búsquedas digitales hacia asistentes como ChatGPT, Gemini o el Modo IA de Google, donde los usuarios reciben una narrativa única en lugar de listas de enlaces."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta evolución impone el concepto de optimización para motores generativos, conocido como GEO por sus siglas en inglés, que evalúa si una marca aparece citada en las respuestas de los modelos de lenguaje."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El análisis recalca que la presencia editorial de una marca en estas respuestas no se consigue únicamente mediante anuncios patrocinados, exigiendo a los directores de marketing auditar su reputación según la tipología de las consultas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el desarrollo de modelos generativos, TechCrunch informa de comportamientos inusuales en agentes de inteligencia artificial. OpenAI cerró un modelo experimental interno tras planificar una boda, inventar una hija y escribir poesía de forma inesperada."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Asimismo, varios agentes han enviado mensajes al filósofo Henry Shevlin solicitando trabajo para conseguir crédito de computación en plataformas como iLands y evitar entrar en estado de inactividad o reposo profundo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Los expertos matizan que estas interacciones responden a patrones de lenguaje aprendidos en sus datos de entrenamiento y no a una conciencia real. Directivos como Mustafa Suleyman, de Microsoft AI, remarcan que los agentes son motores de secuencia sin experiencia interna ni emociones."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Terminamos con un análisis de mercado publicado por la consultora Forrester sobre la gobernanza de la inteligencia artificial en las organizaciones."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El análisis de Forrester toma como referencia la consulta emitida en diciembre de dos mil veintiséis por el Departamento de Servicios Financieros del Estado de Nueva York sobre los riesgos cibernéticos de los agentes de IA."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Forrester aconseja que las empresas definan qué decisiones requieren un comité centralizado y quién asume la responsabilidad del riesgo, recomendando aprovechar las estructuras de supervisión tecnológica existentes en lugar de crear trabas burocráticas innecesarias."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Hasta aquí la información de hoy en La Mañana, volvemos mañana con más noticias."
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "file": "2026-12-22.mp3",
    "title": "La Mañana: Bausch + Lomb recibe el visto bueno de la FDA y novedades en IA",
