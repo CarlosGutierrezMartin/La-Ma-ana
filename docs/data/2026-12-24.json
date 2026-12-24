@@ -1,11 +1,11 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T12:32:48.394273+00:00",
+ "generated_at": "2026-12-24T12:49:56.827932+00:00",
  "stats": {
-  "fetched": 1872,
-  "fresh": 767,
-  "stories": 678,
-  "selected": 97
+  "fetched": 1768,
+  "fresh": 669,
+  "stories": 597,
+  "selected": 92
  },
  "brief": null,
  "ai_model": null,
@@ -23,13 +23,13 @@
     "00b1becf06",
     "28332c2619",
     "38e73dd6a9",
-    "f7c09f71a1",
     "f02baba3db",
     "327d7e1f09",
-    "5cecf02c41",
-    "715a77a628",
     "f9545c6256",
-    "c780d40354"
+    "715a77a628",
+    "c780d40354",
+    "147760fbb8",
+    "e7f42f6ada"
    ]
   },
   {
@@ -39,19 +39,19 @@
    "items": [
     "cd2da7871e",
     "57dfb3160a",
-    "28332c2619",
     "db356b47a6",
+    "28332c2619",
     "a583f45d51",
-    "f1312c4eff",
     "0b0f2f1c93",
-    "aebb3ac48f",
     "82004205da",
     "5998c93a59",
-    "59aa7564c3",
     "9039aff01c",
     "b54d9afe5c",
-    "5cecf02c41",
-    "e5d02fc2c2"
+    "e5d02fc2c2",
+    "b698ed2a9b",
+    "e2f9f56174",
+    "e127e252f0",
+    "a942aa6038"
    ]
   },
   {
@@ -60,17 +60,17 @@
    "short": "Tech",
    "items": [
     "147760fbb8",
-    "5cecf02c41",
     "e7f42f6ada",
-    "1497943ff8",
     "6dda7b0103",
     "987f4b62f6",
     "973846f136",
-    "f1312c4eff",
     "b79c1f6d39",
-    "6ec7e19a83",
     "90d375e112",
-    "bea9350155"
+    "bea9350155",
+    "75579ba821",
+    "e5d02fc2c2",
+    "1c88c5fa27",
+    "e335215673"
    ]
   },
   {
@@ -84,12 +84,12 @@
     "e8a6baa36a",
     "e335215673",
     "3e100b107b",
-    "03e73deca4",
+    "6ceafc366c",
     "0849de5c18",
     "a5cb8d1fc7",
     "c3a1db032f",
-    "eb373193d9",
-    "063fa3403d"
+    "a5965fb0d1",
+    "eb373193d9"
    ]
   },
   {
@@ -98,15 +98,15 @@
    "short": "Economía",
    "items": [
     "737385f410",
-    "de1862abcb",
-    "eed2883a2f",
-    "18d0a538e4",
-    "8332707fa1",
     "7f0c634a67",
     "f0be5605c3",
     "1888296f6d",
     "cd3fc273f5",
-    "1c88c5fa27"
+    "1c88c5fa27",
+    "632c522506",
+    "0f6263caab",
+    "37b78b88e8",
+    "af314804aa"
    ]
   },
   {
@@ -166,15 +166,15 @@
    "short": "Pharma",
    "items": [
     "1771e4e701",
+    "0376b8d28d",
     "715a77a628",
-    "f7c09f71a1",
     "8b8a755402",
     "327d7e1f09",
     "f02baba3db",
     "61c70dfbcb",
     "f9545c6256",
     "54d0415c21",
-    "61e532bf1f"
+    "dbd2847e7f"
    ]
   },
   {
@@ -187,7 +187,7 @@
     "74e1b43ed2",
     "14daae8539",
     "f9545c6256",
-    "03e73deca4",
+    "6ceafc366c",
     "b1d57f0e2c",
     "1ebbb1828d",
     "b698ed2a9b",
@@ -236,7 +236,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 11.776,
+   "score": 11.767,
    "also": [
     {
      "source_id": "healio_eye",
@@ -264,7 +264,7 @@
    "topics": [
     "ia"
    ],
-   "score": 10.203,
+   "score": 10.16,
    "also": []
   },
   "a583f45d51": {
@@ -280,7 +280,7 @@
     "ia",
     "medtech"
    ],
-   "score": 10.013,
+   "score": 9.977,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -308,7 +308,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.641,
+   "score": 9.599,
    "also": []
   },
   "737385f410": {
@@ -324,7 +324,7 @@
     "espana",
     "economia"
    ],
-   "score": 9.314,
+   "score": 9.256,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -344,7 +344,7 @@
    "ai_summary": null,
    "image": "https://imagenes.elpais.com/resizer/v2/D4SCMWHYP5KTVHN6N2R6TNCK4A.jpg?auth=346b12fb9ce85ddde775460f813d3f3ab50b20b21c2a6de0d76bd21e4c40cec0",
    "topics": [],
-   "score": 9.166,
+   "score": 9.101,
    "also": [
     {
      "source_id": "elmundo",
@@ -372,7 +372,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.406,
+   "score": 8.345,
    "also": []
   },
   "38e73dd6a9": {
@@ -387,7 +387,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.326,
+   "score": 8.286,
    "also": []
   },
   "fdf52262e0": {
@@ -402,37 +402,8 @@
    "topics": [
     "espana"
    ],
-   "score": 8.198,
+   "score": 8.147,
    "also": []
-  },
-  "f7c09f71a1": {
-   "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
-   "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
-   "source": "STAT",
-   "source_id": "statnews",
-   "published": "2026-12-23T15:28:21+00:00",
-   "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
-   "ai_summary": null,
-   "image": "https://www.statnews.com/wp-content/uploads/2025/07/AdobeStock_138576735-1024x576.jpeg",
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 8.188,
-   "also": [
-    {
-     "source_id": "reuters",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaElRZUlpdy0ybGllREYyYzFaRHFnVGh4OTZWTzNDMUlPZ0dxMzVBWWtqMzk1RXhpdjFmRkNnVEZQMTZCWEJvellaOERZYlpIQnBfaFFLQmZHSEFQaWYtWDdudy1qTUVVcEt3eUlHdlBkOXI0YkZYc2NKYTI3a3BCNHlaanUyWktuYXAxUzJpNVMzSUotMGt2TENpeWhuRXBqa1poSXFsSzNpTjB5bGpYNmNxdEJILUFyY20wcHAwdjNVYzZqbGtj?oc=5",
-     "title": "Italy finds Samsung Bioepis, Biogen, Genentech, Novartis breached EU competition rules"
-    },
-    {
-     "source_id": "fiercepharma",
-     "source": "Fierce Pharma (marketing)",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHdxX1p2eG05aG1lRFVReTZZaVh1UDR5VXYyWkc1enhHdnBtRkdTY3lBdHIwX1BmRWozV1VJdzJuM21SV1BBTHRPa2Y5c2dHa1V2dEdGWFI2bW4zWXliN25jS2tFUTJXcEVMd1lDdkc5QWExZ05RMGcxVjNiaS1vV0lpVnM3bXNheU90X2w5OUNZVkRKdElwVGwzN1ZrTkZSMjlnZm5Gc0U2Y0R0OTdhTTVvX3BfT1gwRjg2THg3Wko5RHM?oc=5",
-     "title": "Italian antitrust regulator finds Genentech, Novartis and 2 other pharmas guilty of pay-for-delay scheme"
-    }
-   ]
   },
   "f02baba3db": {
    "title": "La Agencia del Medicamento estadounidense autoriza un ensayo en cáncer con un compuesto similar a la lejía doméstica",
@@ -447,7 +418,7 @@
     "salud",
     "pharma"
    ],
-   "score": 8.113,
+   "score": 8.069,
    "also": []
   },
   "327d7e1f09": {
@@ -463,46 +434,8 @@
     "salud",
     "pharma"
    ],
-   "score": 7.779,
+   "score": 7.751,
    "also": []
-  },
-  "5cecf02c41": {
-   "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-24T09:43:55+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "ia"
-   ],
-   "score": 7.722,
-   "also": []
-  },
-  "59aa7564c3": {
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-24T10:50:37+00:00",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 7.639,
-   "also": [
-    {
-     "source_id": "reuters",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
-     "title": "OpenAI to resume internal use of AI model whose agents planned wedding"
-    }
-   ]
   },
   "a372252bce": {
    "title": "Sánchez se despide de las tropas españolas en el exterior: \"Ha sido un inmenso honor\"",
@@ -516,7 +449,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.635,
+   "score": 7.581,
    "also": [
     {
      "source_id": "elpais",
@@ -538,7 +471,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.542,
+   "score": 7.495,
    "also": [
     {
      "source_id": "diariomedico",
@@ -561,7 +494,7 @@
     "salud",
     "espana"
    ],
-   "score": 6.939,
+   "score": 6.89,
    "also": []
   },
   "db356b47a6": {
@@ -576,31 +509,8 @@
    "topics": [
     "ia"
    ],
-   "score": 6.892,
+   "score": 6.866,
    "also": []
-  },
-  "715a77a628": {
-   "title": "La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador",
-   "url": "https://elglobalfarma.com/politica/comision-europea-primer-informe-evaluacion-clinica-conjunta-aemps-coevaluador/",
-   "source": "El Global",
-   "source_id": "elglobal",
-   "published": "2026-12-23T11:30:26+00:00",
-   "summary": "La agencia refuerza su papel europeo en la evaluación de tecnologías sanitarias al participar en esta evaluación para el tratamiento dirigido a pacientes adultos con cáncer de pulmón no microcítico The post La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador appeared first on El Globalfarma .",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2023/10/aemps-1200x800.jpg",
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 6.868,
-   "also": [
-    {
-     "source_id": "diariofarma",
-     "source": "Diariofarma",
-     "url": "https://diariofarma.com/2026/12/23/la-comision-europea-publica-el-primer-informe-jca-con-la-aemps-como-coevaluadora",
-     "title": "La Comisión Europea publica el primer informe JCA con la Aemps como coevaluadora"
-    }
-   ]
   },
   "f9545c6256": {
    "title": "Heidelberg Engineering's ANTERION scleral spur detection gains FDA clearance for angle assessment",
@@ -616,7 +526,7 @@
     "medtech",
     "optica"
    ],
-   "score": 6.86,
+   "score": 6.848,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -632,21 +542,28 @@
     }
    ]
   },
-  "f1312c4eff": {
-   "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-23T17:51:13+00:00",
-   "summary": "",
+  "715a77a628": {
+   "title": "La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador",
+   "url": "https://elglobalfarma.com/politica/comision-europea-primer-informe-evaluacion-clinica-conjunta-aemps-coevaluador/",
+   "source": "El Global",
+   "source_id": "elglobal",
+   "published": "2026-12-23T11:30:26+00:00",
+   "summary": "La agencia refuerza su papel europeo en la evaluación de tecnologías sanitarias al participar en esta evaluación para el tratamiento dirigido a pacientes adultos con cáncer de pulmón no microcítico The post La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador appeared first on El Globalfarma .",
    "ai_summary": null,
-   "image": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2023/10/aemps-1200x800.jpg",
    "topics": [
-    "ia",
-    "tech"
+    "pharma",
+    "salud"
    ],
-   "score": 6.702,
-   "also": []
+   "score": 6.847,
+   "also": [
+    {
+     "source_id": "diariofarma",
+     "source": "Diariofarma",
+     "url": "https://diariofarma.com/2026/12/23/la-comision-europea-publica-el-primer-informe-jca-con-la-aemps-como-coevaluadora",
+     "title": "La Comisión Europea publica el primer informe JCA con la Aemps como coevaluadora"
+    }
+   ]
   },
   "c780d40354": {
    "title": "EssilorLuxottica Inks Deal to Acquire New Look Vision Group in North America",
@@ -660,7 +577,7 @@
    "topics": [
     "optica"
    ],
-   "score": 6.697,
+   "score": 6.654,
    "also": []
   },
   "c7fdd63d23": {
@@ -675,22 +592,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.604,
-   "also": []
-  },
-  "9039aff01c": {
-   "title": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
-   "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-24T04:30:01+00:00",
-   "summary": "El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/55THKBBWSVAJPBR47SQUJ3K4SQ.jpg?auth=190445482e01efbc4557ffafec0d4ff2ddbfe1fda1198edd5adafd514f244f88",
-   "topics": [
-    "ia"
-   ],
-   "score": 6.558,
+   "score": 6.572,
    "also": []
   },
   "147760fbb8": {
@@ -706,7 +608,22 @@
     "tech",
     "marketing"
    ],
-   "score": 6.557,
+   "score": 6.538,
+   "also": []
+  },
+  "9039aff01c": {
+   "title": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
+   "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-24T04:30:01+00:00",
+   "summary": "El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/55THKBBWSVAJPBR47SQUJ3K4SQ.jpg?auth=190445482e01efbc4557ffafec0d4ff2ddbfe1fda1198edd5adafd514f244f88",
+   "topics": [
+    "ia"
+   ],
+   "score": 6.518,
    "also": []
   },
   "a31231850f": {
@@ -721,7 +638,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.554,
+   "score": 6.505,
    "also": []
   },
   "b54d9afe5c": {
@@ -737,7 +654,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.472,
+   "score": 6.423,
    "also": []
   },
   "a4db0fa225": {
@@ -753,7 +670,7 @@
     "salud",
     "pharma"
    ],
-   "score": 6.345,
+   "score": 6.328,
    "also": [
     {
      "source_id": "diariofarma",
@@ -775,7 +692,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.343,
+   "score": 6.319,
    "also": []
   },
   "0b0f2f1c93": {
@@ -791,7 +708,7 @@
     "ia",
     "pharma"
    ],
-   "score": 6.267,
+   "score": 6.243,
    "also": []
   },
   "e7f42f6ada": {
@@ -808,7 +725,7 @@
     "ia",
     "negocios"
    ],
-   "score": 5.973,
+   "score": 5.951,
    "also": []
   },
   "74e1b43ed2": {
@@ -823,7 +740,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.97,
+   "score": 5.932,
    "also": []
   },
   "b698ed2a9b": {
@@ -839,7 +756,7 @@
     "ia",
     "medtech"
    ],
-   "score": 5.885,
+   "score": 5.868,
    "also": [
     {
      "source_id": "medtech_search",
@@ -848,6 +765,22 @@
      "title": "AI is transforming patient outreach. Can patients trust who’s calling?"
     }
    ]
+  },
+  "e2f9f56174": {
+   "title": "What to consider when AI is right but patient care is wrong",
+   "url": "https://www.healio.com/news/pulmonology/20261224/qa-what-clinicians-should-consider-when-ai-is-right-but-care-is-wrong",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-24T12:44:41+00:00",
+   "summary": "ORLANDO — Just because an AI model provides the right diagnosis does not mean the patient will receive the best care because of the prediction, according to a speaker here. Shravan Kethireddy, MD, of Cleveland Clinic’s Integrated Hospital Care Institute, was part of a panel discussion at this year’s AIMed conference on what to do when AI is right but the care is wrong. Healio spoke with Kethireddy to learn more…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/pulmonology/misc/infographics/2026/pulm1126kethireddy_aimed26_graphic_1_web.jpg?w=300",
+   "topics": [
+    "ia",
+    "optica"
+   ],
+   "score": 5.836,
+   "also": []
   },
   "d119d27f98": {
    "title": "VSP Eyes of Hope Mobile Clinics Bring Eyecare to Over 7,000 People in 2026",
@@ -861,7 +794,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.853,
+   "score": 5.816,
    "also": []
   },
   "e127e252f0": {
@@ -877,7 +810,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.787,
+   "score": 5.749,
    "also": []
   },
   "5f3201eccf": {
@@ -892,7 +825,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.772,
+   "score": 5.729,
    "also": []
   },
   "3405aaba0e": {
@@ -908,7 +841,7 @@
     "salud",
     "medtech"
    ],
-   "score": 5.734,
+   "score": 5.713,
    "also": [
     {
      "source_id": "medtech_search",
@@ -917,21 +850,6 @@
      "title": "Congress Passes Breakthrough Medical Device Bill to Speed Medicare Coverage"
     }
    ]
-  },
-  "aebb3ac48f": {
-   "title": "\"Claude, encuéntrame un planeta\": la IA identifica dos posibles mundos a 116 años luz de la Tierra",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeWIxTEFQMm82THNfSWxqUkRuNG41cm1qY1NYeG5JT1VLYlRsMUk2OXhudzdsbjMwU2NuckxJdE9EUFJyeVZ5TXpMcU0tWkNtc0tPUFFmR2tyZGZYdjdXMXctdkF4WUxmbVM3LW1BUldUWjNOUUVOdWtnT1FBVHA0SG93ZjJ3dnRVOWlYSVhfam5ON25lcm9nTENfRm50cmlqekVYN1NpVFIwRUN1RVo0b2tJWXc4N1FxUFVYVlljLW5TaE5IU0xGMFI3TDZyanVkQ3FNakRRUWNIM0hobl9jRXBpRmgzRlVEZExlUFB4bnNDVWFq?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-23T12:40:35+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 5.695,
-   "also": []
   },
   "545938e34b": {
    "title": "Los primeros datos del ‘Gripometro’ sitúan la vacunación frente a la gripe lejos del objetivo OMS",
@@ -946,23 +864,7 @@
     "salud",
     "pharma"
    ],
-   "score": 5.664,
-   "also": []
-  },
-  "1497943ff8": {
-   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-23T18:02:20+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "ia"
-   ],
-   "score": 5.651,
+   "score": 5.641,
    "also": []
   },
   "a942aa6038": {
@@ -978,23 +880,7 @@
     "salud",
     "ia"
    ],
-   "score": 5.551,
-   "also": []
-  },
-  "1888296f6d": {
-   "title": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
-   "url": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-24T04:15:00+00:00",
-   "summary": "El futuro gobierno de Feijóo y Abascal debe despejar también qué hará con la empresa estatal de vivienda Casa 47",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/HEB66S7EPZG7DGPNDQ5JIHXQS4.jpg?auth=ccbaef6e3a74d97643fd441d5814deb536c15416a0f8e5f9b84a3058279ac323",
-   "topics": [
-    "economia",
-    "espana"
-   ],
-   "score": 5.544,
+   "score": 5.531,
    "also": []
   },
   "82004205da": {
@@ -1011,7 +897,23 @@
     "marketing",
     "pharma"
    ],
-   "score": 5.534,
+   "score": 5.527,
+   "also": []
+  },
+  "1888296f6d": {
+   "title": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
+   "url": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-24T04:15:00+00:00",
+   "summary": "El futuro gobierno de Feijóo y Abascal debe despejar también qué hará con la empresa estatal de vivienda Casa 47",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/HEB66S7EPZG7DGPNDQ5JIHXQS4.jpg?auth=ccbaef6e3a74d97643fd441d5814deb536c15416a0f8e5f9b84a3058279ac323",
+   "topics": [
+    "economia",
+    "espana"
+   ],
+   "score": 5.511,
    "also": []
   },
   "cd3fc273f5": {
@@ -1026,7 +928,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.502,
+   "score": 5.486,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -1048,7 +950,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.493,
+   "score": 5.478,
    "also": []
   },
   "4055aa7ab8": {
@@ -1064,7 +966,7 @@
     "negocios",
     "optica"
    ],
-   "score": 5.474,
+   "score": 5.461,
    "also": []
   },
   "90d375e112": {
@@ -1079,7 +981,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.405,
+   "score": 5.364,
    "also": []
   },
   "14daae8539": {
@@ -1094,7 +996,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.311,
+   "score": 5.306,
    "also": [
     {
      "source_id": "medtech_search",
@@ -1116,7 +1018,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.295,
+   "score": 5.269,
    "also": []
   },
   "5a22cb52c6": {
@@ -1131,7 +1033,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.099,
+   "score": 5.081,
    "also": []
   },
   "3e100b107b": {
@@ -1146,7 +1048,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 5.032,
+   "score": 4.995,
    "also": []
   },
   "aba84c9527": {
@@ -1162,7 +1064,22 @@
     "salud",
     "optica"
    ],
-   "score": 5.021,
+   "score": 4.993,
+   "also": []
+  },
+  "0376b8d28d": {
+   "title": "Pharmaceutical Executive Daily: FDA Grants Priority Review for Intismeran Plus Keytruda",
+   "url": "https://www.pharmexec.com/view/daily-fda-grants-priority-review-intismeran-plus-keytruda",
+   "source": "Pharmaceutical Executive",
+   "source_id": "pharmexec",
+   "published": "2026-12-23T18:21:34+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 4.89,
    "also": []
   },
   "0ae6434fb0": {
@@ -1177,7 +1094,23 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.893,
+   "score": 4.879,
+   "also": []
+  },
+  "632c522506": {
+   "title": "Afectado por inhalación de humo tras incendiarse una vivienda de Puebla de Don Rodrigo a causa de un brasero",
+   "url": "https://www.elconfidencial.com/espana/2026-12-24/hombre-afectado-humo-incendio-brasero-1tna-1tps_4493679/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-24T08:05:00+00:00",
+   "summary": "Un varón de 33 años recibe atención hospitalaria tras inhalar humo en un domicilio, donde intervinieron sanitarios, agentes y bomberos de varias localidades cresponde?",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/jduBSUsJT5zsUQ8j13tfDoiO4mQ=/0x0:2272x1511/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F959%2F5b2%2F7a1%2F9595b27a1b85149ca2c00fa9c653d4de.jpg",
+   "topics": [
+    "economia",
+    "salud"
+   ],
+   "score": 4.862,
    "also": []
   },
   "11c09e0984": {
@@ -1192,7 +1125,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.855,
+   "score": 4.842,
    "also": []
   },
   "8b8a755402": {
@@ -1208,7 +1141,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.85,
+   "score": 4.832,
    "also": []
   },
   "ba10b9616f": {
@@ -1223,12 +1156,12 @@
    "topics": [
     "espana"
    ],
-   "score": 4.843,
+   "score": 4.824,
    "also": []
   },
-  "03e73deca4": {
+  "6ceafc366c": {
    "title": "Integris Medtech explores oncology diagnostics acquisition, rules out US stent market entry",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVDlaSkZmbGZRNy1raFM0cTVTT20wdThsUjFkN1YyU1BIRVM2M3pFcXRSMUduNFIwTWpmTkpMNXFPLUI3MFNPeWd3aXBqN1JyU3JnV3dVNWRFcm16ZVN5cTdIY3I3dDdPWkYybE9MbkJybWFFRGZIcTNZbnJZNUcydW5yU2RwN2Z3dFBEWVV6ZGJhLUpGRzNkcTB5Rng4T0hzZ2VaWDBITDNXcFVVcE1kaW14d3JDVFBwRDJJWmZWY245c2VpZDlRWjZMREpFMHk4dDd6MlIzUlFDZ2JtWVdwTNIB5gFBVV95cUxPMWFDUWNZX212WWF5MG45a3Z0ZjlrMDI1N2RKVnB4NDhDRWtPQmFaYk1ZZ2VWQnZBLVAxRmI4endxMEljRTVFbkNuZ1BwWV9oOWR6dnNzYzkxWG92RUhtSHNnQlpDdnY5UUVaZzRZZ3BpaDktRUNkdVYwMGt3d1F5M3lRVzYtSGt3ZkVETWs1NUR5aWlOd1ZxUEpZZl9JUEF5TmNja3o3S005TnRKcEx2a1VoYzAtN3U4MUltWWpHYmtiMzNyRkt2TWFaNzhPUkRpOFhmcWFkbksyLU42TmVSTVJIZ3N6dw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMWFDUWNZX212WWF5MG45a3Z0ZjlrMDI1N2RKVnB4NDhDRWtPQmFaYk1ZZ2VWQnZBLVAxRmI4endxMEljRTVFbkNuZ1BwWV9oOWR6dnNzYzkxWG92RUhtSHNnQlpDdnY5UUVaZzRZZ3BpaDktRUNkdVYwMGt3d1F5M3lRVzYtSGt3ZkVETWs1NUR5aWlOd1ZxUEpZZl9JUEF5TmNja3o3S005TnRKcEx2a1VoYzAtN3U4MUltWWpHYmtiMzNyRkt2TWFaNzhPUkRpOFhmcWFkbksyLU42TmVSTVJIZ3N6d9IB5gFBVV95cUxPMWFDUWNZX212WWF5MG45a3Z0ZjlrMDI1N2RKVnB4NDhDRWtPQmFaYk1ZZ2VWQnZBLVAxRmI4endxMEljRTVFbkNuZ1BwWV9oOWR6dnNzYzkxWG92RUhtSHNnQlpDdnY5UUVaZzRZZ3BpaDktRUNkdVYwMGt3d1F5M3lRVzYtSGt3ZkVETWs1NUR5aWlOd1ZxUEpZZl9JUEF5TmNja3o3S005TnRKcEx2a1VoYzAtN3U4MUltWWpHYmtiMzNyRkt2TWFaNzhPUkRpOFhmcWFkbksyLU42TmVSTVJIZ3N6dw?oc=5",
    "source": "CNBC TV18",
    "source_id": "medtech_search",
    "published": "2026-12-24T09:25:37+00:00",
@@ -1239,7 +1172,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.825,
+   "score": 4.791,
    "also": []
   },
   "0849de5c18": {
@@ -1255,7 +1188,7 @@
     "negocios",
     "espana"
    ],
-   "score": 4.811,
+   "score": 4.781,
    "also": []
   },
   "54d0415c21": {
@@ -1270,7 +1203,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.737,
+   "score": 4.702,
    "also": []
   },
   "5998c93a59": {
@@ -1285,7 +1218,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.701,
+   "score": 4.684,
    "also": []
   },
   "bea9350155": {
@@ -1301,22 +1234,7 @@
     "salud",
     "tech"
    ],
-   "score": 4.69,
-   "also": []
-  },
-  "61e532bf1f": {
-   "title": "Operating at the edges? Lean in. SERB Pharmaceuticals’ Vanessa Wolfeler",
-   "url": "https://pharmaphorum.com/rd/operating-edges-lean-serb-pharmaceuticals-vanessa-wolfeler",
-   "source": "pharmaphorum",
-   "source_id": "pharmaphorum",
-   "published": "2026-12-24T10:01:00+00:00",
-   "summary": "Nicole.Raleigh Thu, 24/12/2026 - 10:01 Nicole.Raleigh Thu, 24/12/2026 - 10:01",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 4.672,
+   "score": 4.671,
    "also": []
   },
   "75579ba821": {
@@ -1333,7 +1251,7 @@
     "negocios",
     "tech"
    ],
-   "score": 4.665,
+   "score": 4.642,
    "also": []
   },
   "e5d02fc2c2": {
@@ -1350,7 +1268,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.555,
+   "score": 4.554,
    "also": []
   },
   "2c91549df9": {
@@ -1365,30 +1283,8 @@
    "topics": [
     "salud"
    ],
-   "score": 4.483,
+   "score": 4.467,
    "also": []
-  },
-  "6ec7e19a83": {
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "source": "The Verge",
-   "source_id": "theverge",
-   "published": "2026-12-23T12:30:00+00:00",
-   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 4.445,
-   "also": [
-    {
-     "source_id": "reuters",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
-     "title": "Meta smart glasses could face Dutch ban over privacy backlash"
-    }
-   ]
   },
   "987f4b62f6": {
    "title": "Your Next DXP Advantage Comes From Engineering Work, Not Software",
@@ -1404,37 +1300,23 @@
     "ia",
     "marketing"
    ],
-   "score": 4.362,
+   "score": 4.36,
    "also": []
   },
-  "de1862abcb": {
-   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-23T22:00:38+00:00",
-   "summary": "",
+  "37b78b88e8": {
+   "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+   "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-24T05:00:18+00:00",
+   "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
    "ai_summary": null,
    "image": null,
    "topics": [
+    "ia",
     "economia"
    ],
-   "score": 4.338,
-   "also": []
-  },
-  "a5cb8d1fc7": {
-   "title": "Reino Unido no deja de pasar factura a Telefónica",
-   "url": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-24T04:15:00+00:00",
-   "summary": "El veto a la compra de Netomnia y la enorme deuda de Virgin Media O2 agrava las dificultades de la operadora española en este mercado estratégico",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/J3MPILKI7REVLBKTJUIRZCYPQI.png?auth=1604ca114a63635f9fbab19a2f3e512e516202f3fa02ee4ddf03cfa190cd13bb",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.321,
+   "score": 4.324,
    "also": []
   },
   "cb259dca38": {
@@ -1449,52 +1331,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.319,
+   "score": 4.314,
    "also": []
   },
-  "eed2883a2f": {
-   "title": "Wall Street gains, oil dips after US inflation report",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-23T21:43:38+00:00",
-   "summary": "",
+  "a5cb8d1fc7": {
+   "title": "Reino Unido no deja de pasar factura a Telefónica",
+   "url": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-24T04:15:00+00:00",
+   "summary": "El veto a la compra de Netomnia y la enorme deuda de Virgin Media O2 agrava las dificultades de la operadora española en este mercado estratégico",
    "ai_summary": null,
-   "image": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/J3MPILKI7REVLBKTJUIRZCYPQI.png?auth=1604ca114a63635f9fbab19a2f3e512e516202f3fa02ee4ddf03cfa190cd13bb",
    "topics": [
-    "economia"
+    "negocios"
    ],
-   "score": 4.317,
-   "also": []
-  },
-  "86654a289d": {
-   "title": "2026 highlights: The most popular stories on Ophthalmology Times",
-   "url": "https://www.ophthalmologytimes.com/view/2026-highlights-the-most-popular-stories-on-ophthalmology-times",
-   "source": "Ophthalmology Times",
-   "source_id": "ophthalmologytimes",
-   "published": "2026-12-24T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.315,
-   "also": []
-  },
-  "b1d57f0e2c": {
-   "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb0JYWDl2ZVVrbHplQ0w5Z0JwNGs5VFlwXy1sYV9IVEZKZWoyVUFmcnZCaUJKTkktcDRlcWZEQTFjclBSczIzbU1MLVRmaExhdHhmVG1xdWt0aV82RFRMRWs2UllOUG93UDVXcHVwanhUZDN5SktlMFg1alpJNHpYdDZxS2xfYlluSS1nOXVQdno0dTNDN3lmQkhybWluUUlsN1UyeUtoYm9NS3dYY0s0emswdWRCU1BHTnNNUmxPRHRUejZpcm12VEdSRVdOY3V5YTVLTTFZX0o4OFF1Y3pRV0c1REx2enNJWjJhblI2ZVlmeUlGT3lkVzZ2UdIBgAJBVV95cUxORU5BRzQ0RFVLQ2VTZXhuUHNWV3N6SW1abnJIdlMwbVhjeXhhdkNRU1BCWThuNFZNYkpEelhFSXBhMmlTeUp2Z0tCUkY5cE9Oel81UzRaUlo2cFB4ZjE5Vmk1TnZJdDFhc256ejJTaWNtU01NcTZ2bGpLdGdfeEMzYU5taDMxLUlJSThKRGpRT01TalIzNkh3RWNuZi16SWJJeUZiOWxidk1rR09WZUlWMFNjbUdxYXJERVh1WDNrT3JuUFUzQ3laRDlxbHp5MnNnWWJJQ3V2cDdfQS10MF9oTUVfVXhPeGFNMTN2bFNUZ2hSZ3hfV0RoQjZ4OUVuSXJw?oc=5",
-   "source": "Livemint",
-   "source_id": "medtech_search",
-   "published": "2026-12-24T10:58:08+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 4.311,
+   "score": 4.295,
    "also": []
   },
   "4c72c07150": {
@@ -1509,7 +1361,37 @@
    "topics": [
     "optica"
    ],
-   "score": 4.299,
+   "score": 4.294,
+   "also": []
+  },
+  "86654a289d": {
+   "title": "2026 highlights: The most popular stories on Ophthalmology Times",
+   "url": "https://www.ophthalmologytimes.com/view/2026-highlights-the-most-popular-stories-on-ophthalmology-times",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-12-24T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.282,
+   "also": []
+  },
+  "b1d57f0e2c": {
+   "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb0JYWDl2ZVVrbHplQ0w5Z0JwNGs5VFlwXy1sYV9IVEZKZWoyVUFmcnZCaUJKTkktcDRlcWZEQTFjclBSczIzbU1MLVRmaExhdHhmVG1xdWt0aV82RFRMRWs2UllOUG93UDVXcHVwanhUZDN5SktlMFg1alpJNHpYdDZxS2xfYlluSS1nOXVQdno0dTNDN3lmQkhybWluUUlsN1UyeUtoYm9NS3dYY0s0emswdWRCU1BHTnNNUmxPRHRUejZpcm12VEdSRVdOY3V5YTVLTTFZX0o4OFF1Y3pRV0c1REx2enNJWjJhblI2ZVlmeUlGT3lkVzZ2UdIBgAJBVV95cUxORU5BRzQ0RFVLQ2VTZXhuUHNWV3N6SW1abnJIdlMwbVhjeXhhdkNRU1BCWThuNFZNYkpEelhFSXBhMmlTeUp2Z0tCUkY5cE9Oel81UzRaUlo2cFB4ZjE5Vmk1TnZJdDFhc256ejJTaWNtU01NcTZ2bGpLdGdfeEMzYU5taDMxLUlJSThKRGpRT01TalIzNkh3RWNuZi16SWJJeUZiOWxidk1rR09WZUlWMFNjbUdxYXJERVh1WDNrT3JuUFUzQ3laRDlxbHp5MnNnWWJJQ3V2cDdfQS10MF9oTUVfVXhPeGFNMTN2bFNUZ2hSZ3hfV0RoQjZ4OUVuSXJw?oc=5",
+   "source": "Livemint",
+   "source_id": "medtech_search",
+   "published": "2026-12-24T10:58:08+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 4.279,
    "also": []
   },
   "973846f136": {
@@ -1525,22 +1407,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.262,
-   "also": []
-  },
-  "18d0a538e4": {
-   "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-23T20:49:50+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 4.253,
+   "score": 4.255,
    "also": []
   },
   "1ebbb1828d": {
@@ -1557,22 +1424,7 @@
     "ia",
     "pharma"
    ],
-   "score": 4.226,
-   "also": []
-  },
-  "8332707fa1": {
-   "title": "Dollar gains as inflation, growth data back Fed hike bets",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-23T19:43:36+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 4.178,
+   "score": 4.209,
    "also": []
   },
   "e8a6baa36a": {
@@ -1590,7 +1442,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.176,
+   "score": 4.174,
    "also": []
   },
   "b79c1f6d39": {
@@ -1606,7 +1458,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.06,
+   "score": 4.049,
    "also": []
   },
   "61c70dfbcb": {
@@ -1621,7 +1473,22 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.033,
+   "score": 4.016,
+   "also": []
+  },
+  "7f0c634a67": {
+   "title": "El aguante de la inflación convence a los analistas de que la Fed subirá los tipos tres veces en 2027",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM1JiQVdGbWN2SmpzaGotdmxwNGxRUjdVQnZ3cS1Nc1lWYUNFd3VnY3lQVC1yTEdPVkF0OUpVNEpPLWZBOE9DbHB0Y0ZVZHdPUWY5eV81MzQ3ZmlmeEdKNzhDVVc4bkRzUTBOcVdzTFFJVVFVeDYwLWlycDRDdTZWOVAtU0lXcEJCaFVtQzh6Y1NkR0Z1ZDNpemE3RERsMFZtMjg1aFJKbldCZ2paZmNZcTFUOUx3OWZXWlo1TG93TUEtdmV1a1NaYkpTamQxVUVUUzlqWGlBYkI2T3NiNDNPWEwxZnM5Y2doMW9GTWJDd2NWYWladmpwUzdYLUpOMnRIMnlaUTRMd2dpNWJ20gH3AUFVX3lxTFAwaGdFSEpEaXZWZks1Z3B0dVVxNnJtUHdhdmlBRUczMTVIejR1SVdONERzRHM0NTZfU2t3NThmdWpDWUZlQzhfS3NYa21HYTFQb2IxS3lkbEFDanJZQmZ1bHEzQnhobGUySE9DekpGdjFvZEZ0MlNOQTNOY1A5aE1rQ2xKM2FrTExaVElmR2NZQWtrbWRDdzVNSjh4NkxQNVBFYTd3SlAycklPSWcwSXJZYzdRVlVZZVJibUVyejlBZzA3d1ZBak05aXNEaTVPdFRISVRUREZNczRNME9hVXBiamdUTnZBQmx6eXR5Z1NITi1RR0lsa2s?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-23T17:12:05+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 4.008,
    "also": []
   },
   "1c88c5fa27": {
@@ -1637,22 +1504,7 @@
     "economia",
     "tech"
    ],
-   "score": 4.031,
-   "also": []
-  },
-  "7f0c634a67": {
-   "title": "El aguante de la inflación convence a los analistas de que la Fed subirá los tipos tres veces en 2027",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM1JiQVdGbWN2SmpzaGotdmxwNGxRUjdVQnZ3cS1Nc1lWYUNFd3VnY3lQVC1yTEdPVkF0OUpVNEpPLWZBOE9DbHB0Y0ZVZHdPUWY5eV81MzQ3ZmlmeEdKNzhDVVc4bkRzUTBOcVdzTFFJVVFVeDYwLWlycDRDdTZWOVAtU0lXcEJCaFVtQzh6Y1NkR0Z1ZDNpemE3RERsMFZtMjg1aFJKbldCZ2paZmNZcTFUOUx3OWZXWlo1TG93TUEtdmV1a1NaYkpTamQxVUVUUzlqWGlBYkI2T3NiNDNPWEwxZnM5Y2doMW9GTWJDd2NWYWladmpwUzdYLUpOMnRIMnlaUTRMd2dpNWJ20gH3AUFVX3lxTFAwaGdFSEpEaXZWZks1Z3B0dVVxNnJtUHdhdmlBRUczMTVIejR1SVdONERzRHM0NTZfU2t3NThmdWpDWUZlQzhfS3NYa21HYTFQb2IxS3lkbEFDanJZQmZ1bHEzQnhobGUySE9DekpGdjFvZEZ0MlNOQTNOY1A5aE1rQ2xKM2FrTExaVElmR2NZQWtrbWRDdzVNSjh4NkxQNVBFYTd3SlAycklPSWcwSXJZYzdRVlVZZVJibUVyejlBZzA3d1ZBak05aXNEaTVPdFRISVRUREZNczRNME9hVXBiamdUTnZBQmx6eXR5Z1NITi1RR0lsa2s?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-23T17:12:05+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 4.024,
+   "score": 4.006,
    "also": []
   },
   "e335215673": {
@@ -1669,7 +1521,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.975,
+   "score": 3.958,
    "also": []
   },
   "d4826e8dec": {
@@ -1685,7 +1537,7 @@
     "salud",
     "optica"
    ],
-   "score": 3.927,
+   "score": 3.923,
    "also": []
   },
   "f0be5605c3": {
@@ -1700,7 +1552,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.842,
+   "score": 3.828,
    "also": []
   },
   "09f6394471": {
@@ -1715,22 +1567,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.759,
+   "score": 3.747,
    "also": []
   },
-  "bd481315ce": {
-   "title": "Mérida brindó apoyos para seguridad, agua, capacitación y salud visual este 2026",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS3ZZN3JIeXVvWXJ0TmVGYTNSaElYWnBGd3hBWGNIdXFrYWhVdDhPV2FQQVpxMlZxTGlKVVM0SHdxM2QtSGNRVHA0ZldEVGxicFBtMDlYOWJkR0R2dVBGQ3pFR2g0SjJsSjJJSEpkV1ctMUdiYzdndXhiVmFxMUlRYVhqb1FtcVlJTU9BZXdmTkFEUHNJdXlJeDNYbFltOGowT1ljdnhIUVdWSmJZYWZTeENtLUY4YVZia3g4QXY1MlpJMG1Vc3VROXdObEhJcWt2aDZLXzlPQ0dELUl3?oc=5",
-   "source": "El Heraldo de México",
-   "source_id": "optica_es",
-   "published": "2026-12-23T21:00:00+00:00",
-   "summary": "",
+  "dbd2847e7f": {
+   "title": "Bexsero (GSK), autorizada por la Comisión Europea para una dosis única de refuerzo contra la meningitis B",
+   "url": "https://elglobalfarma.com/industria/bexsero-gsk-comision-europea-dosis-unica-refuerzo-meningitis-b/",
+   "source": "El Global",
+   "source_id": "elglobal",
+   "published": "2026-12-23T09:04:07+00:00",
+   "summary": "En 2024, se notificaron alrededor de 400 casos de EMI entre personas de 15 a 24 años en Europa, siendo el MenB la causa principal The post Bexsero (GSK), autorizada por la Comisión Europea para una dosis única de refuerzo contra la meningitis B appeared first on El Globalfarma .",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "optica"
+    "pharma"
    ],
-   "score": 3.554,
+   "score": 3.642,
    "also": []
   },
   "c57fd90bab": {
@@ -1746,7 +1598,22 @@
     "marketing",
     "pharma"
    ],
-   "score": 3.548,
+   "score": 3.543,
+   "also": []
+  },
+  "bd481315ce": {
+   "title": "Mérida brindó apoyos para seguridad, agua, capacitación y salud visual este 2026",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS3ZZN3JIeXVvWXJ0TmVGYTNSaElYWnBGd3hBWGNIdXFrYWhVdDhPV2FQQVpxMlZxTGlKVVM0SHdxM2QtSGNRVHA0ZldEVGxicFBtMDlYOWJkR0R2dVBGQ3pFR2g0SjJsSjJJSEpkV1ctMUdiYzdndXhiVmFxMUlRYVhqb1FtcVlJTU9BZXdmTkFEUHNJdXlJeDNYbFltOGowT1ljdnhIUVdWSmJZYWZTeENtLUY4YVZia3g4QXY1MlpJMG1Vc3VROXdObEhJcWt2aDZLXzlPQ0dELUl3?oc=5",
+   "source": "El Heraldo de México",
+   "source_id": "optica_es",
+   "published": "2026-12-23T21:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.537,
    "also": []
   },
   "eb373193d9": {
@@ -1762,7 +1629,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.416,
+   "score": 3.403,
    "also": []
   },
   "6bedee4775": {
@@ -1777,23 +1644,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.374,
+   "score": 3.371,
    "also": []
   },
-  "063fa3403d": {
-   "title": "MIMEDX and Sanara MedTech Announce Termination of FTC Waiting Period in Connection with MIMEDX’s Proposed Acquisition of Sanara MedTech",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjg3NEYwTE1xZEJrd2JmUE5rRlRnb1hNd0VvYVVmX3dXdGM2czVTbG9ORkZ6ZW8taXlLbmxjRnlMeEFNX1NPenN5WXR4M0ZJS0I5N3BXM3Bva0hfQXJxbXFmdy1BZWJjcVhmYjdCYkY2WTBTZG9HSGRaeHQwZmtqbHBOaUdWRFZYUVltaHpBa3VxdVJHaExMT3lTbDlJRjNxaHBsNm5n?oc=5",
-   "source": "Yahoo Finance",
-   "source_id": "medtech_search",
-   "published": "2026-12-22T23:00:00+00:00",
-   "summary": "",
+  "0f6263caab": {
+   "title": "Daniel Lacalle, economista: \"El salario mínimo interprofesional es el truco más barato de la historia para subiros los impuestos a todos\"",
+   "url": "https://www.elconfidencial.com/economia/2026-12-24/lacalle-critica-politica-fiscal-vivienda-1hms_4486686/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-24T05:30:00+00:00",
+   "summary": "El economista atribuye la crisis de la vivienda al déficit de oferta y no a los propietarios, y sostiene que la inflación responde a la emisión monetaria y la deuda pública. También cuestiona la revalorización de las pensiones con el IPC",
    "ai_summary": null,
-   "image": null,
+   "image": "https://images.ecestaticos.com/bUVHsZoS0KnaaF31PlGoBmpGYmg=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F340%2Fae5%2Fa7f%2F340ae5a7f5195043726f3ef3dce7db34.jpg",
    "topics": [
-    "medtech",
-    "negocios"
+    "economia"
    ],
-   "score": 2.947,
+   "score": 3.331,
    "also": []
   },
   "c3a1db032f": {
@@ -1809,7 +1675,22 @@
     "negocios",
     "optica"
    ],
-   "score": 2.883,
+   "score": 2.876,
+   "also": []
+  },
+  "a5965fb0d1": {
+   "title": "Chris Shelton, CEO de Maximo Robotics: \"Podemos instalar 600 paneles solares al día con un solo empleado\"",
+   "url": "https://www.elconfidencial.com/tecnologia/2026-12-23/chris-shelton-maximo-robotics-600-paneles-solares-dia-un-solo-empleado-1qrt_4493235/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-23T13:13:00+00:00",
+   "summary": "La compañía ha creado una plataforma robótica impulsada con IA que promete automatizar la mayor parte del trabajo físico de instalación de módulos solares",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/-sDagy9znabW6giDnKghBy6Y0XE=/0x0:2042x1144/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F2f4%2F327%2Fb49%2F2f4327b495a043772896cd23b5779a3c.jpg",
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.792,
    "also": []
   },
   "7e10acaf1c": {
@@ -1824,7 +1705,23 @@
    "topics": [
     "optica"
    ],
-   "score": 2.758,
+   "score": 2.757,
+   "also": []
+  },
+  "af314804aa": {
+   "title": "El PIB crece un 0,7% en verano, una décima más de lo esperado, apoyado en el gasto público",
+   "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/23/6b2b89a0fdddff7e248b4588.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-23T08:48:20+00:00",
+   "summary": "En contrapartida, la inversión de las empresas pisa el freno, desacelera el consumo de los hogares y el ritmo de creación de empleo disminuye Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980155720114.jpg",
+   "topics": [
+    "economia",
+    "negocios"
+   ],
+   "score": 2.754,
    "also": []
   },
   "5fac94bec1": {
@@ -1854,7 +1751,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.015,
+   "score": 1.014,
    "also": []
   },
   "d9eaeff9fd": {
@@ -1894,7 +1791,7 @@
    "id": "elconfidencial",
    "name": "El Confidencial",
    "via": "rss",
-   "count": 39,
+   "count": 45,
    "ok": true,
    "errors": []
   },
@@ -1960,9 +1857,11 @@
    "id": "reuters",
    "name": "Reuters",
    "via": "google-news",
-   "count": 100,
-   "ok": true,
-   "errors": []
+   "count": 0,
+   "ok": false,
+   "errors": [
+    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "id": "optometrytimes",
@@ -2096,9 +1995,11 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 10,
-   "ok": true,
-   "errors": []
+   "count": 0,
+   "ok": false,
+   "errors": [
+    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "id": "medtechdive",
