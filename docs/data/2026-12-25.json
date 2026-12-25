@@ -1,11 +1,11 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T12:18:18.680567+00:00",
+ "generated_at": "2026-12-25T12:40:36.621392+00:00",
  "stats": {
   "fetched": 1794,
-  "fresh": 579,
-  "stories": 505,
-  "selected": 91
+  "fresh": 577,
+  "stories": 501,
+  "selected": 90
  },
  "brief": null,
  "ai_model": null,
@@ -26,10 +26,10 @@
     "0e5784b51f",
     "e30d5ad403",
     "07775b1e85",
-    "11aa977dc8",
     "5cecf02c41",
+    "11aa977dc8",
     "ab6a30569e",
-    "4055aa7ab8"
+    "a4332ae18d"
    ]
   },
   {
@@ -66,9 +66,9 @@
     "8177d0aede",
     "e4ee46861e",
     "0e5784b51f",
+    "09cad9710d",
     "a7b183c24c",
     "62956abd55",
-    "09cad9710d",
     "ef080b5efb",
     "482f0d7e48"
    ]
@@ -89,7 +89,7 @@
     "e335215673",
     "9d142ab717",
     "c3a1db032f",
-    "7c310dd0e7"
+    "0b3149a024"
    ]
   },
   {
@@ -130,9 +130,9 @@
    "items": [
     "c780d40354",
     "cb259dca38",
+    "4c72c07150",
     "a111db7b57",
     "d119d27f98",
-    "ebd24087ef",
     "3b634834c5",
     "d4826e8dec",
     "99db13e858",
@@ -148,13 +148,13 @@
     "e30d5ad403",
     "1d83fa6dd9",
     "b54d9afe5c",
-    "e127e252f0",
     "e5d02fc2c2",
     "987f4b62f6",
     "a387b92fb7",
     "e8a6baa36a",
     "973846f136",
-    "1ff2658e90"
+    "1ff2658e90",
+    "bbbda7d3d5"
    ]
   },
   {
@@ -166,12 +166,12 @@
     "54d0415c21",
     "61e532bf1f",
     "cce5c592d7",
-    "6e8ad998aa",
     "697124d958",
+    "6e8ad998aa",
     "ff0c153975",
     "1caf98fd77",
     "9b2976078e",
-    "d8dd13b5c1"
+    "f9545c6256"
    ]
   },
   {
@@ -181,14 +181,14 @@
    "items": [
     "a583f45d51",
     "e879d60617",
+    "a4332ae18d",
     "de260e80aa",
     "0a7545f2bc",
     "6e8ad998aa",
-    "686007423e",
     "3b634834c5",
     "3405aaba0e",
     "f9545c6256",
-    "36c9d7d31c"
+    "6e1f60ac86"
    ]
   },
   {
@@ -232,7 +232,7 @@
     "tech",
     "negocios"
    ],
-   "score": 10.93,
+   "score": 10.822,
    "also": []
   },
   "c556a47a1d": {
@@ -247,22 +247,22 @@
    "topics": [
     "ia"
    ],
-   "score": 10.882,
+   "score": 10.811,
    "also": []
   },
   "0048f86ff6": {
-   "title": "PP y PSOE cierran filas con el discurso del Rey",
+   "title": "El PP y el PSOE cierran filas con el discurso del Rey",
    "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
    "source": "El País",
    "source_id": "elpais",
    "published": "2026-12-25T11:42:07+00:00",
-   "summary": "Los socialistas se adhieren a las “reflexiones bienintencionadas” de Felipe VI pero recuerdan también a los migrantes fallecidos “intentando llegar a nuestras costas” y a las víctimas de la violencia de género. Las izquierdas cargan contra la “falsa equidistancia” del monarca",
+   "summary": "Los socialistas se adhieren a las “reflexiones bienintencionadas” de Felipe VI, pero recuerdan también a los migrantes fallecidos “intentando llegar a nuestras costas” y a las víctimas de la violencia de género. Las izquierdas cargan contra la “falsa equidistancia” del monarca",
    "ai_summary": null,
    "image": "https://imagenes.elpais.com/resizer/v2/6FNGZ426WVFCHGARUZDKXOQ4TA.jpg?auth=81295ea3dde8039f8a1a18a67ba8b2ed7d1a7e59fc9bd1da41f2e8e917e8fcac",
    "topics": [
     "espana"
    ],
-   "score": 10.622,
+   "score": 10.515,
    "also": [
     {
      "source_id": "elmundo",
@@ -285,7 +285,7 @@
     "ia",
     "medtech"
    ],
-   "score": 8.355,
+   "score": 8.342,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -313,7 +313,7 @@
    "topics": [
     "ia"
    ],
-   "score": 7.884,
+   "score": 7.804,
    "also": []
   },
   "cdaa6901c8": {
@@ -328,7 +328,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.438,
+   "score": 7.399,
    "also": []
   },
   "8177d0aede": {
@@ -343,7 +343,7 @@
    "topics": [
     "tech"
    ],
-   "score": 7.138,
+   "score": 7.07,
    "also": [
     {
      "source_id": "eleconomista",
@@ -365,7 +365,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 7.065,
+   "score": 7.022,
    "also": [
     {
      "source_id": "medtech_search",
@@ -388,7 +388,7 @@
     "ia",
     "negocios"
    ],
-   "score": 6.579,
+   "score": 6.547,
    "also": []
   },
   "c1f85a714c": {
@@ -403,7 +403,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.54,
+   "score": 6.488,
    "also": []
   },
   "9daaaef2b7": {
@@ -419,7 +419,7 @@
     "salud",
     "espana"
    ],
-   "score": 6.423,
+   "score": 6.359,
    "also": []
   },
   "f0a8303c39": {
@@ -434,7 +434,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.25,
+   "score": 6.199,
    "also": []
   },
   "0e5784b51f": {
@@ -450,7 +450,7 @@
     "tech",
     "negocios"
    ],
-   "score": 6.216,
+   "score": 6.155,
    "also": []
   },
   "ff1d0d2ea5": {
@@ -465,7 +465,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.172,
+   "score": 6.142,
    "also": []
   },
   "fafeb0b446": {
@@ -481,7 +481,7 @@
     "ia",
     "salud"
    ],
-   "score": 6.048,
+   "score": 6.014,
    "also": []
   },
   "e30d5ad403": {
@@ -496,7 +496,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.035,
+   "score": 5.983,
    "also": []
   },
   "1a8616877e": {
@@ -511,7 +511,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.982,
+   "score": 5.952,
    "also": []
   },
   "d95b84dca5": {
@@ -526,7 +526,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.959,
+   "score": 5.929,
    "also": []
   },
   "07775b1e85": {
@@ -539,7 +539,7 @@
    "ai_summary": null,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981981938020.jpg",
    "topics": [],
-   "score": 5.942,
+   "score": 5.882,
    "also": [
     {
      "source_id": "elpais",
@@ -548,22 +548,6 @@
      "title": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán"
     }
    ]
-  },
-  "11aa977dc8": {
-   "title": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
-   "url": "https://diariofarma.com/2026/12/25/baleares-conecta-atencion-primaria-y-farmacias-comunitarias-para-vigilar-la-medicacion",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-25T11:28:00+00:00",
-   "summary": "La Consejería de Salud presenta un proyecto piloto que conecta la atención primaria con diez farmacias comunitarias de Manacor. La iniciativa busca mejorar la gestión de la medicación en pacientes crónicos con diez o más fármacos prescritos",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2026/12/3411170.webp",
-   "topics": [
-    "salud",
-    "pharma"
-   ],
-   "score": 5.619,
-   "also": []
   },
   "5cecf02c41": {
    "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
@@ -578,7 +562,23 @@
     "tech",
     "ia"
    ],
-   "score": 5.596,
+   "score": 5.567,
+   "also": []
+  },
+  "11aa977dc8": {
+   "title": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
+   "url": "https://diariofarma.com/2026/12/25/baleares-conecta-atencion-primaria-y-farmacias-comunitarias-para-vigilar-la-medicacion",
+   "source": "Diariofarma",
+   "source_id": "diariofarma",
+   "published": "2026-12-25T11:28:00+00:00",
+   "summary": "La Consejería de Salud presenta un proyecto piloto que conecta la atención primaria con diez farmacias comunitarias de Manacor. La iniciativa busca mejorar la gestión de la medicación en pacientes crónicos con diez o más fármacos prescritos",
+   "ai_summary": null,
+   "image": "https://diariofarma.com/wp-content/uploads/2026/12/3411170.webp",
+   "topics": [
+    "salud",
+    "pharma"
+   ],
+   "score": 5.563,
    "also": []
   },
   "28332c2619": {
@@ -593,7 +593,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.544,
+   "score": 5.522,
    "also": []
   },
   "ab6a30569e": {
@@ -608,7 +608,23 @@
    "topics": [
     "espana"
    ],
-   "score": 5.543,
+   "score": 5.5,
+   "also": []
+  },
+  "09cad9710d": {
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-25T12:30:34+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 5.375,
    "also": []
   },
   "e4ee46861e": {
@@ -624,7 +640,7 @@
     "tech",
     "ia"
    ],
-   "score": 5.391,
+   "score": 5.341,
    "also": []
   },
   "a7b183c24c": {
@@ -640,7 +656,7 @@
     "tech",
     "optica"
    ],
-   "score": 5.326,
+   "score": 5.302,
    "also": [
     {
      "source_id": "eleconomista",
@@ -662,22 +678,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.275,
-   "also": []
-  },
-  "b53fd2f899": {
-   "title": "Una legislatura para culminar uno de los grandes éxitos de la sanidad española",
-   "url": "https://www.diariomedico.com/medicina/opinion/legislatura-culminar-grandes-exitos-sanidad-espanola.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-25T07:00:00+00:00",
-   "summary": "Opinión saradomingo Tribuna La legislatura que ahora comienza ofrece a España una oportunidad extraordinaria en el ámbito de la salud pública: culminar la eliminación de la hepatitis C y extender los avances conseguidos frente a esta infección a las hepatitis B y D. Su horizonte temporal coincide además con el año 2030, la fecha establecida por la Organización Mundial de la Salud para alcanzar los objetivos de…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/javier-garciasamaniego.jpg",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.234,
+   "score": 5.253,
    "also": []
   },
   "62956abd55": {
@@ -692,7 +693,7 @@
    "topics": [
     "tech"
    ],
-   "score": 5.228,
+   "score": 5.199,
    "also": [
     {
      "source_id": "eleconomista",
@@ -701,6 +702,36 @@
      "title": "Trump firmará la ley para restringir la exportación de chips avanzados de IA pese a la oposición de China"
     }
    ]
+  },
+  "b53fd2f899": {
+   "title": "Una legislatura para culminar uno de los grandes éxitos de la sanidad española",
+   "url": "https://www.diariomedico.com/medicina/opinion/legislatura-culminar-grandes-exitos-sanidad-espanola.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-25T07:00:00+00:00",
+   "summary": "Opinión saradomingo Tribuna La legislatura que ahora comienza ofrece a España una oportunidad extraordinaria en el ámbito de la salud pública: culminar la eliminación de la hepatitis C y extender los avances conseguidos frente a esta infección a las hepatitis B y D. Su horizonte temporal coincide además con el año 2030, la fecha establecida por la Organización Mundial de la Salud para alcanzar los objetivos de…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/javier-garciasamaniego.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.189,
+   "also": []
+  },
+  "a4332ae18d": {
+   "title": "Injuries, Death, Improper Use of Medical Device Prompt Stryker Neptune Recall",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd01sWXhJbnRKWnR2Tm5jOXdWVnpLMHloOWUzSE1PcUExclpOdkZzZFk2MUNSQjBLcmdIOTZGbmZkS2xSd0QxYjFhRHcyZXVfWEhUUkdqcUxqZ29RR2M4c3pOOGZ2SmFSSVBRVjVua29RNks1a192Q3ZQUTM5aDFhRVBBeHdOcndTeVdVcmVYSGgyZG9HdDJCU3NoM2FaSll3eFRDcURzUHhvXzNLYlQwTzFYT3IzN1FGd1RqY3V2OTNWalZYejlFX2RzdE9iOFU?oc=5",
+   "source": "Top Class Actions",
+   "source_id": "medtech_search",
+   "published": "2026-12-24T21:33:52+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 5.155,
+   "also": []
   },
   "0b0f2f1c93": {
    "title": "Stagwell now sells ads designed specifically for AI agents",
@@ -715,23 +746,7 @@
     "ia",
     "pharma"
    ],
-   "score": 5.155,
-   "also": []
-  },
-  "09cad9710d": {
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-25T09:26:50+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 5.004,
+   "score": 5.147,
    "also": []
   },
   "7982fbae50": {
@@ -746,7 +761,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.0,
+   "score": 4.959,
    "also": []
   },
   "40a48080c7": {
@@ -757,11 +772,11 @@
    "published": "2026-12-25T10:30:01+00:00",
    "summary": "El futuro Gobierno de PP y Vox marca la ofrenda anual de los partidos catalanes al expresidente de la Generalitat Republicana",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/EYTGDMXUTVKZFDF627L2JD3MQY.jpg?auth=36aee22c2c48d3084c8cd7bb9f2324a3052d51234119bedd63734e0d2dae8dfa",
+   "image": "https://imagenes.elpais.com/resizer/v2/OKGAXAGRRRA7ZPCZE3MGYVPPNU.jpg?auth=0e72bfc21dca22f2da87b92162e18bdcf8b340e5464ea24c177273c6301f0f5e",
    "topics": [
     "espana"
    ],
-   "score": 4.952,
+   "score": 4.904,
    "also": []
   },
   "4055aa7ab8": {
@@ -777,38 +792,7 @@
     "negocios",
     "optica"
    ],
-   "score": 4.87,
-   "also": []
-  },
-  "ebd24087ef": {
-   "title": "Los oftalmólogos coinciden: “Las lesiones oculares por corcho de champán son poco comunes, pero pueden ser devastadores cuando ocurren”",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRDctZXJmbFNhWHFreFd5YlNuN05DckcydGY4UHVOa0xNVFB4MFQ4alBCWnpYb1lCWjBnRjQzWkRiVDhtSnJsaUdhbVJuZXVKOW4zbXRieXN4NTFhdjJscnhTT1plTTJNYkcybWNwZUhwbUR1QUx6dEYxVHVvRlhDaXUxUXlXNnlHZlI0YmJ6aHFmZWZYTFpuazlIWVF5UHVZdld5NzZTU1ktM1lZTHhrUFZ0cWNhQkd6dkNMaXE3eTdnaEJiT1FYYk5mQTdqUjNvWERQajJhZmRnc2ZBMWNsb9IB5gFBVV95cUxPTlJxSDRua2ZKbU1RN0VjVHg4SUQwcnpmZXlUam1oU0hJUnFfUVJBVHhOOTNSWDREVXlmMHdSUFFBM0RZOXlFcUlUb29fajZicVZxc001OWJqVHk5NHUxMXc2WEZ0MDVSSmVTTmlRdFRGcWNSWmhreFJoLU80UlJNbmJyS0lrX3JLYnFSclY4d045WEljSlZYYU1NUnlheUJ0QlNmN1E1cW9vTloxRnRXN09XdG1MWnItbGtrS1pYOWpVbldqVXhiTkx2d1BZc3VTMVU1WDMxU0ZkZHNYdXNiWkRXZnFtdw?oc=5",
-   "source": "Xataka",
-   "source_id": "optica_es",
-   "published": "2026-12-25T11:00:27+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.826,
-   "also": []
-  },
-  "6e8ad998aa": {
-   "title": "Bruker announces FDA clearance of Bruker Wave Rapid AST System",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGxGNGNCOV9JWHllNEZqZkdlTnhrUHhiV0VrbnRKNC1xWnV2d3VPa0FtY0J5enVtUTZYaDh2X1pXTHlYOHZIQ09HM2FnWDlrSWM2d3hSY09zNFE0anB1YTZGdTBTNk8xUlo0V0V1MThyTUt2SmgyMlkwWkFnU0JCWFdVTnFqWEVicXliQ2xVT0dGYmhIQUZqNFFIeGhFNEZibWc?oc=5",
-   "source": "SelectScience",
-   "source_id": "medtech_search",
-   "published": "2026-12-25T09:24:53+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "pharma"
-   ],
-   "score": 4.791,
+   "score": 4.866,
    "also": []
   },
   "3b634834c5": {
@@ -824,7 +808,7 @@
     "optica",
     "medtech"
    ],
-   "score": 4.772,
+   "score": 4.755,
    "also": [
     {
      "source_id": "medtech_search",
@@ -833,6 +817,22 @@
      "title": "DIAGNOS Receives Health Canada Amended Medical Device Licence of New Features to CARA System"
     }
    ]
+  },
+  "6e8ad998aa": {
+   "title": "Bruker announces FDA clearance of Bruker Wave Rapid AST System",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGxGNGNCOV9JWHllNEZqZkdlTnhrUHhiV0VrbnRKNC1xWnV2d3VPa0FtY0J5enVtUTZYaDh2X1pXTHlYOHZIQ09HM2FnWDlrSWM2d3hSY09zNFE0anB1YTZGdTBTNk8xUlo0V0V1MThyTUt2SmgyMlkwWkFnU0JCWFdVTnFqWEVicXliQ2xVT0dGYmhIQUZqNFFIeGhFNEZibWc?oc=5",
+   "source": "SelectScience",
+   "source_id": "medtech_search",
+   "published": "2026-12-25T09:24:53+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "pharma"
+   ],
+   "score": 4.746,
+   "also": []
   },
   "3405aaba0e": {
    "title": "Breakthrough device policy passes in Congress’ healthcare package",
@@ -847,7 +847,7 @@
     "salud",
     "medtech"
    ],
-   "score": 4.738,
+   "score": 4.731,
    "also": [
     {
      "source_id": "medtech_search",
@@ -856,21 +856,6 @@
      "title": "Congress Passes Breakthrough Medical Device Bill to Speed Medicare Coverage"
     }
    ]
-  },
-  "a54549fd70": {
-   "title": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
-   "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-25T10:17:37+00:00",
-   "summary": "José María Pacheco recupera la mayoría del capital de la firma de ‘call center’ ocho años después de venderla al fondo británico ICG",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/DNLB5WTESNHTNBPSAOS7TPWYSI.png?auth=7f3ec0acd5959a42b21764310c4e46fe4fa225eb26c3d0a056b0247ce37225f0",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.736,
-   "also": []
   },
   "c780d40354": {
    "title": "EssilorLuxottica Inks Deal to Acquire New Look Vision Group in North America",
@@ -884,7 +869,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.72,
+   "score": 4.706,
+   "also": []
+  },
+  "a54549fd70": {
+   "title": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
+   "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-25T10:17:37+00:00",
+   "summary": "José María Pacheco recupera la mayoría del capital de la firma de ‘call center’ ocho años después de venderla al fondo británico ICG",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/DNLB5WTESNHTNBPSAOS7TPWYSI.png?auth=7f3ec0acd5959a42b21764310c4e46fe4fa225eb26c3d0a056b0247ce37225f0",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.69,
    "also": []
   },
   "482f0d7e48": {
@@ -899,7 +899,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.692,
+   "score": 4.653,
    "also": []
   },
   "0c2e41d288": {
@@ -914,7 +914,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.571,
+   "score": 4.529,
    "also": []
   },
   "de260e80aa": {
@@ -929,38 +929,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.526,
-   "also": []
-  },
-  "655bf35650": {
-   "title": "EQT-backed AI services firm Straive files for IPO in India",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-25T05:43:31+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 4.51,
-   "also": []
-  },
-  "686007423e": {
-   "title": "Medical Device Maker Soars 70% in 2 Months on Advanced Cardiac Focus",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGcxV2ZEZ2JpVGozME9EUktiUDdUeGFiTlkwSDdmOUVkN0o5b0YzeVZua0Q3SF9oR21sbTJoUWllNnpIb2dIU2lOblhQZkY5YWNyVFlUbmNxckFjaEE5RWloUXRqdEhwWE1QV1hCdlR6ZG5STFRMODJ0Ml9iTk9VZmdFRlFNaDFpN0d2TENSNDhZZVFLWU83dkJn?oc=5",
-   "source": "FlipItMoney",
-   "source_id": "medtech_search",
-   "published": "2026-12-25T12:12:45+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 4.488,
+   "score": 4.507,
    "also": []
   },
   "e5d02fc2c2": {
@@ -980,34 +949,20 @@
    "score": 4.478,
    "also": []
   },
-  "ea26f68b27": {
-   "title": "El piso de 80 metros con vistas a la bahía de Santander que aprovecha un edificio anodino y demonizado",
-   "url": "https://elpais.com/icon-design/2026-12-25/el-piso-de-80-metros-con-vistas-a-la-bahia-de-santander-que-aprovecha-un-edificio-anodino-y-demonizado.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-25T04:30:00+00:00",
-   "summary": "El estudio GFA2 ha reformado una vivienda en un bloque de Pedreña (Cantabria) que genera discordia por su silueta tosca. Por dentro todo es luz, delicadeza y espacios abiertos",
+  "655bf35650": {
+   "title": "EQT-backed AI services firm Straive files for IPO in India",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-25T05:43:31+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/OJKN3PPCXJBQDAL2XIJBB5TN7A.jpg?auth=9e35096e2354bb5d4df75488562992094f36239b59a664e96e907ed113c5c674",
+   "image": null,
    "topics": [
+    "ia",
     "negocios"
    ],
-   "score": 4.368,
-   "also": []
-  },
-  "4316d6e193": {
-   "title": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
-   "url": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-25T04:30:00+00:00",
-   "summary": "Mientras Occidente celebra la Pascua, Oriente trabaja a pleno rendimiento. Las multinacionales han de coordinar equipos",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/BTDRRZ6MFZAAHM6CIENTX26RBM.jpg?auth=b65b690709fcccb4ae909e8152de56507e9dc3e5568ee4ef07699636e0948fee",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.368,
+   "score": 4.472,
    "also": []
   },
   "73f4a9d8f5": {
@@ -1022,7 +977,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.359,
+   "score": 4.353,
    "also": [
     {
      "source_id": "reuters",
@@ -1031,6 +986,36 @@
      "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached"
     }
    ]
+  },
+  "ea26f68b27": {
+   "title": "El piso de 80 metros con vistas a la bahía de Santander que aprovecha un edificio anodino y demonizado",
+   "url": "https://elpais.com/icon-design/2026-12-25/el-piso-de-80-metros-con-vistas-a-la-bahia-de-santander-que-aprovecha-un-edificio-anodino-y-demonizado.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-25T04:30:00+00:00",
+   "summary": "El estudio GFA2 ha reformado una vivienda en un bloque de Pedreña (Cantabria) que genera discordia por su silueta tosca. Por dentro todo es luz, delicadeza y espacios abiertos",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/OJKN3PPCXJBQDAL2XIJBB5TN7A.jpg?auth=9e35096e2354bb5d4df75488562992094f36239b59a664e96e907ed113c5c674",
+   "topics": [
+    "negocios"
+   ],
+   "score": 4.333,
+   "also": []
+  },
+  "4316d6e193": {
+   "title": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
+   "url": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-25T04:30:00+00:00",
+   "summary": "Mientras Occidente celebra la Pascua, Oriente trabaja a pleno rendimiento. Las multinacionales han de coordinar equipos",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/BTDRRZ6MFZAAHM6CIENTX26RBM.jpg?auth=b65b690709fcccb4ae909e8152de56507e9dc3e5568ee4ef07699636e0948fee",
+   "topics": [
+    "negocios"
+   ],
+   "score": 4.333,
+   "also": []
   },
   "a111db7b57": {
    "title": "$2 billion committed to address eye care interventions",
@@ -1044,7 +1029,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.289,
+   "score": 4.266,
    "also": []
   },
   "987f4b62f6": {
@@ -1061,7 +1046,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.262,
+   "score": 4.261,
    "also": []
   },
   "f9545c6256": {
@@ -1078,7 +1063,7 @@
     "medtech",
     "optica"
    ],
-   "score": 4.257,
+   "score": 4.255,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -1101,22 +1086,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.202,
-   "also": []
-  },
-  "d119d27f98": {
-   "title": "VSP Eyes of Hope Mobile Clinics Bring Eyecare to Over 7,000 People in 2026",
-   "url": "http://www.visionmonday.com/business/article/vsp-eyes-of-hope-mobile-clinics-bring-eyecare-to-over-7000-people-in-2026/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-24T05:24:00+00:00",
-   "summary": "RANCHO CORDOVA, Calif.— VSP Eyes of Hope mobile clinics have helped 7,316 people through 69 mobile clinic events in 2026, VSP Vision announced. VSP Eyes of Hope, the charitable arm of VSP Vision, has partnered with eyecare professionals and local organizations for more than 25 years to increase access to vision care in communities across the United States. To date, the organization said, VSP Eyes of Hope has…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.129,
+   "score": 4.186,
    "also": []
   },
   "e8a6baa36a": {
@@ -1137,19 +1107,19 @@
    "score": 4.12,
    "also": []
   },
-  "19fd43cb14": {
-   "title": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
-   "url": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-25T09:50:47+00:00",
-   "summary": "El líder de ERC, Oriol Junqueras, acusa a Cayetana Álvarez de Toledo de tener una \"obsesión\" contra el catalán Leer",
+  "d119d27f98": {
+   "title": "VSP Eyes of Hope Mobile Clinics Bring Eyecare to Over 7,000 People in 2026",
+   "url": "http://www.visionmonday.com/business/article/vsp-eyes-of-hope-mobile-clinics-bring-eyecare-to-over-7000-people-in-2026/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-24T05:24:00+00:00",
+   "summary": "RANCHO CORDOVA, Calif.— VSP Eyes of Hope mobile clinics have helped 7,316 people through 69 mobile clinic events in 2026, VSP Vision announced. VSP Eyes of Hope, the charitable arm of VSP Vision, has partnered with eyecare professionals and local organizations for more than 25 years to increase access to vision care in communities across the United States. To date, the organization said, VSP Eyes of Hope has…",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981896472696.jpg",
+   "image": null,
    "topics": [
-    "espana"
+    "optica"
    ],
-   "score": 4.119,
+   "score": 4.116,
    "also": []
   },
   "cb259dca38": {
@@ -1164,7 +1134,37 @@
    "topics": [
     "optica"
    ],
-   "score": 4.085,
+   "score": 4.083,
+   "also": []
+  },
+  "19fd43cb14": {
+   "title": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
+   "url": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-25T09:50:47+00:00",
+   "summary": "El líder de ERC, Oriol Junqueras, acusa a Cayetana Álvarez de Toledo de tener una \"obsesión\" contra el catalán Leer",
+   "ai_summary": null,
+   "image": "http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-elmundo&amp;ci=es-widgetueditorial&amp;si=http://www.elmundo.es/rss/index.xml",
+   "topics": [
+    "espana"
+   ],
+   "score": 4.08,
+   "also": []
+  },
+  "4c72c07150": {
+   "title": "La nueva campaña de MONO Madrid une la salud visual con la cultura cosmética para General Óptica",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2VKWVFzR011NXlnQUVhVXM5LWxNWVNweTJwMnBKbEdvOGNodTg3ZDJBMml2b2Z6d1JMVEdLaVlTMFl6bGpOa05Cb3drY2VOZmFyank2V1VqcGhRY0VXOFpiXy1FN2JFazJrQV9nLVg2anNMN25wLVQ5Y2hwUk53d0dwNWY0Mm5URnFnU3NDT1dNeUdZcXNWa09oSTlGX3BCX2o2TTJlRUpzYzNieEtVcmtaQUZOUQ?oc=5",
+   "source": "PuroMarketing",
+   "source_id": "optica_es",
+   "published": "2026-12-22T13:52:09+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.078,
    "also": []
   },
   "0a7545f2bc": {
@@ -1179,23 +1179,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.084,
-   "also": []
-  },
-  "e127e252f0": {
-   "title": "La IA empieza a tomar decisiones: el 44% de los españoles la utilizó en su última compra",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inteligencia-artificial-decisiones-consumidores-compras-llyc",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-24T06:30:00+00:00",
-   "summary": "LLYC analiza cómo los agentes personales de IA están pasando de recomendar productos a ejecutar tareas en nombre de los usuarios. Este cambio obliga a las marcas a replantear su relación con los clientes. La entrada La IA empieza a tomar decisiones: el 44% de los españoles la utilizó en su última compra se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "marketing"
-   ],
-   "score": 4.019,
+   "score": 4.074,
    "also": []
   },
   "973846f136": {
@@ -1211,7 +1195,7 @@
     "tech",
     "marketing"
    ],
-   "score": 3.96,
+   "score": 3.958,
    "also": []
   },
   "5f3201eccf": {
@@ -1226,7 +1210,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.874,
+   "score": 3.856,
    "also": []
   },
   "9d142ab717": {
@@ -1242,7 +1226,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.818,
+   "score": 3.793,
    "also": []
   },
   "aba84c9527": {
@@ -1258,7 +1242,7 @@
     "salud",
     "optica"
    ],
-   "score": 3.723,
+   "score": 3.713,
    "also": []
   },
   "d4826e8dec": {
@@ -1274,7 +1258,7 @@
     "salud",
     "optica"
    ],
-   "score": 3.706,
+   "score": 3.704,
    "also": []
   },
   "ef080b5efb": {
@@ -1290,7 +1274,23 @@
     "ia",
     "tech"
    ],
-   "score": 3.675,
+   "score": 3.659,
+   "also": []
+  },
+  "0b3149a024": {
+   "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
+   "source": "kalkine.com",
+   "source_id": "medtech_search",
+   "published": "2026-12-24T19:33:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "negocios"
+   ],
+   "score": 3.633,
    "also": []
   },
   "99db13e858": {
@@ -1305,23 +1305,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.535,
-   "also": []
-  },
-  "7c310dd0e7": {
-   "title": "Earnings call transcript: Integris Medtech posts strong Q2 2027 growth By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZkFHTFR4REdBX0RwZWUtNjBrV3ZZWG5vYW8taHJoMU1id01LYjA3eFFYRk1rTC1RaUNYQWVaeTNISnprOUpxZFN2VERwUVE4TFhTMWU4amwxWVB6enFfZmI5dWJzMVVrR0tZUVNsZ3labGtERnBpTExoSHNrYUtDa3M0ZTV0ajRkR3BPZDdQZGZ5VXZOUnRFcmtKV252WG5sY2JkR2VzZUpEc1BTcWEyaHNvcGNzY25mWE1aZ3pKMERHYmJSb1RqaEpn?oc=5",
-   "source": "Investing.com UK",
-   "source_id": "medtech_search",
-   "published": "2026-12-24T16:40:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "negocios"
-   ],
-   "score": 3.502,
+   "score": 3.513,
    "also": []
   },
   "a387b92fb7": {
@@ -1337,7 +1321,7 @@
     "marketing",
     "pharma"
    ],
-   "score": 3.229,
+   "score": 3.198,
    "also": []
   },
   "e335215673": {
@@ -1354,8 +1338,30 @@
     "tech",
     "marketing"
    ],
-   "score": 3.187,
+   "score": 3.181,
    "also": []
+  },
+  "6e1f60ac86": {
+   "title": "Philips issues correction for X-ray systems linked to 2 deaths",
+   "url": "https://www.medtechdive.com/news/philips-issues-correction-for-x-ray-systems-linked-to-2-deaths/886685/",
+   "source": "MedTech Dive",
+   "source_id": "medtechdive",
+   "published": "2026-12-23T09:06:25+00:00",
+   "summary": "Physicians may misinterpret previously acquired X-ray images as live, leading to incorrect device positioning or manipulation.",
+   "ai_summary": null,
+   "image": "https://imgproxy.divecdn.com/6WDGjianOIfEF1zxnilh3s_3Ee8At9RUcfigR5FQos8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9wLmpwZw==.webp",
+   "topics": [
+    "medtech"
+   ],
+   "score": 3.171,
+   "also": [
+    {
+     "source_id": "medtech_search",
+     "source": "MedTech Dive",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTJ0dXc4RlREZkZGMzVueVd6clZ3VXVwNzU1M2dnWV8xeWx0cHBLZzRvX2h4c1NMeWJXU1N3S0NLcEdzaVBUMEtpLXI0bTFlUTgxTHFGbmpfdzdiNzdsUHhHNkczR2hzdmpmNG1pRHMxQzF5LUVSeE5pVXhpX1FtbFNyU2FHcUl4bHdQSjYtQWhLbV9VeDFlak9adE9xRmxXRUZVeWFn?oc=5",
+     "title": "Philips issues correction for X-ray systems linked to 2 deaths"
+    }
+   ]
   },
   "54d0415c21": {
    "title": "Compass points to July FDA verdict for lead psychedelic",
@@ -1369,7 +1375,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.098,
+   "score": 3.085,
    "also": []
   },
   "61e532bf1f": {
@@ -1384,7 +1390,22 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.08,
+   "score": 3.068,
+   "also": []
+  },
+  "5c00bcd45d": {
+   "title": "La pirotecnia y los corchazos provocan el 90% de las consultas oftalmológicas",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmQtRHpjYkFSbE1pODJRcFlQWDdEUnAyN2tURDJBdW5BTi1YNnFYMXJiZnVSRk96aWc3RGR0LUdEcG9XVjduNXRRSVN3RlZtYWtHSHpwWU5CX2k0M1lRaXA1djJDV09zOURGX3JVZFhSajd6QkFjMklsYVd3MC1XNUxUbjlzTklzZlNXQ2kyQlRjTldtTWhtT0hjRU9MMGdrbTFhc0h3akZ4UHdFcGpadGs1a2ZEMnZy?oc=5",
+   "source": "El Diario de Escobar",
+   "source_id": "optica_es",
+   "published": "2026-12-24T08:37:40+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.026,
    "also": []
   },
   "356a83d86c": {
@@ -1400,22 +1421,7 @@
     "tech",
     "economia"
    ],
-   "score": 3.039,
-   "also": []
-  },
-  "5c00bcd45d": {
-   "title": "La pirotecnia y los corchazos provocan el 90% de las consultas oftalmológicas",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmQtRHpjYkFSbE1pODJRcFlQWDdEUnAyN2tURDJBdW5BTi1YNnFYMXJiZnVSRk96aWc3RGR0LUdEcG9XVjduNXRRSVN3RlZtYWtHSHpwWU5CX2k0M1lRaXA1djJDV09zOURGX3JVZFhSajd6QkFjMklsYVd3MC1XNUxUbjlzTklzZlNXQ2kyQlRjTldtTWhtT0hjRU9MMGdrbTFhc0h3akZ4UHdFcGpadGs1a2ZEMnZy?oc=5",
-   "source": "El Diario de Escobar",
-   "source_id": "optica_es",
-   "published": "2026-12-24T08:37:40+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.037,
+   "score": 3.022,
    "also": []
   },
   "50fb268a81": {
@@ -1431,7 +1437,7 @@
     "optica",
     "espana"
    ],
-   "score": 2.968,
+   "score": 2.964,
    "also": []
   },
   "1ff2658e90": {
@@ -1446,7 +1452,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.895,
+   "score": 2.867,
    "also": []
   },
   "cce5c592d7": {
@@ -1461,7 +1467,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.802,
+   "score": 2.79,
    "also": []
   },
   "697124d958": {
@@ -1476,7 +1482,22 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.754,
+   "score": 2.749,
+   "also": []
+  },
+  "bbbda7d3d5": {
+   "title": "Peugeot resucita la leyenda GTi con una campaña que solo los verdaderos fans entenderán",
+   "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/peugeot-resucita-leyenda-gti-campana-que-solo-verdaderos-fans-entenderan",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-25T09:00:00+00:00",
+   "summary": "Peugeot celebra el regreso del GTi con \"Si lo sabes, lo sabes\", una campaña que rinde homenaje a más de 40 años de historia GTi. La entrada Peugeot resucita la leyenda GTi con una campaña que solo los verdaderos fans entenderán se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 2.723,
    "also": []
   },
   "ff0c153975": {
@@ -1491,7 +1512,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.71,
+   "score": 2.706,
    "also": []
   },
   "1caf98fd77": {
@@ -1506,7 +1527,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.707,
+   "score": 2.703,
    "also": []
   },
   "9b2976078e": {
@@ -1521,22 +1542,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.681,
-   "also": []
-  },
-  "d8dd13b5c1": {
-   "title": "As Novo, Lilly launched oral GLP-1s in 2026, doctors' obesity preferences have evolved: Spherix",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU1HRGlzNG9PYXdhT0ZxYVR6cXF2QTB1MTB2TjVXWlR4M1ZRX2dUVm4tNGFFNEtTczhJZHg3Z2dfU2tXc2tINEpmY0JLV3lQMnppRV92eTZBQUVRNUhsVzMweU8wZWMwdnYwZV93UC10UjN1TTh0N2gzbmxQcHVMbTEwNkxsbHJSbEtHZy1tUW1vTm1GMlh3MVhscmg0RURuR29Ea281Q1hKTGRIZXkyMUxrQUpaUU5nQUhINlJ3?oc=5",
-   "source": "Fierce Pharma (marketing)",
-   "source_id": "fiercepharma",
-   "published": "2026-12-23T12:25:41+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 2.675,
+   "score": 2.677,
    "also": []
   },
   "c3a1db032f": {
@@ -1552,7 +1558,7 @@
     "negocios",
     "optica"
    ],
-   "score": 2.566,
+   "score": 2.563,
    "also": []
   },
   "471c2543f3": {
@@ -1567,7 +1573,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.504,
+   "score": 2.483,
    "also": []
   },
   "1d83fa6dd9": {
@@ -1582,7 +1588,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.412,
+   "score": 2.409,
    "also": []
   },
   "bd06853d60": {
@@ -1597,7 +1603,7 @@
    "topics": [
     "espana"
    ],
-   "score": 2.365,
+   "score": 2.341,
    "also": []
   },
   "4f91133e87": {
@@ -1612,7 +1618,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.288,
+   "score": 2.272,
    "also": []
   },
   "1fd0991ee2": {
@@ -1627,7 +1633,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.165,
+   "score": 2.151,
    "also": []
   },
   "4acc3ef5bd": {
@@ -1642,7 +1648,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.017,
+   "score": 2.007,
    "also": []
   },
   "b0d5c568f9": {
@@ -1657,22 +1663,7 @@
    "topics": [
     "economia"
    ],
-   "score": 1.915,
-   "also": []
-  },
-  "36c9d7d31c": {
-   "title": "Philips finalizes $335M DOJ settlement over recall of sleep apnea, respiratory devices",
-   "url": "https://www.medtechdive.com/news/philips-finalizes-335m-doj-settlement-over-recall-of-sleep-apnea-respirat/886580/",
-   "source": "MedTech Dive",
-   "source_id": "medtechdive",
-   "published": "2026-12-22T16:22:40+00:00",
-   "summary": "The agreement is separate from a consent decree Philips struck with the Food and Drug Administration that blocked the sale of certain respiratory devices in the U.S.",
-   "ai_summary": null,
-   "image": "https://imgproxy.divecdn.com/0Uw8nWjXdQSMxzCC8skf9sJbVq4d2o8ZvMiLtiAHSas/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy04MTkzMTMwNy5qcGc=.webp",
-   "topics": [
-    "medtech"
-   ],
-   "score": 1.023,
+   "score": 1.906,
    "also": []
   },
   "5fac94bec1": {
@@ -1719,7 +1710,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 77,
+   "count": 78,
    "ok": true,
    "errors": []
   },
@@ -1735,7 +1726,7 @@
    "id": "eleconomista",
    "name": "elEconomista",
    "via": "google-news",
-   "count": 46,
+   "count": 50,
    "ok": true,
    "errors": [
     "https://www.eleconomista.es/rss/rss-portada.php: HTTPError: HTTP Error 404: Not Found"
@@ -1833,7 +1824,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 58,
+   "count": 55,
    "ok": true,
    "errors": []
   },
@@ -1929,7 +1920,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 5,
+   "count": 3,
    "ok": true,
    "errors": []
   },
@@ -2011,9 +2002,7 @@
    "via": "google-news",
    "count": 0,
    "ok": false,
-   "errors": [
-    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   {
    "id": "iqvia",
