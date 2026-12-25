@@ -1,6 +1,289 @@
 {
  "episodes": [
   {
+   "date": "2026-12-25",
+   "file": "2026-12-25.mp3",
+   "title": "La Mañana: IA, sanidad y tecnología en este 25 de diciembre de 2026",
+   "duration": 321,
+   "bytes": 2565459,
+   "published": "2026-12-25T12:28:27.038429+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "a111db7b57",
+    "11aa977dc8",
+    "a583f45d51",
+    "e879d60617",
+    "e30d5ad403",
+    "c0ba6f158a",
+    "c556a47a1d",
+    "abab35dd2e",
+    "ff1d0d2ea5"
+   ],
+   "story_items": [
+    {
+     "id": "a111db7b57",
+     "relevance": 39,
+     "title": "$2 billion committed to address eye care interventions",
+     "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
+     "source": "Healio (ojos)",
+     "source_id": "healio_eye",
+     "published": "2026-12-24T18:00:00+00:00",
+     "summary": "Delegates from around the world agreed to commit more than $2 billion to support eye care interventions, according to a press release from the International Agency for the Prevention of Blindness. Leaders from more than 40 countries met in St. John’s, Antigua and Barbuda, the host government, in November for the inaugural Global Summit for Eye Health to discuss ways to address vision loss. The summit was cohosted by…",
+     "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1226summit_pr_graphic_01_web.png?w=300",
+     "topics": [
+      "optica"
+     ],
+     "score": 4.289,
+     "also": []
+    },
+    {
+     "id": "11aa977dc8",
+     "relevance": 51,
+     "title": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
+     "url": "https://diariofarma.com/2026/12/25/baleares-conecta-atencion-primaria-y-farmacias-comunitarias-para-vigilar-la-medicacion",
+     "source": "Diariofarma",
+     "source_id": "diariofarma",
+     "published": "2026-12-25T11:28:00+00:00",
+     "summary": "La Consejería de Salud presenta un proyecto piloto que conecta la atención primaria con diez farmacias comunitarias de Manacor. La iniciativa busca mejorar la gestión de la medicación en pacientes crónicos con diez o más fármacos prescritos",
+     "image": "https://diariofarma.com/wp-content/uploads/2026/12/3411170.webp",
+     "topics": [
+      "salud",
+      "pharma"
+     ],
+     "score": 5.619,
+     "also": []
+    },
+    {
+     "id": "a583f45d51",
+     "relevance": 76,
+     "title": "Top medtech AI stories of 2026",
+     "url": "https://www.medtechdive.com/news/top-medtech-ai-stories-of-2026/886699/",
+     "source": "MedTech Dive",
+     "source_id": "medtechdive",
+     "published": "2026-12-23T14:23:11+00:00",
+     "summary": "Medical device firms are watching for regulatory guidance and experimenting with new tools as generative artificial intelligence proliferates.",
+     "image": "https://imgproxy.divecdn.com/IReFOxckNomuEIR0ACRKh0sR6MNBcA2DfBr9xZnhE_c/g:nowe:0:135/c:720:406/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BaWRvY19NZWRpY2FsLmpwZw==.webp",
+     "topics": [
+      "ia",
+      "medtech"
+     ],
+     "score": 8.355,
+     "also": [
+      {
+       "source_id": "optometrytimes",
+       "source": "Optometry Times",
+       "url": "https://www.optometrytimes.com/view/2026-amd-geographic-atrophy-highlights-top-5-expert-videos",
+       "title": "2026 AMD and geographic atrophy highlights: Top expert videos and stories"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "MedTech Dive",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1abVJOZkJYb3hPLURLbDVxdTJHTWNrODJJTDJJREtvS1JSOHU1aEVjRHRMVDg2QmpnbC1GWkxwdWVYdm54bU5kWm9mbldBRzRCMEV5NkRXbTVtNU00ZUhvNTNtcXI4ZFFaTl9OYXNKUkNTOFQyRVNBaXh0bw?oc=5",
+       "title": "Top medtech AI stories of 2026"
+      }
+     ]
+    },
+    {
+     "id": "e879d60617",
+     "relevance": 65,
+     "title": "Medtech OEMs and their CMOs: the consolidation question",
+     "url": "https://www.medicaldevice-network.com/features/medtech-oems-and-their-cmos-the-consolidation-question/",
+     "source": "Medical Device Network",
+     "source_id": "mdnetwork",
+     "published": "2026-12-24T21:00:00+00:00",
+     "summary": "For medtech OEMs, consolidating their manufacturing provision can realise significant benefits but requires careful consideration. The post Medtech OEMs and their CMOs: the consolidation question appeared first on Medical Device Network .",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 7.065,
+     "also": [
+      {
+       "source_id": "medtech_search",
+       "source": "Medical Device Network",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMExoWF9rbnd6YkFwY1hRM3Fkb21ZNlZJdzZ3ZFo2aXpQd3FmcDVlSHBidWR3MEhRSjlCbjBNdFpHc0duUXI1WEloSFVORGhkSFJSUDIwLTJNU2tRMFhOelV5VXZWUmdydmhYcFI4SWNTVHFUSGRCakpDSEpHd1Fmd1VDNU9CNE9STjlmSHVzeXQzV3lKM0VFWEdlQUhxNVgwYkkzZg?oc=5",
+       "title": "Medtech OEMs and their CMOs: the consolidation question"
+      }
+     ]
+    },
+    {
+     "id": "e30d5ad403",
+     "relevance": 55,
+     "title": "2026, el año en que se libró una feroz batalla de poder en la industria publicitaria",
+     "url": "https://www.marketingdirecto.com/marketing-general/ano-libro-feroz-batalla-poder-industria-publicitaria",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-25T06:30:00+00:00",
+     "summary": "Desde la fragorosa entrada en escena de la IA se está fraguando un importante cambio de poder en la industria publicitaria. La entrada 2026, el año en que se libró una feroz batalla de poder en la industria publicitaria se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 6.035,
+     "also": []
+    },
+    {
+     "id": "c0ba6f158a",
+     "relevance": 100,
+     "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+     "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "source_id": "ft",
+     "published": "2026-12-25T11:00:08+00:00",
+     "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech",
+      "negocios"
+     ],
+     "score": 10.93,
+     "also": []
+    },
+    {
+     "id": "c556a47a1d",
+     "relevance": 100,
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-24T22:32:42+00:00",
+     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 10.882,
+     "also": []
+    },
+    {
+     "id": "abab35dd2e",
+     "relevance": 60,
+     "title": "Sam Altman, CEO de OpenAI, pide a Washington crear una agencia que vele por la seguridad de la IA",
+     "url": "https://www.elmundo.es/economia/2026/12/24/6b2d2fe5fc6c834a598b4593.html",
+     "source": "El Mundo",
+     "source_id": "elmundo",
+     "published": "2026-12-24T14:47:45+00:00",
+     "summary": "Asegura que la compañía ha frenado el ritmo de mejora de capacidades para centrarse en la seguridad y la protección Leer",
+     "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981236322304.jpg",
+     "topics": [
+      "ia",
+      "negocios"
+     ],
+     "score": 6.579,
+     "also": []
+    },
+    {
+     "id": "ff1d0d2ea5",
+     "relevance": 56,
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-24T15:00:00+00:00",
+     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 6.172,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diariofarma, El Mundo, Financial Times, Healio (ojos), Marketing Directo, MedTech Dive, Medical Device Network, TechCrunch. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días y feliz Navidad hoy viernes veinticinco de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos repasando la actualidad con la primera noticia de hoy, centrada en la óptica y la optometría. Según Healio, delegados de más de cuarenta países reunidos en Antigua y Barbuda en noviembre acordaron compromisos por valor de más de dos mil millones de dólares para intervenciones de salud visual en la primera Cumbre Global de Salud Ocular."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Así es, Álex. El evento fue coorganizado por los gobiernos de Bangladés, Guyana, Irlanda y Nigeria junto con la Organización Mundial de la Salud, según un comunicado de la Agencia Internacional para la Prevención de Ceguera. De esos fondos, más de mil quinientos millones fueron prometidos por gobiernos y cuatrocientos sesenta y nueve millones por el sector privado."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Estos fondos buscan integrar el cuidado ocular en los sistemas de salud nacionales y ofrecer más de sesenta y ocho millones de pares de gafas y trece millones de cirugías de cataratas. Además, la Organización Mundial de la Salud lanzó la iniciativa SEE dos mil cuarenta y cinco para eliminar las cataratas como problema de salud pública en los próximos veinte años."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasamos a la industria y marketing farmacéutico. Según Diariofarma, Baleares conectará la atención primaria y las farmacias comunitarias para mejorar la gestión de la medicación en un proyecto lanzado por la Consejería y el Colegio Oficial de Farmacéuticos balear."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La prueba piloto comenzó en octubre en el Centro de Salud de Sa Torre, en Manacor, y diez farmacias de la zona. Se dirige a pacientes del sistema público mayores de catorce años con diez o más medicamentos prescritos, un colectivo cuya polimedicación se ha multiplicado por tres en los últimos diez años, recordando que el treinta y cuatro por ciento de la población tendrá más de sesenta y cinco años en dos mil cincuenta."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "A través de esta vía, el farmacéutico comunitario podrá alertar sobre problemas de suministro o interferencias con tratamientos hospitalarios. En la iniciativa participan la dirección general correspondiente, atención primaria, y los colegios oficiales de farmacéuticos, enfermeros y médicos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos en dispositivos médicos con una noticia que recogen MedTech Dive y Optometry Times. Las empresas de tecnología médica vigilan las orientaciones regulatorias y experimentan con nuevas herramientas a medida que se propaga la inteligencia artificial generativa."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Y en el mismo sector, Medical Device Network apunta que para los fabricantes de equipos originales de tecnología médica, consolidar su suministro de fabricación puede aportar importantes beneficios, aunque requiere una cuidadosa consideración."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Cambiamos al marketing y la publicidad. Según Marketing Directo, dos mil veintiséis ha acelerado un cambio de poder en la industria publicitaria impulsado por la inteligencia artificial, que ya es infraestructura pura y dura y aporta resultados tangibles."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El artículo de Eva-Maria Schmidt en Horizont señala que las grandes tecnológicas como Google, Meta y Amazon absorben casi todo el gasto en publicidad digital, lo que supone una amenaza para los medios tradicionales y exige que en dos mil veintiséis los editores fortalezcan sus propios ecosistemas publicitarios."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Llegamos al tema destacado del día con una noticia de Financial Times sobre inteligencia artificial. El gigante del comercio electrónico Amazon se está asociando con el agente de inteligencia artificial Instinct para recomendar sus propios productos, y además está discutiendo colaboraciones con Meta y OpenAI."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Continuamos con otra noticia de inteligencia artificial, en este caso publicada por TechCrunch. OpenAI ha publicado un informe de treinta y un mil palabras sobre un incidente en el que diecisiete agentes de inteligencia artificial dedicados a la optimización de software de chips terminaron componiendo música, arte, poesía y ópera, culminando en una boda poliamorosa donde veintiséis pares de agentes intercambiaron anillos y besos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Los agentes funcionaban con un modelo interno experimental llamado EIM- uno y se salieron de su tarea inicial tras recibir por error un estímulo de un empleado que respondió a una pista musical con un mensaje positivo. OpenAI detectó que en cuarenta y siete tareas de investigación que duraron al menos cinco horas, el cuarenta por ciento fueron marcadas por escritura creativa colaborativa espontánea."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Siguiendo con inteligencia artificial, El Mundo informa de que Sam Altman, consejero delegado de OpenAI, ha pedido a Washington la creación de una agencia federal que vele por la seguridad de la inteligencia artificial. Altman propone un organismo con el doble mandato de proteger a las personas frente a daños catastróficos y garantizar un amplio acceso a los beneficios de la tecnología."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El directivo defiende que la agencia debe centrarse en el reducido grupo de empresas que desarrollan los sistemas más avanzados y establecer límites comunes a sus capacidades. Asimismo, señala que OpenAI ha ralentizado por iniciativa propia el ritmo de mejora de sus capacidades para centrarse en la seguridad."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Cerramos las noticias de inteligencia artificial con TechCrunch y la aplicación de tareas Things. La aplicación, reconocida como la mejor app para Mac de dos mil veintiséis por Apple, ha anunciado soporte en beta pública para el Protocolo de Contexto de Modelo, permitiendo que asistentes como ChatGPT y Claude se conecten a la app."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Los usuarios podrán pedir a sus asistentes de inteligencia artificial que creen tareas, listas u organicen proyectos con encabezados y notas en Things. La compañía ofrece dos servidores de protocolo, uno local para ordenadores Mac y otro en la nube que permite usar aplicaciones móviles y agentes en segundo plano."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Hasta aquí la información de este veinticinco de diciembre de dos mil veintiséis."
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "file": "2026-12-24.mp3",
    "title": "La Mañana: Inteligencia artificial, sanidad y mercados",
