@@ -1,11 +1,11 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T11:44:00.536243+00:00",
+ "generated_at": "2026-12-26T11:58:12.928529+00:00",
  "stats": {
-  "fetched": 1765,
-  "fresh": 482,
-  "stories": 402,
-  "selected": 86
+  "fetched": 1761,
+  "fresh": 475,
+  "stories": 399,
+  "selected": 85
  },
  "brief": null,
  "ai_model": null,
@@ -88,8 +88,8 @@
     "655bf35650",
     "02065ca0b9",
     "3ff77d2f5f",
-    "7fabe459d3",
-    "9d142ab717"
+    "9d142ab717",
+    "0b3149a024"
    ]
   },
   {
@@ -185,10 +185,10 @@
     "e879d60617",
     "a4332ae18d",
     "a583f45d51",
-    "de260e80aa",
     "ec59bb10f0",
     "201a038f31",
     "e9b42d19ae",
+    "6e8ad998aa",
     "e49ef37d18",
     "3405aaba0e"
    ]
@@ -232,7 +232,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 10.225,
+   "score": 10.163,
    "also": []
   },
   "201a038f31": {
@@ -248,7 +248,7 @@
     "salud",
     "medtech"
    ],
-   "score": 7.353,
+   "score": 7.306,
    "also": []
   },
   "cbce38f850": {
@@ -264,7 +264,7 @@
     "salud",
     "pharma"
    ],
-   "score": 7.331,
+   "score": 7.286,
    "also": []
   },
   "c0ba6f158a": {
@@ -281,7 +281,7 @@
     "tech",
     "negocios"
    ],
-   "score": 7.096,
+   "score": 7.077,
    "also": []
   },
   "9b2af2f77f": {
@@ -297,7 +297,7 @@
     "salud",
     "ia"
    ],
-   "score": 6.854,
+   "score": 6.815,
    "also": []
   },
   "89560dbcb2": {
@@ -312,7 +312,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.804,
+   "score": 6.787,
    "also": []
   },
   "6c71bdfa73": {
@@ -328,7 +328,7 @@
     "salud",
     "economia"
    ],
-   "score": 6.42,
+   "score": 6.387,
    "also": []
   },
   "2322a3a231": {
@@ -343,7 +343,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.273,
+   "score": 6.241,
    "also": []
   },
   "a583f45d51": {
@@ -359,7 +359,7 @@
     "ia",
     "medtech"
    ],
-   "score": 5.872,
+   "score": 5.87,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -382,22 +382,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.698,
-   "also": []
-  },
-  "0893c5acc2": {
-   "title": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
-   "url": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-26T04:30:01+00:00",
-   "summary": "La reunión de las fuerzas soberanistas el 10 de enero en Gernika será más simbólica que operativa",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/2XOV7WV7KFHCRAJ6I3VO7CCMUQ.jpg?auth=c8cbee314cc4b48826766951f1a4c2cf0988c658b3c1cdc2bdd2338f2ebc79a6",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.675,
+   "score": 5.667,
    "also": []
   },
   "e49ef37d18": {
@@ -415,7 +400,22 @@
     "pharma",
     "medtech"
    ],
-   "score": 5.666,
+   "score": 5.65,
+   "also": []
+  },
+  "0893c5acc2": {
+   "title": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
+   "url": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-26T04:30:01+00:00",
+   "summary": "La reunión de las fuerzas soberanistas el 10 de enero en Gernika será más simbólica que operativa",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/2XOV7WV7KFHCRAJ6I3VO7CCMUQ.jpg?auth=c8cbee314cc4b48826766951f1a4c2cf0988c658b3c1cdc2bdd2338f2ebc79a6",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.645,
    "also": []
   },
   "e879d60617": {
@@ -430,7 +430,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.526,
+   "score": 5.518,
    "also": [
     {
      "source_id": "medtech_search",
@@ -450,7 +450,7 @@
    "ai_summary": null,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982663738264.jpg",
    "topics": [],
-   "score": 5.502,
+   "score": 5.47,
    "also": [
     {
      "source_id": "eleconomista",
@@ -473,7 +473,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.085,
+   "score": 5.056,
    "also": []
   },
   "03bd251aee": {
@@ -489,7 +489,7 @@
     "optica",
     "pharma"
    ],
-   "score": 5.072,
+   "score": 5.039,
    "also": []
   },
   "93b21e939d": {
@@ -504,7 +504,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.007,
+   "score": 4.981,
    "also": []
   },
   "237afa82be": {
@@ -519,7 +519,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.007,
+   "score": 4.981,
    "also": []
   },
   "fde776e6d9": {
@@ -535,7 +535,7 @@
     "tech",
     "ia"
    ],
-   "score": 4.963,
+   "score": 4.937,
    "also": []
   },
   "c7533e3263": {
@@ -550,7 +550,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.961,
+   "score": 4.936,
    "also": []
   },
   "5eb71e79d7": {
@@ -565,7 +565,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.9,
+   "score": 4.869,
    "also": []
   },
   "ec59bb10f0": {
@@ -581,7 +581,7 @@
     "medtech",
     "salud"
    ],
-   "score": 4.809,
+   "score": 4.78,
    "also": []
   },
   "8bda5497f6": {
@@ -596,7 +596,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.679,
+   "score": 4.65,
    "also": []
   },
   "c6604f8dde": {
@@ -612,7 +612,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.558,
+   "score": 4.533,
    "also": []
   },
   "6d01e61d05": {
@@ -628,7 +628,7 @@
     "salud",
     "negocios"
    ],
-   "score": 4.545,
+   "score": 4.517,
    "also": []
   },
   "e5d02fc2c2": {
@@ -660,7 +660,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.453,
+   "score": 4.439,
    "also": []
   },
   "b51db46ea3": {
@@ -676,7 +676,7 @@
     "ia",
     "economia"
    ],
-   "score": 4.448,
+   "score": 4.424,
    "also": []
   },
   "b63acff904": {
@@ -691,7 +691,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.41,
+   "score": 4.382,
    "also": []
   },
   "88c56bda5c": {
@@ -706,7 +706,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.374,
+   "score": 4.352,
    "also": []
   },
   "987f4b62f6": {
@@ -738,7 +738,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.196,
+   "score": 4.193,
    "also": []
   },
   "e30d5ad403": {
@@ -753,7 +753,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.19,
+   "score": 4.181,
    "also": []
   },
   "9daaaef2b7": {
@@ -769,7 +769,7 @@
     "salud",
     "espana"
    ],
-   "score": 4.15,
+   "score": 4.139,
    "also": []
   },
   "e8a6baa36a": {
@@ -787,7 +787,7 @@
     "tech",
     "marketing"
    ],
-   "score": 4.106,
+   "score": 4.105,
    "also": []
   },
   "a812088295": {
@@ -802,7 +802,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.063,
+   "score": 4.045,
    "also": []
   },
   "a1db49a2dc": {
@@ -817,22 +817,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.051,
-   "also": []
-  },
-  "e9b42d19ae": {
-   "title": "India medical device cleaning market to reach USD 168M",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1lHQ0czby1jU1JxT1BUXzZtM0o0STl2eU55WDExc21uYzczaEt3Q2ttU3ROMTNBT2pfTHA5N25VdW55cEFOLXFWSm9uU2xxM0RhcEJ0S1A2WDlweEhNVkRwd2RVYjA0Y2FxanhRWnllUUJ5NHVJRk00ZTRDNGc4R2xIRUlFZkpQakE?oc=5",
-   "source": "Medical Buyer",
-   "source_id": "medtech_search",
-   "published": "2026-12-26T07:41:21+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 4.047,
+   "score": 4.03,
    "also": []
   },
   "a4332ae18d": {
@@ -847,7 +832,22 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.032,
+   "score": 4.026,
+   "also": []
+  },
+  "e9b42d19ae": {
+   "title": "India medical device cleaning market to reach USD 168M",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1lHQ0czby1jU1JxT1BUXzZtM0o0STl2eU55WDExc21uYzczaEt3Q2ttU3ROMTNBT2pfTHA5N25VdW55cEFOLXFWSm9uU2xxM0RhcEJ0S1A2WDlweEhNVkRwd2RVYjA0Y2FxanhRWnllUUJ5NHVJRk00ZTRDNGc4R2xIRUlFZkpQakE?oc=5",
+   "source": "Medical Buyer",
+   "source_id": "medtech_search",
+   "published": "2026-12-26T07:41:21+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 4.024,
    "also": []
   },
   "c44d0645cf": {
@@ -862,7 +862,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.006,
+   "score": 3.988,
    "also": []
   },
   "dd2892b211": {
@@ -877,7 +877,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.957,
+   "score": 3.945,
    "also": []
   },
   "973846f136": {
@@ -908,22 +908,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.865,
-   "also": []
-  },
-  "de260e80aa": {
-   "title": "Man Sues Surgeon and Medical Device Makers After Finding His Knee Implant Could Send Data to Corporate Servers",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZm9PUzh0ZHNLQ0xNRWVKVlJLeUQyQm5scEdtM1JyYkx6d2dwSXlKZkdxM2pFQmg0VmtUalR2NmxNRVRIRzFRUWNZXzBlMjJEUWxOQkRDblpkOURHY1prZ0ZfMnJ2NGdLbHNhMGF6a0ZndFNYV3JYelhnLXJpMm1ENFlzbFFHU1RPOXBZ?oc=5",
-   "source": "www.techtimes.co.uk",
-   "source_id": "medtech_search",
-   "published": "2026-12-24T11:51:32+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 3.852,
+   "score": 3.844,
    "also": []
   },
   "f96e4ad8d1": {
@@ -938,7 +923,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.823,
+   "score": 3.805,
    "also": []
   },
   "88730ec671": {
@@ -953,7 +938,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.801,
+   "score": 3.78,
    "also": []
   },
   "7aceb4e5a9": {
@@ -969,22 +954,7 @@
     "ia",
     "economia"
    ],
-   "score": 3.69,
-   "also": []
-  },
-  "996c560cf7": {
-   "title": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
-   "url": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-26T04:30:01+00:00",
-   "summary": "Los cuatro diputados del único partido nuevo en el Parlamento viven una intensa primera semana: “Esto es una yincana”",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/BMLVYN2ZUBFRNL4ZXIXGQK6W5I.jpg?auth=a53dd925ad1f92ecd748de001de118e768fa25c60daaa1e7ee5a8d650a526747",
-   "topics": [
-    "espana"
-   ],
-   "score": 3.672,
+   "score": 3.676,
    "also": []
   },
   "d119d27f98": {
@@ -999,22 +969,22 @@
    "topics": [
     "optica"
    ],
-   "score": 3.671,
+   "score": 3.669,
    "also": []
   },
-  "793241675a": {
-   "title": "El legado silencioso del 'Junts' de Jaén: tranvía tras 15 años y un centro puntero de la Defensa",
-   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/junts-jaen-tranvia-cetedex-defensa_4489735/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-26T04:00:00+00:00",
-   "summary": "La capital jiennense ve los frutos de la presión de Jaén Merece Más tanto a la Junta del PP como al Gobierno central del PSOE, con quienes ha pactado la formación localista a pesar de su escaso éxito en las autonómicas",
+  "996c560cf7": {
+   "title": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
+   "url": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-26T04:30:01+00:00",
+   "summary": "Los cuatro diputados del único partido nuevo en el Parlamento viven una intensa primera semana: “Esto es una yincana”",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/rj-M3HXOJ07gPF-7ZaWjT99c5Rk=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F263%2F572%2F3f0%2F2635723f0f81af431eb464595635f8b5.jpg",
+   "image": "https://imagenes.elpais.com/resizer/v2/BMLVYN2ZUBFRNL4ZXIXGQK6W5I.jpg?auth=a53dd925ad1f92ecd748de001de118e768fa25c60daaa1e7ee5a8d650a526747",
    "topics": [
     "espana"
    ],
-   "score": 3.632,
+   "score": 3.653,
    "also": []
   },
   "e4ee46861e": {
@@ -1030,7 +1000,22 @@
     "tech",
     "ia"
    ],
-   "score": 3.623,
+   "score": 3.615,
+   "also": []
+  },
+  "793241675a": {
+   "title": "El legado silencioso del 'Junts' de Jaén: tranvía tras 15 años y un centro puntero de la Defensa",
+   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/junts-jaen-tranvia-cetedex-defensa_4489735/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-26T04:00:00+00:00",
+   "summary": "La capital jiennense ve los frutos de la presión de Jaén Merece Más tanto a la Junta del PP como al Gobierno central del PSOE, con quienes ha pactado la formación localista a pesar de su escaso éxito en las autonómicas",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/rj-M3HXOJ07gPF-7ZaWjT99c5Rk=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F263%2F572%2F3f0%2F2635723f0f81af431eb464595635f8b5.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.613,
    "also": []
   },
   "11aa977dc8": {
@@ -1046,7 +1031,7 @@
     "salud",
     "pharma"
    ],
-   "score": 3.622,
+   "score": 3.612,
    "also": []
   },
   "b53fd2f899": {
@@ -1061,7 +1046,7 @@
    "topics": [
     "salud"
    ],
-   "score": 3.608,
+   "score": 3.6,
    "also": []
   },
   "655bf35650": {
@@ -1077,7 +1062,22 @@
     "ia",
     "negocios"
    ],
-   "score": 3.481,
+   "score": 3.47,
+   "also": []
+  },
+  "a111db7b57": {
+   "title": "$2 billion committed to address eye care interventions",
+   "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-24T18:00:00+00:00",
+   "summary": "Delegates from around the world agreed to commit more than $2 billion to support eye care interventions, according to a press release from the International Agency for the Prevention of Blindness. Leaders from more than 40 countries met in St. John’s, Antigua and Barbuda, the host government, in November for the inaugural Global Summit for Eye Health to discuss ways to address vision loss. The summit was cohosted by…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1226summit_pr_graphic_01_web.png?w=300",
+   "topics": [
+    "optica"
+   ],
+   "score": 3.456,
    "also": []
   },
   "02065ca0b9": {
@@ -1093,22 +1093,7 @@
     "negocios",
     "economia"
    ],
-   "score": 3.465,
-   "also": []
-  },
-  "a111db7b57": {
-   "title": "$2 billion committed to address eye care interventions",
-   "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-24T18:00:00+00:00",
-   "summary": "Delegates from around the world agreed to commit more than $2 billion to support eye care interventions, according to a press release from the International Agency for the Prevention of Blindness. Leaders from more than 40 countries met in St. John’s, Antigua and Barbuda, the host government, in November for the inaugural Global Summit for Eye Health to discuss ways to address vision loss. The summit was cohosted by…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1226summit_pr_graphic_01_web.png?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 3.46,
+   "score": 3.446,
    "also": []
   },
   "3ff77d2f5f": {
@@ -1124,7 +1109,7 @@
     "negocios",
     "economia"
    ],
-   "score": 3.419,
+   "score": 3.401,
    "also": []
   },
   "aba84c9527": {
@@ -1140,7 +1125,7 @@
     "salud",
     "optica"
    ],
-   "score": 3.379,
+   "score": 3.377,
    "also": []
   },
   "0a6edbc152": {
@@ -1155,7 +1140,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.338,
+   "score": 3.321,
    "also": []
   },
   "41d7479008": {
@@ -1171,7 +1156,7 @@
     "salud",
     "optica"
    ],
-   "score": 3.311,
+   "score": 3.31,
    "also": []
   },
   "cc163a5aba": {
@@ -1186,7 +1171,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.208,
+   "score": 3.194,
    "also": []
   },
   "6e8ad998aa": {
@@ -1202,22 +1187,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 3.187,
-   "also": []
-  },
-  "7fabe459d3": {
-   "title": "Portada Resultados de la Busqueda Noticias",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTF1YVZxWGh3MVpqeEVsNUZObVI4QmVPZjRucURLUjRlVExxcWphOS1Fc1A5bnNlNTd2RGE4ZTI0NXZ3c0R3TnhXMFVGUWR3ZnhrcHNsaDR3emd4OEljSE1BS3A4Z21BZ1QzZGxDS2xYVUtvZUt2N2RFelVoZDRELUpUOUdORkVJRDh1bXAtVXFQT2hqMHlKRVpIYWZOY0xvY0FsYXRockhQWTBQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-26T10:06:26+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 3.157,
+   "score": 3.179,
    "also": []
   },
   "e2f9f56174": {
@@ -1233,7 +1203,7 @@
     "ia",
     "optica"
    ],
-   "score": 3.14,
+   "score": 3.137,
    "also": []
   },
   "e335215673": {
@@ -1250,7 +1220,7 @@
     "tech",
     "marketing"
    ],
-   "score": 2.978,
+   "score": 2.977,
    "also": []
   },
   "75387a4386": {
@@ -1266,7 +1236,7 @@
     "salud",
     "espana"
    ],
-   "score": 2.971,
+   "score": 2.956,
    "also": []
   },
   "9d142ab717": {
@@ -1282,7 +1252,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 2.947,
+   "score": 2.943,
    "also": []
   },
   "51a0680126": {
@@ -1298,7 +1268,23 @@
     "medtech",
     "pharma"
    ],
-   "score": 2.918,
+   "score": 2.913,
+   "also": []
+  },
+  "0b3149a024": {
+   "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
+   "source": "kalkine.com",
+   "source_id": "medtech_search",
+   "published": "2026-12-24T19:33:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "negocios"
+   ],
+   "score": 2.899,
    "also": []
   },
   "3c447ae587": {
@@ -1314,7 +1300,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 2.792,
+   "score": 2.79,
    "also": []
   },
   "99db13e858": {
@@ -1329,7 +1315,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.782,
+   "score": 2.778,
    "also": []
   },
   "0e5784b51f": {
@@ -1345,7 +1331,7 @@
     "tech",
     "negocios"
    ],
-   "score": 2.775,
+   "score": 2.768,
    "also": []
   },
   "c602ee83ea": {
@@ -1360,7 +1346,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.678,
+   "score": 2.676,
    "also": []
   },
   "5c00bcd45d": {
@@ -1375,7 +1361,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.646,
+   "score": 2.644,
    "also": []
   },
   "65f4830473": {
@@ -1390,7 +1376,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.622,
+   "score": 2.607,
    "also": []
   },
   "a54549fd70": {
@@ -1405,7 +1391,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.487,
+   "score": 2.48,
    "also": []
   },
   "e5395af65b": {
@@ -1420,7 +1406,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.484,
+   "score": 2.475,
    "also": []
   },
   "b53a9a9e5b": {
@@ -1435,7 +1421,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.442,
+   "score": 2.434,
    "also": []
   },
   "3405aaba0e": {
@@ -1451,7 +1437,7 @@
     "salud",
     "medtech"
    ],
-   "score": 2.429,
+   "score": 2.428,
    "also": []
   },
   "6862217646": {
@@ -1467,7 +1453,7 @@
     "pharma",
     "optica"
    ],
-   "score": 2.312,
+   "score": 2.31,
    "also": []
   },
   "824f8c3c53": {
@@ -1482,7 +1468,7 @@
    "topics": [
     "espana"
    ],
-   "score": 2.282,
+   "score": 2.268,
    "also": []
   },
   "a387b92fb7": {
@@ -1498,7 +1484,7 @@
     "marketing",
     "pharma"
    ],
-   "score": 2.152,
+   "score": 2.147,
    "also": []
   },
   "8414d1413e": {
@@ -1513,7 +1499,7 @@
    "topics": [
     "economia"
    ],
-   "score": 1.919,
+   "score": 1.914,
    "also": []
   },
   "1ff2658e90": {
@@ -1528,7 +1514,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.88,
+   "score": 1.875,
    "also": []
   },
   "be100c6279": {
@@ -1543,7 +1529,7 @@
    "topics": [
     "espana"
    ],
-   "score": 1.595,
+   "score": 1.59,
    "also": []
   },
   "7ad38075db": {
@@ -1606,7 +1592,7 @@
    "id": "eleconomista",
    "name": "elEconomista",
    "via": "google-news",
-   "count": 89,
+   "count": 85,
    "ok": true,
    "errors": [
     "https://www.eleconomista.es/rss/rss-portada.php: HTTPError: HTTP Error 404: Not Found"
