@@ -1,6 +1,344 @@
 {
  "episodes": [
   {
+   "date": "2026-12-26",
+   "file": "2026-12-26.mp3",
+   "title": "La Mañana: Innovación sanitaria, desabastecimientos y SEO en redes sociales",
+   "duration": 378,
+   "bytes": 3023387,
+   "published": "2026-12-26T11:57:31.967695+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "03bd251aee",
+    "5eb71e79d7",
+    "cbce38f850",
+    "e49ef37d18",
+    "e1520cf75c",
+    "201a038f31",
+    "6fda38156c",
+    "89560dbcb2",
+    "fde776e6d9"
+   ],
+   "story_items": [
+    {
+     "id": "03bd251aee",
+     "relevance": 50,
+     "title": "Fourth-quarter 2026 FDA actions in eye care: a recap",
+     "url": "https://www.ophthalmologytimes.com/view/fourth-quarter-2026-fda-actions-in-eye-care-a-recap",
+     "source": "Ophthalmology Times",
+     "source_id": "ophthalmologytimes",
+     "published": "2026-12-26T11:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica",
+      "pharma"
+     ],
+     "score": 5.072,
+     "also": []
+    },
+    {
+     "id": "5eb71e79d7",
+     "relevance": 48,
+     "title": "Takeaways from this week in optometry: December 21-25",
+     "url": "https://www.optometrytimes.com/view/takeaways-this-week-in-optometry-december-21-25",
+     "source": "Optometry Times",
+     "source_id": "optometrytimes",
+     "published": "2026-12-26T11:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 4.9,
+     "also": []
+    },
+    {
+     "id": "cbce38f850",
+     "relevance": 72,
+     "title": "Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión",
+     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261226/sanidad-anuncia-meses-de-desabastecimiento-para-este-medicamento-usado-en-hipertension/369232_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-26T09:40:34+00:00",
+     "summary": "Las autoridades sanitarias prevén que las tensiones en la cadena de distribución se prolonguen al menos durante los próximos tres meses. Sanidad aclara que existen alternativas terapéuticas autorizadas y disponibles en farmacias mientras se resuelve el desabastecimiento. Y además: Sanidad anuncia más de 5 semanas de desabastecimiento para un tratamiento común de la hipertensión",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161984.jpg?p=g:fp:0.28:0.52/w:1706/h:960&h=qMRvbFdg",
+     "topics": [
+      "salud",
+      "pharma"
+     ],
+     "score": 7.331,
+     "also": []
+    },
+    {
+     "id": "e49ef37d18",
+     "relevance": 55,
+     "title": "De la revolución antiobesidad al futuro del modelo Muface: el viaje de las empresas sanitarias en 2026",
+     "url": "https://www.redaccionmedica.com/empresas/20261225/de-la-revolucion-antiobesidad-al-futuro-del-modelo-muface-el-viaje-de-las-empresas-sanitarias-en/368907_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-25T13:04:55+00:00",
+     "summary": "La reforma farmacéutica europea, las dudas sobre el mutualismo y el nuevo convenio de farmacias protagonizan un ejercicio de grandes cambios para el sector La sanidad privada refuerza su peso, Fenin reivindica la capacidad industrial de la tecnología sanitaria y los fármacos contra la obesidad abren nuevas oportunidades de negocio Y además: La sanidad privada celebra su éxito en los Premios Minerva",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/151254.jpg?p=w:1706/h:960&h=3dJ8Ly5C",
+     "topics": [
+      "salud",
+      "negocios",
+      "pharma",
+      "medtech"
+     ],
+     "score": 5.666,
+     "also": []
+    },
+    {
+     "id": "e1520cf75c",
+     "relevance": 50,
+     "title": "Bayer y Vanderbilt Health se alían para acelerar los ensayos clínicos",
+     "url": "https://www.diariomedico.com/medicina/empresas/bayer-vanderbilt-health-alian-acelerar-ensayos-clinicos.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2026-12-26T07:00:00+00:00",
+     "summary": "Empresas cristinareal Colaboración La multinacional alemana Bayer y la organización académica de salud Vanderbilt Health, con sede en Tennessee (Estados Unidos), han anunciado una alianza estratégica para avanzar en la investigación clínica y acelerar el acceso de los pacientes a terapias innovadoras. El acuerdo combina la experiencia global de Bayer en el desarrollo de medicamentos con las capacidades de Vanderbilt…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-07/bayer_cross_in_leverkusen_at_nightdefault.jpg",
+     "topics": [
+      "pharma",
+      "salud"
+     ],
+     "score": 5.085,
+     "also": []
+    },
+    {
+     "id": "201a038f31",
+     "relevance": 72,
+     "title": "Premio al papel de Enfermería en la monitorización cardiaca remota",
+     "url": "https://www.diariomedico.com/enfermeria/premio-papel-enfermeria-monitorizacion-cardiaca-remota.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2026-12-26T11:00:52+00:00",
+     "summary": "Enfermería naiarabrocal Investigación El seguimiento remoto de pacientes portadores de dispositivos cardiacos implantables, como marcapasos y desfibriladores , permite detectar de forma precoz complicaciones potencialmente graves sin necesidad de que el paciente acuda a consulta. En este modelo, los profesionales de Enfermería desempeñan un papel clave en la valoración de las alertas y la activación de la respuesta…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/enfermlozano.jpg",
+     "topics": [
+      "salud",
+      "medtech"
+     ],
+     "score": 7.353,
+     "also": []
+    },
+    {
+     "id": "6fda38156c",
+     "relevance": 100,
+     "title": "¿Cómo aplicar SEO en Redes Sociales?",
+     "url": "https://www.marketingdirecto.com/imprescindibles/social-media/como-aplicar-seo-redes-sociales",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-26T09:00:00+00:00",
+     "summary": "Descubre cómo implementar técnicas de SEO en redes sociales para aumentar tu alcance, mejorar tu presencia online y conectar con tu audiencia. La entrada ¿Cómo aplicar SEO en Redes Sociales? se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 10.225,
+     "also": []
+    },
+    {
+     "id": "89560dbcb2",
+     "relevance": 67,
+     "title": "Alice Siu, experta en conjugar democracia e inteligencia artificial: \"La regulación de la IA es una carrera por ver quién se mueve más rápido\"",
+     "url": "https://www.elmundo.es/papel/2026/12/25/6b213060fdddffd51f8b457b.html",
+     "source": "El Mundo",
+     "source_id": "elmundo",
+     "published": "2026-12-25T09:49:46+00:00",
+     "summary": "La directora del Departamento de Democracia Deliberativa de la Universidad de Stanford acude a la UCAM para hablar sobre el futuro de la sociedad y el desarrollo de esta tecnología Leer",
+     "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973441289500.jpg",
+     "topics": [
+      "ia"
+     ],
+     "score": 6.804,
+     "also": []
+    },
+    {
+     "id": "fde776e6d9",
+     "relevance": 49,
+     "title": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
+     "url": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
+     "source": "El País",
+     "source_id": "elpais",
+     "published": "2026-12-26T04:40:00+00:00",
+     "summary": "Microsoft, Amazon, Alphabet, Oracle y Meta se exponen a mayores costes y retrasos por las largas esperas para conectar sus centros de datos",
+     "image": "https://imagenes.elpais.com/resizer/v2/XVIO3ZGB7BAGVDAUGS5EBYAJWU.jpg?auth=ea203082e90929a5469be9ea710352bb1bc0ccbbfad7cc891a223ac092e8830e",
+     "topics": [
+      "tech",
+      "ia"
+     ],
+     "score": 4.963,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diario Médico, El Mundo, El País, Marketing Directo, Ophthalmology Times, Optometry Times, Redacción Médica. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es sábado veintiséis de diciembre de dos mil veintiséis y comenzamos este repaso informativo en La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según publica Ophthalmology Times, el cuarto trimestre de dos mil veintiséis ha dejado intensas novedades reglamentarias en Estados Unidos en el área de la oftalmología por parte de la FDA."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el área de retina, la agencia aprobó dos nuevos biosimilares anti-VEGF: Lucamzi, desarrollado por Xbrane Biopharma para la degeneración macular asociada a la edad húmeda, y Jyelei, certificado como intercambiable respecto a Eylea de dos miligramos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La distinción de intercambiable permite al farmacéutico sustituir el producto de referencia sin consultar previamente al médico, según la legislación de cada estado."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además, Enspryng se convirtió en el primer tratamiento para la enfermedad ocular tiroidea que los propios pacientes pueden inyectarse en su domicilio, mientras la FDA añadía advertencias sobre el riesgo en el nervio óptico a los fármacos agonistas del receptor de GLP-1."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por su parte, la revista Optometry Times recoge en su balance de la semana del veintiuno al veinticinco de diciembre varios avances técnicos y clínicos en optometría."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Destaca la publicación de una investigación sobre el cuestionario de sequedad ocular y el índice modificado de enfermedad de la superficie ocular en niños de seis a diecisiete años."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También se analiza el lanzamiento de DESA dos mil veintiséis y el potencial del fármaco AZR-MD-001 para la disfunción de las glándulas de Meibomio de cara a dos mil veintisiete, junto a la actualización uno punto cinco punto dos del programa ANTERION para biometría ocular automática."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Pasando a la industria farmacéutica en España, Redacción Médica informa de una alerta emitida por la Agencia Española de Medicamentos y Productos Sanitarios."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La Aemps advierte de un desabastecimiento de tres meses que afecta al fármaco Olmesartán/Amlodipino Stada de veinte miligramos y cinco miligramos en su formato de veintiocho comprimidos recubiertos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La falta de suministro comenzó el pasado miércoles veintitrés de diciembre y la previsión oficial es restablecer el estocaje el próximo treinta de marzo de dos mil veintisiete."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Este medicamento de Stada combina un antagonista de los receptores de angiotensina dos y un bloqueante de los canales de calcio para el tratamiento de la hipertensión cuando no se controla con un solo principio activo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El organismo dependiente del Ministerio de Sanidad subraya que la continuidad de las terapias crónicas está garantizada al existir en España una decena de alternativas disponibles con la misma composición y vía de administración."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En otro análisis del ejercicio dos mil veintiséis, Redacción Médica repasa los acontecimientos clave del sector sanitario español y europeo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Entre ellos destaca la aprobación del nuevo paquete legislativo farmacéutico europeo el pasado veintiocho de septiembre, que busca modernizar las reglas y reducir los plazos de evaluación de fármacos de doscientos diez a ciento ochenta días."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La normativa entra en vigor a finales de este mes de diciembre, aunque su aplicación general se extenderá hasta diciembre de dos mil veintiocho."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El balance anual también señala la transformación digital del modelo Muface, la firma del acuerdo laboral en oficinas de farmacia tras dos años de negociaciones y la expansión comercial de las terapias contra la obesidad."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito de las alianzas empresariales, Diario Médico informa de un acuerdo entre Bayer y Vanderbilt Health para acelerar la realización de ensayos clínicos."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Ambas entidades colaborarán para evaluar necesidades médicas no cubiertas, estudiar la viabilidad de nuevos ensayos y explorar el uso de analítica avanzada y modelos predictivos basados en datos de salud."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En la sección de tecnología y dispositivos médicos, Diario Médico destaca un reconocimiento otorgado por la Sociedad Aragonesa de Enfermería."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La entidad ha galardonado una comunicación del Hospital Lozano Blesa centrada en el papel esencial de la enfermería dentro de los programas de monitorización cardíaca remota para garantizar la seguridad del paciente."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos ahora en detalle en el área de marketing digital y publicidad, donde el medio Marketing Directo analiza la aplicación del posicionamiento en motores de búsqueda, el SEO, a las plataformas de redes sociales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El análisis explica que las redes sociales funcionan cada vez más como motores de búsqueda propios, lo que exige a marcas y empresas optimizar sus perfiles para captar la máxima visibilidad orgánica."
+    },
+    {
+     "speaker": "Álex",
+     "text": "A diferencia del SEO tradicional, centrado en optimizar el contenido textual de páginas web, el SEO en redes sociales enfoca sus estrategias en la estructura y la configuración de los perfiles sociales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esta disciplina busca generar interacciones a partir del contenido compartido y encauzar el tráfico de usuarios desde las aplicaciones sociales hacia los sitios web corporativos a través de enlaces de calidad."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entre sus principales ventajas, el informe señala el aumento de la visibilidad global de la marca en motores como Google y la mejora directa de los indicadores de relevancia y reputación en línea."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además, optimizar la presencia en redes fortalece el nivel de compromiso o engagement con la audiencia, creando nuevas vías para la difusión de contenidos informativos o comerciales."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Marketing Directo concluye que los enlaces compartidos correctamente en perfiles sociales ofrecen un impacto rápido al favorecer la indexación y el posicionamiento de la página web de destino."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el ámbito de la inteligencia artificial, el diario El Mundo publica una entrevista con Alice Siu, investigadora de la Universidad de Stanford de cuarenta y cinco años."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Siu, que dirige el Departamento de Democracia Deliberativa en la institución estadounidense, afirma que la regulación de la inteligencia artificial se ha convertido en una carrera por ver qué actor se mueve más rápido."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Durante una visita a la UCAM en Murcia, la experta expuso cómo la inteligencia artificial puede actuar como herramienta de apoyo en modelos deliberativos para incentivar la participación ciudadana en debates públicos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Cerramos la edición de hoy con un informe del diario El País sobre el impacto de la demanda eléctrica en los centros de datos dedicados a la inteligencia artificial."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según cálculos de la Agencia Internacional de la Energía del pasado noviembre, el consumo eléctrico de estas instalaciones podría duplicarse para el año dos mil treinta hasta alcanzar los mil teravatios hora."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esa cifra equivale al consumo de unos cincuenta millones de hogares, situando el principal problema en los retrasos en la infraestructura de transporte eléctrico y en el suministro de turbinas y transformadores."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Un estudio de Jones Lang LaSalle indica que la espera media para conectar un centro de datos de cincuenta megavatios a la red es de cuatro años, pudiendo llegar a siete años en el norte de Virginia."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta saturación obliga a las compañías tecnológicas a reubicar sus proyectos en zonas donde los plazos de conexión a la red sean más reducidos, por encima de factores como el coste del suelo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esto ha sido todo por hoy en La Mañana, tengan un muy buen día y hasta mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "file": "2026-12-25.mp3",
    "title": "La Mañana: IA, sanidad y tecnología en este 25 de diciembre de 2026",
