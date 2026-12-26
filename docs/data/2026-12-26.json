@@ -1,11 +1,11 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T11:58:12.928529+00:00",
+ "generated_at": "2026-12-26T13:47:55.808915+00:00",
  "stats": {
-  "fetched": 1761,
-  "fresh": 475,
-  "stories": 399,
-  "selected": 85
+  "fetched": 1768,
+  "fresh": 483,
+  "stories": 407,
+  "selected": 81
  },
  "brief": null,
  "ai_model": null,
@@ -15,21 +15,21 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
+    "1b65071f8c",
     "6fda38156c",
+    "18d22a051f",
     "201a038f31",
-    "cbce38f850",
     "c0ba6f158a",
-    "9b2af2f77f",
-    "89560dbcb2",
-    "2322a3a231",
     "a583f45d51",
-    "8f4882b7d7",
-    "0893c5acc2",
     "e879d60617",
-    "c3e86596e6",
+    "8f4882b7d7",
+    "9f09350f2d",
+    "0893c5acc2",
+    "e1520cf75c",
     "03bd251aee",
     "93b21e939d",
-    "5eb71e79d7"
+    "5eb71e79d7",
+    "ec59bb10f0"
    ]
   },
   {
@@ -38,7 +38,6 @@
    "short": "IA",
    "items": [
     "c0ba6f158a",
-    "89560dbcb2",
     "e5d02fc2c2",
     "a583f45d51",
     "e8a6baa36a",
@@ -51,7 +50,8 @@
     "6bc4a934de",
     "88730ec671",
     "7aceb4e5a9",
-    "e4ee46861e"
+    "e4ee46861e",
+    "655bf35650"
    ]
   },
   {
@@ -65,8 +65,8 @@
     "fde776e6d9",
     "a1db49a2dc",
     "e4ee46861e",
-    "c6604f8dde",
     "e5d02fc2c2",
+    "c6604f8dde",
     "e335215673",
     "0e5784b51f",
     "e5395af65b",
@@ -79,6 +79,7 @@
    "short": "Negocios",
    "items": [
     "c0ba6f158a",
+    "18d22a051f",
     "e49ef37d18",
     "e8a6baa36a",
     "6d01e61d05",
@@ -88,8 +89,7 @@
     "655bf35650",
     "02065ca0b9",
     "3ff77d2f5f",
-    "9d142ab717",
-    "0b3149a024"
+    "7fabe459d3"
    ]
   },
   {
@@ -106,7 +106,7 @@
     "a54549fd70",
     "02065ca0b9",
     "3ff77d2f5f",
-    "8414d1413e"
+    "62c4a8a76d"
    ]
   },
   {
@@ -114,16 +114,15 @@
    "name": "España",
    "short": "España",
    "items": [
-    "2322a3a231",
     "0893c5acc2",
     "0048f86ff6",
-    "9daaaef2b7",
     "996c560cf7",
     "793241675a",
     "cc163a5aba",
     "75387a4386",
     "824f8c3c53",
-    "be100c6279"
+    "be100c6279",
+    "0bb4f089f7"
    ]
   },
   {
@@ -149,11 +148,11 @@
    "short": "Marketing",
    "items": [
     "6fda38156c",
-    "e30d5ad403",
     "e5d02fc2c2",
     "987f4b62f6",
     "e8a6baa36a",
     "973846f136",
+    "b929f1653c",
     "65f4830473",
     "0a6edbc152",
     "a387b92fb7",
@@ -165,16 +164,16 @@
    "name": "Industria y marketing farmacéutico",
    "short": "Pharma",
    "items": [
+    "1b65071f8c",
     "8f4882b7d7",
     "cbce38f850",
     "e1520cf75c",
+    "51ef691b83",
     "03bd251aee",
     "e49ef37d18",
     "11aa977dc8",
     "6862217646",
-    "6e8ad998aa",
-    "51a0680126",
-    "3c447ae587"
+    "6e8ad998aa"
    ]
   },
   {
@@ -183,12 +182,12 @@
    "short": "MedTech",
    "items": [
     "e879d60617",
+    "68b8f58ac9",
     "a4332ae18d",
     "a583f45d51",
     "ec59bb10f0",
+    "21eaa6392a",
     "201a038f31",
-    "e9b42d19ae",
-    "6e8ad998aa",
     "e49ef37d18",
     "3405aaba0e"
    ]
@@ -198,16 +197,16 @@
    "name": "Salud y healthcare",
    "short": "Salud",
    "items": [
+    "1b65071f8c",
+    "18d22a051f",
     "201a038f31",
     "cbce38f850",
     "9b2af2f77f",
     "6c71bdfa73",
     "e49ef37d18",
-    "c7533e3263",
-    "b53fd2f899",
     "aba84c9527",
-    "41d7479008",
-    "237afa82be"
+    "237afa82be",
+    "11aa977dc8"
    ]
   }
  ],
@@ -220,6 +219,22 @@
   "5fac94bec1"
  ],
  "items": {
+  "1b65071f8c": {
+   "title": "La farmacéutica española experta en nanomedicina que busca destruir el cáncer y ha logrado regenerar huesos con nuestras propias defensas",
+   "url": "https://www.elmundo.es/salud/2026/12/26/6b2378dbfc6c83dd7a8b45b8.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-26T12:18:06+00:00",
+   "summary": "Nuria Lafuente-Gómez, doctora en Química Orgánica, pasó tres años en Harvard gracias a una beca de CRIS Contra el Cáncer que le permitió participar en el diseño de un hidrogel que modula la respuesta inmune para reparar lesiones óseas en ratones Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974867757993.jpg",
+   "topics": [
+    "salud",
+    "pharma"
+   ],
+   "score": 10.321,
+   "also": []
+  },
   "6fda38156c": {
    "title": "¿Cómo aplicar SEO en Redes Sociales?",
    "url": "https://www.marketingdirecto.com/imprescindibles/social-media/como-aplicar-seo-redes-sociales",
@@ -232,7 +247,23 @@
    "topics": [
     "marketing"
    ],
-   "score": 10.163,
+   "score": 9.713,
+   "also": []
+  },
+  "18d22a051f": {
+   "title": "Un estudio demuestra el rol de la enfermera de práctica avanzada en las derivaciones a las residencias",
+   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261226/un-estudio-demuestra-el-rol-de-la-enfermera-practica-avanzada-en-las-derivaciones-residencias/369248_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-26T12:01:24+00:00",
+   "summary": "La valoración geriátrica anticipada y el seguimiento continuo resultan clave para transformar la incorporación a los centros en un proceso planificado Los expertos señalan los beneficios del perfil asistencial, pero reclaman más investigación para consolidar su impacto en la atención residencial Y además: \"Los médicos impulsan la Enfermería de Práctica Avanzada en otros países\"",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/58440.jpg?p=w:1706/h:960&h=Lv6CaAEy",
+   "topics": [
+    "salud",
+    "negocios"
+   ],
+   "score": 7.195,
    "also": []
   },
   "201a038f31": {
@@ -248,7 +279,7 @@
     "salud",
     "medtech"
    ],
-   "score": 7.306,
+   "score": 6.963,
    "also": []
   },
   "cbce38f850": {
@@ -264,7 +295,7 @@
     "salud",
     "pharma"
    ],
-   "score": 7.286,
+   "score": 6.957,
    "also": []
   },
   "c0ba6f158a": {
@@ -281,7 +312,7 @@
     "tech",
     "negocios"
    ],
-   "score": 7.077,
+   "score": 6.94,
    "also": []
   },
   "9b2af2f77f": {
@@ -297,22 +328,7 @@
     "salud",
     "ia"
    ],
-   "score": 6.815,
-   "also": []
-  },
-  "89560dbcb2": {
-   "title": "Alice Siu, experta en conjugar democracia e inteligencia artificial: \"La regulación de la IA es una carrera por ver quién se mueve más rápido\"",
-   "url": "https://www.elmundo.es/papel/2026/12/25/6b213060fdddffd51f8b457b.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-25T09:49:46+00:00",
-   "summary": "La directora del Departamento de Democracia Deliberativa de la Universidad de Stanford acude a la UCAM para hablar sobre el futuro de la sociedad y el desarrollo de esta tecnología Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973441289500.jpg",
-   "topics": [
-    "ia"
-   ],
-   "score": 6.787,
+   "score": 6.531,
    "also": []
   },
   "6c71bdfa73": {
@@ -328,22 +344,7 @@
     "salud",
     "economia"
    ],
-   "score": 6.387,
-   "also": []
-  },
-  "2322a3a231": {
-   "title": "Oriol Junqueras le niega a Salvador Illa los Presupuestos de la Generalitat para 2027",
-   "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-26/junqueras-niega-illa-presupuestos-generalitat_4493309/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-26T04:00:00+00:00",
-   "summary": "Cuando aspiraba a la Generalitat, el líder del PSC se comprometió a presentar cuentas en tiempo y forma. Pero ahora solo tendrá un presupuesto durante 4 años",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/2g4FxrzOj_UoZmDBbiwOV0gkG-0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F79e%2Fd27%2Fe27%2F79ed27e272d65611f07dad1a58fe36f4.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 6.241,
+   "score": 6.144,
    "also": []
   },
   "a583f45d51": {
@@ -359,7 +360,7 @@
     "ia",
     "medtech"
    ],
-   "score": 5.87,
+   "score": 5.859,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -368,22 +369,6 @@
      "title": "2026 AMD and geographic atrophy highlights: Top expert videos and stories"
     }
    ]
-  },
-  "8f4882b7d7": {
-   "title": "Pfizer e Hipra ganan las vacunas contra la COVID y GSK lidera las compras de Madrid",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZXRVVTFlU1ZwejNQTU5GbkJHbVltOWtuV3V3YUZXelVZemNrV1VxZm1QVDZMZjd0MHBJZTRCOER0UVNQSE5YZ3FfWG1YZ3RjX251MTRmVkpRMmtJamJZeG5ScmdaaE9xVzdCSWFFeXBSRW1qRkNhSDljbDJxR084U3ZfYnpUT0FMS1JOUS15Y0RkM2Q3MUxtQ3lIcWFSSHdYVWU0Nkg2S29iVnFaVVduUUFvdHUydnpPdzBnaGdRT2M2Z1drZzhYUzFWdm45WHFNTVllT3p0Q2JMZi1RMEV2TkZCa202RFNZZThoRNIB1wFBVV95cUxOSGlPS01zclppS1B1ZHhPNkZibTUtZzlNZnBzU01Tbmc1S1Z5eGw3Tmp6aUZndTVGOTg5bEwxeEV2ajNGVzNQNGRaZDBnRnIzUi0xYVpVTEt4UzFVTkNFSC1zRUhlQXBoZnFxdFo0Mi1OYXZPa3VSLXJHRUdIOFhoOGtWYmpFREhEcE9ORnhLVFR2S3RrMU8yZHF5X0RTRmlvMzVhMjh1cDFOWGZhcVZHcG81WGlaX3N0ZWNQQzdJMU14dlVvNUMxVS0tbEJSbFhSUlJKVlRXYw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-26T05:00:25+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 5.667,
-   "also": []
   },
   "e49ef37d18": {
    "title": "De la revolución antiobesidad al futuro del modelo Muface: el viaje de las empresas sanitarias en 2026",
@@ -400,22 +385,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 5.65,
-   "also": []
-  },
-  "0893c5acc2": {
-   "title": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
-   "url": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-26T04:30:01+00:00",
-   "summary": "La reunión de las fuerzas soberanistas el 10 de enero en Gernika será más simbólica que operativa",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/2XOV7WV7KFHCRAJ6I3VO7CCMUQ.jpg?auth=c8cbee314cc4b48826766951f1a4c2cf0988c658b3c1cdc2bdd2338f2ebc79a6",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.645,
+   "score": 5.53,
    "also": []
   },
   "e879d60617": {
@@ -430,7 +400,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.518,
+   "score": 5.463,
    "also": [
     {
      "source_id": "medtech_search",
@@ -440,25 +410,56 @@
     }
    ]
   },
-  "c3e86596e6": {
-   "title": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad que dejan un muerto y 13 heridos",
-   "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
+  "8f4882b7d7": {
+   "title": "Pfizer e Hipra ganan las vacunas contra la COVID y GSK lidera las compras de Madrid",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZXRVVTFlU1ZwejNQTU5GbkJHbVltOWtuV3V3YUZXelVZemNrV1VxZm1QVDZMZjd0MHBJZTRCOER0UVNQSE5YZ3FfWG1YZ3RjX251MTRmVkpRMmtJamJZeG5ScmdaaE9xVzdCSWFFeXBSRW1qRkNhSDljbDJxR084U3ZfYnpUT0FMS1JOUS15Y0RkM2Q3MUxtQ3lIcWFSSHdYVWU0Nkg2S29iVnFaVVduUUFvdHUydnpPdzBnaGdRT2M2Z1drZzhYUzFWdm45WHFNTVllT3p0Q2JMZi1RMEV2TkZCa202RFNZZThoRNIB1wFBVV95cUxOSGlPS01zclppS1B1ZHhPNkZibTUtZzlNZnBzU01Tbmc1S1Z5eGw3Tmp6aUZndTVGOTg5bEwxeEV2ajNGVzNQNGRaZDBnRnIzUi0xYVpVTEt4UzFVTkNFSC1zRUhlQXBoZnFxdFo0Mi1OYXZPa3VSLXJHRUdIOFhoOGtWYmpFREhEcE9ORnhLVFR2S3RrMU8yZHF5X0RTRmlvMzVhMjh1cDFOWGZhcVZHcG81WGlaX3N0ZWNQQzdJMU14dlVvNUMxVS0tbEJSbFhSUlJKVlRXYw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-26T05:00:25+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma",
+    "salud"
+   ],
+   "score": 5.446,
+   "also": []
+  },
+  "9f09350f2d": {
+   "title": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
+   "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-26T08:28:09+00:00",
-   "summary": "Las dos siguientes treguas tendrán lugar del 31 de diciembre al 2 de enero por Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa Leer",
+   "published": "2026-12-26T10:00:53+00:00",
+   "summary": "El avistamiento se produce en medio de las crecientes tensiones entre Washington y La Habana, mientras los rumores sobre posibles ataques estadounidenses inquietan a los cubanos en vísperas de Navidad Leer",
    "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982663738264.jpg",
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982791362378.jpg",
    "topics": [],
-   "score": 5.47,
+   "score": 5.431,
    "also": [
     {
-     "source_id": "eleconomista",
-     "source": "elEconomista",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVHlYWjBPRmpjYzRVaDhLUVhtY0g4Q3dpRllnU1hNeVpFZEN5eTJHTEJJeVB1VlNEZVQydVotUGlWNHJ4Rml3dURURC1xeUQ0UkpwVVVqMEJreVZnbnFCa2p5cFF0cmdINGVTa2ZxeTByMzhFdnptZ3d0TURGdEVBZkFBSUZfOTdkdlE2YjVBb042MVVuOVlCQS1qM1ZhMncyYlJWVS1BWVd4OWFaYlJNaUs3RnFTSDJGREd5cW5STmVXNXl5R0pSZFdEV2RObXQ2ZmNYdmFEV210d3hP0gHHAUFVX3lxTFBxZm5SRXV6a0RuTTZpSUlrTmt1YU1xRnhLZFA1dlB3Njg5MmZac1U4UGVObVY3RDFLaDQ5Rk5oTjRsQXNLcEE2aXJ6ZS1VRjdHNldlWV9Gc2haa3MxMk1TU3BsX1VrWDlteHREZ0U1WmNtM3RhcUpkVEh5aWVXaUhDRDN1RUhubmVVemJFRDdnMzQ4dExzMWlWa3lWVjlBOHVvMnpzMDZLeGMxdmlrdUpsaVdmRFdjWUR6eExwMTg5clFpSVo2cTA?oc=5",
-     "title": "Ataque con misiles en Kiev deja 11 heridos tras el fin de la tregua navideña"
+     "source_id": "elpais",
+     "source": "El País",
+     "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+     "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba"
     }
    ]
+  },
+  "0893c5acc2": {
+   "title": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
+   "url": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-26T04:30:01+00:00",
+   "summary": "La reunión de las fuerzas soberanistas el 10 de enero en Gernika será más simbólica que operativa",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/2XOV7WV7KFHCRAJ6I3VO7CCMUQ.jpg?auth=c8cbee314cc4b48826766951f1a4c2cf0988c658b3c1cdc2bdd2338f2ebc79a6",
+   "topics": [
+    "espana"
+   ],
+   "score": 5.428,
+   "also": []
   },
   "e1520cf75c": {
    "title": "Bayer y Vanderbilt Health se alían para acelerar los ensayos clínicos",
@@ -473,7 +474,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.056,
+   "score": 4.846,
    "also": []
   },
   "03bd251aee": {
@@ -489,7 +490,7 @@
     "optica",
     "pharma"
    ],
-   "score": 5.039,
+   "score": 4.802,
    "also": []
   },
   "93b21e939d": {
@@ -504,7 +505,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.981,
+   "score": 4.79,
    "also": []
   },
   "237afa82be": {
@@ -519,7 +520,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.981,
+   "score": 4.79,
    "also": []
   },
   "fde776e6d9": {
@@ -535,22 +536,7 @@
     "tech",
     "ia"
    ],
-   "score": 4.937,
-   "also": []
-  },
-  "c7533e3263": {
-   "title": "Una carambola judicial permite sortear la cárcel a una enfermera que espió el historial médico de su exmarido",
-   "url": "https://www.redaccionmedica.com/autonomias/andalucia/20261226/una-carambola-judicial-permite-sortear-la-carcel-una-enfermera-que-espio-el-historial-medico-de-su-exmarido/368719_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-26T04:05:00+00:00",
-   "summary": "El Tribunal Supremo condena a la profesional del SAS por descubrimiento de secretos pero rebaja la pena a solo nueve meses de prisión La acusada aprovechó sus credenciales en un Centro de Salud para acceder a datos personales, así como a citas y medicaciones Y además: Fin al embudo de la carrera profesional en sanidad: el Supremo estudia resolver automáticamente las denuncias",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161741.jpg?p=c:2101:1181:nowe:176:230/w:1706/h:960&h=7E9bryy5",
-   "topics": [
-    "salud"
-   ],
-   "score": 4.936,
+   "score": 4.746,
    "also": []
   },
   "5eb71e79d7": {
@@ -565,7 +551,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.869,
+   "score": 4.64,
    "also": []
   },
   "ec59bb10f0": {
@@ -581,54 +567,7 @@
     "medtech",
     "salud"
    ],
-   "score": 4.78,
-   "also": []
-  },
-  "8bda5497f6": {
-   "title": "Un corcho de champán puede alcanzar los 54 kilómetros por hora: los oftalmólogos advierten sobre el riesgo de perder la visión",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWWpBanc0YXB3UTRDaG04WndTVXFjOVZkQ05sMnhna0NIZjlPQUI1QUJ6WHhteVZQMmdOdXF6TFNsaExoTGlOcmVNUVdXTFY0OVRwVENWZzZtbVg5dzgtUEhkRFZGb0VQLWprZEpnbHl3M0VFLVR2MXBQT3FZbklGeXpjeTExY2E0cVdkaUVOck1pcEVSa0tCLVEzaUYxZGw2US1PV2JRdVg4dDFDQ19oODFPTm1JN3RVelNUVUR3QzVJTjJrWW55QjdnZE1BVGl5WWU3TmwweEpWMHpwWldNdW1leHUwQm1PN1dLOUNFQVI?oc=5",
-   "source": "Gizmodo en Español",
-   "source_id": "optica_es",
-   "published": "2026-12-26T09:15:31+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.65,
-   "also": []
-  },
-  "c6604f8dde": {
-   "title": "Mexico’s drive to build a chip sector on back of AI boom",
-   "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-26T05:00:10+00:00",
-   "summary": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "tech"
-   ],
-   "score": 4.533,
-   "also": []
-  },
-  "6d01e61d05": {
-   "title": "\"No basta con incluir a las mujeres en ensayos clínicos; es necesario analizar sus resultados de manera diferenciada\"",
-   "url": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261226/no-basta-con-incluir-las-mujeres-en-ensayos-clinicos-es-necesario-analizar-sus-resultados-de-manera-diferenciada/369029_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-26T09:30:50+00:00",
-   "summary": "Ruth Vera, coordinadora de la Comisión SEOM Mujeres en Salud, analiza la perspectiva de sexo y género en investigación oncológica La profesional exige medidas concretas para evaluar el impacto real del cáncer en la salud femenina Y además : El VHIO traza un mapa de vulnerabilidades del cáncer para impulsar terapias más precisas",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/8837.jpg?p=w:1706/h:960&h=-dh0PTXX",
-   "topics": [
-    "salud",
-    "negocios"
-   ],
-   "score": 4.517,
+   "score": 4.568,
    "also": []
   },
   "e5d02fc2c2": {
@@ -645,7 +584,38 @@
     "tech",
     "marketing"
    ],
-   "score": 4.458,
+   "score": 4.457,
+   "also": []
+  },
+  "8bda5497f6": {
+   "title": "Un corcho de champán puede alcanzar los 54 kilómetros por hora: los oftalmólogos advierten sobre el riesgo de perder la visión",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWWpBanc0YXB3UTRDaG04WndTVXFjOVZkQ05sMnhna0NIZjlPQUI1QUJ6WHhteVZQMmdOdXF6TFNsaExoTGlOcmVNUVdXTFY0OVRwVENWZzZtbVg5dzgtUEhkRFZGb0VQLWprZEpnbHl3M0VFLVR2MXBQT3FZbklGeXpjeTExY2E0cVdkaUVOck1pcEVSa0tCLVEzaUYxZGw2US1PV2JRdVg4dDFDQ19oODFPTm1JN3RVelNUVUR3QzVJTjJrWW55QjdnZE1BVGl5WWU3TmwweEpWMHpwWldNdW1leHUwQm1PN1dLOUNFQVI?oc=5",
+   "source": "Gizmodo en Español",
+   "source_id": "optica_es",
+   "published": "2026-12-26T09:15:31+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.443,
+   "also": []
+  },
+  "c6604f8dde": {
+   "title": "Mexico’s drive to build a chip sector on back of AI boom",
+   "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-26T05:00:10+00:00",
+   "summary": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 4.356,
    "also": []
   },
   "0048f86ff6": {
@@ -660,7 +630,39 @@
    "topics": [
     "espana"
    ],
-   "score": 4.439,
+   "score": 4.339,
+   "also": []
+  },
+  "51ef691b83": {
+   "title": "Un atlas del cerebro abre la vía al desarrollo de fármacos contra la obesidad más seguros",
+   "url": "https://www.diariomedico.com/medicina/endocrinologia/atlas-cerebro-abre-desarrollo-farmacos-obesidad-mas-seguros.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-26T12:27:12+00:00",
+   "summary": "Endocrinología naiarabrocal Universidad de Pensilvania La identificación de las poblaciones de neuronas sobre las que actúan los actuales fármacos contra la obesidad podría orientar el desarrollo de nuevos tratamientos capaces de preservar su eficacia en la pérdida de peso y reducir efectos adversos gastrointestinales, como las náuseas y los vómitos. Con esta hipótesis, investigadores de la Universidad de…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/celulas_cerebro.jpg",
+   "topics": [
+    "pharma",
+    "salud"
+   ],
+   "score": 4.338,
+   "also": []
+  },
+  "6d01e61d05": {
+   "title": "\"No basta con incluir a las mujeres en ensayos clínicos; es necesario analizar sus resultados de manera diferenciada\"",
+   "url": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261226/no-basta-con-incluir-las-mujeres-en-ensayos-clinicos-es-necesario-analizar-sus-resultados-de-manera-diferenciada/369029_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-26T09:30:50+00:00",
+   "summary": "Ruth Vera, coordinadora de la Comisión SEOM Mujeres en Salud, analiza la perspectiva de sexo y género en investigación oncológica La profesional exige medidas concretas para evaluar el impacto real del cáncer en la salud femenina Y además : El VHIO traza un mapa de vulnerabilidades del cáncer para impulsar terapias más precisas",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/8837.jpg?p=w:1706/h:960&h=-dh0PTXX",
+   "topics": [
+    "salud",
+    "negocios"
+   ],
+   "score": 4.314,
    "also": []
   },
   "b51db46ea3": {
@@ -676,37 +678,7 @@
     "ia",
     "economia"
    ],
-   "score": 4.424,
-   "also": []
-  },
-  "b63acff904": {
-   "title": "Geographic atrophy in 2026: from slowing disease progression to measuring retinal function",
-   "url": "https://www.ophthalmologytimes.com/view/geographic-atrophy-in-2026-from-slowing-disease-progression-to-measuring-retinal-function",
-   "source": "Ophthalmology Times",
-   "source_id": "ophthalmologytimes",
-   "published": "2026-12-26T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.382,
-   "also": []
-  },
-  "88c56bda5c": {
-   "title": "Antequera, el cruce de caminos que quiere ser 'hub' logístico: tiene 7,4 M de m² de suelo y busca empresas",
-   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/antequera-hub-logistico-busca-empresas_4493243/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-26T04:00:00+00:00",
-   "summary": "Conectada con las principales ciudades andaluzas por autovía y con dos estaciones de AVE, trata de atraer nuevas inversiones mientras sigue sin romper su estancamiento demográfico",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/3uI4vcuvRq7STR6puv0E9PSPST4=/0x0:1920x1080/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F03d%2F236%2Ff18%2F03d236f18c6382832fefd46e46ff7c07.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.352,
+   "score": 4.251,
    "also": []
   },
   "987f4b62f6": {
@@ -723,7 +695,37 @@
     "ia",
     "marketing"
    ],
-   "score": 4.235,
+   "score": 4.234,
+   "also": []
+  },
+  "88c56bda5c": {
+   "title": "Antequera, el cruce de caminos que quiere ser 'hub' logístico: tiene 7,4 M de m² de suelo y busca empresas",
+   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/antequera-hub-logistico-busca-empresas_4493243/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-26T04:00:00+00:00",
+   "summary": "Conectada con las principales ciudades andaluzas por autovía y con dos estaciones de AVE, trata de atraer nuevas inversiones mientras sigue sin romper su estancamiento demográfico",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/3uI4vcuvRq7STR6puv0E9PSPST4=/0x0:1920x1080/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F03d%2F236%2Ff18%2F03d236f18c6382832fefd46e46ff7c07.jpg",
+   "topics": [
+    "negocios"
+   ],
+   "score": 4.188,
+   "also": []
+  },
+  "b63acff904": {
+   "title": "Geographic atrophy in 2026: from slowing disease progression to measuring retinal function",
+   "url": "https://www.ophthalmologytimes.com/view/geographic-atrophy-in-2026-from-slowing-disease-progression-to-measuring-retinal-function",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-12-26T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.176,
    "also": []
   },
   "c780d40354": {
@@ -738,38 +740,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.193,
+   "score": 4.175,
    "also": []
   },
-  "e30d5ad403": {
-   "title": "2026, el año en que se libró una feroz batalla de poder en la industria publicitaria",
-   "url": "https://www.marketingdirecto.com/marketing-general/ano-libro-feroz-batalla-poder-industria-publicitaria",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-25T06:30:00+00:00",
-   "summary": "Desde la fragorosa entrada en escena de la IA se está fraguando un importante cambio de poder en la industria publicitaria. La entrada 2026, el año en que se libró una feroz batalla de poder en la industria publicitaria se publicó primero en Marketing Directo .",
+  "21eaa6392a": {
+   "title": "Sanara MedTech Inc. Market Cap – NASDAQ:SMTI",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IQWJ6VmdFR2lZRlVnWkdfTlBNTE5TNzBSa0V5RURfbC00cndCVTdmaGRMNGJZd1Z6ZE45SFJ3ZTZGTERjUkdNVDBlRHNTYmhoODlFWm5DZ0J5Wjk1WGREQkN2cllMSWhyUU1wTWlsa2toakVQY2dWdVN3?oc=5",
+   "source": "TradingView",
+   "source_id": "medtech_search",
+   "published": "2026-12-26T10:39:49+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "marketing"
+    "medtech"
    ],
-   "score": 4.181,
-   "also": []
-  },
-  "9daaaef2b7": {
-   "title": "La Tarjeta Sanitaria Virtual de la Comunidad de Madrid alcanza en 2026 los cuatro millones de usuarios y supera los 65,5 millones de accesos",
-   "url": "https://www.redaccionmedica.com/autonomias/madrid/20261225/la-tarjeta-sanitaria-virtual-de-la-comunidad-madrid-alcanza-en-los-cuatro-millones-usuarios-supera-accesos/369243_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-25T11:18:40+00:00",
-   "summary": "Cita Sanitaria, con más de 17,7 millones de accesos (+26,7%) es la funcionalidad más utilizada En los últimos 12 meses se han incorporado 18 nuevas funcionalidades para realizar trámites desde el teléfono móvil Más información: Madrid activa alertas de pruebas y acompañamiento en la tarjeta sanitaria",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/76232.jpg?p=w:1706/h:960&h=n5aqwquf",
-   "topics": [
-    "salud",
-    "espana"
-   ],
-   "score": 4.139,
+   "score": 4.14,
    "also": []
   },
   "e8a6baa36a": {
@@ -790,32 +776,17 @@
    "score": 4.105,
    "also": []
   },
-  "a812088295": {
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-25T23:25:29+00:00",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "68b8f58ac9": {
+   "title": "Stryker V40 Femoral Heads Linked to Hip Implant Failures",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeEx5MUlmRHJRcnVFQUlNZVBHVXZtVlhlZl9ySlB5bTFOUkdYcG1hd0ltOHdfX1JtMkZVa3ZKcVNSaURGTzVUMHpacmZpNlFBX0pGRWZZRm5KaTB5cnFHTXgteGNWd1gxV29fSnN2TE1jU0Z6cXBzQURrUFJtV0JTTzM5c3hzenpwRk5qWTRDZ2dhWXF2OUhLWUpZUFlzSk4wM0JleHdaVzNJbEtULUZ6b3BjbGZRMDhvWnc?oc=5",
+   "source": "Top Class Actions",
+   "source_id": "medtech_search",
+   "published": "2026-12-24T23:33:18+00:00",
+   "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia"
-   ],
-   "score": 4.045,
-   "also": []
-  },
-  "a1db49a2dc": {
-   "title": "Amazon falls further behind Starlink in satellite internet race",
-   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-26T05:00:10+00:00",
-   "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
+    "medtech"
    ],
    "score": 4.03,
    "also": []
@@ -832,52 +803,22 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.026,
+   "score": 3.985,
    "also": []
   },
-  "e9b42d19ae": {
-   "title": "India medical device cleaning market to reach USD 168M",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1lHQ0czby1jU1JxT1BUXzZtM0o0STl2eU55WDExc21uYzczaEt3Q2ttU3ROMTNBT2pfTHA5N25VdW55cEFOLXFWSm9uU2xxM0RhcEJ0S1A2WDlweEhNVkRwd2RVYjA0Y2FxanhRWnllUUJ5NHVJRk00ZTRDNGc4R2xIRUlFZkpQakE?oc=5",
-   "source": "Medical Buyer",
-   "source_id": "medtech_search",
-   "published": "2026-12-26T07:41:21+00:00",
-   "summary": "",
+  "a812088295": {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-25T23:25:29+00:00",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "medtech"
+    "ia"
    ],
-   "score": 4.024,
-   "also": []
-  },
-  "c44d0645cf": {
-   "title": "Cada vez más empresas españolas obtienen financiación sin pasar por un banco: el crédito privado se dispara un 7,5%",
-   "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-25T23:40:12+00:00",
-   "summary": "El crédito privado está considerado uno de los mayores riesgos del sistema financiero europeo y global. A raíz de varios episodios en EEUU, el Banco de España ha puesto su lupa sobre él Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981997399991.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 3.988,
-   "also": []
-  },
-  "dd2892b211": {
-   "title": "Wall Street solo logra batir al Ibex en 2027 gracias al efecto divisa",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOREVDMVBHUE5sSUdTS1I4Y2VKby10bTZWOEZZSjZfRk1BSUh2Q1RUSGhNZTZfbnNFY3NoM0FaeUFIWVdaQjNEQTQwZjZ1WTlhTWQtTXFmTlBTWWszc3VtR1RCYW9NSzlYOERuSk1BT1BZRFNzdzdvcjMwVDQ3djlUdUtObVNkQnhqY3FJY2l5djVwTV96dGpwTlVpVmRFektkaVJSMUkxSEJCSU4xa1lCSDJOSldrZWVQeXdpck56d281LXQ5cFlnSlRONUZyUG1XanloSUMwLXg1VXY0WlgydHpn0gHMAUFVX3lxTFAzMzBrYkhZQTVjb01BTkoxVUVIMDdsOWtFLW1LUjJYeUNxenU0bHZTbkgyTHNBRGE3U2YzaUx6a2prdFFFYTJJajJycHFlY0d2eVlreFVPSVNQRFlSRlRaOG1sTWRuVUVhVVZSYVcxZTc5UnhPUkJTajJFUHVhNnpvS04wM0U1M3FocUhPS012SXh5R1F4Z0ltNjJiT0xnTWladnZQUFlrQXpyR1NkTUpSa29ZcUJkTU9QMDhKQjllb09lUjFwcE5yaG1HXw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-25T15:10:29+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 3.945,
+   "score": 3.915,
    "also": []
   },
   "973846f136": {
@@ -893,7 +834,52 @@
     "tech",
     "marketing"
    ],
-   "score": 3.88,
+   "score": 3.877,
+   "also": []
+  },
+  "a1db49a2dc": {
+   "title": "Amazon falls further behind Starlink in satellite internet race",
+   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-26T05:00:10+00:00",
+   "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 3.872,
+   "also": []
+  },
+  "c44d0645cf": {
+   "title": "Cada vez más empresas españolas obtienen financiación sin pasar por un banco: el crédito privado se dispara un 7,5%",
+   "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-25T23:40:12+00:00",
+   "summary": "El crédito privado está considerado uno de los mayores riesgos del sistema financiero europeo y global. A raíz de varios episodios en EEUU, el Banco de España ha puesto su lupa sobre él Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981997399991.jpg",
+   "topics": [
+    "negocios"
+   ],
+   "score": 3.859,
+   "also": []
+  },
+  "dd2892b211": {
+   "title": "Wall Street solo logra batir al Ibex en 2027 gracias al efecto divisa",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOREVDMVBHUE5sSUdTS1I4Y2VKby10bTZWOEZZSjZfRk1BSUh2Q1RUSGhNZTZfbnNFY3NoM0FaeUFIWVdaQjNEQTQwZjZ1WTlhTWQtTXFmTlBTWWszc3VtR1RCYW9NSzlYOERuSk1BT1BZRFNzdzdvcjMwVDQ3djlUdUtObVNkQnhqY3FJY2l5djVwTV96dGpwTlVpVmRFektkaVJSMUkxSEJCSU4xa1lCSDJOSldrZWVQeXdpck56d281LXQ5cFlnSlRONUZyUG1XanloSUMwLXg1VXY0WlgydHpn0gHMAUFVX3lxTFAzMzBrYkhZQTVjb01BTkoxVUVIMDdsOWtFLW1LUjJYeUNxenU0bHZTbkgyTHNBRGE3U2YzaUx6a2prdFFFYTJJajJycHFlY0d2eVlreFVPSVNQRFlSRlRaOG1sTWRuVUVhVVZSYVcxZTc5UnhPUkJTajJFUHVhNnpvS04wM0U1M3FocUhPS012SXh5R1F4Z0ltNjJiT0xnTWladnZQUFlrQXpyR1NkTUpSa29ZcUJkTU9QMDhKQjllb09lUjFwcE5yaG1HXw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-25T15:10:29+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 3.854,
    "also": []
   },
   "6bc4a934de": {
@@ -908,7 +894,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.844,
+   "score": 3.69,
    "also": []
   },
   "f96e4ad8d1": {
@@ -923,7 +909,22 @@
    "topics": [
     "economia"
    ],
-   "score": 3.805,
+   "score": 3.679,
+   "also": []
+  },
+  "d119d27f98": {
+   "title": "VSP Eyes of Hope Mobile Clinics Bring Eyecare to Over 7,000 People in 2026",
+   "url": "http://www.visionmonday.com/business/article/vsp-eyes-of-hope-mobile-clinics-bring-eyecare-to-over-7000-people-in-2026/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-24T05:24:00+00:00",
+   "summary": "RANCHO CORDOVA, Calif.— VSP Eyes of Hope mobile clinics have helped 7,316 people through 69 mobile clinic events in 2026, VSP Vision announced. VSP Eyes of Hope, the charitable arm of VSP Vision, has partnered with eyecare professionals and local organizations for more than 25 years to increase access to vision care in communities across the United States. To date, the organization said, VSP Eyes of Hope has…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.653,
    "also": []
   },
   "88730ec671": {
@@ -938,7 +939,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.78,
+   "score": 3.632,
    "also": []
   },
   "7aceb4e5a9": {
@@ -954,37 +955,7 @@
     "ia",
     "economia"
    ],
-   "score": 3.676,
-   "also": []
-  },
-  "d119d27f98": {
-   "title": "VSP Eyes of Hope Mobile Clinics Bring Eyecare to Over 7,000 People in 2026",
-   "url": "http://www.visionmonday.com/business/article/vsp-eyes-of-hope-mobile-clinics-bring-eyecare-to-over-7000-people-in-2026/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-24T05:24:00+00:00",
-   "summary": "RANCHO CORDOVA, Calif.— VSP Eyes of Hope mobile clinics have helped 7,316 people through 69 mobile clinic events in 2026, VSP Vision announced. VSP Eyes of Hope, the charitable arm of VSP Vision, has partnered with eyecare professionals and local organizations for more than 25 years to increase access to vision care in communities across the United States. To date, the organization said, VSP Eyes of Hope has…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.669,
-   "also": []
-  },
-  "996c560cf7": {
-   "title": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
-   "url": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-26T04:30:01+00:00",
-   "summary": "Los cuatro diputados del único partido nuevo en el Parlamento viven una intensa primera semana: “Esto es una yincana”",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/BMLVYN2ZUBFRNL4ZXIXGQK6W5I.jpg?auth=a53dd925ad1f92ecd748de001de118e768fa25c60daaa1e7ee5a8d650a526747",
-   "topics": [
-    "espana"
-   ],
-   "score": 3.653,
+   "score": 3.575,
    "also": []
   },
   "e4ee46861e": {
@@ -1000,22 +971,7 @@
     "tech",
     "ia"
    ],
-   "score": 3.615,
-   "also": []
-  },
-  "793241675a": {
-   "title": "El legado silencioso del 'Junts' de Jaén: tranvía tras 15 años y un centro puntero de la Defensa",
-   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/junts-jaen-tranvia-cetedex-defensa_4489735/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-26T04:00:00+00:00",
-   "summary": "La capital jiennense ve los frutos de la presión de Jaén Merece Más tanto a la Junta del PP como al Gobierno central del PSOE, con quienes ha pactado la formación localista a pesar de su escaso éxito en las autonómicas",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/rj-M3HXOJ07gPF-7ZaWjT99c5Rk=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F263%2F572%2F3f0%2F2635723f0f81af431eb464595635f8b5.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 3.613,
+   "score": 3.552,
    "also": []
   },
   "11aa977dc8": {
@@ -1031,22 +987,52 @@
     "salud",
     "pharma"
    ],
-   "score": 3.612,
+   "score": 3.541,
    "also": []
   },
-  "b53fd2f899": {
-   "title": "Una legislatura para culminar uno de los grandes éxitos de la sanidad española",
-   "url": "https://www.diariomedico.com/medicina/opinion/legislatura-culminar-grandes-exitos-sanidad-espanola.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-25T07:00:00+00:00",
-   "summary": "Opinión saradomingo Tribuna La legislatura que ahora comienza ofrece a España una oportunidad extraordinaria en el ámbito de la salud pública: culminar la eliminación de la hepatitis C y extender los avances conseguidos frente a esta infección a las hepatitis B y D. Su horizonte temporal coincide además con el año 2030, la fecha establecida por la Organización Mundial de la Salud para alcanzar los objetivos de…",
+  "996c560cf7": {
+   "title": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
+   "url": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-26T04:30:01+00:00",
+   "summary": "Los cuatro diputados del único partido nuevo en el Parlamento viven una intensa primera semana: “Esto es una yincana”",
    "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/javier-garciasamaniego.jpg",
+   "image": "https://imagenes.elpais.com/resizer/v2/BMLVYN2ZUBFRNL4ZXIXGQK6W5I.jpg?auth=a53dd925ad1f92ecd748de001de118e768fa25c60daaa1e7ee5a8d650a526747",
    "topics": [
-    "salud"
+    "espana"
    ],
-   "score": 3.6,
+   "score": 3.512,
+   "also": []
+  },
+  "793241675a": {
+   "title": "El legado silencioso del 'Junts' de Jaén: tranvía tras 15 años y un centro puntero de la Defensa",
+   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/junts-jaen-tranvia-cetedex-defensa_4489735/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-26T04:00:00+00:00",
+   "summary": "La capital jiennense ve los frutos de la presión de Jaén Merece Más tanto a la Junta del PP como al Gobierno central del PSOE, con quienes ha pactado la formación localista a pesar de su escaso éxito en las autonómicas",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/rj-M3HXOJ07gPF-7ZaWjT99c5Rk=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F263%2F572%2F3f0%2F2635723f0f81af431eb464595635f8b5.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.476,
+   "also": []
+  },
+  "a111db7b57": {
+   "title": "$2 billion committed to address eye care interventions",
+   "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-24T18:00:00+00:00",
+   "summary": "Delegates from around the world agreed to commit more than $2 billion to support eye care interventions, according to a press release from the International Agency for the Prevention of Blindness. Leaders from more than 40 countries met in St. John’s, Antigua and Barbuda, the host government, in November for the inaugural Global Summit for Eye Health to discuss ways to address vision loss. The summit was cohosted by…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1226summit_pr_graphic_01_web.png?w=300",
+   "topics": [
+    "optica"
+   ],
+   "score": 3.426,
    "also": []
   },
   "655bf35650": {
@@ -1062,54 +1048,7 @@
     "ia",
     "negocios"
    ],
-   "score": 3.47,
-   "also": []
-  },
-  "a111db7b57": {
-   "title": "$2 billion committed to address eye care interventions",
-   "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-24T18:00:00+00:00",
-   "summary": "Delegates from around the world agreed to commit more than $2 billion to support eye care interventions, according to a press release from the International Agency for the Prevention of Blindness. Leaders from more than 40 countries met in St. John’s, Antigua and Barbuda, the host government, in November for the inaugural Global Summit for Eye Health to discuss ways to address vision loss. The summit was cohosted by…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1226summit_pr_graphic_01_web.png?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 3.456,
-   "also": []
-  },
-  "02065ca0b9": {
-   "title": "La expectativa de un fuerte crecimiento de beneficios invita a mantener la exposición a bolsa",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcUlISXZhOVdhZUxpSjU0aVRqWWw0QW9LM0t4TF9YZGtOV1NMQWNoak9OLXh4YlZDVWFvYlVzaXMyMEhERnkxUThHNmFKZndjZ3BoT3RhNF9xdmFtR2c2Wl9taHRBbDloMHh2aWNOdGVsVGp1NHA0SW56RldKMm9VWUZRVjZwRjlabTJWTWREV19nbVVyLTFjSmFFc1dvRzhiS3JrdXZET1g0RHpCSHphdXRlTE5oM092VllnWnExdEhWaWNDRVZfamlBN3V4S3VVQVdsYTVfakhGQ1lDQ1VZNXRFU0Jrb3RfZW1xV2N0cXRNdnNDWFd1b2cyNlBpVndMVEHSAewBQVVfeXFMT2QxXzJQcUpGNTg3X3luWEpDYzB0OWU3QXotQ0tEXzZ5VThSM2hfby15TkIzejhEanJvczRidEYteXBQSGtvSEJHZ1ljU2NQTTYzRXJ5QVpCODh4UWszU0JnbzlUdzhWWjg2aWVTYnhMLWxKajBuNEl4YjdPYnpDZkcxcTU4SVdUOFVpTWJiYU5FalRrZzBYMWM0a2pFenhJVFh6YnJldE5iNlloV3VpRzgxN3JBV09salI2TFd4UVNBZWhEcm5hRUlaeFJTQmxuUHNkWnJsWngxOGVabjRWdnE1OTJRTFVhZ1NmaHQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-26T05:35:29+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios",
-    "economia"
-   ],
-   "score": 3.446,
-   "also": []
-  },
-  "3ff77d2f5f": {
-   "title": "Amancio Ortega acelera su inversión inmobiliaria con 2.800 millones este año y multiplica su apuesta por la vivienda",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNWlRlek9obFVzajhNV29DSF9EWkduZHJOcWdpczJtNllNNlBXSVF4MF9NY1ZWNGZEVll6c3lSNVlWelloYjBMTnNqcDdEa09Vc2lrMExBMmlrcEdUTHdNbWV4S3Y0cWZqMFA3TFpnOE1ZMjdHSmdYbGlXc2NTcmhJRGhZWXlWM3hDYnI0WjJpSVdSWWV0ejlHVEVfbzBhYUplejhPQzR1WWJVeERrYUR5eWRwb21XaDRRYzI1ZGpGSUx5M2g0UHVaMkxaQUQxamF2UkFtamRVLXBTc2NRdGdLUTd4QnJ6TGNIWlVXUXpWR2M4WDdTQXhYbEtnYXR5Z3FVVjhpSHcxRVREVUdxcU96WTVlamR6d25sNEtuR3g2QdIBigJBVV95cUxNQW52UlVrYldBMjBvUFRiQ1FrczI1R1ZVWHpfUFlJSXVyX1AwcUdGdFgtMzRGYmpqVUpoU2d4dnk0a1EwNDdvZkdZdVd2enE1amZ0YXB4dGF1dE1sOEIwXzNIX1NDZ18wNmJMZjZyQVk4aWtITGF5QXMyRXNucWMzeURsYmhQRlotSWpWbVhNUTdJeGlxc0stTnlsZkJBUTFYb0hVaDEyNXpJR3cyekswS0xhYUFOOXoxSjE3VXp0dW1jQmhZdy0zWTdGU2J3X2R2Z0hxYVJRSHItdHZIQzdqY0ljTE16b00xcFlPa0FtY0VpZGFZdElkMnRWZm9ETGh2ZlZobUVFV0VLdw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-26T05:00:51+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios",
-    "economia"
-   ],
-   "score": 3.401,
+   "score": 3.392,
    "also": []
   },
   "aba84c9527": {
@@ -1125,7 +1064,39 @@
     "salud",
     "optica"
    ],
-   "score": 3.377,
+   "score": 3.365,
+   "also": []
+  },
+  "02065ca0b9": {
+   "title": "La expectativa de un fuerte crecimiento de beneficios invita a mantener la exposición a bolsa",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcUlISXZhOVdhZUxpSjU0aVRqWWw0QW9LM0t4TF9YZGtOV1NMQWNoak9OLXh4YlZDVWFvYlVzaXMyMEhERnkxUThHNmFKZndjZ3BoT3RhNF9xdmFtR2c2Wl9taHRBbDloMHh2aWNOdGVsVGp1NHA0SW56RldKMm9VWUZRVjZwRjlabTJWTWREV19nbVVyLTFjSmFFc1dvRzhiS3JrdXZET1g0RHpCSHphdXRlTE5oM092VllnWnExdEhWaWNDRVZfamlBN3V4S3VVQVdsYTVfakhGQ1lDQ1VZNXRFU0Jrb3RfZW1xV2N0cXRNdnNDWFd1b2cyNlBpVndMVEHSAewBQVVfeXFMT2QxXzJQcUpGNTg3X3luWEpDYzB0OWU3QXotQ0tEXzZ5VThSM2hfby15TkIzejhEanJvczRidEYteXBQSGtvSEJHZ1ljU2NQTTYzRXJ5QVpCODh4UWszU0JnbzlUdzhWWjg2aWVTYnhMLWxKajBuNEl4YjdPYnpDZkcxcTU4SVdUOFVpTWJiYU5FalRrZzBYMWM0a2pFenhJVFh6YnJldE5iNlloV3VpRzgxN3JBV09salI2TFd4UVNBZWhEcm5hRUlaeFJTQmxuUHNkWnJsWngxOGVabjRWdnE1OTJRTFVhZ1NmaHQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-26T05:35:29+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "economia"
+   ],
+   "score": 3.309,
+   "also": []
+  },
+  "3ff77d2f5f": {
+   "title": "Amancio Ortega acelera su inversión inmobiliaria con 2.800 millones este año y multiplica su apuesta por la vivienda",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNWlRlek9obFVzajhNV29DSF9EWkduZHJOcWdpczJtNllNNlBXSVF4MF9NY1ZWNGZEVll6c3lSNVlWelloYjBMTnNqcDdEa09Vc2lrMExBMmlrcEdUTHdNbWV4S3Y0cWZqMFA3TFpnOE1ZMjdHSmdYbGlXc2NTcmhJRGhZWXlWM3hDYnI0WjJpSVdSWWV0ejlHVEVfbzBhYUplejhPQzR1WWJVeERrYUR5eWRwb21XaDRRYzI1ZGpGSUx5M2g0UHVaMkxaQUQxamF2UkFtamRVLXBTc2NRdGdLUTd4QnJ6TGNIWlVXUXpWR2M4WDdTQXhYbEtnYXR5Z3FVVjhpSHcxRVREVUdxcU96WTVlamR6d25sNEtuR3g2QdIBigJBVV95cUxNQW52UlVrYldBMjBvUFRiQ1FrczI1R1ZVWHpfUFlJSXVyX1AwcUdGdFgtMzRGYmpqVUpoU2d4dnk0a1EwNDdvZkdZdVd2enE1amZ0YXB4dGF1dE1sOEIwXzNIX1NDZ18wNmJMZjZyQVk4aWtITGF5QXMyRXNucWMzeURsYmhQRlotSWpWbVhNUTdJeGlxc0stTnlsZkJBUTFYb0hVaDEyNXpJR3cyekswS0xhYUFOOXoxSjE3VXp0dW1jQmhZdy0zWTdGU2J3X2R2Z0hxYVJRSHItdHZIQzdqY0ljTE16b00xcFlPa0FtY0VpZGFZdElkMnRWZm9ETGh2ZlZobUVFV0VLdw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-26T05:00:51+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "economia"
+   ],
+   "score": 3.268,
    "also": []
   },
   "0a6edbc152": {
@@ -1140,38 +1111,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.321,
-   "also": []
-  },
-  "41d7479008": {
-   "title": "El Hospital público Gregorio Marañón celebra el primer congreso para pacientes con enfermedades inflamatorias mediadas por la inmunidad",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcVFzWkg5dTdGQ0dpOVZ6ZkhEWlRPQ0NZNDRDNmNnTnh4cWN1U0RYaVlqOUhvOVF0OFFRaUxtaEhidFJ5ZEhUTm1kSnQwdlFBSTEwamViUnVmc04tclppVl96bGk4dy1QekV5U0FDRk1KZTJQbnczSnVfVlNieUZkYzYxVnZZM1FIZk9TTkNJbmpsV2hQQjY0VHJsR253VDZxVHlkSTA0alU3ZkdnZnpRXzZYWkJNWWthanVWeHBpSGdOWDZRaFFQdldEUWEwNElfc1R0VUhXc2dqNkVOYzJyaERzRXZxdFVmaTZlRA?oc=5",
-   "source": "Comunidad de Madrid |",
-   "source_id": "optica_es",
-   "published": "2026-12-23T12:15:07+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "optica"
-   ],
-   "score": 3.31,
-   "also": []
-  },
-  "cc163a5aba": {
-   "title": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
-   "url": "https://www.elmundo.es/espana/2026/12/25/6b2ebe7fe85ecea96a8b4572.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-25T21:40:34+00:00",
-   "summary": "El sanchismo presiona para tener un presidente previo a los comicios autonómicos Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982257684879.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 3.194,
+   "score": 3.193,
    "also": []
   },
   "6e8ad998aa": {
@@ -1187,7 +1127,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 3.179,
+   "score": 3.122,
    "also": []
   },
   "e2f9f56174": {
@@ -1203,7 +1143,37 @@
     "ia",
     "optica"
    ],
-   "score": 3.137,
+   "score": 3.117,
+   "also": []
+  },
+  "cc163a5aba": {
+   "title": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
+   "url": "https://www.elmundo.es/espana/2026/12/25/6b2ebe7fe85ecea96a8b4572.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-25T21:40:34+00:00",
+   "summary": "El sanchismo presiona para tener un presidente previo a los comicios autonómicos Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982257684879.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 3.098,
+   "also": []
+  },
+  "7fabe459d3": {
+   "title": "Portada Resultados de la Busqueda Noticias",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTF1YVZxWGh3MVpqeEVsNUZObVI4QmVPZjRucURLUjRlVExxcWphOS1Fc1A5bnNlNTd2RGE4ZTI0NXZ3c0R3TnhXMFVGUWR3ZnhrcHNsaDR3emd4OEljSE1BS3A4Z21BZ1QzZGxDS2xYVUtvZUt2N2RFelVoZDRELUpUOUdORkVJRDh1bXAtVXFQT2hqMHlKRVpIYWZOY0xvY0FsYXRockhQWTBQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-26T10:06:26+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.994,
    "also": []
   },
   "e335215673": {
@@ -1220,7 +1190,7 @@
     "tech",
     "marketing"
    ],
-   "score": 2.977,
+   "score": 2.97,
    "also": []
   },
   "75387a4386": {
@@ -1236,71 +1206,22 @@
     "salud",
     "espana"
    ],
-   "score": 2.956,
+   "score": 2.844,
    "also": []
   },
-  "9d142ab717": {
-   "title": "Integris Medtech Q2 FY27 slides: margins expand as revenue climbs 15%",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ2tjaDlZS2dJUWJDVU03TEhjRE5sdk4wMG5FbkFrVDBLUFI1TGpnemwwc3ZrOS1hSGNOQ1pRV3dCbVRSdlJkSm1ZdFFPMDBoZzJfX19MX09RUHk0bW1nNk1yaE9PSGcwQ2t3Q2k3ZDhjLWpCcHRpR3NqbXAyRlpMenUzc01oWi0wTlZlY0YwRXhnZ0hQVzctMjZjU2hsdGYzVWNHcnhCRnFISmNKeWQ3YUx3RnZkbVdpX19zbDZLcEJSSGVyd0dZ?oc=5",
-   "source": "Investing.com India",
-   "source_id": "medtech_search",
-   "published": "2026-12-24T22:11:16+00:00",
-   "summary": "",
+  "b929f1653c": {
+   "title": "Los 10 perfiles de Instagram que más pegaron el estirón en España durante el año 2026",
+   "url": "https://www.marketingdirecto.com/digital-general/social-media-marketing/perfiles-instagram-pegaron-estiron-espana-2026",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-26T11:00:00+00:00",
+   "summary": "La lista de perfiles de Instagram que más crecieron en España durante el último año está dominada por los futbolistas. La entrada Los 10 perfiles de Instagram que más pegaron el estirón en España durante el año 2026 se publicó primero en Marketing Directo .",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "medtech",
-    "negocios"
+    "marketing"
    ],
-   "score": 2.943,
-   "also": []
-  },
-  "51a0680126": {
-   "title": "Elutia Secures FDA 510(k) Clearance for Unity, NXT-41x Filing on Track",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLWZ4VjRuckFHenpSZU9MNVNNRmtNZlIwZlF6andmajZrY3I0ZXdJbFQxblpvcGtJTERsOXpWLW9TbHh2ZHh4c3NhZkVNdWJLbkVYRDRNRkhoSzRVM1E3NWN0SVd1TE85U1lsRkVwbVVGSldPNlpuM3IydXFWNGZuZDd5ZFdBWE1HSEttdDF5US0zQm5uR2JIVEhiSFJseUlsVHhJVDlhbWltTUt2WXR0YUROVmNyN09NZlljT2lDN2FxUnFKUDNfb3hJeHRtOWhPXzUtX0NkRFBaUWZxUG5qbWNyajA?oc=5",
-   "source": "Minichart",
-   "source_id": "medtech_search",
-   "published": "2026-12-24T22:40:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "pharma"
-   ],
-   "score": 2.913,
-   "also": []
-  },
-  "0b3149a024": {
-   "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
-   "source": "kalkine.com",
-   "source_id": "medtech_search",
-   "published": "2026-12-24T19:33:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "negocios"
-   ],
-   "score": 2.899,
-   "also": []
-  },
-  "3c447ae587": {
-   "title": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlZIVkVjMlhmbTM5UWNQTVRWeDBOcjVwQUVOS3o5QTJoeXNhUDFOaWRmc1ZPMDhERVlEMjBVaDJpbC1GVkF0TlFrYm5LTFRhRWMwX1hQWFEyRi1yaVBxbkJkTHl2Z2tiT2hrZzNoNWdXREVCdnE4T2JSWGtPWVdrX0ljejFkc18wbVlZYThmNDVEWTAyeXR3X2I3NnZaY21ZUjh4ZnlwMTRDSHUxQXZhQjBRQmRNcms?oc=5",
-   "source": "3D Printing Industry",
-   "source_id": "medtech_search",
-   "published": "2026-12-24T14:05:25+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "pharma"
-   ],
-   "score": 2.79,
+   "score": 2.784,
    "also": []
   },
   "99db13e858": {
@@ -1315,7 +1236,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.778,
+   "score": 2.751,
    "also": []
   },
   "0e5784b51f": {
@@ -1331,7 +1252,7 @@
     "tech",
     "negocios"
    ],
-   "score": 2.768,
+   "score": 2.714,
    "also": []
   },
   "c602ee83ea": {
@@ -1346,7 +1267,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.676,
+   "score": 2.659,
    "also": []
   },
   "5c00bcd45d": {
@@ -1361,7 +1282,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.644,
+   "score": 2.63,
    "also": []
   },
   "65f4830473": {
@@ -1376,7 +1297,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.607,
+   "score": 2.5,
    "also": []
   },
   "a54549fd70": {
@@ -1390,36 +1311,6 @@
    "image": "https://imagenes.elpais.com/resizer/v2/DNLB5WTESNHTNBPSAOS7TPWYSI.png?auth=7f3ec0acd5959a42b21764310c4e46fe4fa225eb26c3d0a056b0247ce37225f0",
    "topics": [
     "economia"
-   ],
-   "score": 2.48,
-   "also": []
-  },
-  "e5395af65b": {
-   "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
-   "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-25T18:18:55+00:00",
-   "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 2.475,
-   "also": []
-  },
-  "b53a9a9e5b": {
-   "title": "Iberia sufre un ciberataque al sistema de gestión de equipaje extraviado",
-   "url": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2ea2ede85ecebe1e8b4594.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-25T17:10:52+00:00",
-   "summary": "Fuentes de la compañía han confirmado este viernes de que el incidente de seguridad \"no ha sido masivo\" y que el número de clientes afectados ha sido \"muy limitado\". Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/05/08/17782403730332.jpg",
-   "topics": [
-    "tech"
    ],
    "score": 2.434,
    "also": []
@@ -1437,7 +1328,37 @@
     "salud",
     "medtech"
    ],
-   "score": 2.428,
+   "score": 2.423,
+   "also": []
+  },
+  "e5395af65b": {
+   "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+   "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-25T18:18:55+00:00",
+   "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 2.41,
+   "also": []
+  },
+  "b53a9a9e5b": {
+   "title": "Iberia sufre un ciberataque al sistema de gestión de equipaje extraviado",
+   "url": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2ea2ede85ecebe1e8b4594.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-25T17:10:52+00:00",
+   "summary": "Fuentes de la compañía han confirmado este viernes de que el incidente de seguridad \"no ha sido masivo\" y que el número de clientes afectados ha sido \"muy limitado\". Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/05/08/17782403730332.jpg",
+   "topics": [
+    "tech"
+   ],
+   "score": 2.373,
    "also": []
   },
   "6862217646": {
@@ -1453,7 +1374,7 @@
     "pharma",
     "optica"
    ],
-   "score": 2.31,
+   "score": 2.293,
    "also": []
   },
   "824f8c3c53": {
@@ -1468,7 +1389,7 @@
    "topics": [
     "espana"
    ],
-   "score": 2.268,
+   "score": 2.165,
    "also": []
   },
   "a387b92fb7": {
@@ -1484,22 +1405,23 @@
     "marketing",
     "pharma"
    ],
-   "score": 2.147,
+   "score": 2.109,
    "also": []
   },
-  "8414d1413e": {
-   "title": "UAE markets subdued as US interest rate expectations weigh",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-25T12:46:58+00:00",
-   "summary": "",
+  "0bb4f089f7": {
+   "title": "Esto es lo que les espera a los farmacéuticos en 2027 en materia laboral",
+   "url": "https://www.diariomedico.com/farmacia/comunitaria/les-espera-farmaceuticos-2027-materia-laboral.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-26T07:00:00+00:00",
+   "summary": "Farmacia Comunitaria naiarabrocal Normativa El cambio de año esta vez llega aderezado con un nuevo Gobierno, por lo que los titulares de las oficinas de farmacias deberán estar atentos a las novedades normativas que trae el 2027 y los posibles cambios o modificaciones de leyes que traiga el nuevo inquilino de La Moncloa. Álvaro Martínez , director del departamento Laboral de Orbaneja Abogados, destaca que desde el…",
    "ai_summary": null,
-   "image": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2022-04/ok-farmacia-madrid%20%281%29.jpg",
    "topics": [
-    "economia"
+    "salud",
+    "espana"
    ],
-   "score": 1.914,
+   "score": 2.023,
    "also": []
   },
   "1ff2658e90": {
@@ -1514,7 +1436,23 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.875,
+   "score": 1.838,
+   "also": []
+  },
+  "62c4a8a76d": {
+   "title": "Last Shopping Day Before Christmas: 4 Dirt-Cheap Dividend Stocks Wall Street Is Quietly Buying",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1o5ekdja3cwY21HUmpOOEZGZk1ab3VFanNWQ0lmQVMtWWlnMkcxYnIxT19XUk1Tczc2c3V2NUo0YUVmaDhCamlrUTRDSUVENWEzTHFwRHU3N3M3elc0UU1jTEtuVjBZTkw1Zl9YVVNodGRKWmVYalFGMENTaXNHTFZtaFNyMjJ3RkVtODl2S0QzTVVHekY2bVVma3RMZzd4RkFIQ3RYT0RBSWtqZ1pLTGFxWk50X1NNSU5MbXZOUF96YlM1U2VoN2JoNTVRMlhuR2dj?oc=5",
+   "source": "24/7 Wall St.",
+   "source_id": "medtech_search",
+   "published": "2026-12-24T13:55:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia",
+    "medtech"
+   ],
+   "score": 1.685,
    "also": []
   },
   "be100c6279": {
@@ -1529,7 +1467,7 @@
    "topics": [
     "espana"
    ],
-   "score": 1.59,
+   "score": 1.552,
    "also": []
   },
   "7ad38075db": {
@@ -1576,7 +1514,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 81,
+   "count": 80,
    "ok": true,
    "errors": []
   },
@@ -1592,7 +1530,7 @@
    "id": "eleconomista",
    "name": "elEconomista",
    "via": "google-news",
-   "count": 85,
+   "count": 97,
    "ok": true,
    "errors": [
     "https://www.eleconomista.es/rss/rss-portada.php: HTTPError: HTTP Error 404: Not Found"
@@ -1690,7 +1628,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 47,
+   "count": 45,
    "ok": true,
    "errors": []
   },
@@ -1810,7 +1748,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 54,
+   "count": 52,
    "ok": true,
    "errors": []
   },
