@@ -1,10 +1,10 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T11:51:02.245824+00:00",
+ "generated_at": "2026-12-27T12:09:45.871295+00:00",
  "stats": {
-  "fetched": 1760,
-  "fresh": 486,
-  "stories": 424,
+  "fetched": 1758,
+  "fresh": 491,
+  "stories": 431,
   "selected": 84
  },
  "brief": null,
@@ -48,8 +48,8 @@
     "87e3b79f08",
     "461a824c1e",
     "e2f9f56174",
-    "ff46577d1d",
     "4faaeae7c3",
+    "ff46577d1d",
     "dfd39ded93",
     "c011698937"
    ]
@@ -64,8 +64,8 @@
     "87e3b79f08",
     "bf4e3d0f15",
     "e5d02fc2c2",
-    "af5d665b37",
     "66f30a4bb1",
+    "af5d665b37",
     "fb9e4e5c76",
     "e335215673",
     "fc77aa5449",
@@ -82,13 +82,13 @@
     "c845f0b481",
     "e8a6baa36a",
     "461a824c1e",
-    "4faaeae7c3",
     "e335215673",
+    "4faaeae7c3",
     "18d22a051f",
-    "8911fc30ea",
     "6d01e61d05",
+    "8911fc30ea",
     "0dfbe9e401",
-    "e438aa98c7",
+    "2d322b1a54",
     "3d13042656"
    ]
   },
@@ -119,11 +119,11 @@
     "7b268307ee",
     "d396563a6f",
     "91a6f1b178",
-    "cd808ee41c",
     "c4a71e4c1a",
     "e3c881f5d6",
     "22ebe9e200",
-    "588a101893"
+    "588a101893",
+    "8b5a2f955a"
    ]
   },
   {
@@ -136,7 +136,7 @@
     "c35647c88e",
     "4b1c3c9a39",
     "662658b4f2",
-    "3cf129119e",
+    "8172cde13d",
     "03bd251aee",
     "5eb71e79d7",
     "b63acff904",
@@ -172,9 +172,9 @@
     "51ef691b83",
     "03bd251aee",
     "6862217646",
-    "41ba247045",
-    "bc42eec0fb",
-    "1f69d3cd73"
+    "0b767dd7f2",
+    "84845fc882",
+    "41ba247045"
    ]
   },
   {
@@ -200,7 +200,7 @@
     "f18c0a7fec",
     "6b5e291726",
     "cba8b95f57",
-    "18d22a051f",
+    "cbce38f850",
     "201a038f31",
     "36e9daad09",
     "44c4d03115",
@@ -229,7 +229,7 @@
    "topics": [
     "salud"
    ],
-   "score": 10.17,
+   "score": 10.124,
    "also": []
   },
   "812a71d876": {
@@ -244,7 +244,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.273,
+   "score": 9.199,
    "also": []
   },
   "f18c0a7fec": {
@@ -259,7 +259,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.819,
+   "score": 8.753,
    "also": []
   },
   "cba8b95f57": {
@@ -274,7 +274,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.554,
+   "score": 8.484,
    "also": []
   },
   "5b99f24ba9": {
@@ -289,7 +289,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.324,
+   "score": 8.267,
    "also": []
   },
   "4e863614d9": {
@@ -305,7 +305,7 @@
     "ia",
     "negocios"
    ],
-   "score": 8.286,
+   "score": 8.228,
    "also": []
   },
   "6b5e291726": {
@@ -320,7 +320,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.233,
+   "score": 8.177,
    "also": []
   },
   "91a6f1b178": {
@@ -335,13 +335,13 @@
    "topics": [
     "espana"
    ],
-   "score": 8.231,
+   "score": 8.162,
    "also": [
     {
      "source_id": "elpais",
      "source": "El País",
      "url": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
-     "title": "Feijóo pide a los grupos que no irán a consultas con el rey que reconsideren su postura"
+     "title": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura"
     }
    ]
   },
@@ -358,7 +358,7 @@
     "economia",
     "negocios"
    ],
-   "score": 7.332,
+   "score": 7.282,
    "also": []
   },
   "6fda38156c": {
@@ -373,7 +373,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.737,
+   "score": 6.716,
    "also": []
   },
   "7613f22285": {
@@ -388,7 +388,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.516,
+   "score": 6.483,
    "also": []
   },
   "7b268307ee": {
@@ -403,7 +403,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.326,
+   "score": 6.283,
    "also": []
   },
   "d396563a6f": {
@@ -418,7 +418,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.915,
+   "score": 5.879,
    "also": []
   },
   "4920dc62b1": {
@@ -434,22 +434,7 @@
     "ia",
     "economia"
    ],
-   "score": 5.889,
-   "also": []
-  },
-  "cd808ee41c": {
-   "title": "Feijóo invoca \"una España sin muros\" y tacha de \"mala educación\" el plantón al rey de los partidos independentistas",
-   "url": "https://www.elconfidencial.com/espana/2026-12-27/cayetana-alvarez-de-toledo-mesa-del-congreso-presidenta_4494428/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-27T10:41:00+00:00",
-   "summary": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía declinan acudir a la Zarzuela. El líder del PP cierra las audiencias el martes, con los votos de Vox comprometidos y el acuerdo programático pendiente",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/8J5O1o9w2K-sVbRPe6NZJAHacKc=/0x237:2272x1515/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F10a%2F9cf%2Fe14%2F10a9cfe14b1fcfaf2bd022d81c77cefc.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.812,
+   "score": 5.863,
    "also": []
   },
   "36e9daad09": {
@@ -465,7 +450,7 @@
     "salud",
     "medtech"
    ],
-   "score": 5.422,
+   "score": 5.379,
    "also": []
   },
   "9d1b7f015c": {
@@ -480,7 +465,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.41,
+   "score": 5.373,
    "also": []
   },
   "75543e637e": {
@@ -496,22 +481,7 @@
     "ia",
     "medtech"
    ],
-   "score": 5.351,
-   "also": []
-  },
-  "44c4d03115": {
-   "title": "Rutas moteras para que la profesión enfermera \"vaya sobre ruedas\"",
-   "url": "https://www.diariomedico.com/enfermeria/profesion/rutas-moteras-profesion-enfermera-ruedas.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2026-12-27T07:00:00+00:00",
-   "summary": "Profesión cristinareal 'Enfer-Riders' La pasión por las dos ruedas es una excelente manera de compartir profesión y amistad. Así lo creen los integrantes de Enfer-Riders , un club motero surgido en el seno del Colegio Oficial de Enfermería de Valencia (Coenv). Para Juan José Tirado y Julio Heredia, secretario y vocal de Enfer-Riders , respectivamente, se trata de una propuesta con grandes bondades: favorece las…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/ruta.jpg",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.291,
+   "score": 5.315,
    "also": []
   },
   "916f00783c": {
@@ -526,7 +496,22 @@
    "topics": [
     "economia"
    ],
-   "score": 5.279,
+   "score": 5.257,
+   "also": []
+  },
+  "44c4d03115": {
+   "title": "Rutas moteras para que la profesión enfermera \"vaya sobre ruedas\"",
+   "url": "https://www.diariomedico.com/enfermeria/profesion/rutas-moteras-profesion-enfermera-ruedas.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2026-12-27T07:00:00+00:00",
+   "summary": "Profesión cristinareal 'Enfer-Riders' La pasión por las dos ruedas es una excelente manera de compartir profesión y amistad. Así lo creen los integrantes de Enfer-Riders , un club motero surgido en el seno del Colegio Oficial de Enfermería de Valencia (Coenv). Para Juan José Tirado y Julio Heredia, secretario y vocal de Enfer-Riders , respectivamente, se trata de una propuesta con grandes bondades: favorece las…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/ruta.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.252,
    "also": []
   },
   "ced7e7d89d": {
@@ -541,7 +526,7 @@
    "topics": [
     "economia"
    ],
-   "score": 5.07,
+   "score": 5.035,
    "also": []
   },
   "0adcb03a50": {
@@ -556,7 +541,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.059,
+   "score": 5.027,
    "also": []
   },
   "87e3b79f08": {
@@ -572,7 +557,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.856,
+   "score": 4.819,
    "also": []
   },
   "461a824c1e": {
@@ -590,23 +575,7 @@
     "negocios",
     "salud"
    ],
-   "score": 4.812,
-   "also": []
-  },
-  "18d22a051f": {
-   "title": "Un estudio demuestra el rol de la enfermera de práctica avanzada en las derivaciones a las residencias",
-   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261226/un-estudio-demuestra-el-rol-de-la-enfermera-practica-avanzada-en-las-derivaciones-residencias/369248_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-26T12:01:24+00:00",
-   "summary": "La valoración geriátrica anticipada y el seguimiento continuo resultan clave para transformar la incorporación a los centros en un proceso planificado Los expertos señalan los beneficios del perfil asistencial, pero reclaman más investigación para consolidar su impacto en la atención residencial Y además: \"Los médicos impulsan la Enfermería de Práctica Avanzada en otros países\"",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/58440.jpg?p=w:1706/h:960&h=Lv6CaAEy",
-   "topics": [
-    "salud",
-    "negocios"
-   ],
-   "score": 4.78,
+   "score": 4.789,
    "also": []
   },
   "cbce38f850": {
@@ -622,7 +591,23 @@
     "salud",
     "pharma"
    ],
-   "score": 4.78,
+   "score": 4.765,
+   "also": []
+  },
+  "18d22a051f": {
+   "title": "Un estudio demuestra el rol de la enfermera de práctica avanzada en las derivaciones a las residencias",
+   "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261226/un-estudio-demuestra-el-rol-de-la-enfermera-practica-avanzada-en-las-derivaciones-residencias/369248_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-26T12:01:24+00:00",
+   "summary": "La valoración geriátrica anticipada y el seguimiento continuo resultan clave para transformar la incorporación a los centros en un proceso planificado Los expertos señalan los beneficios del perfil asistencial, pero reclaman más investigación para consolidar su impacto en la atención residencial Y además: \"Los médicos impulsan la Enfermería de Práctica Avanzada en otros países\"",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/58440.jpg?p=w:1706/h:960&h=Lv6CaAEy",
+   "topics": [
+    "salud",
+    "negocios"
+   ],
+   "score": 4.762,
    "also": []
   },
   "201a038f31": {
@@ -638,7 +623,7 @@
     "salud",
     "medtech"
    ],
-   "score": 4.694,
+   "score": 4.677,
    "also": []
   },
   "bf4e3d0f15": {
@@ -653,7 +638,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.687,
+   "score": 4.655,
    "also": []
   },
   "51f11b7caf": {
@@ -669,7 +654,7 @@
     "salud",
     "medtech"
    ],
-   "score": 4.524,
+   "score": 4.497,
    "also": []
   },
   "e5d02fc2c2": {
@@ -701,7 +686,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.396,
+   "score": 4.359,
    "also": []
   },
   "e3c881f5d6": {
@@ -717,7 +702,7 @@
     "economia",
     "espana"
    ],
-   "score": 4.358,
+   "score": 4.331,
    "also": []
   },
   "840cf8bfc5": {
@@ -733,7 +718,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.345,
+   "score": 4.315,
    "also": []
   },
   "987f4b62f6": {
@@ -765,7 +750,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.179,
+   "score": 4.15,
    "also": []
   },
   "6fb5465725": {
@@ -780,7 +765,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.162,
+   "score": 4.133,
    "also": []
   },
   "e8a6baa36a": {
@@ -814,7 +799,7 @@
     "optica",
     "economia"
    ],
-   "score": 4.09,
+   "score": 4.069,
    "also": []
   },
   "af5d665b37": {
@@ -830,22 +815,7 @@
     "tech",
     "economia"
    ],
-   "score": 4.085,
-   "also": []
-  },
-  "ff46577d1d": {
-   "title": "La Navidad del niño Claude",
-   "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2beb52e4d4d8e61c8b4597.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-27T07:40:04+00:00",
-   "summary": "Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980403822628.jpg",
-   "topics": [
-    "ia"
-   ],
-   "score": 4.033,
+   "score": 4.053,
    "also": []
   },
   "4faaeae7c3": {
@@ -862,7 +832,22 @@
     "negocios",
     "pharma"
    ],
-   "score": 4.03,
+   "score": 4.013,
+   "also": []
+  },
+  "ff46577d1d": {
+   "title": "La Navidad del niño Claude",
+   "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2beb52e4d4d8e61c8b4597.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-27T07:40:04+00:00",
+   "summary": "Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980403822628.jpg",
+   "topics": [
+    "ia"
+   ],
+   "score": 4.003,
    "also": []
   },
   "efd402044d": {
@@ -877,7 +862,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.899,
+   "score": 3.871,
    "also": []
   },
   "973846f136": {
@@ -908,22 +893,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.84,
-   "also": []
-  },
-  "c011698937": {
-   "title": "EU refuses to surrender frontier AI race to US and China",
-   "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2026-12-27T05:00:11+00:00",
-   "summary": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 3.788,
+   "score": 3.812,
    "also": []
   },
   "c4a71e4c1a": {
@@ -938,7 +908,22 @@
    "topics": [
     "espana"
    ],
-   "score": 3.784,
+   "score": 3.764,
+   "also": []
+  },
+  "c011698937": {
+   "title": "EU refuses to surrender frontier AI race to US and China",
+   "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_id": "ft",
+   "published": "2026-12-27T05:00:11+00:00",
+   "summary": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 3.762,
    "also": []
   },
   "a2c63a5590": {
@@ -953,7 +938,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.725,
+   "score": 3.708,
    "also": []
   },
   "662658b4f2": {
@@ -969,7 +954,7 @@
     "optica",
     "salud"
    ],
-   "score": 3.721,
+   "score": 3.706,
    "also": []
   },
   "22ebe9e200": {
@@ -984,7 +969,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.662,
+   "score": 3.637,
    "also": []
   },
   "193cc586e9": {
@@ -999,7 +984,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.553,
+   "score": 3.531,
    "also": []
   },
   "fb9e4e5c76": {
@@ -1015,7 +1000,7 @@
     "medtech",
     "tech"
    ],
-   "score": 3.469,
+   "score": 3.455,
    "also": []
   },
   "e1520cf75c": {
@@ -1031,22 +1016,7 @@
     "pharma",
     "salud"
    ],
-   "score": 3.454,
-   "also": []
-  },
-  "3cf129119e": {
-   "title": "La Asociación de Oftalmología de Hai Phong actualiza sus conocimientos y mejora la calidad del tratamiento de las enfermedades oculares.",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXd6bUQ4bjhLalFiRkRLSlJQc2NPODB4ZHo2ZE56TUt3dWlVUHQxY1hEQXFOeU51b1VNdHFWdnMzZVBtUzUzcGRrUlRIUnoxNV82eWxBTXllYUVUMUNYTDJ2eXVaNm9GdzVLdFZ6a21sZ3JpMU42eU9QYjlLZTkxWU90VGl5YllmLS1pTHhfYlhqNWZXTThHUmYyTEtTOUlCM0djbUtHQzRaa0s5NXJXcVozMDZNdjVDU3NpQVF5MTZnZw?oc=5",
-   "source": "Vietnam.vn",
-   "source_id": "optica_es",
-   "published": "2026-12-26T17:55:41+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.424,
+   "score": 3.444,
    "also": []
   },
   "588a101893": {
@@ -1061,7 +1031,37 @@
    "topics": [
     "espana"
    ],
-   "score": 3.381,
+   "score": 3.354,
+   "also": []
+  },
+  "8172cde13d": {
+   "title": "Cómo cuidar la salud visual durante las vacaciones y las fiestas",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGxHS3FSM2NKS2NEOUQzMFBmSnlOSWlMQmNJRkQ3WGdCakVabFc2UjBoU2U0MkQzVWhmSV9DY09RT3R2cWt5RTVIbGdyYU9MTkU2NE11Y1k3SHBBOEVjZjA2MG5hTTd5ZTN6amRYQmt3YlNRWkd6YUtoR2t5QnQ4VzZzQVpZTTdoUDg0WVdyTHRvcFBIV3VYNF96eURoMWRnLS1NZdIBnAFBVV95cUxNZXhSUzhiRnJPY3V5VlZ2U01EX3djUllIcHBSbm0tV00yNnd4NGNndGVXdmpmQ1EwZ2o3aGQ2b3FBRU1pVTdMc1Q1WEJjT3EzR3ptdXA0STFYN1JZSU41RkgxR3g0bjBEaVA0dE40TzZtRmQzZ3d5S3Q5UjR0eHlCdzFGcVFOVzlTb1JLd0tHRTNTNmZhaGEwTkZDSXo?oc=5",
+   "source": "Canal 10 Tucumán",
+   "source_id": "optica_es",
+   "published": "2026-12-26T15:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.272,
+   "also": []
+  },
+  "a111db7b57": {
+   "title": "$2 billion committed to address eye care interventions",
+   "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-24T18:00:00+00:00",
+   "summary": "Delegates from around the world agreed to commit more than $2 billion to support eye care interventions, according to a press release from the International Agency for the Prevention of Blindness. Leaders from more than 40 countries met in St. John’s, Antigua and Barbuda, the host government, in November for the inaugural Global Summit for Eye Health to discuss ways to address vision loss. The summit was cohosted by…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1226summit_pr_graphic_01_web.png?w=300",
+   "topics": [
+    "optica"
+   ],
+   "score": 3.23,
    "also": []
   },
   "03bd251aee": {
@@ -1077,22 +1077,7 @@
     "optica",
     "pharma"
    ],
-   "score": 3.238,
-   "also": []
-  },
-  "a111db7b57": {
-   "title": "$2 billion committed to address eye care interventions",
-   "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-24T18:00:00+00:00",
-   "summary": "Delegates from around the world agreed to commit more than $2 billion to support eye care interventions, according to a press release from the International Agency for the Prevention of Blindness. Leaders from more than 40 countries met in St. John’s, Antigua and Barbuda, the host government, in November for the inaugural Global Summit for Eye Health to discuss ways to address vision loss. The summit was cohosted by…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1226summit_pr_graphic_01_web.png?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 3.231,
+   "score": 3.227,
    "also": []
   },
   "5eb71e79d7": {
@@ -1107,22 +1092,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.129,
-   "also": []
-  },
-  "8911fc30ea": {
-   "title": "Iberdrola logra luz verde en EEUU para comprar 600 MW de energía eólica durante 20 años",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeVFzc2ZhYnJlSHkxaVpnODg1Rm16TFY3ckk4VGZobjl1aDVZQ1hzMG9zVjAwNFJ3ZVBmLWRhbFkydHF3LXl0RlRxVTNvM3A3SmUxWHJiOW5qZVRIV1VIZGstcDFsTGpJWGpvT2RLMHB5RUZwRkNjN1hWXzQ4aVlTaUM3c3ppOFBSWHp4TjBxNE5Bbkt5dGpPMTNfOWVEZkxOYWsyVnJVSF9ZRFc4ZHBkQ1hHc2hKbzZJOUpwaWwteU5RNWl0dEF0WEI0VlItYWxLNld5WGUxc25xaEphWWxZcnl0ck1FbkHSAdIBQVVfeXFMTnZFSGgzMmhmNzlaX0FrcE8tbG9RUXM4VUlqbjE2N1R3eExzSl9wS3ZDQVYxd0dMRkFfcl9jaW80R25mN1gwaVotczlnWnBjOElUUFgwY1ZueUJmN3NxSFBXZ3I5Y1JSZ2hSaGpLSDdrLUhrcWxQNzlEZEtTcmxwYVdKckpzdUNCWDZBemhUYUo2em0yTlNNOXRDOVBhMDZTSFdKNjZUbTJKdjRyelM0WHBFaEtLTm82RG50WVpkYkxRYkc5cFlXUGpNTl9IRXVKYjJ3?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-27T08:00:53+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.983,
+   "score": 3.118,
    "also": []
   },
   "e2f9f56174": {
@@ -1138,7 +1108,7 @@
     "ia",
     "optica"
    ],
-   "score": 2.981,
+   "score": 2.98,
    "also": []
   },
   "6d01e61d05": {
@@ -1154,7 +1124,22 @@
     "salud",
     "negocios"
    ],
-   "score": 2.971,
+   "score": 2.961,
+   "also": []
+  },
+  "8911fc30ea": {
+   "title": "Iberdrola logra luz verde en EEUU para comprar 600 MW de energía eólica durante 20 años",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeVFzc2ZhYnJlSHkxaVpnODg1Rm16TFY3ckk4VGZobjl1aDVZQ1hzMG9zVjAwNFJ3ZVBmLWRhbFkydHF3LXl0RlRxVTNvM3A3SmUxWHJiOW5qZVRIV1VIZGstcDFsTGpJWGpvT2RLMHB5RUZwRkNjN1hWXzQ4aVlTaUM3c3ppOFBSWHp4TjBxNE5Bbkt5dGpPMTNfOWVEZkxOYWsyVnJVSF9ZRFc4ZHBkQ1hHc2hKbzZJOUpwaWwteU5RNWl0dEF0WEI0VlItYWxLNld5WGUxc25xaEphWWxZcnl0ck1FbkHSAdIBQVVfeXFMTnZFSGgzMmhmNzlaX0FrcE8tbG9RUXM4VUlqbjE2N1R3eExzSl9wS3ZDQVYxd0dMRkFfcl9jaW80R25mN1gwaVotczlnWnBjOElUUFgwY1ZueUJmN3NxSFBXZ3I5Y1JSZ2hSaGpLSDdrLUhrcWxQNzlEZEtTcmxwYVdKckpzdUNCWDZBemhUYUo2em0yTlNNOXRDOVBhMDZTSFdKNjZUbTJKdjRyelM0WHBFaEtLTm82RG50WVpkYkxRYkc5cFlXUGpNTl9IRXVKYjJ3?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-27T08:00:53+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.96,
    "also": []
   },
   "e335215673": {
@@ -1174,21 +1159,6 @@
    "score": 2.92,
    "also": []
   },
-  "66f30a4bb1": {
-   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-   "source": "TechCrunch",
-   "source_id": "techcrunch",
-   "published": "2026-12-26T16:00:00+00:00",
-   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech"
-   ],
-   "score": 2.877,
-   "also": []
-  },
   "0dfbe9e401": {
    "title": "Integris Medtech Earnings Call: Growth, Margins and Plans",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDd6c2VOZTIzdVNzTktBZDlTbF9ENEE5SHppZWxxTEU4d0hhUk0xVE1TV0dTdnBKZzFRVWhiRHNSVTBMOVBXaGZZVTkybXlXQ21ldXBtQ3Z4TnVmOU9CQU5sV3pWbGpWejQyQ3lnUU1aSjBFXzRkc19aLXlrY1NPeEROSjJ6Zm1WdUg0TDN1ODBfRmI1My12ZG9RUHgyelBuMThhQ0dDdDNlRlVMdHFVM3J0X0NIaURfaVhXdXdR?oc=5",
@@ -1202,7 +1172,22 @@
     "medtech",
     "negocios"
    ],
-   "score": 2.871,
+   "score": 2.866,
+   "also": []
+  },
+  "66f30a4bb1": {
+   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "source_id": "techcrunch",
+   "published": "2026-12-26T16:00:00+00:00",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 2.865,
    "also": []
   },
   "51ef691b83": {
@@ -1218,7 +1203,7 @@
     "pharma",
     "salud"
    ],
-   "score": 2.863,
+   "score": 2.853,
    "also": []
   },
   "b63acff904": {
@@ -1233,7 +1218,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.816,
+   "score": 2.806,
    "also": []
   },
   "fc77aa5449": {
@@ -1248,7 +1233,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.769,
+   "score": 2.753,
    "also": []
   },
   "103729714d": {
@@ -1263,7 +1248,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.614,
+   "score": 2.595,
    "also": []
   },
   "5e8bc967e1": {
@@ -1278,7 +1263,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.521,
+   "score": 2.503,
    "also": []
   },
   "0025ff1dc1": {
@@ -1293,7 +1278,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.497,
+   "score": 2.48,
    "also": []
   },
   "84a95661fb": {
@@ -1308,22 +1293,37 @@
    "topics": [
     "tech"
    ],
-   "score": 2.491,
+   "score": 2.479,
    "also": []
   },
-  "e438aa98c7": {
-   "title": "MUm.BA Stock Analysis: Prediction, Earnings, Dividend",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11b0NnN2NTcjVKaDRZeGhSb2FrRk1zTE1EbFlDMDRuQnhUUlAtall5V1NYM1hJNEg3R2s5akVXVEN5NXY0TmpiOE04TDRLdFZiMjU5d2ExdmNTbWJ0WFhBLUFLVW10V1ZwQzRDSWlB?oc=5",
+  "8b5a2f955a": {
+   "title": "Israel mata al jefe militar de Hezbolá en plena ola de protestas contra el Gobierno de Eisenkot",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZ2xZVG1VemRKUjhXVGt3V1R3SWdST3c2S2VLM2Jyd3VGeXowTWZDUnlqeW9jUFVDbkpSS2dXNTJoNFN0V2Z3LXFUZFlDZHh4ZmN1NUdmS21MMW1kbk1nbG9FVy11M2lMMG8tWTU0YlhfRHBIMndvR3BJX0JWa0hUWmkxTk1fWFVyVGFkYUFlaVVhSEdjYjdrc0dxeXlFRV94SURPT0otMTl3X1JEbHRUTTU3S3gtZ2tYWExYdjl0a2s5NGltZ001dWpIRjRVVDN6MGhBNUxlVnVHRUwtcjVkSWtLZENJRXp3cDMxVzNib1p5RF9S0gHfAUFVX3lxTE40Qm15aDBCaDFNbkhBaldDaEFCYmVjNnJDNWlucm5NZVR2X2hLSlhuY1RzZjg4U01qLVpBRFU3dlN3R0poTHpFVmlMZmdwbFk0ZGZONlN1TmE1c0lLUFZGRjFxcXl5X1RDSGhCSV9fVS1TZDRHdklzVEJHOUUxVEdOUTNKRHNNNmd1Tm0tdWZ3YlJFU2FWZ2pMMkg5OEtzVGV2ZWpHQkxxMzEtOHNYSlVlbGFoMkNoLWswOHoxMjVZSTcxVGNvZWVUTHZRMGt1eHJfTE5UQlFMenVTOUtCQlk?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-27T11:29:51+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "espana"
+   ],
+   "score": 2.356,
+   "also": []
+  },
+  "2d322b1a54": {
+   "title": "O2LE34.SA Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EOHNNT1FFUUlDUkNVQUxLRGJEUm1BZnlCSGRRN2gycjFyMkJVMWZrWXJRMUR1U1c2OXN4dHl0RjllTlNRREtOQTF6VnBoRHlCZks1dDZpaVhiV3JqTEpRbldodHJPUy05OFFXU2RyUEd6QQ?oc=5",
    "source": "Reuters",
    "source_id": "reuters",
-   "published": "2026-12-26T22:22:20+00:00",
+   "published": "2026-12-26T19:39:42+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
     "negocios"
    ],
-   "score": 2.43,
+   "score": 2.31,
    "also": []
   },
   "6862217646": {
@@ -1339,7 +1339,7 @@
     "pharma",
     "optica"
    ],
-   "score": 2.183,
+   "score": 2.182,
    "also": []
   },
   "3d13042656": {
@@ -1354,7 +1354,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.179,
+   "score": 2.17,
    "also": []
   },
   "095c582e11": {
@@ -1370,7 +1370,7 @@
     "marketing",
     "medtech"
    ],
-   "score": 2.073,
+   "score": 2.065,
    "also": []
   },
   "ff1ae35a78": {
@@ -1386,7 +1386,7 @@
     "tech",
     "medtech"
    ],
-   "score": 2.051,
+   "score": 2.048,
    "also": []
   },
   "7ed0dd24cd": {
@@ -1401,7 +1401,7 @@
    "topics": [
     "economia"
    ],
-   "score": 1.927,
+   "score": 1.92,
    "also": []
   },
   "b929f1653c": {
@@ -1416,7 +1416,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.877,
+   "score": 1.871,
    "also": []
   },
   "8d65040c65": {
@@ -1446,7 +1446,37 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.794,
+   "score": 1.789,
+   "also": []
+  },
+  "0b767dd7f2": {
+   "title": "- PMLiVE",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0M21LVTM3bkFrMVhVUDZuQWVSRnZ6eTFLcFdVTklnS3Z1anJzbWUwNENidWE4em9OQk93SXBFMHpXUmVEQjVjQ2VBc0dyaUluX19MTlA5dDZXT0JqZkt0OXQ2Z2hab0lMRGlEd0JhbWVQb3R3?oc=5",
+   "source": "PMLiVE",
+   "source_id": "pmlive",
+   "published": "2026-12-27T02:55:29+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 1.599,
+   "also": []
+  },
+  "84845fc882": {
+   "title": "- PMLiVE",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1td2NWRjNfOTVkSWt6NHAxTnZGMklhM3VPcmgyWmJYRjV5OFpWVV9YY2k2MVBLaGV5Tkh4N25FN3NnaWRuQWtjek9obGl2SkZaZkZxbVExUG5FdzVFWUp0clljR1FhWkd2M1J5cTlrM2I4NWNCS0NPNFk3ZDY?oc=5",
+   "source": "PMLiVE",
+   "source_id": "pmlive",
+   "published": "2026-12-27T02:30:55+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 1.585,
    "also": []
   },
   "41ba247045": {
@@ -1461,37 +1491,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 1.585,
-   "also": []
-  },
-  "bc42eec0fb": {
-   "title": "Confidencialidad de precios: el TS antepone la Ley de Garantías a la de Transparencia",
-   "url": "https://diariofarma.com/2026/12/26/confidencialidad-de-precios-el-ts-antepone-la-ley-de-garantias-a-la-de-transparencia",
-   "source": "Diariofarma",
-   "source_id": "diariofarma",
-   "published": "2026-12-26T11:07:01+00:00",
-   "summary": "La Sala Tercera desestima los recursos del Consejo de Transparencia y de Civio y fija que la reserva también cubre las condiciones de financiación y cualquier dato que permita deducir información de las compañías.",
-   "ai_summary": null,
-   "image": "https://diariofarma.com/wp-content/uploads/2020/01/Tribunal-Supremo-680x453.jpg",
-   "topics": [
-    "pharma"
-   ],
-   "score": 1.253,
-   "also": []
-  },
-  "1f69d3cd73": {
-   "title": "How to improve your restaurant operations, Free Uber Eats Information Brief",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaGszWWVEV2lDWFlVd1ZVMEl4NFNlN2JBSHVKeHlLdUtub19FUXpDaTk1amh3Y2hCYmRVMjF6OEN0Yk1mQjBxSWNtUDA5T1VkdHJvZG9mSF83aDZkakdCSU1YRzliRGwwTGxVdUVlTUJaUVBJOS02UVVEYkFjaFkzeDJqbUJLNFZwWXEwYjljaXZvT1dHUWZyZmxEYnFndGs?oc=5",
-   "source": "Fierce Pharma (marketing)",
-   "source_id": "fiercepharma",
-   "published": "2026-12-25T12:59:52+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 1.074,
+   "score": 1.575,
    "also": []
   },
   "7ad38075db": {
@@ -1723,10 +1723,12 @@
   {
    "id": "pmlive",
    "name": "PMLiVE",
-   "via": "rss",
-   "count": 10,
+   "via": "google-news",
+   "count": 8,
    "ok": true,
-   "errors": []
+   "errors": [
+    "https://www.pmlive.com/rss: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   {
    "id": "pharmexec",
