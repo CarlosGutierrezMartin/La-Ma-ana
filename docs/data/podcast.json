@@ -1,6 +1,367 @@
 {
  "episodes": [
   {
+   "date": "2026-12-28",
+   "file": "2026-12-28.mp3",
+   "title": "La Mañana: Análisis de inversión publicitaria y el escáner del caso Nvidia",
+   "duration": 572,
+   "bytes": 4577244,
+   "published": "2026-12-28T14:37:00.653260+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "ed66037636",
+    "98282be28e",
+    "0799bc992d",
+    "3b11e25ad9",
+    "56c7bf17bb",
+    "b8734d1d9a",
+    "6945938c96",
+    "61137f4d69",
+    "5c65d5cb06",
+    "e335215673"
+   ],
+   "story_items": [
+    {
+     "id": "ed66037636",
+     "relevance": 40,
+     "title": "UAB School of Optometry’s JoAnndria Brown, OD, Completes VSP Vision Future Leaders Academy",
+     "url": "http://www.visionmonday.com/business/article/uab-school-of-optometrys-joanndria-brown-od-completes-vsp-vision-future-leaders-academy/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-28T05:15:00+00:00",
+     "summary": "BIRMINGHAM, Ala.—The University of Alabama at Birmingham School of Optometry has shared that JoAnndria Brown, OD, assistant professor, recently completed the VSP Vision Future Leaders Academy , a competitive national program that prepares emerging optometrists for leadership roles. Dr. Brown was selected for the academy after completing her cornea and contact lens residency and joining the UAB School of Optometry…",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 5.603,
+     "also": []
+    },
+    {
+     "id": "98282be28e",
+     "relevance": 46,
+     "title": "Sanidad suma cuatro desabastecimientos de fármacos para la hipertensión en solo nueve días: estos son los afectados",
+     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261228/sanidad-suma-cuatro-desabastecimientos-de-farmacos-para-la-hipertension-en-solo-nueve-dias-estos-son-los-afectados/369274_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2026-12-28T13:08:53+00:00",
+     "summary": "La Aemps asegura que existen alternativas con el mismo principio activo, aunque los prospectos advierten de no interrumpir el tratamiento por cuenta propia Los desabastecimientos se alargan meses y hay uno que aún no tiene fecha de vuelta Y además: Sanidad comunica casi tres meses de desabastecimiento para un conocido tratamiento de la osteoporosis",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/162004.jpg?p=w:1706/h:960&h=-nGd2kDm",
+     "topics": [
+      "salud",
+      "pharma"
+     ],
+     "score": 6.52,
+     "also": []
+    },
+    {
+     "id": "0799bc992d",
+     "relevance": 59,
+     "title": "Most read articles of 2026: #3 How wearable medtech is transforming medical device development",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSlEtRllYcVd4Qmx6a09uUmpyb3N3aDFVOVBkMkpZWkVLTENZWHNNMjlrc3pzdnE4TVNFR1NrT3VQUi0tdWowcjd5bEt1U1F4SFZYdVcxb25IdjBYU1ZaYUx5dmR0U2dtZVlkVEZ3V3VvWlZpTVNrMWRKeEVuTHYzQXVlLXlCZzBDMHphZFdmZ01kdVF1WTZXUGFxZGo0T1BqdUNHTWNYMW5DcExTU2JOenA5SkQybUNFV09ILVRNZFd0T29NS1dVUUJn?oc=5",
+     "source": "Today's Medical Developments",
+     "source_id": "medtech_search",
+     "published": "2026-12-28T07:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 8.228,
+     "also": []
+    },
+    {
+     "id": "3b11e25ad9",
+     "relevance": 97,
+     "title": "La inversión publicitaria creció un 3,6% hasta noviembre",
+     "url": "https://ipmark.com/la-inversion-publicitaria-crecio-un-36-hasta-noviembre/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-28T13:05:55+00:00",
+     "summary": "Redes Sociales (+12,3%) y Search (+9,4%) registraron los mayores incrementos en los once primeros meses del año, mientras Revistas (-5,1%) y Diarios y Dominicales (-2,4%) redujeron su inversión. La entrada La inversión publicitaria creció un 3,6% hasta noviembre se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "negocios"
+     ],
+     "score": 13.601,
+     "also": [
+      {
+       "source_id": "marketingdirecto",
+       "source": "Marketing Directo",
+       "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inversion-publicitaria-supera-623-millones-noviembre-impulso-redes-sociales",
+       "title": "La inversión publicitaria supera los 623 millones en noviembre con el impulso de las redes sociales"
+      }
+     ]
+    },
+    {
+     "id": "56c7bf17bb",
+     "relevance": 71,
+     "title": "La publicidad en las redes sociales se despierta del sueño: su crecimiento se ralentizará en 2027",
+     "url": "https://www.marketingdirecto.com/digital-general/social-media-marketing/publicidad-redes-sociales-despierta-sueno-crecimiento-ralentizara-2027",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-28T10:32:44+00:00",
+     "summary": "Aunque la inversión en las redes sociales ha crecido incansablemente en los últimos años, su etapa de crecimiento masivo parece abocada a pasar pronto a mejor vida. La entrada La publicidad en las redes sociales se despierta del sueño: su crecimiento se ralentizará en 2027 se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 9.935,
+     "also": []
+    },
+    {
+     "id": "b8734d1d9a",
+     "relevance": 56,
+     "title": "Redes sociales, IA y marketplaces dibujan el nuevo mapa del ecommerce en LATAM",
+     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/redes-sociales-ia-marketplaces-dibujan-nuevo-mapa-ecommerce-latam",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-28T11:37:53+00:00",
+     "summary": "El estudio Future Shopper LATAM 2026 de VML revela cómo cambian las compras online con el avance de la IA y los marketplaces asiáticos. La entrada Redes sociales, IA y marketplaces dibujan el nuevo mapa del ecommerce en LATAM se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing",
+      "ia"
+     ],
+     "score": 7.89,
+     "also": []
+    },
+    {
+     "id": "6945938c96",
+     "relevance": 100,
+     "title": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
+     "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+     "source": "El País",
+     "source_id": "elpais",
+     "published": "2026-12-28T09:32:33+00:00",
+     "summary": "La Fiscalía acusa de “transferencia ilegal” de chips a la empresa para la que trabajó la presunta espía china y amante de Jensen Huang",
+     "image": "https://imagenes.elpais.com/resizer/v2/GYWGXFUZGRKIHI3273VOZH43BI.jpg?auth=2f5e430179eabc87982cde3246191acc111d1c9e0e3140741a5805da93fb2619",
+     "topics": [
+      "tech",
+      "ia"
+     ],
+     "score": 14.035,
+     "also": [
+      {
+       "source_id": "ft",
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+       "title": "Singapore charges Megaspeed over Nvidia chip transfers"
+      },
+      {
+       "source_id": "reuters",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+       "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
+      }
+     ]
+    },
+    {
+     "id": "61137f4d69",
+     "relevance": 73,
+     "title": "La IA de Anthropic fuerza a las compañías tradicionales de software a la concentración y la búsqueda de adquisiciones",
+     "url": "https://elpais.com/economia/2026-12-28/la-ia-de-anthropic-fuerza-a-las-companias-tradicionales-de-software-a-la-concentracion-y-la-busqueda-de-adquisiciones.html",
+     "source": "El País",
+     "source_id": "elpais",
+     "published": "2026-12-28T04:15:00+00:00",
+     "summary": "SAP, Salesforce, Adobe o Palo Alto han acelerado las compras ante un 2027 en el que la industria prevé más operaciones. Algunas de las empresas del sector han sufrido en Bolsa en 2026",
+     "image": "https://imagenes.elpais.com/resizer/v2/6OAXWP2GO5P4TBBTNV7SQNJOXE.jpg?auth=ec9bb9ed841c8513a50d2c9d5d218641f4eec4d47babd4d3f6a0cb06397ad602",
+     "topics": [
+      "ia",
+      "negocios",
+      "tech"
+     ],
+     "score": 10.195,
+     "also": []
+    },
+    {
+     "id": "5c65d5cb06",
+     "relevance": 64,
+     "title": "Cómo eligen médico los pacientes en la era de la IA: confianza, reseñas y respuestas útiles",
+     "url": "https://www.marketingdirecto.com/digital-general/digital/como-eligen-medico-pacientes-era-ia-confianza-resenas-respuestas-utiles",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-28T12:03:15+00:00",
+     "summary": "Del buscador a ChatGPT: cómo deciden hoy los pacientes a qué médico consultar y qué señales de confianza deben cuidar clínicas y profesionales sanitarios La entrada Cómo eligen médico los pacientes en la era de la IA: confianza, reseñas y respuestas útiles se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "ia",
+      "salud",
+      "marketing"
+     ],
+     "score": 8.915,
+     "also": []
+    },
+    {
+     "id": "e335215673",
+     "relevance": 21,
+     "title": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning",
+     "url": "https://www.forrester.com/blogs/saps-pigment-acquisition-raises-the-stakes-for-enterprise-planning/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-23T18:41:26+00:00",
+     "summary": "SAP’s proposed acquisition of Pigment could give it greater influence over how enterprises plan, make decisions, and execute them. That is a significant opportunity for SAP, but it creates a difficult choice for CIOs: How much of their enterprise decision-making should depend on one software provider?",
+     "image": null,
+     "topics": [
+      "negocios",
+      "tech",
+      "marketing"
+     ],
+     "score": 2.905,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El País, Forrester, IPMARK, Marketing Directo, Redacción Médica, Today's Medical Developments, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, bienvenidos a La Mañana de hoy, lunes 28 de diciembre de 2026."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el sector de la óptica. Según publica Vision Monday, la doctora JoAnndria Brown, profesora ayudante de la Escuela de Optometría de la Universidad de Alabama en Birmingham, ha completado la Academia de Futuros Líderes de VSP Vision."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Este programa nacional de nueve meses capacita a optometristas en gestión empresarial, finanzas y liderazgo. La doctora Brown completó previamente su residencia en córnea y lentes de contacto. La propia docente destaca que la formación le ha permitido comprender la operativa y la toma de decisiones necesarias para dirigir una consulta con éxito."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En la industria farmacéutica, Redacción Médica informa que la Agencia Española de Medicamentos y Productos Sanitarios ha sumado cuatro desabastecimientos de fármacos antihipertensivos en solo nueve días durante el mes de diciembre."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los afectados son Enalapril Pensa de cinco miligramos y Telmisartán Pensa de ochenta miligramos, ambos de Towa Pharmaceutical, junto a Cronodine de doscientos cuarenta miligramos de Centrum y Olmesartán Amlodipino de Stada. Enalapril Pensa no recuperará el stock hasta el 31 de mayo de 2027, mientras que Telmisartán Pensa no tiene fecha prevista."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La agencia subraya que ningún paciente se queda sin tratamiento, ya que existen alternativas con el mismo principio activo y vía de administración. Los prospectos advierten de no interrumpir la medicación por cuenta propia."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el ámbito de los dispositivos médicos, la revista Today's Medical Developments destaca entre los artículos más leídos de 2026 un análisis sobre cómo la tecnología médica vestible está transformando el desarrollo de dispositivos médicos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos al sector del marketing y la publicidad. Según datos de InfoAdex recogidos por IPMARK y Marketing Directo, la inversión publicitaria en medios creció un tres coma seis por ciento entre enero y noviembre de 2026, alcanzando los 5.745,4 millones de euros."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por medios, Televisión se mantiene a la cabeza con 1.597 millones de euros y una cuota del 27,8 por ciento, aunque su crecimiento fue de solo el cero coma uno por ciento. Le siguen Búsquedas o Search, con 966,4 millones y un aumento del nueve coma cuatro por ciento, y Redes Sociales, que registró la mayor subida interanual con un doce coma tres por ciento hasta los 834,9 millones de euros."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La cuarta plaza es para Diarios y Dominicales con 649,2 millones, tras caer un dos coma cuatro por ciento. Las páginas web crecieron un cinco coma uno por ciento hasta los 535,2 millones, seguidas por Radio y Audio Digital con 532,6 millones de euros. Exterior subió un cuatro por ciento, Revistas cayó un cinco coma uno y el Cine creció un cinco coma ocho por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El mercado digital ya representa el 58 por ciento de la inversión total, acumulando 3.331,5 millones de euros, un nueve por ciento más. Por contra, los medios no digitales cayeron un tres coma uno por ciento. Destaca la Televisión, donde los formatos digitales crecieron un 28,1 por ciento hasta 289,2 millones, mientras su componente no digital bajó un cuatro coma cinco por ciento."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Respecto al mes de noviembre, la inversión creció un tres coma nueve por ciento hasta los 623,7 millones de euros. Encabezaron las subidas las Redes Sociales con un diez coma dos por ciento y Búsquedas con un nueve coma uno. Televisión sumó 180,6 millones de euros, un uno coma nueve por ciento más, mientras que cayeron Revistas, Cine y Diarios."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Sin dejar la publicidad, Marketing Directo analiza un informe de la consultora WARC sobre la evolución de las redes sociales. En 2026, la inversión publicitaria en estas plataformas alcanzará los 400.000 millones de dólares, un crecimiento del 24 por ciento empujado por Instagram, que sube un 33 por ciento, TikTok con un 25 y Facebook con un 23 por ciento."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Las redes sociales son el motor del crecimiento publicitario en 2026, año que cerrará con una subida global del doce coma cinco por ciento hasta los 1,46 billones de dólares. Búsquedas y retail media superarán los 200.000 millones de dólares. Sin embargo, los medios tradicionales crecen de forma más modesta: el audio sube un dos coma cinco por ciento gracias al canal en línea, la televisión apenas un uno por ciento y la prensa impresa cae un tres por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La clave del estudio radica en 2027. WARC proyecta una desaceleración en redes sociales, con un crecimiento del 15 por ciento que frena la racha de años anteriores. Instagram, por ejemplo, pasará de crecer un 33 por ciento este año a un 18 por ciento en 2027."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en la industria del marketing con el estudio Future Shopper LATAM 2026 de VML, difundido por Marketing Directo tras encuestar a 4.000 consumidores en Argentina, Brasil, Colombia y México. El informe refleja que las redes sociales inspiran la compra pero pierden un 50 por ciento de efectividad al cerrar la venta, pasando del cinco coma cinco al dos coma ocho por ciento."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Los marketplaces mantienen mayor estabilidad, encabezados por Mercado Libre en retención. Además, plataformas asiáticas como Shein, Temu, Shopee y AliExpress ya concentran el nueve coma ocho por ciento del gasto en la categoría de moda en Latinoamérica."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Aunque más del 45 por ciento de los encuestados afirma haber comprado por impulso mientras navegaba por redes sociales, casi la mitad exige poder pagar directamente en la aplicación. Asimismo, la mitad de los consumidores latinoamericanos pide que las tiendas físicas prioricen la rapidez de compra frente a experiencias adicionales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector de la inteligencia artificial, El País, Financial Times y Reuters informan de que la Fiscalía de Singapur ha imputado a Megaspeed por transferir ilegalmente servidores con chips de Nvidia. La compañía de computación en la nube también está investigada en Estados Unidos por el presunto desvío de semiconductores avanzados a China."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En Megaspeed trabajó como alta ejecutiva Alice Huang, la presunta espía china cuya relación con el consejero delegado de Nvidia, Jensen Huang, destapó el caso. La Fiscalía acusa a Megaspeed de conspirar con Aperia International para transferir de forma ilícita 576 servidores con chips Nvidia, valorados en 161,8 millones de dólares, a la firma Superphi."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Aperia y su filial Aperia Cloud Services fueron imputadas a principios de año por fraude. Los equipos transferidos son mayoritariamente servidores Dell H800, creados por Nvidia para el mercado chino tras las restricciones estadounidenses de 2022 sobre los modelos H100 y A100, y sometidos a control posterior en 2023."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Empresas chinas como DeepSeek han utilizado estos semiconductores para entrenar modelos de inteligencia artificial. La policía de Singapur confirma que ya hay cinco personas y siete empresas imputadas en esta causa, cuya vista ha sido aplazada hasta el 22 de febrero."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Además, la investigación se enmarca en la instrucción del Ministerio de Finanzas de Singapur a otras tres sociedades del país: Monster Investment, Aurica y Luxuriate Your Life, por el posible movimiento ilícito de tecnología avanzada."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos con la inteligencia artificial y su impacto en las empresas tradicionales de software. El País detalla cómo el avance de tecnologías como las de Anthropic u OpenAI ha desatado una ola de adquisiciones en el sector para responder al fenómeno denominado SaaSapocalipsis."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "SAP negocia la compra de la empresa emergente francesa Pigment por unos 2.800 millones de euros, en la que sería su mayor operación desde 2019. Esta herramienta conecta datos contables y de recursos humanos generando respuestas mediante asistentes como Claude de Anthropic o ChatGPT. La firma alemana, que está reduciendo su plantilla en 10.000 trabajadores, adquirió también en octubre la belga TechWolf."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por su parte, Salesforce ha realizado más de diez operaciones en 2026. La principal ha sido la compra de Braze por 5.660 millones de dólares, junto a las adquisiciones de Listen Labs, Fin, Contentful y Qualified. Mientras tanto, Adobe adquirió Topaz Labs por 3.400 millones de dólares."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Las operaciones coinciden con severas caídas bursátiles. Firmas como Salesforce, Adobe o ServiceNow acumulan retrocesos cercanos al 40 por ciento en el año. SAP pierde un diez por ciento y Atlassian un 21 por ciento. En ciberseguridad, Palo Alto Networks ha acordado la compra de Appli."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el mismo sector, Marketing Directo analiza cómo la inteligencia artificial transforma la elección de médico privado. El proceso de decisión arranca ahora en motores de búsqueda y asistentes conversacionales como ChatGPT, que ofrecen resúmenes directos con muy pocas fuentes citadas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El análisis resalta que las páginas citadas son aquellas que responden con claridad a las dudas del usuario desde el primer párrafo. El estudio identifica cinco señales de confianza clave para los pacientes: la identificación del profesional con su número de colegiado, la transparencia de tarifas y la inclusión de opiniones reales en plataformas independientes."
+    },
+    {
+     "speaker": "Álex",
+     "text": "También resultan determinantes la explicación explícita de los límites de seguridad, indicando cuándo se debe llamar al 112 en lugar de usar telemedicina, y la continuidad asistencial mediante informes escritos y la atención por un mismo profesional."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Cerramos la jornada con un análisis de mercado de la consultora Forrester sobre la compra de Pigment por parte de SAP. Forrester prevé que la integración de esta plataforma de planificación con inteligencia artificial refuerce el papel del grupo alemán en la toma de decisiones empresariales."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según esta consultora, el acuerdo anunciado el 22 de diciembre por unos 3.000 millones de dólares plantea a los directores de tecnología la duda de cuánto deben depender de un único proveedor, aunque la operación no implica el abandono de otras herramientas como SAC e IBP."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Esto ha sido todo por hoy, les esperamos mañana con más información en La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "file": "2026-12-27.mp3",
    "title": "La Mañana: oftalmología, avances en párkinson y el examen a la IA para 2027",
@@ -5199,441 +5560,6 @@
     {
      "speaker": "Álex",
      "text": "Esto ha sido todo por hoy en La Mañana, gracias por acompañarnos."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "file": "2026-12-13.mp3",
-   "title": "La Mañana: Debate sobre seguridad en IA, avances en genéricos y salud",
-   "duration": 586,
-   "bytes": 4686101,
-   "published": "2026-12-13T22:25:38.686245+00:00",
-   "topics": [
-    "optica",
-    "pharma",
-    "medtech",
-    "marketing",
-    "ia"
-   ],
-   "topic_names": [
-    "Óptica y optometría",
-    "Industria y marketing farmacéutico",
-    "Medical devices",
-    "Marketing y publicidad",
-    "Inteligencia artificial"
-   ],
-   "stories": [
-    "bbfc6cd9ec",
-    "aaab09f005",
-    "dff59508b1",
-    "937b569d14",
-    "768b4ada88",
-    "f6e2587af5",
-    "602f3ea3b0",
-    "2f46df91b6",
-    "1f94438917",
-    "a15d20d9b5",
-    "093f2a78de",
-    "f406889c14"
-   ],
-   "story_items": [
-    {
-     "id": "bbfc6cd9ec",
-     "relevance": 49,
-     "title": "El Colegio Profesional de Ópticos-Optometristas de Aragón refuerza su compromiso con la salud visual en una nueva etapa",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYlQxLWJVUUpHX3Uway1PRFNERjhkWVZjWV9LbUh5eWRacnhqdHA3ZThLNUpZRW9ua2NseUE4eWtYTTFYZWFMS0gwMXRVRU8yUnR4U0lia0NlVU9KSHQ5dFp5NVphMGpJZFlfczhWMHU0QkVVS09JV0V5THkya3hsdWpuWWs4WFdTNktPZWNlTmFMb3NFbmJFTmJLVkdETVhZQlAyYzRnMm1PemRfdmR5VTBCT0lzZWV6YXU4ONIBwgFBVV95cUxPMmVuUVhkRHJOMDZHVmtEaUNXd21udzNwTllfVUJYNmhSWFE2RXZpbFI4Umw1UXBzb0lQZHBHVmhGSzA1cEZqREMxZnVKUlE1YUJrOHZfczJpNmkza2pxbjFPN2FLbVhKUm02Q3c3U3g4WHpjS19GR1lVbEFXRE10OF9nN0ZXWEdubzR5ZDRCa01uOHNiY3k5SDU4X3B2aHhndHRNSFRXNE5ZbDVfTngxMFF5ZC02MnVTdGxiNnFTcEVFUQ?oc=5",
-     "source": "El Periódico de Aragón",
-     "source_id": "optica_es",
-     "published": "2026-12-13T04:30:00+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "optica"
-     ],
-     "score": 5.483,
-     "also": []
-    },
-    {
-     "id": "aaab09f005",
-     "relevance": 55,
-     "title": "La FDA lanza 29 guías para nuevos genéricos y actualiza criterios sobre péptidos GLP-1",
-     "url": "https://diariofarma.com/2026/12/13/la-fda-lanza-29-guias-para-nuevos-genericos-y-actualiza-criterios-sobre-peptidos-glp-1",
-     "source": "Diariofarma",
-     "source_id": "diariofarma",
-     "published": "2026-12-13T17:41:44+00:00",
-     "summary": "El organismo regulador estadounidense actualizó su marco técnico para medicamentos genéricos y varias orientaciones generales sobre bioequivalencia farmacocinética y tópica.",
-     "image": "https://diariofarma.com/wp-content/uploads/2021/02/Food-and-Drug-Administration-FDA-680x453.jpg",
-     "topics": [
-      "pharma"
-     ],
-     "score": 6.202,
-     "also": []
-    },
-    {
-     "id": "dff59508b1",
-     "relevance": 50,
-     "title": "Matute defiende el rol de la farmacia comunitaria y una reforma profunda de la Ley del Medicamento",
-     "url": "https://diariofarma.com/2026/12/13/matute-defiende-el-rol-de-la-farmacia-comunitaria-y-readaptar-la-ley-del-medicamento",
-     "source": "Diariofarma",
-     "source_id": "diariofarma",
-     "published": "2026-12-13T16:56:06+00:00",
-     "summary": "La titular de Sanidad de Madrid defendió redefinir los roles profesionales para integrar la farmacia en el Sistema Nacional de Salud y urgió a readaptar la Ley del Medicamento, además de anunciar para Reyes el reglamento de la norma autonómica",
-     "image": "https://diariofarma.com/wp-content/uploads/2023/11/20231120-Fatima-Matute-_DSC0377.jpg",
-     "topics": [
-      "pharma",
-      "salud"
-     ],
-     "score": 5.655,
-     "also": []
-    },
-    {
-     "id": "937b569d14",
-     "relevance": 50,
-     "title": "Stryker wins FDA clearance for intravascular lithotripsy system",
-     "url": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
-     "source": "MedTech Dive",
-     "source_id": "medtechdive",
-     "published": "2026-12-11T16:34:01+00:00",
-     "summary": "The 510(k) clearance would give Stryker more options for treating calcified lesions in arterial disease.",
-     "image": "https://imgproxy.divecdn.com/Hd25xPDWp795miNwrHW7cM24XFXkSJAz0l_vAlvU0vs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zdHJ5a2VyX2FtcGxpZmllZF9pdmwud2VicA==.webp",
-     "topics": [
-      "medtech",
-      "pharma"
-     ],
-     "score": 5.646,
-     "also": []
-    },
-    {
-     "id": "768b4ada88",
-     "relevance": 42,
-     "title": "No es oro todo lo que reluce en la IA, que añade estrés y resta diversión a los entornos de trabajo",
-     "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/no-es-oro-todo-reluce-ia-anade-estres-resta-diversion-entornos-trabajo",
-     "source": "Marketing Directo",
-     "source_id": "marketingdirecto",
-     "published": "2026-12-13T06:30:00+00:00",
-     "summary": "La IA parece no estar obrando milagros en el los entornos de trabajo y de ella no brota el copioso torrente de productividad que cabría esperar a bote pronto de ella. La entrada No es oro todo lo que reluce en la IA, que añade estrés y resta diversión a los entornos de trabajo se publicó primero en Marketing Directo .",
-     "image": null,
-     "topics": [
-      "ia",
-      "marketing"
-     ],
-     "score": 4.774,
-     "also": []
-    },
-    {
-     "id": "f6e2587af5",
-     "relevance": 37,
-     "title": "AI Will Reshape Healthcare Work, Yet The US Will Still Need More Workers",
-     "url": "https://www.forrester.com/blogs/ai-will-reshape-healthcare-work-yet-the-us-will-still-need-more-workers/",
-     "source": "Forrester",
-     "source_id": "forrester",
-     "published": "2026-12-11T13:21:15+00:00",
-     "summary": "Forrester forecasts that US healthcare employment will rise through 2031. Healthcare workforce and tech leaders need to plan for changes in how work gets done, shifts in staffing demand, and how to make workforce readiness part of every AI investment decision.",
-     "image": null,
-     "topics": [
-      "ia",
-      "salud",
-      "tech",
-      "marketing"
-     ],
-     "score": 4.221,
-     "also": []
-    },
-    {
-     "id": "602f3ea3b0",
-     "relevance": 100,
-     "title": "Claude users’ biggest request is AI safety",
-     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-     "source": "TechCrunch",
-     "source_id": "techcrunch",
-     "published": "2026-12-13T19:33:17+00:00",
-     "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-     "image": null,
-     "topics": [
-      "ia"
-     ],
-     "score": 11.275,
-     "also": []
-    },
-    {
-     "id": "2f46df91b6",
-     "relevance": 65,
-     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-     "source": "TechCrunch",
-     "source_id": "techcrunch",
-     "published": "2026-12-12T18:00:00+00:00",
-     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-     "image": null,
-     "topics": [
-      "ia"
-     ],
-     "score": 7.332,
-     "also": []
-    },
-    {
-     "id": "1f94438917",
-     "relevance": 50,
-     "title": "Two Blind Brothers Partner With OpenAI, Highlighting How AI Innovation Furthers Their Mission to Cure Blindness",
-     "url": "http://www.visionmonday.com/business/article/two-blind-brothers-partner-with-openai-highlighting-how-ai-innovation-furthers-their-mission-to-cure-blindness/",
-     "source": "Vision Monday",
-     "source_id": "visionmonday",
-     "published": "2026-12-11T05:21:00+00:00",
-     "summary": "SHELTON, Conn.— Two Blind Brothers , the 501c3 nonprofit organization founded by brothers Bradford and Bryan Manning, is expanding its mission through a new partnership with OpenAI, the organization announced.",
-     "image": null,
-     "topics": [
-      "ia",
-      "optica"
-     ],
-     "score": 5.649,
-     "also": []
-    },
-    {
-     "id": "a15d20d9b5",
-     "relevance": 36,
-     "title": "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHhySlR6akZuUnozQU5tZ0gyNkVsR20wOWFZTTZlbzFBVExHQ2FpT25WaVMzRmlmclJIME5tcldBbnZQdUJrYjNoWlI2dlFfUTFGTzZiMVdpMjNXX3JuTXh2dFRBTWt6cGdBXzU5ZnJPRV91VnBQSzlubUtpRkdUVFNuRzlnZXhmTkdlSWRDYVNkWTRFeVBVTTJCbHNtNllKX0w5UFpyM3laVVcyWHkzRGE1aDhtemZfWUhuM285VlBMZnZzYjRadjVTZ2xpVlVnVklLeA?oc=5",
-     "source": "Gartner",
-     "source_id": "gartner",
-     "published": "2026-12-08T19:34:09+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech"
-     ],
-     "score": 4.054,
-     "also": []
-    },
-    {
-     "id": "093f2a78de",
-     "relevance": 32,
-     "title": "Predictions 2027: The Risks That B2B Providers May Miss As AI Reshapes Buying",
-     "url": "https://www.forrester.com/blogs/predictions-2027-the-risks-that-b2b-providers-may-miss-as-ai-reshapes-buying/",
-     "source": "Forrester",
-     "source_id": "forrester",
-     "published": "2026-12-10T18:49:56+00:00",
-     "summary": "As AI reshapes B2B buying, providers risk losing consideration before they even know an opportunity exists. Questions from our recent B2B Predictions webinar highlight three risks that GTM leaders must address.",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech",
-      "marketing"
-     ],
-     "score": 3.603,
-     "also": []
-    },
-    {
-     "id": "f406889c14",
-     "relevance": 9,
-     "title": "Global CHC Growth Shows Slight MAT Q3 Improvement",
-     "url": "https://nicholashallcompany.wordpress.com/2026/12/07/global-chc-growth-shows-slight-mat-q3-improvement/",
-     "source": "Nicholas Hall",
-     "source_id": "nicholashall",
-     "published": "2026-12-07T10:42:42+00:00",
-     "summary": "The MAT Q3 2026 update from DB6 shows the global store retail market improved in the 12 months to end-September 2026, advancing by 1.9% (vs +1.6% MAT Q2 2026) in value terms (all date at MSP). Europe (+2.7%) held its growth and position as the fastest-growing major region. Western Europe advanced (+2.3%) thanks to mid […]",
-     "image": "https://1.gravatar.com/avatar/7a63ca6d19dc5f755f1ff0087d8b42384951a1e94b57dc962c06d84fc80e6559?s=96&d=identicon&r=G",
-     "topics": [
-      "pharma"
-     ],
-     "score": 1.0,
-     "also": []
-    }
-   ],
-   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diariofarma, El Periódico de Aragón, Forrester, Gartner, Marketing Directo, MedTech Dive, Nicholas Hall, TechCrunch, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
-   "transcript": [
-    {
-     "speaker": "Lucía",
-     "text": "Buenos días, hoy es domingo, trece de diciembre de dos mil veintiséis, y comienza La Mañana."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Comenzamos en Aragón, donde, según publica El Periódico de Aragón, el Colegio Profesional de Ópticos-Optometristas refuerza su compromiso con la salud visual al iniciar una nueva etapa."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "El medio no aporta más detalles sobre las medidas concretas de esta etapa, por lo que pasamos directamente al sector farmacéutico internacional."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En Estados Unidos, la Administración de Alimentos y Medicamentos, la FDA, ha publicado veintinueve guías específicas por producto para acelerar el desarrollo de medicamentos genéricos y aumentar la competencia."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Según recoge Diariofarma, veinticuatro de estos documentos abordan fármacos sin versiones genéricas aprobadas en la actualidad. Entre ellos figura la primera píldora oral agonista del receptor GLP-1 de toma diaria aprobada para control de peso."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Las orientaciones también cubren la primera terapia para fibrosis pulmonar idiopática autorizada en más de una década, con mecanismo selectivo de PDE4B, y el primer inhibidor oral de tirosina quinasa para cáncer de pulmón no microcítico con mutación HER2."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Además, la FDA difundió diecisiete borradores revisados para péptidos como semaglutida, tirzepatida y liraglutida, dirigidos a solicitudes abreviadas para obesidad, diabetes tipo dos y osteoporosis, detallando pruebas inmunitarias, umbrales de impureza y actividad biológica."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Diariofarma añade que en dos mil veintiséis la agencia finalizó directrices generales de bioequivalencia: dos documentos el veintiocho de mayo sobre farmacocinética y enfoques estadísticos, y otro el diecisiete de marzo sobre caracterización."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En la sanidad española, la consejera de Sanidad de la Comunidad de Madrid, Fátima Matute, intervino en un desayuno informativo organizado por Europa Press, del que se hace eco Diariofarma."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Matute defendió reformar la Ley del Medicamento y la contratación pública para incorporar fármacos al Sistema Nacional de Salud desde su autorización europea, garantizando equidad territorial independientemente del lugar de residencia del paciente."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Puso como ejemplo a personas con cáncer de mama metastásico o ataxia de Friedreich. Abogó por compras por valor, por resultados y con riesgo compartido, sustituyendo criterios basados exclusivamente en volumen y precio."
-    },
-    {
-     "speaker": "Álex",
-     "text": "La consejera pidió cambiar indicadores tradicionales como ocupación o cirugías por resultados en salud y prevención, y cifró en doscientos sesenta y un millones de euros el ahorro madrileño en dos mil veintiséis mediante compras centralizadas."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En el ámbito de la tecnología sanitaria, MedTech Dive informa de que Stryker ha conseguido la autorización cinco diez k de la FDA para su sistema de litotricia intravascular."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Esta autorización regulatoria otorgará a la compañía más opciones técnicas para tratar lesiones calcificadas en patologías arteriales."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Pasamos al entorno laboral y la tecnología. Según un estudio estadounidense de TechEquity y What We Will sobre trescientos setenta y tres trabajadores tecnológicos, recogido por Marketing Directo, la inteligencia artificial no reduce la carga de trabajo."
-    },
-    {
-     "speaker": "Álex",
-     "text": "El sesenta y cuatro por ciento de los empleados señala que la inteligencia artificial ha transformado sus tareas, pero el cincuenta y nueve por ciento afirma que ha aumentado su volumen de trabajo, y un doce por ciento dice que creció considerablemente."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Solo un doce por ciento vio reducida su carga. Los empleados destacan que la herramienta no opera sola y exige supervisión humana. Además, el setenta y ocho por ciento asegura que ha disparado sus niveles de estrés."
-    },
-    {
-     "speaker": "Álex",
-     "text": "El setenta y uno por ciento constata que los plazos de entrega se han reducido drásticamente. Además, el setenta y seis por ciento teme por el futuro del sector y el cincuenta y cuatro por ciento se siente presionado para usar estas herramientas."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Siguiendo con el mercado laboral, la consultora Forrester ha publicado una previsión sobre el impacto de la inteligencia artificial generativa en la sanidad de Estados Unidos entre dos mil veinticinco y dos mil treinta y uno."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Forrester proyecta que el empleo del sector crecerá de veintidós con tres millones de puestos a veintitrés con ocho millones, aunque los empleos influidos por esta tecnología aumentarán del cuatro al treinta por ciento."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Según el análisis, los asistentes clínicos crecerán más de un tres por ciento anual, con solo un cero con tres por ciento de puestos desplazados, mientras que administración, reclamaciones y atención al cliente sufrirán los mayores descensos."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Forrester recomienda rediseñar los flujos de trabajo antes de automatizar, definir responsables en cada paso, usar su matriz de valor para medir resultados y formar al personal en la supervisión de agentes inteligentes."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Entramos ahora en el tema de mayor relieve de la jornada. TechCrunch desglosa los resultados de una macroencuesta realizada por Anthropic a casi medio millón de usuarios de Claude y Claude Code en ciento ochenta países."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Anthropic describe el proyecto como el mayor estudio cualitativo realizado hasta ahora, aunque reconoce que no es representativo de la población general: se limitó a su propia base de usuarios mediante entrevistas voluntarias de quince minutos."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "La propia empresa admite un sesgo de autoselección, ya que las personas con experiencias positivas o posturas más firmes tenían mayor predisposición a participar. Aun así, la petición mayoritaria fue clara: desarrollar inteligencia artificial de manera más segura."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Un treinta y dos por ciento de los encuestados pidió priorizar la seguridad, por delante de abaratar o mejorar el acceso a los modelos, que reunió un veintisiete por ciento de las respuestas."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "TechCrunch subraya que las prioridades cambian según el nivel económico del país: a mayor riqueza nacional, mayor es la demanda de seguridad; en países de menores ingresos, la queja dominante es el coste del servicio."
-    },
-    {
-     "speaker": "Álex",
-     "text": "También existen marcadas diferencias geográficas sobre el ritmo de desarrollo. En Norteamérica, el cinco con nueve por ciento pide pausar o ralentizar el avance, frente al cuatro por ciento que prefiere acelerarlo."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Por el contrario, en Asia Oriental solo un dos con tres por ciento apoya frenar el desarrollo, mientras que un ocho por ciento pide acelerarlo. Moderar la frontera sigue siendo una tesis recurrente del director ejecutivo de Anthropic, Dario Amodei."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En el terreno económico, los participantes valoran de forma positiva el impacto de la herramienta en sus vidas particulares, pero más del ochenta por ciento describe como negativos los efectos en su entorno."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Por profesiones, en puestos manuales y de servicios la percepción de beneficio neto supera en un setenta y nueve por ciento a la de perjuicio, mientras que entre ingenieros de software e informáticos esa ventaja se reduce a solo un cinco por ciento."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Vinculado a este debate, dos antiguos empleados del área de seguridad de OpenAI y Anthropic han decidido dar el salto a la esfera legislativa, según informa también TechCrunch."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Se trata de Gavin Weinberg, procedente de Anthropic, y Jasmine Wang, despedida de OpenAI en circunstancias que califica de sospechosas. Ambos se han incorporado a la organización Encode para asesorar técnicamente a los legisladores."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Ambos sostienen que las empresas están inmersas en una carrera comercial y no pueden autorregularse. Weinberg reveló que cuando entró en Anthropic en febrero, Claude lideraba el uno por ciento de su investigación interna, y en agosto la cifra alcanzó el veintiséis por ciento."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Encode, que ya copatrocinó la ley SB cincuenta y tres en California y apoyó la ley RAISE en Nueva York, promueve ahora el proyecto SB veintisiete en California, denominado Ley para Mantener el Control Humano de la Inteligencia Artificial."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Esa propuesta permitiría limitar la capacidad de cómputo utilizada en modelos frontera y automejora recursiva, e impondría un periodo de espera obligatorio tras modificar los parámetros internos del modelo antes de usarlo para nuevo desarrollo."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En aplicaciones prácticas de inclusión, la organización sin ánimo de lucro Two Blind Brothers se ha asociado con OpenAI, según publica Vision Monday."
-    },
-    {
-     "speaker": "Álex",
-     "text": "La campaña arrancó en septiembre en redes sociales y televisión nacional estadounidense durante la final del Abierto de Tenis y partidos de fútbol americano. Sus fundadores, diagnosticados de la enfermedad de Stargardt, muestran cómo ChatGPT describe su entorno."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Los hermanos Manning emplean la herramienta para leer menús, formularios y hojas de cálculo, además de orientarse en aeropuertos, mientras impulsan su programa de mentoría Thrive Blind y mantienen su línea de gafas con L'Amy America."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Pasando al análisis de adopción corporativa, un informe de la consultora Gartner señala que el treinta y cinco por ciento de las organizaciones continúan atrapadas en la fase de proyectos piloto de inteligencia artificial."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Es una estimación directa de la firma analista que constata las barreras para trasladar las pruebas preliminares a operaciones consolidadas en el tejido empresarial."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Por su parte, un análisis prospectivo de Forrester hacia dos mil veintisiete advierte a los proveedores de servicios entre empresas de los riesgos de la compra automatizada."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Forrester proyecta que los agentes inteligentes influirán en el setenta y cinco por ciento de las compras corporativas, lo que podría dejar fuera a muchos proveedores antes incluso de detectar la oportunidad comercial."
-    },
-    {
-     "speaker": "Álex",
-     "text": "La consultora aconseja trabajar la optimización para motores de respuesta y diseñar una arquitectura de evidencias sólidas para sostener las promesas comerciales sobre rendimiento y resultados cuando sean examinadas por compradores independientes."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Terminamos con el mercado de productos de autocuidado de la salud. Un análisis de la consultora Nicholas Hall sobre su base de datos DB6 muestra una ligera mejora en el tercer trimestre móvil de dos mil veintiséis."
-    },
-    {
-     "speaker": "Álex",
-     "text": "El comercio minorista tradicional creció un uno con nueve por ciento en valor, frente al uno con seis del trimestre anterior. Europa fue la región más dinámica con un dos con siete por ciento, impulsada por avances moderados en España y Reino Unido."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En cambio, América cayó un cero con cuatro por ciento, con un descenso del dos con tres en Estados Unidos, compensado en parte por Brasil con un cinco con dos. El comercio electrónico global avanzó un once con uno por ciento."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Así concluye nuestro repaso informativo de hoy; gracias por escucharnos y que tengan un excelente domingo."
     }
    ]
   }
