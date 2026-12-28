@@ -1,11 +1,11 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T14:25:07.377601+00:00",
+ "generated_at": "2026-12-28T14:53:37.926449+00:00",
  "stats": {
-  "fetched": 1794,
-  "fresh": 587,
-  "stories": 555,
-  "selected": 88
+  "fetched": 1787,
+  "fresh": 591,
+  "stories": 559,
+  "selected": 90
  },
  "brief": null,
  "ai_model": null,
@@ -18,18 +18,18 @@
     "6945938c96",
     "3b11e25ad9",
     "e8317033df",
+    "905ee5ea74",
+    "cfff818017",
     "61137f4d69",
     "56c7bf17bb",
     "5c65d5cb06",
     "0799bc992d",
-    "d441026b9e",
     "dc9024693f",
     "31109cd7a1",
-    "1b62ba4fed",
-    "537ff503a2",
-    "ed66037636",
-    "a4079a9619",
-    "7d268b3afc"
+    "21c78e22f1",
+    "4cae1ead4b",
+    "7d268b3afc",
+    "44e04908c7"
    ]
   },
   {
@@ -80,16 +80,16 @@
    "items": [
     "3b11e25ad9",
     "61137f4d69",
-    "9d77408424",
     "8b704b8efc",
+    "9d77408424",
+    "9543843609",
     "db8802e8ae",
     "5e87a9ad1c",
     "a3c2877f2e",
     "fb1cccd376",
     "e335215673",
     "461a824c1e",
-    "a446604cd3",
-    "6247578e42"
+    "a446604cd3"
    ]
   },
   {
@@ -114,13 +114,13 @@
    "name": "España",
    "short": "España",
    "items": [
+    "cfff818017",
     "5735ecced7",
     "d441026b9e",
     "e8317033df",
     "9de7f6331c",
     "50f5c228ec",
     "dc9024693f",
-    "cfff818017",
     "a6ca345371",
     "a7b1b290a1",
     "2f24ba1d8d"
@@ -140,7 +140,7 @@
     "c54f8f16d2",
     "c085c366ec",
     "8245fcc0a4",
-    "926a59e9af"
+    "03bd251aee"
    ]
   },
   {
@@ -168,8 +168,8 @@
     "30f444f85f",
     "98282be28e",
     "f395642d6a",
-    "ce2e7cf4e2",
     "3a8fafa788",
+    "ce2e7cf4e2",
     "1b3dede0de",
     "a4079a9619",
     "556b6777b8",
@@ -183,9 +183,9 @@
    "short": "MedTech",
    "items": [
     "0799bc992d",
+    "21c78e22f1",
     "39133aab2c",
     "a4079a9619",
-    "556b6777b8",
     "1cc598faae",
     "eb6dfc1634"
    ]
@@ -195,16 +195,16 @@
    "name": "Salud y healthcare",
    "short": "Salud",
    "items": [
+    "905ee5ea74",
     "31109cd7a1",
     "5c65d5cb06",
     "941b5ed827",
     "b22a49b4c1",
-    "98282be28e",
-    "0b1677f8bc",
     "df26bb44ab",
     "dfc5adca19",
     "5e9add7a08",
-    "2ee90135b2"
+    "2ee90135b2",
+    "2a31f54c69"
    ]
   }
  ],
@@ -228,7 +228,7 @@
     "tech",
     "ia"
    ],
-   "score": 14.035,
+   "score": 13.877,
    "also": [
     {
      "source_id": "ft",
@@ -257,7 +257,7 @@
     "marketing",
     "negocios"
    ],
-   "score": 13.601,
+   "score": 13.431,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -279,7 +279,7 @@
    "topics": [
     "espana"
    ],
-   "score": 11.351,
+   "score": 11.206,
    "also": [
     {
      "source_id": "elpais",
@@ -288,6 +288,36 @@
      "title": "Feijóo pide “respeto al derecho internacional”, mientras Abascal apoya la intervención de Trump en Cuba"
     }
    ]
+  },
+  "905ee5ea74": {
+   "title": "La Estrategia en Cáncer española encara 2027 con el reto de adaptar sus centros a los estándares europeos",
+   "url": "https://www.redaccionmedica.com/autonomias/catalunya/20261228/la-estrategia-en-cancer-espanola-encara-con-el-reto-de-adaptar-sus-centros-los-estandares-europeos/369301_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2026-12-28T14:25:48+00:00",
+   "summary": "El planteamiento oncológico del Sistema Nacional de Salud se renovará a partir del año que viene El coordinador científico, Josep Maria Borràs, analiza los próximos pasos que se deben abordar Y además : Medicina de precisión y cirugía robótica, la llave de bóveda que aspira a plantar cara al cáncer de pulmón",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/74779.jpg?p=w:1706/h:960&h=N41KHreL",
+   "topics": [
+    "salud"
+   ],
+   "score": 10.86,
+   "also": []
+  },
+  "cfff818017": {
+   "title": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
+   "url": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-28T14:23:56+00:00",
+   "summary": "Los primeros partidos minoritarios reclaman al PP \"reconsiderar\" el recorte de subvenciones a los grupos del Congreso Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984589815032.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 10.654,
+   "also": []
   },
   "61137f4d69": {
    "title": "La IA de Anthropic fuerza a las compañías tradicionales de software a la concentración y la búsqueda de adquisiciones",
@@ -303,7 +333,7 @@
     "negocios",
     "tech"
    ],
-   "score": 10.195,
+   "score": 10.098,
    "also": []
   },
   "56c7bf17bb": {
@@ -318,7 +348,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 9.935,
+   "score": 9.82,
    "also": []
   },
   "5735ecced7": {
@@ -333,7 +363,7 @@
    "topics": [
     "espana"
    ],
-   "score": 9.913,
+   "score": 9.785,
    "also": []
   },
   "5c65d5cb06": {
@@ -350,7 +380,7 @@
     "salud",
     "marketing"
    ],
-   "score": 8.915,
+   "score": 8.807,
    "also": []
   },
   "0799bc992d": {
@@ -365,7 +395,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 8.228,
+   "score": 8.143,
    "also": []
   },
   "d441026b9e": {
@@ -380,7 +410,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.099,
+   "score": 8.039,
    "also": []
   },
   "b8734d1d9a": {
@@ -396,7 +426,7 @@
     "marketing",
     "ia"
    ],
-   "score": 7.89,
+   "score": 7.795,
    "also": []
   },
   "dc9024693f": {
@@ -411,7 +441,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.847,
+   "score": 7.763,
    "also": [
     {
      "source_id": "eleconomista",
@@ -434,7 +464,7 @@
     "ia",
     "marketing"
    ],
-   "score": 7.764,
+   "score": 7.67,
    "also": []
   },
   "31109cd7a1": {
@@ -449,7 +479,22 @@
    "topics": [
     "salud"
    ],
-   "score": 7.023,
+   "score": 6.957,
+   "also": []
+  },
+  "21c78e22f1": {
+   "title": "Device scan: Look inside a Medtronic pacemaker with an industrial X-ray CT scanner",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0FWQXNiVzZsOU1SSU5DYnZ3ZjVMSmZ0aE1jbXhvckRUMnAwaHgydkV2OFJVc2R3V2diUVQxT0Rlcmd5LTE4SlEzSGhQWnhjbUFPRzNkaGVmc0JXdFhmNW9MOXk0MTc5S0NMV3VyNnY2Q1k5T3lGYkpnZ3Q2ZWxFZWJDTTBCaHRrcmRUTmNpWTJhYlMtenl2eDJpZzZvMWQ2VXBQNw?oc=5",
+   "source": "Medical Design & Outsourcing",
+   "source_id": "medtech_search",
+   "published": "2026-12-28T13:04:05+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 6.853,
    "also": []
   },
   "9b78e6a7a5": {
@@ -464,7 +509,7 @@
    "topics": [
     "tech"
    ],
-   "score": 6.756,
+   "score": 6.705,
    "also": [
     {
      "source_id": "elmundo",
@@ -486,7 +531,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.712,
+   "score": 6.626,
    "also": []
   },
   "1b62ba4fed": {
@@ -502,7 +547,7 @@
     "ia",
     "salud"
    ],
-   "score": 6.691,
+   "score": 6.608,
    "also": []
   },
   "98282be28e": {
@@ -518,7 +563,7 @@
     "salud",
     "pharma"
    ],
-   "score": 6.52,
+   "score": 6.438,
    "also": []
   },
   "4cae1ead4b": {
@@ -534,7 +579,7 @@
     "ia",
     "marketing"
    ],
-   "score": 6.485,
+   "score": 6.407,
    "also": []
   },
   "50f5c228ec": {
@@ -549,7 +594,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.362,
+   "score": 6.284,
    "also": []
   },
   "10d9e1570f": {
@@ -564,7 +609,22 @@
    "topics": [
     "economia"
    ],
-   "score": 6.338,
+   "score": 6.277,
+   "also": []
+  },
+  "8b704b8efc": {
+   "title": "El Supremo ordena a Telefónica y Yoigo remitir facturas en papel a los clientes si no hay consentimiento expreso",
+   "url": "https://www.elmundo.es/economia/empresas/2026/12/28/6b326d6fe85ece703f8b4581.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-28T14:09:16+00:00",
+   "summary": "Considera abusivo establecer por defecto la facturación electrónica Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984669121883.jpg",
+   "topics": [
+    "negocios"
+   ],
+   "score": 6.271,
    "also": []
   },
   "5e5ae01144": {
@@ -581,7 +641,7 @@
     "tech",
     "marketing"
    ],
-   "score": 6.294,
+   "score": 6.231,
    "also": []
   },
   "537ff503a2": {
@@ -596,7 +656,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.163,
+   "score": 6.094,
    "also": []
   },
   "941b5ed827": {
@@ -611,7 +671,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.108,
+   "score": 6.04,
    "also": []
   },
   "b22a49b4c1": {
@@ -626,22 +686,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.075,
-   "also": []
-  },
-  "cfff818017": {
-   "title": "Feijóo sólo amarra por ahora el voto de UPN mientras Coalición Canaria supedita su posición a que atienda sus condiciones",
-   "url": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-28T14:22:01+00:00",
-   "summary": "Los primeros partidos minoritarios reclaman al PP \"reconsiderar\" el recorte de subvenciones a los grupos del Congreso Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984589815032.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 5.991,
+   "score": 6.008,
    "also": []
   },
   "61ba026d4b": {
@@ -656,7 +701,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.754,
+   "score": 5.696,
    "also": []
   },
   "65f3cbeff7": {
@@ -672,7 +717,7 @@
     "ia",
     "marketing"
    ],
-   "score": 5.738,
+   "score": 5.676,
    "also": []
   },
   "ceb80ababb": {
@@ -687,7 +732,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.697,
+   "score": 5.626,
    "also": []
   },
   "9d77408424": {
@@ -703,22 +748,7 @@
     "ia",
     "negocios"
    ],
-   "score": 5.654,
-   "also": []
-  },
-  "ed66037636": {
-   "title": "UAB School of Optometry’s JoAnndria Brown, OD, Completes VSP Vision Future Leaders Academy",
-   "url": "http://www.visionmonday.com/business/article/uab-school-of-optometrys-joanndria-brown-od-completes-vsp-vision-future-leaders-academy/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-28T05:15:00+00:00",
-   "summary": "BIRMINGHAM, Ala.—The University of Alabama at Birmingham School of Optometry has shared that JoAnndria Brown, OD, assistant professor, recently completed the VSP Vision Future Leaders Academy , a competitive national program that prepares emerging optometrists for leadership roles. Dr. Brown was selected for the academy after completing her cornea and contact lens residency and joining the UAB School of Optometry…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 5.603,
+   "score": 5.599,
    "also": []
   },
   "1b82df4c7a": {
@@ -734,7 +764,22 @@
     "ia",
     "tech"
    ],
-   "score": 5.363,
+   "score": 5.294,
+   "also": []
+  },
+  "9543843609": {
+   "title": "La Audiencia Nacional avala investigar a Zarrías por poner su empresa al servicio de la trama de Leire Díez",
+   "url": "https://elpais.com/espana/2026-12-28/la-audiencia-nacional-avala-investigar-a-zarrias-por-poner-su-empresa-al-servicio-de-la-trama-de-leire-diez.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-28T14:44:23+00:00",
+   "summary": "Los magistrados rechazan el recurso del exdirigente del PSOE andaluz, al que le consideran “al tanto” de las maniobras de la red contra jueces, fiscales y la UCO",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/KX3MS7TWGBINDPU3ANDBWFLXPU.jpg?auth=f922109d571e649666b863559734c6a6af576d6838f46de0eb33e988eaac637b",
+   "topics": [
+    "negocios"
+   ],
+   "score": 5.277,
    "also": []
   },
   "30f444f85f": {
@@ -750,7 +795,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.232,
+   "score": 5.171,
    "also": []
   },
   "a4079a9619": {
@@ -766,7 +811,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 5.158,
+   "score": 5.091,
    "also": []
   },
   "7d268b3afc": {
@@ -781,7 +826,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.093,
+   "score": 5.066,
    "also": [
     {
      "source_id": "medtech_search",
@@ -791,20 +836,39 @@
     }
    ]
   },
-  "96b8ff3b00": {
-   "title": "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-28T10:23:13+00:00",
-   "summary": "",
+  "44e04908c7": {
+   "title": "Evacuado un tren de alta velocidad que cubría la ruta Barcelona-Madrid tras chocar con jabalíes",
+   "url": "https://www.elconfidencial.com/espana/2026-12-28/tren-ouigo-choca-jabalies-1tna-1tps_4494618/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-28T06:19:00+00:00",
+   "summary": "El convoy de Ouigo impactó contra dos animales en Subirats sin causar heridos; la circulación continúa por un recorrido alternativo",
    "ai_summary": null,
-   "image": null,
+   "image": "https://images.ecestaticos.com/MCv-WfqB6GP3ra1zUEC8v73JUWk=/0x0:1000x750/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc02%2F5eb%2F212%2Fc025eb2128ae036d9fd1c83efd95338e.jpg",
+   "topics": [],
+   "score": 4.863,
+   "also": [
+    {
+     "source_id": "elmundo",
+     "source": "El Mundo",
+     "url": "https://www.elmundo.es/economia/2026/12/28/6b31a659e9cf4a590e8b457b.html",
+     "title": "Un tren de alta velocidad choca contra unos jabalíes en Subirats y obliga a los pasajeros a transbordar"
+    }
+   ]
+  },
+  "a7b1b290a1": {
+   "title": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
+   "url": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-28T12:09:22+00:00",
+   "summary": "Los líderes del Senado y de la Cámara anuncian medidas contra el “aventurerismo militar” del presidente cuando el 3 de enero haya una mayoría demócrata en el Congreso",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/N7SJEKM5PRBARJPCEFFKZMIMPQ.JPG?auth=c153f3fa070464a1517dd4ff45fd14a15f8a99c217a0cd7670244cf56a7fbee8",
    "topics": [
-    "ia",
-    "tech"
+    "espana"
    ],
-   "score": 4.858,
+   "score": 4.833,
    "also": []
   },
   "10ca6ed1fb": {
@@ -820,7 +884,23 @@
     "ia",
     "salud"
    ],
-   "score": 4.852,
+   "score": 4.829,
+   "also": []
+  },
+  "96b8ff3b00": {
+   "title": "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-28T10:23:13+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 4.802,
    "also": []
   },
   "556b6777b8": {
@@ -836,7 +916,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 4.842,
+   "score": 4.783,
    "also": []
   },
   "5223a52811": {
@@ -852,22 +932,22 @@
     "ia",
     "tech"
    ],
-   "score": 4.834,
+   "score": 4.778,
    "also": []
   },
-  "0b1677f8bc": {
-   "title": "Los hospitales privados abren el acceso a las terapias que Sanidad no financia",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1pmSXROQ0pCSjRhc3BpQU5PYUZKZFpGX3R1LVNEc2sxZDREd0FvMFpjeEtYUFFJbHN3UnRoQ09lNTVuNkJYR21telNOOTAzdHVPWEltVEk1dXdSVm10TmpFXzNVZWZmUDA4dU41RzhTaTFTbkhMWDhRYUYtdjRpNEN3dy1oc2dRdHEzS1RuNFR5SjlQaTA4QVcyeThOZTdZSFNBd0ExRDhVTkZMLXM5R3l1VFFKdnR0RU1SY2hCUjJYSHV6Y2JVVV91YXZQYVhUbTdPaXZyNkxwX0VIOWQwZXpJRkFKd9IB0AFBVV95cUxPNWIwMDZ1WkNtZ091MkI5bXItZ01QcjVXd0prYkNuY2pzcmVNLXh3NzliZ3Y4cTFWRFVNNFhFTnhBdHMwWTdkVG1NYmFNRWdqYk1BWmpnNG8wYVdLR1JRcHpBZVllenpLQzdVczdaUzgzMTF5eFV5WlY4MHZLenJkTGdrLThEVjVHZ2thV05Hc3BpRHhDVVhpNW5hOV9CRFVmdFo0Q1Y5TXVTVktRNkJmZkQ2Y2ZwUl92amxWUnNta3FpeVFjYXFIa1BGTmVCNFFQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-28T05:00:31+00:00",
-   "summary": "",
+  "ed66037636": {
+   "title": "UAB School of Optometry’s JoAnndria Brown, OD, Completes VSP Vision Future Leaders Academy",
+   "url": "http://www.visionmonday.com/business/article/uab-school-of-optometrys-joanndria-brown-od-completes-vsp-vision-future-leaders-academy/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-28T05:15:00+00:00",
+   "summary": "BIRMINGHAM, Ala.—The University of Alabama at Birmingham School of Optometry has shared that JoAnndria Brown, OD, assistant professor, recently completed the VSP Vision Future Leaders Academy , a competitive national program that prepares emerging optometrists for leadership roles.",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "salud"
+    "optica"
    ],
-   "score": 4.779,
+   "score": 4.756,
    "also": []
   },
   "13f730fc49": {
@@ -882,7 +962,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.729,
+   "score": 4.684,
    "also": []
   },
   "8dd6e39251": {
@@ -897,7 +977,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.682,
+   "score": 4.638,
    "also": []
   },
   "2a31f54c69": {
@@ -914,7 +994,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.677,
+   "score": 4.632,
    "also": []
   },
   "4335fcf46b": {
@@ -929,7 +1009,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.672,
+   "score": 4.616,
    "also": []
   },
   "535832d711": {
@@ -944,7 +1024,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.619,
+   "score": 4.562,
    "also": []
   },
   "5e87a9ad1c": {
@@ -960,22 +1040,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.524,
-   "also": []
-  },
-  "e33aa2a337": {
-   "title": "Beneficia DIF-Reynosa a 250 personas con cirugías oftalmológicas durante 2026",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcDRMZERiN3ZGVng5NE9fZG9hY19FR1YtY2dPNVB6Wkh3cGhfMkt6cUhmNzNPSEUyMTB6aHlEX2tzdmNBRUdDWDVHeHpRd3ExVVk0SVpLbmdLZ2VPU2J6bUI3TjQwbXBvQ3Foc0VQZFdNRnRQZjBqRl9hTzBiczBid0tESENSaDdUTmRNQjYwZm5ZQ2puSVh3NXdZaEt6Wlc1cnVBZG83bzNzUnpuUWNITmw0SERCWl9HZU5jNlp2V1BPaGJqRWFTTlg4Q05WMDVZTW9YLTlB?oc=5",
-   "source": "La Prensa de Reynosa",
-   "source_id": "optica_es",
-   "published": "2026-12-28T10:20:14+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.493,
+   "score": 4.474,
    "also": []
   },
   "39133aab2c": {
@@ -990,22 +1055,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.485,
-   "also": []
-  },
-  "f395642d6a": {
-   "title": "Five things for pharma marketers to know for Monday, December 28, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUw2MUQ2ZzZQMUo3R25FTWZrVTh5eFNuSU9iSkU1VlBGNXR1UXhjYzM1QTNqOVFaLWpzZ3o1U09JaEtPaE5La3ZNV0dwRm4wRUQ3U1RHcmJNQms0cmxkZ002RF95YjJ0YlFxbWk3VUFrTVdFcDIyTzI0LWVVRmRXSlNfWmFISUd0c2RSN3RfMUxYb2ZoMVRjNGk2SDlua0RUUTVr?oc=5",
-   "source": "MM+M",
-   "source_id": "mmm",
-   "published": "2026-12-28T10:02:15+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 4.46,
+   "score": 4.462,
    "also": []
   },
   "e5d02fc2c2": {
@@ -1025,6 +1075,36 @@
    "score": 4.45,
    "also": []
   },
+  "e33aa2a337": {
+   "title": "Beneficia DIF-Reynosa a 250 personas con cirugías oftalmológicas durante 2026",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcDRMZERiN3ZGVng5NE9fZG9hY19FR1YtY2dPNVB6Wkh3cGhfMkt6cUhmNzNPSEUyMTB6aHlEX2tzdmNBRUdDWDVHeHpRd3ExVVk0SVpLbmdLZ2VPU2J6bUI3TjQwbXBvQ3Foc0VQZFdNRnRQZjBqRl9hTzBiczBid0tESENSaDdUTmRNQjYwZm5ZQ2puSVh3NXdZaEt6Wlc1cnVBZG83bzNzUnpuUWNITmw0SERCWl9HZU5jNlp2V1BPaGJqRWFTTlg4Q05WMDVZTW9YLTlB?oc=5",
+   "source": "La Prensa de Reynosa",
+   "source_id": "optica_es",
+   "published": "2026-12-28T10:20:14+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.441,
+   "also": []
+  },
+  "f395642d6a": {
+   "title": "Five things for pharma marketers to know for Monday, December 28, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUw2MUQ2ZzZQMUo3R25FTWZrVTh5eFNuSU9iSkU1VlBGNXR1UXhjYzM1QTNqOVFaLWpzZ3o1U09JaEtPaE5La3ZNV0dwRm4wRUQ3U1RHcmJNQms0cmxkZ002RF95YjJ0YlFxbWk3VUFrTVdFcDIyTzI0LWVVRmRXSlNfWmFISUd0c2RSN3RfMUxYb2ZoMVRjNGk2SDlua0RUUTVr?oc=5",
+   "source": "MM+M",
+   "source_id": "mmm",
+   "published": "2026-12-28T10:02:15+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 4.409,
+   "also": []
+  },
   "1e4682783e": {
    "title": "The top 15 ophthalmology shorts of 2026",
    "url": "https://www.ophthalmologytimes.com/view/top-15-ophthalmology-shorts-of-2026",
@@ -1037,7 +1117,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.448,
+   "score": 4.391,
    "also": []
   },
   "a6ca345371": {
@@ -1052,7 +1132,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.423,
+   "score": 4.37,
    "also": []
   },
   "1b3dede0de": {
@@ -1069,22 +1149,7 @@
     "negocios",
     "salud"
    ],
-   "score": 4.38,
-   "also": []
-  },
-  "8b704b8efc": {
-   "title": "El Supremo ordena a Telefónica y Yoigo remitir facturas en papel a los clientes si no hay consentimiento expreso",
-   "url": "https://www.elmundo.es/economia/empresas/2026/12/28/6b326d6fe85ece703f8b4581.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-28T14:09:16+00:00",
-   "summary": "Considera abusivo establecer por defecto la facturación electrónica Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984669121883.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 4.368,
+   "score": 4.332,
    "also": []
   },
   "5e66b6f326": {
@@ -1100,23 +1165,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.3,
-   "also": []
-  },
-  "a3c2877f2e": {
-   "title": "La carrera de las gigafactorías de IA europea atrae inversiones de casi 80 empresas",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTHdfZWRCQnlleXprdUxpSkd0bGhhS0lLeE1JdFlVZ2ZpbXFXWDAxUy1PcG9VOWVrTzczRVItQ21hODltNkRFaXhLRnZjLU0yZXRNeFM2SV9LSUJYTnRwd0prZUdXbzF5UllUcFI0V3dFWno3c19ZWVFwN3h4bzAxZ3ZGTEhFRkl0TENNQVhBbFdabzhEcGgzaHpWWDZTS0t5NVlVcm1wNjBwYld5RWpUR1R5WlM3Wm9aMkxBdzcxbU9WcXE5V3NJVFBaN2VkYjVEZXlSYkZ5ZTZSdUt5SHAzd0YxU1lUUQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-28T05:15:02+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "negocios"
-   ],
-   "score": 4.262,
+   "score": 4.259,
    "also": []
   },
   "987f4b62f6": {
@@ -1136,19 +1185,20 @@
    "score": 4.226,
    "also": []
   },
-  "fb1cccd376": {
-   "title": "Iberdrola reclama 330 millones a la mayor eléctrica de EE UU por financiación política opaca contra sus proyectos",
-   "url": "https://cincodias.elpais.com/companias/2026-12-28/iberdrola-reclama-330-millones-a-la-mayor-electrica-de-ee-uu-por-financiacion-politica-opaca-contra-sus-proyectos.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-28T04:15:00+00:00",
-   "summary": "Un juez federal pide más información a Avangrid para seguir instruyendo una causa que se activó en 2024. La eléctrica acusa a su competidor de financiar organizaciones y movimientos políticos contrarios a la línea eléctrica que construyó desde Canadá",
+  "a3c2877f2e": {
+   "title": "La carrera de las gigafactorías de IA europea atrae inversiones de casi 80 empresas",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTHdfZWRCQnlleXprdUxpSkd0bGhhS0lLeE1JdFlVZ2ZpbXFXWDAxUy1PcG9VOWVrTzczRVItQ21hODltNkRFaXhLRnZjLU0yZXRNeFM2SV9LSUJYTnRwd0prZUdXbzF5UllUcFI0V3dFWno3c19ZWVFwN3h4bzAxZ3ZGTEhFRkl0TENNQVhBbFdabzhEcGgzaHpWWDZTS0t5NVlVcm1wNjBwYld5RWpUR1R5WlM3Wm9aMkxBdzcxbU9WcXE5V3NJVFBaN2VkYjVEZXlSYkZ5ZTZSdUt5SHAzd0YxU1lUUQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-28T05:15:02+00:00",
+   "summary": "",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/EHT56NFY2VF4FETZYI6VMPNHEQ.jpg?auth=030ef161bd7e12344e2b5f38529b73f516e2c9697d6cb0cc910575b61e59c14b",
+   "image": null,
    "topics": [
+    "ia",
     "negocios"
    ],
-   "score": 4.156,
+   "score": 4.221,
    "also": []
   },
   "df26bb44ab": {
@@ -1165,52 +1215,22 @@
     "pharma",
     "medtech"
    ],
-   "score": 4.152,
+   "score": 4.128,
    "also": []
   },
-  "a7b1b290a1": {
-   "title": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
-   "url": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+  "fb1cccd376": {
+   "title": "Iberdrola reclama 330 millones a la mayor eléctrica de EE UU por financiación política opaca contra sus proyectos",
+   "url": "https://cincodias.elpais.com/companias/2026-12-28/iberdrola-reclama-330-millones-a-la-mayor-electrica-de-ee-uu-por-financiacion-politica-opaca-contra-sus-proyectos.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-28T12:09:22+00:00",
-   "summary": "Senadores y representantes califican la decisión del presidente de EE UU de “inconstitucional”, mientras algunos congresistas republicanos apoyan el ataque en La Habana",
+   "published": "2026-12-28T04:15:00+00:00",
+   "summary": "Un juez federal pide más información a Avangrid para seguir instruyendo una causa que se activó en 2024. La eléctrica acusa a su competidor de financiar organizaciones y movimientos políticos contrarios a la línea eléctrica que construyó desde Canadá",
    "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/N7SJEKM5PRBARJPCEFFKZMIMPQ.JPG?auth=c153f3fa070464a1517dd4ff45fd14a15f8a99c217a0cd7670244cf56a7fbee8",
+   "image": "https://imagenes.elpais.com/resizer/v2/EHT56NFY2VF4FETZYI6VMPNHEQ.jpg?auth=030ef161bd7e12344e2b5f38529b73f516e2c9697d6cb0cc910575b61e59c14b",
    "topics": [
-    "espana"
+    "negocios"
    ],
-   "score": 4.14,
-   "also": []
-  },
-  "07d4cd1601": {
-   "title": "Modern Retina 2026 year in review: 15 developments that defined retina",
-   "url": "https://www.ophthalmologytimes.com/view/modern-retina-2026-year-in-review-15-developments-that-defined-retina",
-   "source": "Ophthalmology Times",
-   "source_id": "ophthalmologytimes",
-   "published": "2026-12-28T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.111,
-   "also": []
-  },
-  "ce2e7cf4e2": {
-   "title": "JP Morgan 2027 Preview: What Path Will Pfizer Take?",
-   "url": "https://www.pharmexec.com/view/jp-morgan-2027-preview-what-path-will-pfizer-take",
-   "source": "Pharmaceutical Executive",
-   "source_id": "pharmexec",
-   "published": "2026-12-28T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma"
-   ],
-   "score": 4.111,
+   "score": 4.117,
    "also": []
   },
   "3a8fafa788": {
@@ -1227,7 +1247,37 @@
     "ia",
     "salud"
    ],
-   "score": 4.11,
+   "score": 4.09,
+   "also": []
+  },
+  "07d4cd1601": {
+   "title": "Modern Retina 2026 year in review: 15 developments that defined retina",
+   "url": "https://www.ophthalmologytimes.com/view/modern-retina-2026-year-in-review-15-developments-that-defined-retina",
+   "source": "Ophthalmology Times",
+   "source_id": "ophthalmologytimes",
+   "published": "2026-12-28T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.062,
+   "also": []
+  },
+  "ce2e7cf4e2": {
+   "title": "JP Morgan 2027 Preview: What Path Will Pfizer Take?",
+   "url": "https://www.pharmexec.com/view/jp-morgan-2027-preview-what-path-will-pfizer-take",
+   "source": "Pharmaceutical Executive",
+   "source_id": "pharmexec",
+   "published": "2026-12-28T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 4.062,
    "also": []
   },
   "2f24ba1d8d": {
@@ -1242,7 +1292,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.104,
+   "score": 4.054,
    "also": []
   },
   "2ee90135b2": {
@@ -1258,7 +1308,7 @@
     "salud",
     "pharma"
    ],
-   "score": 4.029,
+   "score": 3.983,
    "also": []
   },
   "2703a657fd": {
@@ -1273,22 +1323,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.011,
-   "also": []
-  },
-  "db8802e8ae": {
-   "title": "Atención humana y menos de 3 minutos de espera: lo que cambia desde hoy al llamar a una empresa",
-   "url": "https://www.elmundo.es/economia/2026/12/28/6b322853fc6c831f688b458b.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-28T09:27:37+00:00",
-   "summary": "Hoy culmina el plazo de 12 meses que tenían las empresas de servicios básicos para adaptarse a la nueva normativa de atención al cliente Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984497591911.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 3.87,
+   "score": 3.971,
    "also": []
   },
   "973846f136": {
@@ -1307,6 +1342,21 @@
    "score": 3.852,
    "also": []
   },
+  "db8802e8ae": {
+   "title": "Atención humana y menos de 3 minutos de espera: lo que cambia desde hoy al llamar a una empresa",
+   "url": "https://www.elmundo.es/economia/2026/12/28/6b322853fc6c831f688b458b.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-28T09:27:37+00:00",
+   "summary": "Hoy culmina el plazo de 12 meses que tenían las empresas de servicios básicos para adaptarse a la nueva normativa de atención al cliente Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984497591911.jpg",
+   "topics": [
+    "negocios"
+   ],
+   "score": 3.827,
+   "also": []
+  },
   "461a824c1e": {
    "title": "Health Minister Nadda chairs MedTech CEO roundtable, unveils roadmap for responsible AI adoption in healthcare",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMV9panFpZUpoTFJRc2d4bi1ZRDl0V0hUaXU2a0xBWmFORWRYYjVFQVljV0prYy1WMkFZc05BY0VlczVTQnByYW9weUhQeGdYYk5sSXZMaHJuY3lOdm9ncmQ3TW1waG1NbEVvQUQyS20xR1dadnJzOEJ5OWVmYXV4ZS02MzROQ0dKbVJJSUhvVlh5Z09JX2VFQnZVdEVIV3Vic2ZudHNzUl9wS2lIQ2tmMUNULTZyY2ZMaFFhMTdsbHowU3VUbkUzbWhwQnR5WUVI?oc=5",
@@ -1322,7 +1372,7 @@
     "negocios",
     "salud"
    ],
-   "score": 3.773,
+   "score": 3.765,
    "also": []
   },
   "dfc5adca19": {
@@ -1337,7 +1387,7 @@
    "topics": [
     "salud"
    ],
-   "score": 3.77,
+   "score": 3.75,
    "also": []
   },
   "c54f8f16d2": {
@@ -1352,7 +1402,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.681,
+   "score": 3.65,
    "also": []
   },
   "512a2a9f52": {
@@ -1367,7 +1417,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.577,
+   "score": 3.549,
    "also": []
   },
   "a446604cd3": {
@@ -1383,7 +1433,7 @@
     "tech",
     "negocios"
    ],
-   "score": 3.548,
+   "score": 3.513,
    "also": []
   },
   "c085c366ec": {
@@ -1398,7 +1448,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.515,
+   "score": 3.488,
    "also": []
   },
   "8245fcc0a4": {
@@ -1413,23 +1463,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.421,
-   "also": []
-  },
-  "6247578e42": {
-   "title": "Miguel Zorraquino (Zorraquino): “Debemos vigilar de cerca el riesgo de dejarnos seducir por resultados rápidos”",
-   "url": "https://ipmark.com/miguel-zorraquino-zorraquino-debemos-vigilar-de-cerca-el-riesgo-de-dejarnos-seducir-por-resultados-rapidos/",
-   "source": "IPMARK",
-   "source_id": "ipmark",
-   "published": "2026-12-28T09:21:33+00:00",
-   "summary": "Miguel Zorraquino, presidente de Zorraquino, analiza cómo la inteligencia artificial está redefiniendo los procesos creativos, el papel de los diseñadores y los modelos de negocio de las agencias. Una transformación que abre nuevas posibilidades, pero que también exige reforzar el criterio estratégico para evitar soluciones previsibles y preservar la diferenciación de las marcas. La entrada Miguel Zorraquino…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios",
-    "marketing"
-   ],
-   "score": 3.334,
+   "score": 3.397,
    "also": []
   },
   "5e9add7a08": {
@@ -1445,7 +1479,7 @@
     "salud",
     "medtech"
    ],
-   "score": 3.23,
+   "score": 3.222,
    "also": []
   },
   "4b1c3c9a39": {
@@ -1461,7 +1495,7 @@
     "optica",
     "economia"
    ],
-   "score": 3.153,
+   "score": 3.145,
    "also": []
   },
   "1cc598faae": {
@@ -1477,7 +1511,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 3.119,
+   "score": 3.083,
    "also": []
   },
   "9c96e181c4": {
@@ -1492,7 +1526,7 @@
    "topics": [
     "tech"
    ],
-   "score": 3.04,
+   "score": 3.017,
    "also": []
   },
   "e335215673": {
@@ -1524,7 +1558,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.888,
+   "score": 2.851,
    "also": []
   },
   "407782f3bb": {
@@ -1539,22 +1573,23 @@
    "topics": [
     "economia"
    ],
-   "score": 2.839,
+   "score": 2.804,
    "also": []
   },
-  "926a59e9af": {
-   "title": "2026 in review: Ophthalmology Times cover stories",
-   "url": "https://www.ophthalmologytimes.com/view/2026-in-review-ophthalmology-times-cover-stories",
+  "03bd251aee": {
+   "title": "Fourth-quarter 2026 FDA actions in eye care: a recap",
+   "url": "https://www.ophthalmologytimes.com/view/fourth-quarter-2026-fda-actions-in-eye-care-a-recap",
    "source": "Ophthalmology Times",
    "source_id": "ophthalmologytimes",
-   "published": "2026-12-27T11:00:00+00:00",
+   "published": "2026-12-26T11:00:00+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "optica"
+    "optica",
+    "pharma"
    ],
-   "score": 2.74,
+   "score": 2.732,
    "also": []
   },
   "c80486db19": {
@@ -1569,7 +1604,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.683,
+   "score": 2.652,
    "also": []
   },
   "af5d665b37": {
@@ -1585,7 +1620,7 @@
     "tech",
     "economia"
    ],
-   "score": 2.612,
+   "score": 2.6,
    "also": []
   },
   "38fc2fb591": {
@@ -1600,7 +1635,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.411,
+   "score": 2.388,
    "also": []
   },
   "5b8c99693a": {
@@ -1615,7 +1650,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.393,
+   "score": 2.37,
    "also": []
   },
   "eb6dfc1634": {
@@ -1630,7 +1665,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 2.275,
+   "score": 2.251,
    "also": []
   }
  },
@@ -1639,7 +1674,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 214,
+   "count": 213,
    "ok": true,
    "errors": []
   },
@@ -1647,7 +1682,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 78,
+   "count": 80,
    "ok": true,
    "errors": []
   },
@@ -1832,10 +1867,12 @@
   {
    "id": "pmlive",
    "name": "PMLiVE",
-   "via": "rss",
-   "count": 10,
+   "via": "google-news",
+   "count": 2,
    "ok": true,
-   "errors": []
+   "errors": [
+    "https://www.pmlive.com/rss: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   {
    "id": "pharmexec",
