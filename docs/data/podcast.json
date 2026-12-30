@@ -1,6 +1,370 @@
 {
  "episodes": [
   {
+   "date": "2026-12-30",
+   "file": "2026-12-30.mp3",
+   "title": "La Mañana del 30 de diciembre de 2026: Actualidad sanitaria, marketing e IA",
+   "duration": 471,
+   "bytes": 3765850,
+   "published": "2026-12-30T13:03:24.522014+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "1ff827114a",
+    "dd1ce4285f",
+    "443f8329e5",
+    "40871e5229",
+    "3dab886f7f",
+    "3501be42fa",
+    "7fb5aac7bb",
+    "444133af1f",
+    "7bb4006753",
+    "d76e741fd0",
+    "0b7c64ea22"
+   ],
+   "story_items": [
+    {
+     "id": "1ff827114a",
+     "relevance": 97,
+     "title": "2026 contact lens highlights: Top expert videos and stories",
+     "url": "https://www.optometrytimes.com/view/2026-contact-lens-highlights-top-expert-videos-and-stories",
+     "source": "Optometry Times",
+     "source_id": "optometrytimes",
+     "published": "2026-12-30T11:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 12.349,
+     "also": [
+      {
+       "source_id": "ophthalmologytimes",
+       "source": "Ophthalmology Times",
+       "url": "https://www.ophthalmologytimes.com/view/2026-dry-eye-highlights-top-10-expert-videos",
+       "title": "2026 dry eye highlights: Top 10 most-watched expert videos"
+      },
+      {
+       "source_id": "medtech_search",
+       "source": "MassDevice",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdGh5Y2dKY01uTXRuSDBSTjdkRWpZVnJPNmRrQzAxcTZLUUNnbk1FMHp3LTlVY1F2LUdYLU94X1IydmpGWjE3Mmp3cTJid0d2Z3F0bkxSSEFJejFIcnlvZVBSTWFuMEtRY3BtV2ZQd21GX2JHc1JkeHYwVUpHZw?oc=5",
+       "title": "The top Boston-area medtech stories from 2026"
+      }
+     ]
+    },
+    {
+     "id": "dd1ce4285f",
+     "relevance": 78,
+     "title": "Los medicamentos examinados por la AEMPS en los IPT de 2026",
+     "url": "https://elglobalfarma.com/politica/medicamentos-examinados-aemps-ipt-2026/",
+     "source": "El Global",
+     "source_id": "elglobal",
+     "published": "2026-12-30T12:39:03+00:00",
+     "summary": "La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) publica un total de 81 nuevos Informes de Posicionamiento Terapéutico (IPT) The post Los medicamentos examinados por la AEMPS en los IPT de 2026 appeared first on El Globalfarma .",
+     "image": null,
+     "topics": [
+      "pharma"
+     ],
+     "score": 9.932,
+     "also": []
+    },
+    {
+     "id": "443f8329e5",
+     "relevance": 36,
+     "title": "Job titles of the future: Neural implant trainer",
+     "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+     "source": "MIT Technology Review",
+     "source_id": "mittr",
+     "published": "2026-12-30T10:00:00+00:00",
+     "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 4.628,
+     "also": []
+    },
+    {
+     "id": "40871e5229",
+     "relevance": 84,
+     "title": "Las marcas ejercerán más control sobre el contenido de los influencers en 2027",
+     "url": "https://ipmark.com/marcas-ejerceran-mas-control-sobre-contenido-influencers/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-30T11:51:54+00:00",
+     "summary": "Una mayor inversión publicitaria en marketing de influencers, que se suma a un CPM en redes sociales más alto y un menor alcance orgánico llevará a los anunciantes a intervenir más en el desarrollo de las campañas. La entrada Las marcas ejercerán más control sobre el contenido de los influencers en 2027 se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias…",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 10.693,
+     "also": []
+    },
+    {
+     "id": "3dab886f7f",
+     "relevance": 67,
+     "title": "Kimberly-Clark confía a WPP la cuenta creativa global de Kotex",
+     "url": "https://ipmark.com/kimberly-clark-confia-a-wpp-la-cuenta-creativa-global-de-kotex/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-30T11:03:02+00:00",
+     "summary": "Ogilvy coordinará la gestión de la marca de higiene femenina, ampliando la relación comercial entre la multinacional de gran consumo y el grupo publicitario británico. La entrada Kimberly-Clark confía a WPP la cuenta creativa global de Kotex se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 8.561,
+     "also": []
+    },
+    {
+     "id": "3501be42fa",
+     "relevance": 56,
+     "title": "Keepers felicita la Navidad con Viral, una baraja de influencers",
+     "url": "https://ipmark.com/keepers-felicita-navidad-con-viral-baraja-de-influencers/",
+     "source": "IPMARK",
+     "source_id": "ipmark",
+     "published": "2026-12-30T08:37:39+00:00",
+     "summary": "Con el juego de mesa buscan reducir el consumo de pantallas durante los encuentros familiares. La entrada Keepers felicita la Navidad con Viral, una baraja de influencers se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 7.155,
+     "also": []
+    },
+    {
+     "id": "7fb5aac7bb",
+     "relevance": 54,
+     "title": "La crisis de los influencers: ricos de cara a la galería y arruinados de puertas para adentro",
+     "url": "https://www.marketingdirecto.com/digital-general/social-media-marketing/crisis-influencers-ricos-cara-galeria-arruinados-puertas-adentro",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2026-12-30T07:00:00+00:00",
+     "summary": "Los influencers que tienen a su vera entre 100.000 y 500.000 seguidores en las redes sociales son los más afectados por la crisis. La entrada La crisis de los influencers: ricos de cara a la galería y arruinados de puertas para adentro se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 6.882,
+     "also": []
+    },
+    {
+     "id": "444133af1f",
+     "relevance": 100,
+     "title": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+     "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+     "source": "El País",
+     "source_id": "elpais",
+     "published": "2026-12-30T11:45:46+00:00",
+     "summary": "Alexandr Wang aseguró ante un grupo de empresarios de Silicon Valley que la inteligencia artificial será mejor que las personas para crear negocios y generar dinero",
+     "image": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6",
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 12.796,
+     "also": [
+      {
+       "source_id": "elmundo",
+       "source": "El Mundo",
+       "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b34c1b3fc6c83b4148b459b.html",
+       "title": "El responsable de IA de Meta califica a los humanos como \"retrasados\""
+      }
+     ]
+    },
+    {
+     "id": "7bb4006753",
+     "relevance": 62,
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "published": "2026-12-29T16:05:00+00:00",
+     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 7.986,
+     "also": []
+    },
+    {
+     "id": "d76e741fd0",
+     "relevance": 48,
+     "title": "How AI Cloud Architects Redefine the CCOE",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zY0F3eFljWU1KS2VJXzI5Z2g5SmJrVEhBLUh0RTlOUkhhQnYtWmxlN1hZeTBBWEhVVGdOd3hZank1ZUwyWGs3TlFNM296aGdTVWZSNnVKZnBLQVpYY1BIc052cUJVN2MycXpBM29scWxBUURJY0c4T1FB?oc=5",
+     "source": "Gartner",
+     "source_id": "gartner",
+     "published": "2026-12-29T18:51:10+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 6.151,
+     "also": []
+    },
+    {
+     "id": "0b7c64ea22",
+     "relevance": 11,
+     "title": "Start Engineering The Factory That Builds Websites",
+     "url": "https://www.forrester.com/blogs/start-engineering-the-factory-that-builds-websites/",
+     "source": "Forrester",
+     "source_id": "forrester",
+     "published": "2026-12-23T16:09:14+00:00",
+     "summary": "AI is changing the economics of website migration. Conagra’s experience shows how dramatically cheaper rebuilding can free engineering capacity for work that creates greater business value.",
+     "image": null,
+     "topics": [
+      "tech",
+      "marketing"
+     ],
+     "score": 1.45,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Global, El País, Forrester, Gartner, IPMARK, MIT Technology Review, Marketing Directo, Optometry Times, TechCrunch. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es miércoles treinta de diciembre de dos mil veintiséis."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el sector de la óptica y la optometría. Según recopila Optometry Times en su balance anual de las noticias más leídas de dos mil veintiséis, el mercado de lentes de contacto ha experimentado un importante crecimiento impulsado por la innovación en diseños y dispositivos de manejo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Entre los contenidos más destacados figura la herramienta ScleralEase, concebida por el doctor Mile Brujic en Ohio para aplicar y retirar lentes esclerales. Brujic desarrolló el prototipo a partir del comentario de sus pacientes, se asoció con la firma Contamac para su fabricación y la lanzó en enero tras dos años de desarrollo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En lentes mensuales, la doctora Erin Rueff, de Johnson y Johnson, presentó la extensión de parámetros para Acuvue Vita para Astigmatismo con cilindros de hasta menos dos setenta y cinco. Rueff destaca que más de la mitad de los nuevos usuarios aún se decantan por lentes reutilizables mensuales."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, el doctor John Womack presentó en el congreso SECO dos mil veintiséis un estudio sobre la lente diaria de hidrogel de silicona INFUSE para Astigmatismo, de kalifilcon A, destacando la retención de humedad y la rápida orientación de la lente en situaciones reales de uso."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Optometry Times cita también trabajos como el de Regina Morales-Reyes, de la Universidad de Monterrey, sobre la prevalencia del uso de lentillas, el lanzamiento de Be Free Day y la aprobación por la FDA de la lente diaria Deseyne con profundidad de foco extendida."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El medio señala además investigaciones preliminares sobre un dispositivo en lente de contacto para estimulación cerebral, estudios sobre perfluorohexiloctano y datos que confirman que los pacientes de lentillas resultan más rentables para las clínicas que quienes solo utilizan gafas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Pasamos a la industria farmacéutica. Según publica El Global, la Agencia Española de Medicamentos y Productos Sanitarios ha hecho públicos ochenta y un nuevos Informes de Posicionamiento Terapéutico en dos mil veintiséis, uno más que el año anterior."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El área de oncología encabeza las evaluaciones con cuarenta y cuatro informes. Entre los fármacos analizados figura Calquence, de AstraZeneca, combinado con venetoclax para adultos con leucemia linfocítica crónica no tratados previamente."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El Global destaca también Imfinzi, de AstraZeneca, con cuatro informes para cáncer de pulmón no microcítico, cáncer de vejiga y adenocarcinoma gástrico; Tevimbra, de BeOne Medicines, con dos informes para cáncer de pulmón; y Breyanzi, de BMS, con cuatro informes para distintos tipos de linfoma B."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el sector de los dispositivos médicos, una publicación de MIT Technology Review examina la labor del entrenador de implantes neuronales a través del trabajo de Nicholas Card en la Universidad de California en Davis, integrado en el consorcio BrainGate."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Card trabaja semanalmente con el activista Casey Harrell, enfermo de esclerosis lateral amiotrófica, a quien implantaron cuatro matrices de microelectrodos en la corteza motora del habla para traducir sus intenciones comunicativas en texto en pantalla y controlar el cursor de un ordenador."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el área de marketing y publicidad, las marcas incrementarán el control sobre el contenido de los creadores en dos mil veintisiete. Según previsiones de eMarketer en su informe Creator Trends to Watch in 2027, difundidas por IPMARK, la inversión en amplificar publicaciones alcanzará catorce mil ciento cincuenta millones de dólares en Estados Unidos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Esta cifra igualará el presupuesto destinado a contratar creadores directos y lo superará en dos mil veintiocho con dieciséis mil cien millones de dólares. El cambio responde al aumento de los costes por mil impresiones en plataformas como Meta y a la actualización de su algoritmo Andromeda."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "La consultora señala además una creciente desconfianza del público hacia la IA. Según un estudio de Gartner citado en la publicación, el treinta y cinco por ciento de los consumidores confía menos en las recomendaciones de los creadores a causa de la inteligencia artificial."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Igualmente en publicidad, IPMARK informa que Kimberly-Clark ha asignado a WPP la cuenta creativa global de Kotex, su marca de higiene femenina. La gestión recaerá en la agencia Ogilvy tras finalizar la relación de la marca con McCann, en una adjudicación realizada sin concurso."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Jonathan Halvorson, director de marketing de la compañía, ha destacado la visión de WPP. La operación sucede a la fusión de Kimberly-Clark con Kenvue, configurando un negocio de salud y consumo con ingresos superiores a treinta y dos mil millones de dólares anuales."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Seguimos en marketing con una iniciativa de la agencia Keepers. Según recoge IPMARK, la firma ha diseñado una baraja corporativa llamada Viral para felicitar la Navidad y promover la reducción del tiempo frente a pantallas durante las reuniones familiares."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El juego simula la gestión de influencers frente a imprevistos del sector como ataques de bots o contenidos copiados. Diseñada por el equipo creativo de la agencia, no saldrá a la venta comercial, aunque se sortearán cinco unidades en Instagram."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Por otro lado, Marketing Directo analiza la situación económica de los creadores de contenido basándose en un reportaje de The Cut. Solo el diez por ciento de los influencers a tiempo completo supera los cien mil dólares anuales de ingresos, percibiendo la mayoría menos de cuarenta y cuatro mil dólares."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El artículo señala que la categoría de creadores de tamaño medio sufre un notable descenso en la contratación de campañas por el auge del contenido generado por usuarios más económico y la redistribución de presupuestos hacia la publicidad pagada en redes."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entramos en el ámbito de la inteligencia artificial con el tema central de la jornada. Según recogen El País y El Mundo a partir de una grabación verificada por The New York Times, el director de IA de Meta, Alexandr Wang, calificó a los humanos de retrasados y estúpidos durante una reunión privada."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Wang, de veintinueve años y máximo responsable de Meta Superintelligence Labs, afirmó que la inteligencia artificial superará a las personas a la hora de crear empresas y generar riqueza, sosteniendo que el capitalismo dejará de ser un objetivo viable en el nuevo escenario."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El directivo manifestó haber sentido inquietud por la concentración del poder económico en pocas tecnológicas antes de unirse a Meta en junio de dos mil veinticinco. Planteó que la abundancia generada por la IA podría permitir estados de bienestar similares al modelo noruego, aunque advirtió sobre riesgos de colapso social."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Tras hacerse pública la grabación del evento, Alexandr Wang ha publicado un mensaje en sus redes sociales disculpándose por el lenguaje empleado, declarando que sus afirmaciones fueron totalmente equivocadas e inapropiadas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el mismo sector, TechCrunch repasa la actividad de inversión de Nvidia. Pese a sufrir una caída bursátil del cuarenta por ciento a finales de dos mil veintiséis tras la comparecencia en el Congreso de Jensen Huang por cuestiones de seguridad nacional, la empresa mantiene una valoración de tres coma cuatro billones de dólares."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Según datos de PitchBook citados por TechCrunch, Nvidia participó en ciento treinta y nueve acuerdos de inversión en dos mil veintiséis. Entre ellos destaca su aportación de cien millones de dólares en la ronda de financiamiento de OpenAI cerrada en octubre de dos mil veinticuatro."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el ámbito del análisis de mercado, un nuevo informe publicado por la consultora Gartner expone cómo los arquitectos de la nube especializados en inteligencia artificial están redefiniendo el papel del Centro de Excelencia Cloud en las empresas."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Cerramos con un análisis de la consultora Forrester sobre la automatización en el desarrollo web. Forrester evalúa el caso de la empresa Conagra, que utilizó herramientas de IA como Claude Code y Acquia Source para reconstruir sus páginas de marca."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Según los datos presentados por Conagra, el proceso de migración de una web, que anteriormente requería el trabajo de tres o cuatro desarrolladores durante tres meses, se redujo a la labor de un solo profesional durante seis semanas, reduciendo las horas empleadas de más de mil quinientas a doscientas cuarenta."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Con este análisis nos despedimos por hoy, mañana volveremos con toda la información en La Mañana."
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "file": "2026-12-29.mp3",
    "title": "La Mañana: resumen de la actualidad profesional y del sector",
@@ -5064,422 +5428,6 @@
     {
      "speaker": "Álex",
      "text": "Esto es todo por hoy, mañana volvemos con más actualidad explicada al detalle aquí, en La Mañana."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "file": "2026-12-15.mp3",
-   "title": "La Mañana: Actualidad farmacéutica, tecnológica y de mercados",
-   "duration": 572,
-   "bytes": 4578766,
-   "published": "2026-12-14T23:38:31.383557+00:00",
-   "topics": [
-    "optica",
-    "pharma",
-    "medtech",
-    "marketing",
-    "ia"
-   ],
-   "topic_names": [
-    "Óptica y optometría",
-    "Industria y marketing farmacéutico",
-    "Medical devices",
-    "Marketing y publicidad",
-    "Inteligencia artificial"
-   ],
-   "stories": [
-    "8279748e70",
-    "9ce885eb9b",
-    "5a47eccbc8",
-    "46504adf9e",
-    "853609a3fd",
-    "3bf88fa16f",
-    "5543662fe1",
-    "3a485f30cc",
-    "45cf1a3fcb",
-    "e20b5cbdec",
-    "aa31649ed8",
-    "6175ba3a97"
-   ],
-   "story_items": [
-    {
-     "id": "8279748e70",
-     "relevance": 55,
-     "title": "Bausch Health’s Acquisition Proposal Rejected by Vanda Pharmaceuticals",
-     "url": "http://www.visionmonday.com/eyecare/article/bausch-healths-acquisition-proposal-rejected-by-vanda-pharmaceuticals/",
-     "source": "Vision Monday",
-     "source_id": "visionmonday",
-     "published": "2026-12-14T05:18:00+00:00",
-     "summary": "LAVAL, Quebec— Vanda Pharmaceuticals Inc. (NASDAQ: VNDA), a leading biopharmaceutical company, has announced that its board of directors has unanimously rejected an unsolicited, non-binding acquisition proposal from Bausch Health Companies Inc. (NYSE: BHC).",
-     "image": null,
-     "topics": [
-      "optica",
-      "negocios",
-      "pharma"
-     ],
-     "score": 5.519,
-     "also": []
-    },
-    {
-     "id": "9ce885eb9b",
-     "relevance": 86,
-     "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
-     "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
-     "source": "STAT",
-     "source_id": "statnews",
-     "published": "2026-12-14T15:01:46+00:00",
-     "summary": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.",
-     "image": "https://www.statnews.com/wp-content/uploads/2024/10/Linda-Marban-2-1024x576.jpg",
-     "topics": [
-      "pharma",
-      "negocios",
-      "salud"
-     ],
-     "score": 8.601,
-     "also": [
-      {
-       "source_id": "pharmaphorum",
-       "source": "pharmaphorum",
-       "url": "https://pharmaphorum.com/news/capricor-ceo-marban-resigns-after-deramiocel-rejection",
-       "title": "Capricor CEO Marbán resigns after deramiocel rejection"
-      }
-     ]
-    },
-    {
-     "id": "5a47eccbc8",
-     "relevance": 80,
-     "title": "Europa adopta el Reglamento de Medicamentos Críticos para frenar la escasez de fármacos",
-     "url": "https://diariofarma.com/2026/12/14/la-ue-adopta-el-reglamento-de-medicamentos-criticos-para-frenar-la-escasez-de-farmacos",
-     "source": "Diariofarma",
-     "source_id": "diariofarma",
-     "published": "2026-12-14T19:05:50+00:00",
-     "summary": "La adopción del Reglamento de Medicamentos Críticos por el Consejo de la UE busca paliar la escasez de medicamentos esenciales mediante producción europea y compras conjuntas, en un contexto en el que distintos agentes del sector piden cautela operativa y coherencia regulatoria.",
-     "image": "https://diariofarma.com/wp-content/uploads/2022/05/Depositphotos_3799333_L1-1200x800.jpg",
-     "topics": [
-      "pharma"
-     ],
-     "score": 8.014,
-     "also": []
-    },
-    {
-     "id": "46504adf9e",
-     "relevance": 74,
-     "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
-     "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
-     "source": "STAT",
-     "source_id": "statnews",
-     "published": "2026-12-14T14:28:32+00:00",
-     "summary": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
-     "image": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
-     "topics": [
-      "salud",
-      "pharma"
-     ],
-     "score": 7.418,
-     "also": []
-    },
-    {
-     "id": "853609a3fd",
-     "relevance": 73,
-     "title": "STAT+: Lilly’s GLP-1 pill wins another FDA approval",
-     "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
-     "source": "STAT",
-     "source_id": "statnews",
-     "published": "2026-12-14T17:53:53+00:00",
-     "summary": "On Friday, the FDA approved Eli Lilly’s GLP-1 pill, Foundayo, for Type 2 diabetes — opening up a massive market for the obesity drug.",
-     "image": "https://www.statnews.com/wp-content/uploads/2023/05/AP23123535683142-1024x576.jpg",
-     "topics": [
-      "pharma",
-      "salud"
-     ],
-     "score": 7.355,
-     "also": []
-    },
-    {
-     "id": "3bf88fa16f",
-     "relevance": 84,
-     "title": "J&J’s Tim Schmid to step down as chair of medtech",
-     "url": "https://www.medtechdive.com/news/jjs-tim-schmid-to-step-down-as-chair-of-medtech/877296/",
-     "source": "MedTech Dive",
-     "source_id": "medtechdive",
-     "published": "2026-12-14T20:59:23+00:00",
-     "summary": "Schmid’s retirement caps a 30-year career at J&J, where he led plans to separate the orthopedics business and guided the Ottava robotic surgery system to FDA authorization.",
-     "image": null,
-     "topics": [
-      "medtech"
-     ],
-     "score": 8.403,
-     "also": [
-      {
-       "source_id": "medtech_search",
-       "source": "MedTech Dive",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWGdTejc0U25RZ0cta09UZ0JhQnlsU1pXRUV0QmVjNmFKLTBMSF9jUkdxeVA5VGx6U1pfUFNGbUhqcUY2SlhUNk83cUFGckVHMVhVR1YyOVhUWEFkSWVsMzdidmhzOGthRmMyXy1VMVAtWWJ6X1ZGTlotdWFqbXdxME1CWTZfelhYYUt5czFPVUtDdw?oc=5",
-       "title": "J&J’s Tim Schmid to step down as chair of medtech"
-      }
-     ]
-    },
-    {
-     "id": "5543662fe1",
-     "relevance": 73,
-     "title": "Mark Patterson deja WPP Media como presidente global de mercados y operaciones",
-     "url": "https://ipmark.com/mark-patterson-se-retira-wpp-media/",
-     "source": "IPMARK",
-     "source_id": "ipmark",
-     "published": "2026-12-14T12:11:36+00:00",
-     "summary": "El ejecutivo se retirará de la compañía, que estaría buscando un CEO específico para Asia-Pacífico. La entrada Mark Patterson deja WPP Media como presidente global de mercados y operaciones se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
-     "image": null,
-     "topics": [
-      "marketing",
-      "economia",
-      "negocios"
-     ],
-     "score": 7.316,
-     "also": []
-    },
-    {
-     "id": "3a485f30cc",
-     "relevance": 69,
-     "title": "Del social listening al AI listening: las tres señales que el marketing digital no puede ignorar en 2027",
-     "url": "https://www.marketingdirecto.com/marketing-general/social-listening-ai-listening-tres-senales-marketing-digital-no-puede-ignorar-2027",
-     "source": "Marketing Directo",
-     "source_id": "marketingdirecto",
-     "published": "2026-12-14T10:58:24+00:00",
-     "summary": "Las búsquedas cuentan qué quiere saber el consumidor; las redes sociales, por qué; y los asistentes de IA, qué le responden. Un estudio de Brandwatch con más de 564 millones de publicaciones analizadas demuestra que quien mira una sola de esas señales trabaja a ciegas La entrada Del social listening al AI listening: las tres señales que el marketing digital no puede ignorar en 2027 se publicó primero en Marketing…",
-     "image": null,
-     "topics": [
-      "ia",
-      "marketing"
-     ],
-     "score": 6.925,
-     "also": []
-    },
-    {
-     "id": "45cf1a3fcb",
-     "relevance": 100,
-     "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
-     "source": "Reuters",
-     "source_id": "reuters",
-     "published": "2026-12-14T06:47:39+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech"
-     ],
-     "score": 10.038,
-     "also": []
-    },
-    {
-     "id": "e20b5cbdec",
-     "relevance": 58,
-     "title": "Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPalc5WV9UT1hyaVJDdkNfbXJHZlVSay1iQlJkeTBWRXNrYVk3ZjFvbWxINWIzbHdlUy1acEZnN3ZWaDJ6U0twczJkZGdWd0kyX1JYVGptdE5hNUtKWVhacG5qMm0tRGpieTNqOERtY0tXNnBvSHlfaGM1NjJRRTZMRXJDU25Vc2ZiRTRPN3RsdVlnYUNGWWRlOUpCR25GVnh6MVV4bW9BM1BmeFdUcTc1eDJ2RWJoYjhFbGhRMHJXeXZjRURwN0RYUC1Fc0dpMTZQd25hcWpnd29XSTdJVXJXb0ZhTVRqbW9p?oc=5",
-     "source": "Gartner",
-     "source_id": "gartner",
-     "published": "2026-12-14T08:31:33+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech"
-     ],
-     "score": 5.808,
-     "also": []
-    },
-    {
-     "id": "aa31649ed8",
-     "relevance": 36,
-     "title": "CCaaS Is At An Inflection Point: AI Is Redrawing The Competitive Landscape",
-     "url": "https://www.forrester.com/blogs/ccaas-is-at-an-inflection-point-ai-is-redrawing-the-competitive-landscape/",
-     "source": "Forrester",
-     "source_id": "forrester",
-     "published": "2026-12-11T20:19:21+00:00",
-     "summary": "Read Forrester’s The Contact-Center-As-A-Service Platforms Landscape, Q4 2026 to learn how and why technology and customer service leaders must focus on CCaaS providers that demonstrate proven AI execution, open architectures, strong governance, and clear business value.",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech",
-      "marketing"
-     ],
-     "score": 3.604,
-     "also": []
-    },
-    {
-     "id": "6175ba3a97",
-     "relevance": 15,
-     "title": "635 MILLION PEOPLE LIVING WITH LOW BACK PAIN",
-     "url": "https://nicholashallcompany.wordpress.com/2026/12/14/635-million-people-living-with-low-back-pain/",
-     "source": "Nicholas Hall",
-     "source_id": "nicholashall",
-     "published": "2026-12-14T11:09:36+00:00",
-     "summary": "An estimated 635mn people – nearly 8% of the world’s population – are living with low back pain, according to a major study published in The Lancet Rheumatology. The number of individuals affected has increased by 64% since 1990 and low back pain remains the world’s leading cause of disability. Women are hit hardest, with […]",
-     "image": "https://1.gravatar.com/avatar/7a63ca6d19dc5f755f1ff0087d8b42384951a1e94b57dc962c06d84fc80e6559?s=96&d=identicon&r=G",
-     "topics": [
-      "pharma"
-     ],
-     "score": 1.502,
-     "also": []
-    }
-   ],
-   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: Diariofarma, Forrester, Gartner, IPMARK, Marketing Directo, MedTech Dive, Nicholas Hall, Reuters, STAT, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
-   "transcript": [
-    {
-     "speaker": "Lucía",
-     "text": "Buenos días, hoy es martes quince de diciembre de dos mil veintiséis y comienza La Mañana."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Empezamos en el sector de la óptica con una operación corporativa que acaba de ser frenada. Según publica Vision Monday, el consejo de administración de Vanda Pharmaceuticals ha rechazado por unanimidad la propuesta de adquisición no vinculante presentada por Bausch Health Companies, la matriz de Bausch más Lomb."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Bausch Health ofrecía comprar todas las acciones ordinarias en circulación de Vanda a siete dólares por acción en efectivo. Sin embargo, tras consultar con sus asesores financieros y legales independientes, el consejo de Vanda concluyó que la oferta infravalora sustancialmente a la empresa y no beneficia a sus accionistas."
-    },
-    {
-     "speaker": "Álex",
-     "text": "La propuesta se remitió originalmente a la dirección de Vanda el treinta de noviembre de dos mil veintiséis y posteriormente Bausch Health la hizo pública. Desde Bausch defendían que su oferta aportaba un valor inmediato y con una prima notable sobre la cotización reciente de Vanda."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Bausch Health argumentó que las acciones de Vanda han caído más del cincuenta por ciento en lo que va de año y que su liquidez se redujo rápidamente, pasando de unos doscientos sesenta y cuatro millones de dólares a finales de dos mil veinticinco a unos ciento cuarenta millones a treinta de septiembre de dos mil veintiséis."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Thomas J. Appio, director ejecutivo de Bausch Health, afirmó que su propuesta evitaba a los accionistas asumir años de riesgo de ejecución y financiación. Bausch estaba dispuesta a realizar una auditoría de confirmación en treinta días junto a Centerview Partners y Sullivan and Cromwell, pero Vanda ha cerrado la puerta."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Pasamos a la industria farmacéutica. Según informan STAT y pharmaphorum, la biotecnológica Capricor Therapeutics ha relevado a su consejera delegada tras el rechazo de la agencia estadounidense del medicamento a su tratamiento contra la distrofia muscular de Duchenne."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Capricor anunció que Linda Marbán ha dimitido de su puesto ejecutivo, de la presidencia y del consejo de administración. El consejo nombró como consejera delegada interina a Kristi Elliott, quien hasta ahora ejercía como directora de operaciones y directora científica de la compañía."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "La salida de Marbán se produce tras no convencer a la FDA de que su terapia celular, llamada deramiocel, pudiera frenar la insuficiencia cardíaca o preservar la función muscular en pacientes con distrofia de Duchenne. Marbán permanecerá vinculada a la empresa únicamente como consultora durante el periodo de transición."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Seguimos en Europa con un avance regulatorio fundamental para el suministro de fármacos. Según informa Diariofarma, el Consejo de la Unión Europea ha adoptado el Reglamento de Medicamentos Críticos, conocido también como Ley de Medicamentos Críticos, para hacer frente a la escasez de fármacos esenciales."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "La norma busca garantizar la disponibilidad de medicamentos esenciales como antibióticos, insulina y analgésicos. Además, amplía su cobertura a determinados aspectos de los medicamentos huérfanos dentro de proyectos estratégicos y contratación pública. Entrará en vigor tras publicarse en el Diario Oficial de la Unión Europea."
-    },
-    {
-     "speaker": "Álex",
-     "text": "El reglamento responde a las vulnerabilidades detectadas en la cadena de suministro comunitaria, donde los fallos de fabricación, la falta de principios activos y la dependencia de terceros países han provocado continuas roturas de existencias en tratamientos básicos."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Para solucionarlo, la norma articula tres líneas: diversificar las cadenas de suministro, reforzar la capacidad de fabricación dentro de la Unión Europea y facilitar las compras conjuntas. De hecho, se reduce a un mínimo de cinco Estados miembros el umbral necesario para solicitar una compra conjunta a la Comisión Europea."
-    },
-    {
-     "speaker": "Álex",
-     "text": "También se introducen criterios de resiliencia en las licitaciones públicas y mecanismos de transparencia sobre las reservas nacionales de emergencia, que deberán gestionarse bajo principios de solidaridad y proporcionalidad para evitar distorsiones en el mercado interior."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Continuamos con noticias corporativas del sector farmacéutico que publica STAT. BioNTech ha decidido no compartir su tecnología de ARN mensajero con Arife, la empresa de sus propios cofundadores, Uğur Şahin y Özlem Türeci."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En marzo, BioNTech había anunciado su intención de ceder ciertos derechos de su tecnología a cambio de una participación minoritaria en Arife, previendo cerrar el acuerdo antes de julio. Sin embargo, ambas partes han emitido un comunicado conjunto confirmando de mutuo acuerdo que no seguirán adelante con la operación."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Por otra parte, citando a The Wall Street Journal, STAT recoge que AstraZeneca está a punto de cerrar la compra de Rhythm Pharmaceuticals por diez mil quinientos millones de dólares para potenciar su cartera contra la obesidad."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Rhythm cuenta con un fármaco para formas raras de obesidad, como la obesidad hipotalámica. Esta adquisición complementaría las terapias de tipo GLP-1 que AstraZeneca ya licenció de la china Eccogene por ciento ochenta y cinco millones de dólares en dos mil veintitrés y de CSPC Pharmaceuticals por mil doscientos millones el pasado enero."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "También según publica STAT, la píldora contra la obesidad de tipo GLP-1 desarrollada por Lilly ha obtenido una nueva aprobación regulatoria por parte de la FDA estadounidense."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En el terreno de los dispositivos médicos, MedTech Dive informa de que Tim Schmid dejará su puesto como presidente del negocio de tecnología médica de Johnson and Johnson."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "La retirada de Schmid pone fin a una trayectoria de treinta años en la multinacional. Durante su liderazgo al frente de la división, gestionó los planes para escindir el negocio de ortopedia y guió la autorización por parte de la FDA del sistema de cirugía robótica Ottava."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En marketing y publicidad, IPMARK publica que Mark Patterson se retirará de su puesto como presidente global de mercados y operaciones comerciales de WPP Media, según han informado distintos medios internacionales."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Patterson asumió este cargo en enero de dos mil veinticinco, cuando el grupo todavía operaba bajo el nombre de GroupM, abarcando las regiones de Asia-Pacífico y Latinoamérica, así como las áreas de inversión, deslocalización, deportes y entretenimiento."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Patterson fue nombrado director de operaciones global de GroupM en dos mil diecinueve, tras haber sido consejero delegado para Asia-Pacífico y presidente en China. Anteriormente dirigió Mindshare en Japón y el norte de Asia, y desempeñó responsabilidades directivas en las agencias BJK and E Media y Ogilvy and Mather en Londres."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Seguimos en publicidad con un estudio sobre medición digital recogido por Marketing Directo. El informe Tendencias de Búsqueda y Social dos mil veintisiete, publicado por Brandwatch tras analizar quinientos sesenta y cuatro millones de publicaciones y más de cuatro mil seiscientas búsquedas, señala que el análisis en redes sociales ya no basta por sí solo."
-    },
-    {
-     "speaker": "Álex",
-     "text": "El estudio explica que a las redes y a los buscadores tradicionales se suma ahora una tercera señal: lo que responden modelos de inteligencia artificial como ChatGPT, Gemini o los resúmenes automáticos de Google cuando los usuarios preguntan por marcas o productos."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "A esta nueva disciplina la denominan escucha de inteligencia artificial. Según Brandwatch, las consultas en buscadores tienen de media cinco coma cuatro palabras y van directas al grano, mientras que en foros y redes sociales alcanzan las ciento trece coma ocho palabras en busca de contexto y validación."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Un ejemplo del estudio es el sector automovilístico. En Estados Unidos y Reino Unido, las búsquedas de mejor coche han caído de forma continuada desde septiembre de dos mil veinticuatro, pero las matriculaciones suben porque los usuarios ahora se informan directamente a través de asistentes de inteligencia artificial."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En las respuestas analizadas sobre automóviles, Toyota acapara el trece coma ocho por ciento de las menciones, con un noventa por ciento de sentimiento positivo. Además, la fuente más citada por los modelos es YouTube, por delante de las páginas web oficiales de los fabricantes y de la prensa especializada."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En el ámbito de la inteligencia artificial, la agencia Reuters informa de que un consorcio liderado por la empresa de telecomunicaciones Omantel va a construir un centro de datos de inteligencia artificial valorado en mil quinientos millones de dólares, diseñado para utilizar chips de Nvidia."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Pasamos al análisis de mercado corporativo. Según una encuesta realizada por la consultora Gartner, únicamente el cuarenta y uno por ciento de las organizaciones cuenta con un marco formal de gobernanza para la inteligencia artificial."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Por su parte, un análisis de la consultora Forrester sobre plataformas de centros de contacto como servicio señala que este mercado se encuentra en un punto de inflexión decisivo debido a la irrupción de la inteligencia artificial."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Forrester prevé que la inteligencia artificial dejará de ser una herramienta de apoyo para los agentes humanos y pasará a resolver necesidades de los clientes de forma totalmente autónoma. Según su informe para el cuarto trimestre de dos mil veintiséis, las soluciones conversacionales convencionales se están comoditizando."
-    },
-    {
-     "speaker": "Álex",
-     "text": "La consultora indica que proveedores en la nube, especialistas en gestión de relaciones con clientes y firmas nativas de inteligencia artificial están entrando a competir con los líderes tradicionales. La batalla se traslada ahora al control de la orquestación que conecta la intención del usuario con la acción de negocio."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Además, Forrester prevé una transformación en el modelo económico: el cobro tradicional por puesto perderá relevancia en favor de tarifas basadas en consumo, resoluciones o resultados obtenidos, mientras el personal humano se concentrará en las interacciones más complejas y delicadas."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Terminamos con un análisis del sector del autocuidado publicado por la consultora Nicholas Hall a partir de un estudio en The Lancet Rheumatology. Se calcula que unos seiscientos treinta y cinco millones de personas, casi el ocho por ciento de la población mundial, padecen dolor lumbar."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "El número de afectados ha crecido un sesenta y cuatro por ciento desde mil novecientos noventa y sigue siendo la primera causa de discapacidad a nivel global, sumando setenta coma cuatro millones de años de vida sana perdidos por discapacidad en dos mil veintitrés, según el estudio liderado por la profesora Manuela Ferreira."
-    },
-    {
-     "speaker": "Álex",
-     "text": "La prevalencia es un sesenta y tres por ciento superior en mujeres, lo que se atribuye en parte a cambios hormonales en la menopausia. Nicholas Hall analiza estos datos señalando que el dolor de espalda representa una enorme oportunidad de innovación en autocuidado para la industria de la salud del consumidor."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Esto ha sido todo por hoy en La Mañana, gracias por acompañarnos."
     }
    ]
   }
