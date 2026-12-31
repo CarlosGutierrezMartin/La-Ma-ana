@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T13:11:51.108500+00:00",
+ "generated_at": "2026-12-31T13:30:33.512071+00:00",
  "stats": {
-  "fetched": 1857,
-  "fresh": 700,
-  "stories": 631,
-  "selected": 90
+  "fetched": 1851,
+  "fresh": 694,
+  "stories": 626,
+  "selected": 89
  },
  "brief": null,
  "ai_model": null,
@@ -18,17 +18,17 @@
     "d7adba6693",
     "b00a960305",
     "444133af1f",
+    "f8368748ad",
     "479cd94b3b",
     "db2bb1e7a0",
     "fdea77d260",
-    "f8368748ad",
     "40871e5229",
     "d9f04bbd1d",
     "df29475b6b",
     "f513858bd8",
     "dd1ce4285f",
-    "2d2f1b348b",
     "f01a6ef9af",
+    "2d2f1b348b",
     "e34bd6439a"
    ]
   },
@@ -43,6 +43,7 @@
     "14b2d58091",
     "ea558b141b",
     "444133af1f",
+    "7353ebb9e8",
     "5b8aa6ad8d",
     "2262a7905c",
     "93ba668115",
@@ -50,7 +51,6 @@
     "d76e741fd0",
     "4e9de2c50d",
     "8c27b9b326",
-    "7353ebb9e8",
     "d790ec403d"
    ]
   },
@@ -97,9 +97,9 @@
    "name": "Economía y mercados",
    "short": "Economía",
    "items": [
+    "7353ebb9e8",
     "f8368748ad",
     "57911f0aff",
-    "7353ebb9e8",
     "0b54fd80e1",
     "165ced79d1",
     "26fde97abc",
@@ -121,9 +121,9 @@
     "65af59b61a",
     "49f07ca9b5",
     "af6a1c7e9b",
-    "efe01c3b76",
     "3950bce6f5",
-    "b4d9159b3d"
+    "efe01c3b76",
+    "0afaf9009e"
    ]
   },
   {
@@ -172,9 +172,9 @@
     "85f0a19450",
     "8779c19e98",
     "0afaf9009e",
-    "1715a3bf22",
     "d07df09bc3",
-    "660fbc4a60"
+    "660fbc4a60",
+    "0a81c7c97f"
    ]
   },
   {
@@ -229,7 +229,7 @@
     "tech",
     "negocios"
    ],
-   "score": 12.926,
+   "score": 12.818,
    "also": []
   },
   "b00a960305": {
@@ -245,7 +245,7 @@
     "ia",
     "negocios"
    ],
-   "score": 12.707,
+   "score": 12.601,
    "also": []
   },
   "444133af1f": {
@@ -261,7 +261,7 @@
     "ia",
     "tech"
    ],
-   "score": 10.693,
+   "score": 10.657,
    "also": [
     {
      "source_id": "marketingdirecto",
@@ -289,7 +289,7 @@
    "topics": [
     "espana"
    ],
-   "score": 10.648,
+   "score": 10.558,
    "also": [
     {
      "source_id": "elmundo",
@@ -298,6 +298,22 @@
      "title": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\""
     }
    ]
+  },
+  "7353ebb9e8": {
+   "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-31T13:03:19+00:00",
+   "summary": "La Bolsa encadena cuatro ejercicios al alza y se vuelve a colocar entre las mejores del mundo, pese a la pérdida de fuelle de los bancos y una volatilidad extrema",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
+   "topics": [
+    "economia",
+    "ia"
+   ],
+   "score": 9.999,
+   "also": []
   },
   "560c33b382": {
    "title": "El PSOE acudirá a la ronda de contactos de Feijóo, pero critica la opacidad de sus negociaciones con Vox: “¿De qué quiere hablar?”",
@@ -311,7 +327,22 @@
    "topics": [
     "espana"
    ],
-   "score": 9.067,
+   "score": 8.99,
+   "also": []
+  },
+  "f8368748ad": {
+   "title": "El Ibex cierra 2026 con un alza del 12,8% y la bolsa española duplica su valor en cuatro años de subidas",
+   "url": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-31T13:09:02+00:00",
+   "summary": "La ausencia de IA entre sus cotizadas protege ganancias para el Ibex en 2026, el año de la conquista de los 20.000 puntos. Repsol brilla con el petróleo disparado tras estallar la guerra en Irán Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987157442316.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 8.911,
    "also": []
   },
   "479cd94b3b": {
@@ -326,7 +357,7 @@
    "topics": [
     "tech"
    ],
-   "score": 8.826,
+   "score": 8.767,
    "also": []
   },
   "db2bb1e7a0": {
@@ -341,7 +372,7 @@
    "topics": [
     "salud"
    ],
-   "score": 8.696,
+   "score": 8.667,
    "also": [
     {
      "source_id": "elglobal",
@@ -375,7 +406,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.402,
+   "score": 8.336,
    "also": [
     {
      "source_id": "eleconomista",
@@ -398,7 +429,7 @@
     "ia",
     "tech"
    ],
-   "score": 7.89,
+   "score": 7.839,
    "also": []
   },
   "2f6c08607f": {
@@ -415,22 +446,7 @@
     "salud",
     "negocios"
    ],
-   "score": 7.001,
-   "also": []
-  },
-  "f8368748ad": {
-   "title": "El Ibex cierra 2026 con un alza del 12,8% y la bolsa española duplica su valor en cuatro años de subidas",
-   "url": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-31T13:09:02+00:00",
-   "summary": "La ausencia de IA entre sus cotizadas protege ganancias para el Ibex en 2026, el año de la conquista de los 20.000 puntos. Repsol brilla con el petróleo disparado tras estallar la guerra en Irán Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987157442316.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 6.991,
+   "score": 6.948,
    "also": []
   },
   "40871e5229": {
@@ -445,23 +461,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.846,
-   "also": []
-  },
-  "d9f04bbd1d": {
-   "title": "El Hospital Oftalmológico de Hai Phong realizó con éxito trasplantes de córnea a dos pacientes.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0VacG9LYmp6a2ZmRUVBWVpKcEZOWFJJVnA3QTJuYWx4ZGtMNnBralg2bUtTTjdvc2RDYmUwUTdmRHhlcTA2SVY5ajZrWnZScVdaN0ZjQl9TU2RKSkFLdktWZnB6NEtTMjJyYXdQbi1tdXMwU1RvWHFUTEtQbXpFajh5azU2ZFNKank1bw?oc=5",
-   "source": "Vietnam.vn",
-   "source_id": "optica_es",
-   "published": "2026-12-31T10:44:44+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "optica"
-   ],
-   "score": 6.788,
+   "score": 6.823,
    "also": []
   },
   "cbb9f8e25f": {
@@ -477,7 +477,23 @@
     "ia",
     "tech"
    ],
-   "score": 6.775,
+   "score": 6.749,
+   "also": []
+  },
+  "d9f04bbd1d": {
+   "title": "El Hospital Oftalmológico de Hai Phong realizó con éxito trasplantes de córnea a dos pacientes.",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0VacG9LYmp6a2ZmRUVBWVpKcEZOWFJJVnA3QTJuYWx4ZGtMNnBralg2bUtTTjdvc2RDYmUwUTdmRHhlcTA2SVY5ajZrWnZScVdaN0ZjQl9TU2RKSkFLdktWZnB6NEtTMjJyYXdQbi1tdXMwU1RvWHFUTEtQbXpFajh5azU2ZFNKank1bw?oc=5",
+   "source": "Vietnam.vn",
+   "source_id": "optica_es",
+   "published": "2026-12-31T10:44:44+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "salud",
+    "optica"
+   ],
+   "score": 6.734,
    "also": []
   },
   "df29475b6b": {
@@ -492,7 +508,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.718,
+   "score": 6.663,
    "also": []
   },
   "b5233a915c": {
@@ -507,7 +523,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.614,
+   "score": 6.562,
    "also": []
   },
   "392b5147d6": {
@@ -522,7 +538,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.411,
+   "score": 6.369,
    "also": []
   },
   "5b8aa6ad8d": {
@@ -538,7 +554,7 @@
     "tech",
     "ia"
    ],
-   "score": 6.379,
+   "score": 6.358,
    "also": []
   },
   "14b2d58091": {
@@ -554,7 +570,7 @@
     "ia",
     "tech"
    ],
-   "score": 6.354,
+   "score": 6.331,
    "also": []
   },
   "f513858bd8": {
@@ -569,7 +585,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.339,
+   "score": 6.292,
    "also": []
   },
   "dd1ce4285f": {
@@ -584,22 +600,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 6.279,
-   "also": []
-  },
-  "2d2f1b348b": {
-   "title": "Publicidad personalizada: cuando lo que es supuestamente útil raya lo inquietante",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/publicidad-personalizada-cuando-util-raya-inquietante",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-31T09:00:00+00:00",
-   "summary": "6 de cada 10 consumidores endilgan a la publicidad personalizada el adjetivo calificativo de inquietante, según Ipsos. La entrada Publicidad personalizada: cuando lo que es supuestamente útil raya lo inquietante se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 6.272,
+   "score": 6.257,
    "also": []
   },
   "f01a6ef9af": {
@@ -615,7 +616,22 @@
     "tech",
     "marketing"
    ],
-   "score": 6.27,
+   "score": 6.23,
+   "also": []
+  },
+  "2d2f1b348b": {
+   "title": "Publicidad personalizada: cuando lo que es supuestamente útil raya lo inquietante",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/publicidad-personalizada-cuando-util-raya-inquietante",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-31T09:00:00+00:00",
+   "summary": "6 de cada 10 consumidores endilgan a la publicidad personalizada el adjetivo calificativo de inquietante, según Ipsos. La entrada Publicidad personalizada: cuando lo que es supuestamente útil raya lo inquietante se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 6.224,
    "also": []
   },
   "e34bd6439a": {
@@ -631,7 +647,7 @@
     "negocios",
     "marketing"
    ],
-   "score": 6.175,
+   "score": 6.15,
    "also": [
     {
      "source_id": "elmundo",
@@ -653,23 +669,7 @@
    "topics": [
     "ia"
    ],
-   "score": 6.129,
-   "also": []
-  },
-  "7353ebb9e8": {
-   "title": "Petróleo, inflación y dudas en la IA: las Bolsas sortean un campo de minas para cerrar 2026 en positivo",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-31T04:25:00+00:00",
-   "summary": "El Ibex sube un 13%, encadena cuatro ejercicios al alza y se vuelve a colocar entre los mejores del mundo, pese a la pérdida de fuelle de los bancos",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
-   "topics": [
-    "ia",
-    "economia"
-   ],
-   "score": 6.052,
+   "score": 6.088,
    "also": []
   },
   "3710046256": {
@@ -684,7 +684,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.98,
+   "score": 5.938,
    "also": []
   },
   "c5d99b3f4b": {
@@ -699,7 +699,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.894,
+   "score": 5.855,
    "also": []
   },
   "e205f1c6d7": {
@@ -714,7 +714,7 @@
    "topics": [
     "optica"
    ],
-   "score": 5.811,
+   "score": 5.789,
    "also": [
     {
      "source_id": "ophthalmologytimes",
@@ -736,7 +736,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.706,
+   "score": 5.686,
    "also": []
   },
   "93ba668115": {
@@ -752,7 +752,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.607,
+   "score": 5.588,
    "also": []
   },
   "3dab886f7f": {
@@ -767,7 +767,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.553,
+   "score": 5.535,
    "also": []
   },
   "65af59b61a": {
@@ -782,7 +782,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.497,
+   "score": 5.461,
    "also": []
   },
   "49f07ca9b5": {
@@ -797,7 +797,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.497,
+   "score": 5.461,
    "also": []
   },
   "e193511e04": {
@@ -812,7 +812,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 5.439,
+   "score": 5.423,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -840,22 +840,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.344,
-   "also": []
-  },
-  "06bf50b8b9": {
-   "title": "Reconocen como hija de un empresario muerto a una octogenaria tras comparar su ADN con el de sus hermanos",
-   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-31/filiacion-biologica-herencia-sevilla-1tna-1tps_4496842/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-31T12:29:00+00:00",
-   "summary": "Cartas, fotografías y un cotejo genético entre hermanos acreditaron el parentesco, abriendo ahora la negociación de la porción sucesoria correspondiente",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/kQBsePyhlU6y_1rXcHUHN4mXXYo=/0x0:2272x1457/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F83f%2F1cc%2F8df%2F83f1cc8df45be271f100cdf5170bf1f1.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 5.197,
+   "score": 5.321,
    "also": []
   },
   "a716b77cef": {
@@ -870,7 +855,22 @@
    "topics": [
     "optica"
    ],
-   "score": 5.184,
+   "score": 5.164,
+   "also": []
+  },
+  "06bf50b8b9": {
+   "title": "Reconocen como hija de un empresario muerto a una octogenaria tras comparar su ADN con el de sus hermanos",
+   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-31/filiacion-biologica-herencia-sevilla-1tna-1tps_4496842/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-31T12:29:00+00:00",
+   "summary": "Cartas, fotografías y un cotejo genético entre hermanos acreditaron el parentesco, abriendo ahora la negociación de la porción sucesoria correspondiente",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/kQBsePyhlU6y_1rXcHUHN4mXXYo=/0x0:2272x1457/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F83f%2F1cc%2F8df%2F83f1cc8df45be271f100cdf5170bf1f1.jpg",
+   "topics": [
+    "negocios"
+   ],
+   "score": 5.153,
    "also": []
   },
   "5739397e50": {
@@ -885,7 +885,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 5.174,
+   "score": 5.14,
    "also": []
   },
   "6172a10e22": {
@@ -900,7 +900,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.105,
+   "score": 5.079,
    "also": []
   },
   "c9fdbb43c6": {
@@ -916,37 +916,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 5.095,
-   "also": []
-  },
-  "f27c276324": {
-   "title": "Prevent Blindness Marks National Glaucoma Month With New Educational Resources",
-   "url": "http://www.visionmonday.com/eyecare/article/prevent-blindness-marks-national-glaucoma-month-with-new-educational-resources/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-31T05:18:00+00:00",
-   "summary": "CHICAGO— Prevent Blindness , a leading patient advocacy organization dedicated to preventing blindness and preserving sight, announced it is marking National Glaucoma Month in January with the release of new educational resources on glaucoma, one of the world’s leading causes of permanent vision loss. As of 2022, an estimated 4.22 million Americans were living with glaucoma, including 1.5 million with…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.935,
-   "also": []
-  },
-  "7cc1ede1d7": {
-   "title": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
-   "url": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-31T08:16:20+00:00",
-   "summary": "Los sistemas de distribución y gestión se han visto afectados durante más de dos semanas, forzando el cierre de la venta online y provocando problemas de suministro",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/LH6OADM3S5MWJOPPSRABBV3CBM.jpg?auth=f903ce46b907492e50f35a43339b24f4806ecd9f0feb22e1075529bad54c3e54",
-   "topics": [
-    "tech"
-   ],
-   "score": 4.93,
+   "score": 5.052,
    "also": []
   },
   "d76e741fd0": {
@@ -962,22 +932,37 @@
     "ia",
     "tech"
    ],
-   "score": 4.928,
+   "score": 4.921,
    "also": []
   },
-  "58eaa87f45": {
-   "title": "Bruselas renueva la autorización del medicamento de Rovi que impulsa sus ventas un 29%",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWs2eEFWQ2RTX2ZMQmhmQXNPWWlSbkREV2MtN2t4TGdRUTJneTE5NDg4Q1c1cm1wU0dQOWxZUHdIeGdiOEQyZ250ZFVxUW90SW9uZ1lBaF81OXAyT21NLUtSekhmb0JUMjVVMUZ6aUlJX0l6Smt4cHI3RmdPTEZ2SG5vSjhzSzFsXy0yMnZvNnNidDhPUzJLMEQzR3JCTkJuR1REM1ZZSGpzY1diUHppRzBNYUtzVkRkcFlxR2MyVE1iZlJmcnRSZUVLLXRjNGQ5eFRtaVNQamNtMm55SzRhdEhOT3R4SHRsTkZQUmJJb9IB2gFBVV95cUxNRHhsUU96R21SckxKVHk3a1VEZHdLUTBsTE05OURNNk1ydllxbnVNWEc1Yld5RmZyaXRMd1JNSFlYRkZrdTF6MGZhd0VQX2M3VzlVaWhWa1lHME41dXZmM3k2NXRaNGl6RHNuWkU4OWxHOWxQVE9wLTRSblE3VUVCMHlhZThBc014b0dMM1RoR1ZCZGJKYnExSE5QVzBfdkxxT1JJRkNVczJQNjRYR1VtSXdLdHhob1hLcHZIUWJEV0g1UWpIWmNzWUlsOFlYN2Z4WmY1c0pOVFd6UQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-31T05:00:08+00:00",
-   "summary": "",
+  "f27c276324": {
+   "title": "Prevent Blindness Marks National Glaucoma Month With New Educational Resources",
+   "url": "http://www.visionmonday.com/eyecare/article/prevent-blindness-marks-national-glaucoma-month-with-new-educational-resources/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-31T05:18:00+00:00",
+   "summary": "CHICAGO— Prevent Blindness , a leading patient advocacy organization dedicated to preventing blindness and preserving sight, announced it is marking National Glaucoma Month in January with the release of new educational resources on glaucoma.",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "pharma"
+    "optica"
    ],
-   "score": 4.903,
+   "score": 4.901,
+   "also": []
+  },
+  "7cc1ede1d7": {
+   "title": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
+   "url": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-31T08:16:20+00:00",
+   "summary": "Los sistemas de distribución y gestión se han visto afectados durante más de dos semanas, forzando el cierre de la venta online y provocando problemas de suministro",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/LH6OADM3S5MWJOPPSRABBV3CBM.jpg?auth=f903ce46b907492e50f35a43339b24f4806ecd9f0feb22e1075529bad54c3e54",
+   "topics": [
+    "tech"
+   ],
+   "score": 4.893,
    "also": []
   },
   "d0c3f6369e": {
@@ -992,7 +977,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.893,
+   "score": 4.877,
+   "also": []
+  },
+  "58eaa87f45": {
+   "title": "Bruselas renueva la autorización del medicamento de Rovi que impulsa sus ventas un 29%",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWs2eEFWQ2RTX2ZMQmhmQXNPWWlSbkREV2MtN2t4TGdRUTJneTE5NDg4Q1c1cm1wU0dQOWxZUHdIeGdiOEQyZ250ZFVxUW90SW9uZ1lBaF81OXAyT21NLUtSekhmb0JUMjVVMUZ6aUlJX0l6Smt4cHI3RmdPTEZ2SG5vSjhzSzFsXy0yMnZvNnNidDhPUzJLMEQzR3JCTkJuR1REM1ZZSGpzY1diUHppRzBNYUtzVkRkcFlxR2MyVE1iZlJmcnRSZUVLLXRjNGQ5eFRtaVNQamNtMm55SzRhdEhOT3R4SHRsTkZQUmJJb9IB2gFBVV95cUxNRHhsUU96R21SckxKVHk3a1VEZHdLUTBsTE05OURNNk1ydllxbnVNWEc1Yld5RmZyaXRMd1JNSFlYRkZrdTF6MGZhd0VQX2M3VzlVaWhWa1lHME41dXZmM3k2NXRaNGl6RHNuWkU4OWxHOWxQVE9wLTRSblE3VUVCMHlhZThBc014b0dMM1RoR1ZCZGJKYnExSE5QVzBfdkxxT1JJRkNVczJQNjRYR1VtSXdLdHhob1hLcHZIUWJEV0g1UWpIWmNzWUlsOFlYN2Z4WmY1c0pOVFd6UQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-31T05:00:08+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 4.87,
    "also": []
   },
   "4e9de2c50d": {
@@ -1008,7 +1008,7 @@
     "ia",
     "marketing"
    ],
-   "score": 4.856,
+   "score": 4.841,
    "also": []
   },
   "3501be42fa": {
@@ -1023,7 +1023,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.818,
+   "score": 4.804,
    "also": []
   },
   "0b54fd80e1": {
@@ -1038,7 +1038,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.81,
+   "score": 4.788,
    "also": []
   },
   "8c27b9b326": {
@@ -1053,7 +1053,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.8,
+   "score": 4.769,
    "also": []
   },
   "c43b2c2649": {
@@ -1069,7 +1069,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 4.775,
+   "score": 4.743,
    "also": []
   },
   "afd40b62b3": {
@@ -1084,7 +1084,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.74,
+   "score": 4.72,
    "also": []
   },
   "165ced79d1": {
@@ -1099,22 +1099,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.732,
-   "also": []
-  },
-  "6f3fa0dd9f": {
-   "title": "Q&A: A year in review of glaucoma",
-   "url": "https://www.optometrytimes.com/view/q-a-a-year-in-review-of-glaucoma",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2026-12-31T11:00:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.713,
+   "score": 4.694,
    "also": []
   },
   "3b0793f2cd": {
@@ -1129,7 +1114,22 @@
    "topics": [
     "salud"
    ],
-   "score": 4.698,
+   "score": 4.679,
+   "also": []
+  },
+  "6f3fa0dd9f": {
+   "title": "Q&A: A year in review of glaucoma",
+   "url": "https://www.optometrytimes.com/view/q-a-a-year-in-review-of-glaucoma",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2026-12-31T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.675,
    "also": []
   },
   "f71e0a61e5": {
@@ -1145,7 +1145,7 @@
     "medtech",
     "tech"
    ],
-   "score": 4.498,
+   "score": 4.466,
    "also": []
   },
   "5dab211dd2": {
@@ -1162,7 +1162,22 @@
     "medtech",
     "negocios"
    ],
-   "score": 4.461,
+   "score": 4.447,
+   "also": []
+  },
+  "3950bce6f5": {
+   "title": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
+   "url": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-31T13:16:46+00:00",
+   "summary": "Los socialistas Chivite y Barbón advierten que no darán \"ni un paso atrás\" y que la victoria electoral \"no es un cheque en blanco\" y Pradales pide la implicación de los vascos en la defensa de \"derechos y libertades\" Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095981137.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 4.372,
    "also": []
   },
   "efe01c3b76": {
@@ -1177,7 +1192,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.34,
+   "score": 4.304,
    "also": []
   },
   "5fbf78adc0": {
@@ -1192,7 +1207,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.303,
+   "score": 4.271,
    "also": []
   },
   "57911f0aff": {
@@ -1207,7 +1222,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.209,
+   "score": 4.189,
    "also": []
   },
   "208bfa23c4": {
@@ -1223,7 +1238,7 @@
     "optica",
     "ia"
    ],
-   "score": 4.166,
+   "score": 4.156,
    "also": []
   },
   "4c72c07150": {
@@ -1238,38 +1253,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.152,
-   "also": []
-  },
-  "3950bce6f5": {
-   "title": "Los presidentes socialistas de Navarra y Asturias advierten a Feijóo de que no darán \"ni un paso atrás\" en derechos y que la victoria electoral \"no es un cheque en blanco\"",
-   "url": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-31T10:57:40+00:00",
-   "summary": "Chivite, que gobierna la comunidad foral con el respaldo de EH Bildu, enarbola el \"autogobierno\" ante el \"avance de las posiciones reaccionarias\" y Barbón ofrece \"lealtad institucional\", pero avisa de que mantendrá \"firmeza\" en sus reivindicaciones Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095981137.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.143,
-   "also": []
-  },
-  "b4d9159b3d": {
-   "title": "La sanidad autonómica cierra un 2026 marcado por las nuevas coaliciones políticas y las negociaciones laborales",
-   "url": "https://www.redaccionmedica.com/autonomias/20261230/la-sanidad-autonomica-cierra-un-marcado-por-las-nuevas-coaliciones-politicas-negociaciones-laborales/369139_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-30T12:35:28+00:00",
-   "summary": "Los acuerdos entre PP y Vox condicionan el escenario político en un mapa sanitario centrado en contener el impacto de las huelgas Las comunidades dan un viraje en su planteamiento sanitario para reforzar la labor de prevención con un impulso de los programas de cribados Y además: Estatuto médico, lista de espera y contrataciones: las reformas autonómicas que llegarán a la mesa de Feijóo",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161937.jpg?p=g:fp:0.49:0.42/w:1706/h:960&h=o6YrlqYH",
-   "topics": [
-    "salud",
-    "espana"
-   ],
-   "score": 4.141,
+   "score": 4.15,
    "also": []
   },
   "26fde97abc": {
@@ -1285,7 +1269,7 @@
     "economia",
     "salud"
    ],
-   "score": 4.124,
+   "score": 4.103,
    "also": []
   },
   "1324e27295": {
@@ -1300,7 +1284,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.098,
+   "score": 4.088,
    "also": []
   },
   "7b1f014d54": {
@@ -1316,7 +1300,7 @@
     "ia",
     "negocios"
    ],
-   "score": 4.082,
+   "score": 4.056,
    "also": []
   },
   "d790ec403d": {
@@ -1332,7 +1316,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.033,
+   "score": 4.017,
    "also": []
   },
   "32179dae9c": {
@@ -1346,24 +1330,6 @@
    "image": "https://www.healio.com/~/media/slack-news/stock-images/general/m/missing_teeth.jpg?w=300",
    "topics": [
     "optica"
-   ],
-   "score": 3.973,
-   "also": []
-  },
-  "0afaf9009e": {
-   "title": "La Generalitat Valenciana implantará circuitos de atención farmacéutica urgente en los municipios exentos de guardias",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVzlrRTl3Qk9mM2tNOVJhZHJyVHRUOUZuWDdXdElrcWlReXhNVmJmQk9Ec04tMVNvdVBiSll6VWFTbDZ6cjZMZGpDUURCOHYxWi1lYWw3djhJNGR4Vnl6ajZmVVN4cEY5T196dkhyeDRZVnFsNm1zeUdLZWNnNnR2WkxCQjYzOW5YeUVSd3g1al9PMzhaV2YxN2xJS1A3TDZ3c0FmcnY3b2pHZTZVOWF4ME10emowRmRLczRrdjQ1S2hGTGNlNTYtX3R0RjFSQkNzWENXMGNON0JaOHgzV0ZBSmM2WnQzQ0VXaGFTaUVMTW40RExKRmJlMUxDR09VZEE?oc=5",
-   "source": "ConSalud",
-   "source_id": "consalud",
-   "published": "2026-12-31T09:33:46+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "pharma",
-    "medtech",
-    "espana",
-    "salud"
    ],
    "score": 3.966,
    "also": []
@@ -1382,7 +1348,25 @@
     "tech",
     "negocios"
    ],
-   "score": 3.957,
+   "score": 3.943,
+   "also": []
+  },
+  "0afaf9009e": {
+   "title": "La Generalitat Valenciana implantará circuitos de atención farmacéutica urgente en los municipios exentos de guardias",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVzlrRTl3Qk9mM2tNOVJhZHJyVHRUOUZuWDdXdElrcWlReXhNVmJmQk9Ec04tMVNvdVBiSll6VWFTbDZ6cjZMZGpDUURCOHYxWi1lYWw3djhJNGR4Vnl6ajZmVVN4cEY5T196dkhyeDRZVnFsNm1zeUdLZWNnNnR2WkxCQjYzOW5YeUVSd3g1al9PMzhaV2YxN2xJS1A3TDZ3c0FmcnY3b2pHZTZVOWF4ME10emowRmRLczRrdjQ1S2hGTGNlNTYtX3R0RjFSQkNzWENXMGNON0JaOHgzV0ZBSmM2WnQzQ0VXaGFTaUVMTW40RExKRmJlMUxDR09VZEE?oc=5",
+   "source": "ConSalud",
+   "source_id": "consalud",
+   "published": "2026-12-31T09:33:46+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma",
+    "medtech",
+    "espana",
+    "salud"
+   ],
+   "score": 3.935,
    "also": []
   },
   "b87c90fb06": {
@@ -1397,7 +1381,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.901,
+   "score": 3.896,
    "also": []
   },
   "6956c31c59": {
@@ -1413,7 +1397,7 @@
     "optica",
     "negocios"
    ],
-   "score": 3.57,
+   "score": 3.561,
    "also": []
   },
   "c4e955940d": {
@@ -1429,7 +1413,24 @@
     "ia",
     "economia"
    ],
-   "score": 3.469,
+   "score": 3.454,
+   "also": []
+  },
+  "0a81c7c97f": {
+   "title": "GE HealthCare Technologies (GEHC) Wins FDA Clearance And Tufts Deal, Is It A Bargain?",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2g4eXFpdUhXanNHUndoUzVSLWpOa1Z6VDlkVkpfbE9GYkZmdzJZTmlwV0YwX0Nma0JPS3NCMnl2bE12SGU2aVRZRmw5amJPc2dsUVpPdU1jU28wZWM3ckk4YW5wbWRFblBzN3NfRjJYNDJ4R005S1pwQ2twaGQ0N1p5b3FYOHVjZUxQT2NwYi1ZUVF1WTlOS2FYSXFTeTl2LWdISGZOR2VqMHdsSGFaN3pEOFZfZFVhZEhNWjdCT2dXZllDUkliRXg5VkJlOXBRYjhLVDRMeTdOdGhpMkg4YdIB5gFBVV95cUxPZS14Z0ZMSEtfOGI5NWx0amFDaTY4blZIa3ZEdFRSb3ZMZnZiU2ZfckhLTUkzWVhPQWVVN0ExR3prZXhWRlh3eC14QjFUd245NG95Nk9uVjgwTEM0a2phQnB3OXZYaHVOMzd0UHotRmRFQTVGTFlKdW11M2c3M1J6cEN4VnhlbzFqaDlTUFF1VlJNaDRFUXV3S0w1ZG5ueWZlclhyOUVHTGpnUUI0YUFxd1NTb1VweGVTSjUwSnpQWHNVdWJsZzB0eUROc3hNR3dHSjlUU2tTLXphUlIwUEwtMHltcndCZw?oc=5",
+   "source": "Simply Wall St",
+   "source_id": "medtech_search",
+   "published": "2026-12-30T05:13:25+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "pharma",
+    "salud"
+   ],
+   "score": 3.412,
    "also": []
   },
   "5eb6674949": {
@@ -1445,7 +1446,7 @@
     "salud",
     "economia"
    ],
-   "score": 3.369,
+   "score": 3.355,
    "also": []
   },
   "af6a1c7e9b": {
@@ -1461,7 +1462,7 @@
     "espana",
     "optica"
    ],
-   "score": 3.359,
+   "score": 3.347,
    "also": []
   },
   "443f8329e5": {
@@ -1476,7 +1477,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.052,
+   "score": 3.042,
    "also": []
   },
   "d70698a3d2": {
@@ -1491,7 +1492,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 3.028,
+   "score": 3.019,
    "also": []
   },
   "7c1179b546": {
@@ -1506,7 +1507,7 @@
    "topics": [
     "economia"
    ],
-   "score": 2.925,
+   "score": 2.901,
    "also": []
   },
   "a594ea1720": {
@@ -1522,7 +1523,7 @@
     "negocios",
     "salud"
    ],
-   "score": 2.856,
+   "score": 2.837,
    "also": []
   },
   "7ec533cd73": {
@@ -1537,23 +1538,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.807,
-   "also": []
-  },
-  "1715a3bf22": {
-   "title": "La suplementación replanta la microbiota destruida por los fármacos para controlar la acumulación de cobre",
-   "url": "https://www.redaccionmedica.com/nutricion/20261230/la-suplementacion-replanta-la-microbiota-destruida-por-los-farmacos-para-controlar-acumulacion-de-cobre/368531_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-30T11:39:20+00:00",
-   "summary": "Los fármacos para la enfermedad de Wilson inciden en la reducción del número de bacterias beneficiosas de la microbiota intestinal. La falta de algunas especies bacterianas incide en una peor regulación de la glucosa y las grasas. Y además: Cataluña abre el mapa de la ayuda celíaca en un país con pocos mecanismos para recortar el sobrecoste de su alimentación",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161658.jpg?p=w:1706/h:960&h=yvqevWdF",
-   "topics": [
-    "pharma",
-    "salud"
-   ],
-   "score": 2.794,
+   "score": 2.798,
    "also": []
   },
   "85f0a19450": {
@@ -1568,7 +1553,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.703,
+   "score": 2.7,
    "also": []
   },
   "8779c19e98": {
@@ -1583,7 +1568,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.69,
+   "score": 2.687,
    "also": []
   },
   "d07df09bc3": {
@@ -1599,7 +1584,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 2.569,
+   "score": 2.561,
    "also": []
   },
   "660fbc4a60": {
@@ -1614,7 +1599,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.48,
+   "score": 2.472,
    "also": []
   },
   "0e1bab22c1": {
@@ -1630,7 +1615,7 @@
     "optica",
     "medtech"
    ],
-   "score": 2.466,
+   "score": 2.462,
    "also": []
   },
   "83021f1dc0": {
@@ -1645,7 +1630,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.413,
+   "score": 2.411,
    "also": []
   },
   "59861e127f": {
@@ -1660,7 +1645,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 2.395,
+   "score": 2.377,
    "also": []
   },
   "db175ef268": {
@@ -1676,7 +1661,7 @@
     "economia",
     "optica"
    ],
-   "score": 2.351,
+   "score": 2.35,
    "also": []
   }
  },
@@ -1685,7 +1670,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 217,
+   "count": 216,
    "ok": true,
    "errors": []
   },
@@ -1895,7 +1880,7 @@
    "id": "mmm",
    "name": "MM+M",
    "via": "google-news",
-   "count": 4,
+   "count": 5,
    "ok": true,
    "errors": []
   },
@@ -1903,7 +1888,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 6,
+   "count": 7,
    "ok": true,
    "errors": []
   },
@@ -1927,7 +1912,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 59,
+   "count": 55,
    "ok": true,
    "errors": []
   },
@@ -1943,7 +1928,7 @@
    "id": "consalud",
    "name": "ConSalud",
    "via": "google-news",
-   "count": 39,
+   "count": 36,
    "ok": true,
    "errors": []
   },
