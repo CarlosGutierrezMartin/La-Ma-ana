@@ -1,11 +1,11 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T13:58:52.367932+00:00",
+ "generated_at": "2027-01-01T15:25:55.105514+00:00",
  "stats": {
-  "fetched": 1828,
-  "fresh": 606,
-  "stories": 518,
-  "selected": 87
+  "fetched": 1831,
+  "fresh": 595,
+  "stories": 504,
+  "selected": 88
  },
  "brief": null,
  "ai_model": null,
@@ -15,21 +15,21 @@
    "name": "Lo más relevante",
    "short": "Portada",
    "items": [
+    "ed50258aeb",
+    "c33bdb05d4",
+    "ad856380d3",
     "884aae1c9e",
     "88e9fa1d3d",
-    "d7adba6693",
     "b00a960305",
-    "ed50258aeb",
     "d81c860770",
     "68cfc73614",
     "27a01d25ce",
-    "5cb0f8b698",
-    "d75691ca3c",
+    "5b784e5055",
+    "3194d9a847",
     "b982fa1a29",
     "59533cb14d",
-    "bd242eee4f",
     "787488f77b",
-    "10ee5d6478"
+    "fd935b01da"
    ]
   },
   {
@@ -45,13 +45,13 @@
     "8222d128a0",
     "330681b50f",
     "5ae91e66ea",
-    "2f6c08607f",
     "e5434f8193",
-    "bd242eee4f",
-    "a89e14a7f4",
     "8944fc3711",
     "a1e8725328",
-    "7353ebb9e8"
+    "7353ebb9e8",
+    "fd935b01da",
+    "f8ebe6eb58",
+    "a970cebbf6"
    ]
   },
   {
@@ -60,17 +60,17 @@
    "short": "Tech",
    "items": [
     "d7adba6693",
-    "bd242eee4f",
     "d76e741fd0",
     "80eac440a4",
     "787488f77b",
     "1b9c258c6f",
     "d9e09f0398",
-    "5fbf78adc0",
     "6469583416",
     "f71e0a61e5",
     "a19ec59845",
-    "ce0e0d63f2"
+    "ce0e0d63f2",
+    "f14a18cad7",
+    "502740b924"
    ]
   },
   {
@@ -81,15 +81,15 @@
     "b00a960305",
     "d7adba6693",
     "6956c31c59",
-    "2f6c08607f",
     "0404bf3423",
-    "a6c4c41fb6",
     "c9fdbb43c6",
+    "a6c4c41fb6",
+    "95da04d4e6",
     "4a8749ec5d",
     "4e080ce4b2",
     "696d074237",
     "f413a48ac3",
-    "d3faaef9eb"
+    "234f434100"
    ]
   },
   {
@@ -101,12 +101,12 @@
     "f8368748ad",
     "50033caf64",
     "8367dda1d6",
-    "edeb5331c2",
+    "5b784e5055",
     "e5434f8193",
-    "14d21419cb",
     "5c67c6a839",
     "6899c472a7",
-    "5c93e9f33b"
+    "5c93e9f33b",
+    "fd65ef5270"
    ]
   },
   {
@@ -117,8 +117,8 @@
     "68cfc73614",
     "88e9fa1d3d",
     "ee508d0ac6",
-    "ac62ee0bd2",
     "baf1ac2a85",
+    "ac62ee0bd2",
     "4600a2d7ee",
     "7a595d3620",
     "1b9c258c6f",
@@ -140,7 +140,7 @@
     "208bfa23c4",
     "2a6007368f",
     "f27c276324",
-    "d9f04bbd1d"
+    "5c67c6a839"
    ]
   },
   {
@@ -148,10 +148,10 @@
    "name": "Marketing y publicidad",
    "short": "Marketing",
    "items": [
-    "2d2f1b348b",
     "491133e276",
     "311a59cc33",
     "80751776fa",
+    "de2a557c8a",
     "2ff7981fe4"
    ]
   },
@@ -177,11 +177,11 @@
    "name": "Medical devices",
    "short": "MedTech",
    "items": [
+    "c33bdb05d4",
     "b982fa1a29",
     "f513858bd8",
     "2a7e22a0a5",
     "59533cb14d",
-    "10ee5d6478",
     "0e1bab22c1",
     "59861e127f"
    ]
@@ -193,14 +193,14 @@
    "items": [
     "27a01d25ce",
     "88e9fa1d3d",
-    "a89e14a7f4",
     "b1979acd38",
+    "ed50258aeb",
     "1acc66a7d4",
     "4b509d0eaa",
-    "d9f04bbd1d",
+    "2ba5c668f6",
     "e2f870a4c0",
-    "ed50258aeb",
-    "4e49879341"
+    "4e49879341",
+    "5bab3d599d"
    ]
   }
  ],
@@ -209,6 +209,75 @@
   "502740b924"
  ],
  "items": {
+  "ed50258aeb": {
+   "title": "Dos bebés, entre los cinco heridos por inhalación de humo en un incendio en la localidad valenciana de Benetússer",
+   "url": "https://elpais.com/espana/comunidad-valenciana/2027-01-01/dos-bebes-entre-los-cinco-heridos-por-inhalacion-de-humo-en-un-incendio-en-la-localidad-valenciana-de-benetusser.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2027-01-01T11:00:18+00:00",
+   "summary": "El Servicio de Emergencias Sanitarias de Sanidad ha gestionado en la Nochevieja 113 incidentes, de ellos 85 intoxicaciones etílicas, 17 agresiones y 10 accidentes de tráfico",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/XFHUYIGRPVFF7PLMZ7CPO2OJNM.jpg?auth=556f0bb3418aa85b4597f72256b7edd564fd92440b8c29692c3f9da576e583e4",
+   "topics": [
+    "salud"
+   ],
+   "score": 10.692,
+   "also": [
+    {
+     "source_id": "elconfidencial",
+     "source": "El Confidencial",
+     "url": "https://www.elconfidencial.com/espana/cataluna/2027-01-01/herida-leve-incendio-vivienda-barcelona-1tna-1tps_4497060/",
+     "title": "Un herido leve por inhalar humo de un incendio ya extinguido en una vivienda de Barcelona"
+    },
+    {
+     "source_id": "elmundo",
+     "source": "El Mundo",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html",
+     "title": "Dos bebés entre los cinco heridos por inhalación en un incendio en Benetússer (Valencia)"
+    }
+   ]
+  },
+  "c33bdb05d4": {
+   "title": "Boston Scientific and Intuitive Surgical Fell Hard—Is MedTech on Sale?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaHI1TGNJVkc3MVYyMGVQOVo5QXJlNGpHLUFwc2ZxbVFrREN4NUVZZHpEeUtMWWNYbjlkeUg4bTRJZ2NTbGJEdmI4MkVYZTZ2anFtMkYzNFQzdWtfcUJHMWptRlJ1NThpdUtBeF9UeGZaeURuV2tpZ0U4dEdVaG1FYXdGVG5VMjdCNldfb0NpVkRBNlhTU0RmYXY3dnZJa3NERWxzR1B2cWI?oc=5",
+   "source": "MarketBeat",
+   "source_id": "medtech_search",
+   "published": "2027-01-01T15:16:31+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 9.857,
+   "also": []
+  },
+  "ad856380d3": {
+   "title": "Detenidos cuatro menores y un adulto por violar en grupo a una adolescente en Mallorca",
+   "url": "https://elpais.com/sociedad/2027-01-01/detenidos-cuatro-menores-y-un-adulto-por-violar-en-grupo-a-una-adolescente-en-mallorca.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2027-01-01T13:50:08+00:00",
+   "summary": "La investigación apunta a que los cinco arrestados se aprovecharon de la vulnerabilidad de la menor, que había ingerido en una fiesta alcohol y fármacos",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/4GYXOHOF5NGG5P7OY5QQDFKHVI.jpg?auth=b329579cb31ce805faa89e76854c3c60c609ecdf6b8948416029b235a4e015fa",
+   "topics": [],
+   "score": 9.576,
+   "also": [
+    {
+     "source_id": "elconfidencial",
+     "source": "El Confidencial",
+     "url": "https://www.elconfidencial.com/espana/2027-01-01/agresion-sexual-sineu-menores-1tna-1tps_4496974/",
+     "title": "Cuatro menores y un adulto, detenidos por agredir sexualmente a una menor ebria y drogada en Sineu (Mallorca)"
+    },
+    {
+     "source_id": "elmundo",
+     "source": "El Mundo",
+     "url": "https://www.elmundo.es/baleares/2027/01/01/6b37664721efa0e0738b4571.html",
+     "title": "Cuatro menores y un adulto, detenidos en Sineu (Mallorca) por agredir sexualmente a una menor ebria y drogada"
+    }
+   ]
+  },
   "884aae1c9e": {
    "title": "Top 5 FDA stories of 2026 in eye care",
    "url": "https://www.healio.com/news/optometry/20261231/top-5-fda-stories-of-2026-in-eye-care-glp1-naion-risk-contaminated-eye-drops-and-more",
@@ -222,7 +291,7 @@
     "optica",
     "pharma"
    ],
-   "score": 11.987,
+   "score": 9.545,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -231,34 +300,12 @@
      "title": "2026 contact lens highlights: Top expert videos and stories"
     },
     {
-     "source_id": "ophthalmologytimes",
-     "source": "Ophthalmology Times",
-     "url": "https://www.ophthalmologytimes.com/view/2026-dry-eye-highlights-top-10-expert-videos",
-     "title": "2026 dry eye highlights: Top 10 most-watched expert videos"
-    },
-    {
      "source_id": "medtech_search",
      "source": "Medical Design & Outsourcing",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW5MNGcydXg2M3A5RHlsc2o4aFpJQk8tMzdkX2YwUHdSN0c2ZXZPV1FqczFfU3FFY3lBd1F0cHJGYUdjMjkyMlJnZWZpeXh0VWR2OUZxUjA4YWdwcEpXT3FXOVVKSWpwZHBSN0xYTGotaC1ORzNHVzlyRmI2VVhvOGhWNERzN3BS?oc=5",
      "title": "The top medtech AI stories from 2026"
     }
    ]
-  },
-  "88e9fa1d3d": {
-   "title": "Los profesionales de la sanidad privada urgen a Feijóo: “No se puede pedir vocación sin unas condiciones dignas”",
-   "url": "https://www.redaccionmedica.com/empresas/sanidad-privada/20270101/los-profesionales-de-la-sanidad-privada-urgen-feijoo-no-se-puede-pedir-vocacion-sin-unas-condiciones-dignas/368380_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2027-01-01T11:08:16+00:00",
-   "summary": "Los médicos y enfermeras del sector piden al próximo Gobierno una mejora de las condiciones laborales Los trabajadores apuntalan a Redacción Médica que uno de los principales obstáculos es el acceso a la vivienda Y además: La sanidad privada pide a Feijóo un cambio de modelo: \"Hay que aprovechar todos los recursos disponibles\"",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161566.jpg?p=g:fp:0.58:0.22/w:1706/h:960&h=foPuGt1C",
-   "topics": [
-    "salud",
-    "espana"
-   ],
-   "score": 8.342,
-   "also": []
   },
   "d7adba6693": {
    "title": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
@@ -274,7 +321,23 @@
     "tech",
     "negocios"
    ],
-   "score": 8.252,
+   "score": 8.13,
+   "also": []
+  },
+  "88e9fa1d3d": {
+   "title": "Los profesionales de la sanidad privada urgen a Feijóo: “No se puede pedir vocación sin unas condiciones dignas”",
+   "url": "https://www.redaccionmedica.com/empresas/sanidad-privada/20270101/los-profesionales-de-la-sanidad-privada-urgen-feijoo-no-se-puede-pedir-vocacion-sin-unas-condiciones-dignas/368380_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2027-01-01T11:08:16+00:00",
+   "summary": "Los médicos y enfermeras del sector piden al próximo Gobierno una mejora de las condiciones laborales Los trabajadores apuntalan a Redacción Médica que uno de los principales obstáculos es el acceso a la vivienda Y además: La sanidad privada pide a Feijóo un cambio de modelo: \"Hay que aprovechar todos los recursos disponibles\"",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161566.jpg?p=g:fp:0.58:0.22/w:1706/h:960&h=foPuGt1C",
+   "topics": [
+    "salud",
+    "espana"
+   ],
+   "score": 8.045,
    "also": []
   },
   "b00a960305": {
@@ -290,30 +353,8 @@
     "ia",
     "negocios"
    ],
-   "score": 8.104,
+   "score": 7.983,
    "also": []
-  },
-  "ed50258aeb": {
-   "title": "Dos bebés, entre los cinco heridos por inhalación de humo en un incendio en la localidad valenciana de Benetússer",
-   "url": "https://elpais.com/espana/comunidad-valenciana/2027-01-01/dos-bebes-entre-los-cinco-heridos-por-inhalacion-de-humo-en-un-incendio-en-la-localidad-valenciana-de-benetusser.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2027-01-01T11:00:18+00:00",
-   "summary": "El Servicio de Emergencias Sanitarias de Sanidad ha gestionado en la Nochevieja 113 incidentes, de ellos 85 intoxicaciones etílicas, 17 agresiones y 10 accidentes de tráfico",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/XFHUYIGRPVFF7PLMZ7CPO2OJNM.jpg?auth=556f0bb3418aa85b4597f72256b7edd564fd92440b8c29692c3f9da576e583e4",
-   "topics": [
-    "salud"
-   ],
-   "score": 7.39,
-   "also": [
-    {
-     "source_id": "elmundo",
-     "source": "El Mundo",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html",
-     "title": "Dos bebés entre los cinco heridos por inhalación en un incendio en Benetússer (Valencia)"
-    }
-   ]
   },
   "d81c860770": {
    "title": "What to watch in 2027: The eye care pipeline for optometrists",
@@ -327,7 +368,7 @@
    "topics": [
     "optica"
    ],
-   "score": 7.389,
+   "score": 7.127,
    "also": []
   },
   "68cfc73614": {
@@ -342,7 +383,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.19,
+   "score": 7.052,
    "also": []
   },
   "27a01d25ce": {
@@ -357,7 +398,22 @@
    "topics": [
     "salud"
    ],
-   "score": 6.403,
+   "score": 6.294,
+   "also": []
+  },
+  "5b784e5055": {
+   "title": "Detenidos dos jóvenes tras ser sorprendidos robando en una vivienda de Abanto-Zierbena (Vizcaya)",
+   "url": "https://www.elconfidencial.com/espana/pais-vasco/2027-01-01/ertzaintza-detenidos-robo-vivienda-abanto-zierbena-1tna-1tps_4497066/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2027-01-01T14:47:00+00:00",
+   "summary": "Los autores se percataron de la presencia policial e intentaron huir a través de una ventana rota, siendo interceptados y detenidos como presuntos autores de un delito de robo con fuerza en vivienda habitada",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/icpgjNj5VhkR9yF-6-eBv8k4v7M=/0x0:591x396/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa09%2Fbcb%2F407%2Fa09bcb407d8e86d4dda77ef7fb525481.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 5.894,
    "also": []
   },
   "1acc66a7d4": {
@@ -373,63 +429,28 @@
     "salud",
     "optica"
    ],
-   "score": 6.005,
+   "score": 5.792,
    "also": []
   },
-  "5cb0f8b698": {
-   "title": "El Supremo absuelve a un capitán de acoso a varias subordinadas al no ver \"hostigamiento\"",
-   "url": "https://www.elconfidencial.com/espana/2027-01-01/supremo-absuelve-capitan-acoso-soldados-1tps_4497042/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2027-01-01T13:05:00+00:00",
-   "summary": "La resolución considera que sus mensajes y acercamientos, aunque incómodos, no alteraron la vida cotidiana de las militares ni constituyen delito",
+  "3194d9a847": {
+   "title": "Rescatados dos jóvenes atrapados en una zona escarpada del pico Peñalara (Madrid) en Nochevieja",
+   "url": "https://www.elmundo.es/madrid/2027/01/01/6b378a0b21efa0a6408b456f.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2027-01-01T11:33:17+00:00",
+   "summary": "El varón había conseguido frenar su caída gracias a una seta de nieve, mientras que la joven permanecía en una zona elevada, muy escarpada y abrupta, sin posibilidad de moverse por el riesgo de precipitarse Leer",
    "ai_summary": null,
-   "image": "https://images.ecestaticos.com/SOpgK0Ci7ha639MhSlItOaW_8jc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F80c%2Fbd7%2F62c%2F80cbd762c4a89948248e5f820d29cf19.jpg",
+   "image": "http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-elmundo&amp;ci=es-widgetueditorial&amp;si=http://www.elmundo.es/rss/index.xml",
    "topics": [],
-   "score": 5.854,
+   "score": 5.419,
    "also": [
     {
      "source_id": "elpais",
      "source": "El País",
-     "url": "https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html",
-     "title": "El Supremo absuelve a un capitán al que denunciaron por acoso cinco mujeres soldado"
+     "url": "https://elpais.com/espana/madrid/2027-01-01/rescatados-dos-jovenes-atrapados-en-una-zona-escarpada-del-pico-penalara-en-nochevieja.html",
+     "title": "Rescatados dos jóvenes atrapados en una zona escarpada del pico Peñalara en Nochevieja"
     }
    ]
-  },
-  "d75691ca3c": {
-   "title": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
-   "url": "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2027-01-01T12:15:23+00:00",
-   "summary": "La Seguridad Social reconocerá de oficio la opción más ventajosa para el trabajador Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988056989380.jpg",
-   "topics": [],
-   "score": 5.726,
-   "also": [
-    {
-     "source_id": "elconfidencial",
-     "source": "El Confidencial",
-     "url": "https://www.elconfidencial.com/economia/2026-12-31/seguridad-social-cambia-calculo-pensiones-1-enero-descartar-cuatro-peores-meses-cotizacion-1qrt_4496399/",
-     "title": "La Seguridad Social cambia el cálculo de las pensiones el 1 de enero: podrás descartar tus 4 peores meses de cotización"
-    }
-   ]
-  },
-  "4b509d0eaa": {
-   "title": "El 'trabajo invisible' de los MIR: así afecta la carga oculta de los hospitales a su formación y a su salud mental",
-   "url": "https://www.redaccionmedica.com/formacion/mir/20270101/el-trabajo-invisible-de-los-mir-asi-afecta-la-carga-oculta-hospitales-su-formacion-salud-mental/369510_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2027-01-01T11:22:55+00:00",
-   "summary": "Un estudio científico pone el foco en los efectos de la burocracia, los turnos prolongados y 'el peso del silencio' entre los residentes Los investigadores reclaman una mejora de los programas formativos y un cambio cultural profundo para evitar el desgaste de los MIR Y además: Los médicos temen los \"efectos negativos\" de limitarles las horas extra",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/159138.png?p=g:fp:0.48:0.2/w:1706/h:960&h=mQrkddgV",
-   "topics": [
-    "salud"
-   ],
-   "score": 5.597,
-   "also": []
   },
   "80eac440a4": {
    "title": "Brad Smith, presidente de Microsoft, sobre la evolución de la IA: \"Estamos viviendo con el tiempo prestado\"",
@@ -444,23 +465,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.556,
-   "also": []
-  },
-  "e5434f8193": {
-   "title": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027",
-   "url": "https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2027-01-01T04:15:00+00:00",
-   "summary": "La industria protagoniza en 2026 las principales rondas, salidas a Bolsa, ampliaciones de capital y emisiones de bonos de siempre. El exceso de deuda, la financiación circular y la quema de caja reabren las dudas sobre el futuro",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/5OFBYLBSSZI6RDAQFYB5ZYO7EA.jpg?auth=07562d91b5b13f190456888fc05e9e21374329b534772883a8fdeddd72d99fcc",
-   "topics": [
-    "ia",
-    "economia"
-   ],
-   "score": 5.538,
+   "score": 5.404,
    "also": []
   },
   "b982fa1a29": {
@@ -477,7 +482,38 @@
     "pharma",
     "salud"
    ],
-   "score": 5.497,
+   "score": 5.402,
+   "also": []
+  },
+  "4b509d0eaa": {
+   "title": "El 'trabajo invisible' de los MIR: así afecta la carga oculta de los hospitales a su formación y a su salud mental",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20270101/el-trabajo-invisible-de-los-mir-asi-afecta-la-carga-oculta-hospitales-su-formacion-salud-mental/369510_0.html",
+   "source": "Redacción Médica",
+   "source_id": "redaccionmedica",
+   "published": "2027-01-01T11:22:55+00:00",
+   "summary": "Un estudio científico pone el foco en los efectos de la burocracia, los turnos prolongados y 'el peso del silencio' entre los residentes Los investigadores reclaman una mejora de los programas formativos y un cambio cultural profundo para evitar el desgaste de los MIR Y además: Los médicos temen los \"efectos negativos\" de limitarles las horas extra",
+   "ai_summary": null,
+   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/159138.png?p=g:fp:0.48:0.2/w:1706/h:960&h=mQrkddgV",
+   "topics": [
+    "salud"
+   ],
+   "score": 5.396,
+   "also": []
+  },
+  "e5434f8193": {
+   "title": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027",
+   "url": "https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2027-01-01T04:15:00+00:00",
+   "summary": "La industria protagoniza en 2026 las principales rondas, salidas a Bolsa, ampliaciones de capital y emisiones de bonos de siempre. El exceso de deuda, la financiación circular y la quema de caja reabren las dudas sobre el futuro",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/5OFBYLBSSZI6RDAQFYB5ZYO7EA.jpg?auth=07562d91b5b13f190456888fc05e9e21374329b534772883a8fdeddd72d99fcc",
+   "topics": [
+    "ia",
+    "economia"
+   ],
+   "score": 5.381,
    "also": []
   },
   "59533cb14d": {
@@ -492,7 +528,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.399,
+   "score": 5.33,
    "also": [
     {
      "source_id": "medtech_search",
@@ -501,38 +537,6 @@
      "title": "Medical device packaging: beyond the shipping container"
     }
    ]
-  },
-  "bd242eee4f": {
-   "title": "Anthropic frustra un ciberataque como el registrado en los modelos de Google y frenará su desarrollo para elevar la seguridad",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTVZuUGI2Vy1JSlFYdmluOHRKQXBETEdHaFI5eUFuY3pMS0ExSXQ2VmVIM1poeEFzajFpODNodU5ScmVMbElvM0pwWW0zdXpUNUwyTXppTGhHb0VNcEJBakhzWjZSZ094TERBZE5JVVNpdmt4Q0VWR01pQkVWOVBWcHBtTy14VEstQnpHTGhKZDdSVXJDc0twNTA4aXhVQ3FDTXRtRXhodW9qYlJDdWJTY01tTlkydFEzdEJMUEhKN0sxTjBpRFZyUjBSR3lCc0lvNEtIdXV1ZHR4alZTa05IUHI1WUdvTG9OOXplUl9XTGVXU09MLXM1QkY3SkktZEExVnBoYVpwRUF1YVJJOUw3MHRxOXRVT2xDZDdtZVRR?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-31T14:26:14+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "tech",
-    "ia"
-   ],
-   "score": 5.288,
-   "also": []
-  },
-  "a89e14a7f4": {
-   "title": "La inteligencia artificial busca desvelar por qué reaparece el cáncer cerebral infantil",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQzFMYXNFeU40UVgwNWJPSEZhMVlyYkREX3VlZDRFOElfNnN4VjlGVnpkX2plUnhnMFFUa0hUd1FhZkMxUXZJMFhSRTB5ZXpJMjZZMmkxSi1jVjlYSmFJSk5POGZCalowdVIteWpXYXlQbkx1NDlIdFh6blZaMG10cXZtVjNhcWtTZEFXR0JqSmlDcmExd0oyLW1RbDdUUWdXSmZOMTF0OEdNNFJJWEJhZ3lDb25oOHp0NFRPWDlqZXY3Rm5vWk0yazkzdm5IN0x5b3AtemJJM2FidFJW?oc=5",
-   "source": "ConSalud",
-   "source_id": "consalud",
-   "published": "2026-12-31T15:00:02+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "ia"
-   ],
-   "score": 5.252,
-   "also": []
   },
   "787488f77b": {
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -547,7 +551,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.241,
+   "score": 5.139,
    "also": []
   },
   "b1979acd38": {
@@ -562,7 +566,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.121,
+   "score": 5.034,
    "also": []
   },
   "7353ebb9e8": {
@@ -578,7 +582,7 @@
     "economia",
     "ia"
    ],
-   "score": 5.08,
+   "score": 5.001,
    "also": []
   },
   "fd935b01da": {
@@ -594,7 +598,7 @@
     "ia",
     "pharma"
    ],
-   "score": 4.992,
+   "score": 4.954,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -603,22 +607,6 @@
      "title": "10 ChatGPT Prompts Every Marketer Needs to Drive Conversions ($21 Value) FREE For a Limited Time"
     }
    ]
-  },
-  "1b9c258c6f": {
-   "title": "El Gobierno cierra tras 20 años el fondo para tecnológicas que ayudó a financiar Cabify y BlaBlaCar",
-   "url": "https://cincodias.elpais.com/companias/2027-01-01/el-gobierno-cierra-tras-20-anos-el-fondo-para-tecnologicas-que-ayudo-a-financiar-cabify.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2027-01-01T04:15:00+00:00",
-   "summary": "Neotec, promovido por el CDTI junto a la UE, contribuyó a movilizar 760 millones de euros hacia cerca de 300 empresas. La cartera que le queda por vender vale 55 millones",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/GDXNMQ6VVZIQJCYHDLW37XEKJU.jpg?auth=39ea39f6d33102e4da430273b1a6d9f1aa328a35b5cc60b4687b76efb6947b1d",
-   "topics": [
-    "tech",
-    "espana"
-   ],
-   "score": 4.905,
-   "also": []
   },
   "8222d128a0": {
    "title": "Adiós a memorizar apuntes en Medicina: el nuevo reto de los futuros médicos será detectar los fallos de la IA clínica",
@@ -633,23 +621,23 @@
     "ia",
     "salud"
    ],
-   "score": 4.887,
+   "score": 4.799,
    "also": []
   },
-  "10ee5d6478": {
-   "title": "Galway medtech firm’s new device successfully used by local hospital surgeon",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWQycGF1QUdnaVZoRkVWUHQtWWVLakhaVGl5YmRreElQQjBTUDJMaWdPS3VtUU1BTVJrNEVoamc5WGVtWU1FSVc2cFQ3UmttaVV6MERHMHJMcVBrNG54Mmo0ZUhHU3g5WHAwUFJDS0tLUTc3ZC1JeVJlMFMtZnBMWWc0anZlZ2x2WHM0eFYybzM1YWIxU3l3?oc=5",
-   "source": "Ireland Live News",
-   "source_id": "medtech_search",
-   "published": "2027-01-01T11:48:00+00:00",
-   "summary": "",
+  "1b9c258c6f": {
+   "title": "El Gobierno cierra tras 20 años el fondo para tecnológicas que ayudó a financiar Cabify y BlaBlaCar",
+   "url": "https://cincodias.elpais.com/companias/2027-01-01/el-gobierno-cierra-tras-20-anos-el-fondo-para-tecnologicas-que-ayudo-a-financiar-cabify.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2027-01-01T04:15:00+00:00",
+   "summary": "Neotec, promovido por el CDTI junto a la UE, contribuyó a movilizar 760 millones de euros hacia cerca de 300 empresas. La cartera que le queda por vender vale 55 millones",
    "ai_summary": null,
-   "image": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/GDXNMQ6VVZIQJCYHDLW37XEKJU.jpg?auth=39ea39f6d33102e4da430273b1a6d9f1aa328a35b5cc60b4687b76efb6947b1d",
    "topics": [
-    "medtech",
-    "salud"
+    "tech",
+    "espana"
    ],
-   "score": 4.88,
+   "score": 4.766,
    "also": []
   },
   "330681b50f": {
@@ -664,22 +652,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.822,
-   "also": []
-  },
-  "50033caf64": {
-   "title": "El IPC de la eurozona abre 2027 estancado en el 3,7% y da margen al BCE para más subidas de tipos",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM2ZsOUo5aHVJQlVIbkVSa0NfX2ltX0cxODRsV0MxMEpzeWVjc2hCdzZ0QTlLSDNCcmYxdEMwc3EzdG1VakVZZDRnMmotWU5SM0VTdTlvMUhGZFFsVHgtSlFGcTJOTWlhVjljZ21XR2U5TnV4bUpPLXI3LUt6TEFjYU9sSEtoemZocENEeHkzc09oTU5Hbk5iS0xyY3ZwZzZweUtxYy1uSmQyYVB6U1ZENjVwSHdIcF9pN0kzcU9ySWdFZjdpcmY1NVgydEM1dm1iOV9UeWJrTEs3YXQ3c3A2cG1oOFRTNURXNDYzaHcwYkMweWhicUYyNVZYQzRPd2Jtb0UyNdIB7wFBVV95cUxPQ3hqbVU2ajYzdVFfbFhNcXhRZU14TVRfRnk0NVpZaDk2V1RaREdaU0ZVSWRKMFpLV3dJQktpWnpPN044Q3BPMVd3bHFjcFVQQ2E4UHI4T0lVNzl3bTQ4bHFxbHFVMGE1YUkxSHVxWVFjVHBIdUd0Zy1uM2R2Ymh1ckp3VHkyY0VDcGZoVURreVVHWnQ4cUFhaWRqaUJCQWFvQmJFWi1VZWhwTHJwQklVUGlfNzJDRUJXaUhpN0V0UzJseWZGcUEzTW9TclpSM05LTXdkek5vRDNKXzdtSm5TUjlUOEVORkdCU2huQ3Zraw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2027-01-01T05:00:02+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "economia"
-   ],
-   "score": 4.822,
+   "score": 4.681,
    "also": []
   },
   "5ae91e66ea": {
@@ -694,7 +667,22 @@
    "topics": [
     "ia"
    ],
-   "score": 4.821,
+   "score": 4.68,
+   "also": []
+  },
+  "50033caf64": {
+   "title": "El IPC de la eurozona abre 2027 estancado en el 3,7% y da margen al BCE para más subidas de tipos",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM2ZsOUo5aHVJQlVIbkVSa0NfX2ltX0cxODRsV0MxMEpzeWVjc2hCdzZ0QTlLSDNCcmYxdEMwc3EzdG1VakVZZDRnMmotWU5SM0VTdTlvMUhGZFFsVHgtSlFGcTJOTWlhVjljZ21XR2U5TnV4bUpPLXI3LUt6TEFjYU9sSEtoemZocENEeHkzc09oTU5Hbk5iS0xyY3ZwZzZweUtxYy1uSmQyYVB6U1ZENjVwSHdIcF9pN0kzcU9ySWdFZjdpcmY1NVgydEM1dm1iOV9UeWJrTEs3YXQ3c3A2cG1oOFRTNURXNDYzaHcwYkMweWhicUYyNVZYQzRPd2Jtb0UyNdIB7wFBVV95cUxPQ3hqbVU2ajYzdVFfbFhNcXhRZU14TVRfRnk0NVpZaDk2V1RaREdaU0ZVSWRKMFpLV3dJQktpWnpPN044Q3BPMVd3bHFjcFVQQ2E4UHI4T0lVNzl3bTQ4bHFxbHFVMGE1YUkxSHVxWVFjVHBIdUd0Zy1uM2R2Ymh1ckp3VHkyY0VDcGZoVURreVVHWnQ4cUFhaWRqaUJCQWFvQmJFWi1VZWhwTHJwQklVUGlfNzJDRUJXaUhpN0V0UzJseWZGcUEzTW9TclpSM05LTXdkek5vRDNKXzdtSm5TUjlUOEVORkdCU2huQ3Zraw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2027-01-01T05:00:02+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "economia"
+   ],
+   "score": 4.68,
    "also": []
   },
   "4205963172": {
@@ -710,7 +698,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.802,
+   "score": 4.657,
    "also": []
   },
   "458c2430ab": {
@@ -725,69 +713,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.747,
-   "also": []
-  },
-  "edeb5331c2": {
-   "title": "Muere un hombre de avanzada edad en el incendio de su vivienda en A Coruña",
-   "url": "https://www.elconfidencial.com/espana/galicia/2027-01-01/incendio-edificio-hombre-fallecido-coruna-1tna-1tps_4497008/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2027-01-01T11:39:00+00:00",
-   "summary": "El afectado, de avanzada edad, residía solo en la construcción, situada junto a la Ciudad Vieja; se investigan las causas del suceso",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/J9O1rku_ZeDLMJPB-U7zOJBvc_8=/0x0:1920x1025/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F898%2F8c9%2F582%2F8988c95820de9a8da6de0773c0d3c070.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.696,
-   "also": []
-  },
-  "2f6c08607f": {
-   "title": "Sanidad digital en 2026: el año en el que le pusimos nombre a los sesgos y a los riesgos de la IA",
-   "url": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261231/sanidad-digital-en-el-ano-que-le-pusimos-nombre-los-sesgos-riesgos-de-la-ia/369470_0.html",
-   "source": "Redacción Médica",
-   "source_id": "redaccionmedica",
-   "published": "2026-12-31T09:04:23+00:00",
-   "summary": "Nuestro SNS ha articulado un modo de trabajo compartido entre ministerio y CCAA que le permite mirar al futuro con mucho más optimismo que otros entornos. 2026 ha centrado el debate en qué impacto tiene la IA sobre los resultados en salud y hemos puesto nombre a los sesgos del uso de la IA para empezar a mitigarlos. El potencial industrial y empresarial de la biomedicina ha atraído a los grandes titanes…",
-   "ai_summary": null,
-   "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/161537.jpg?p=g:fp:0.54:0.2/w:1706/h:960&h=Q82aEYRv",
-   "topics": [
-    "ia",
-    "salud",
-    "negocios"
-   ],
-   "score": 4.683,
-   "also": []
-  },
-  "2a6007368f": {
-   "title": "Oftalmología villaclareña, ocho mil cirugías en un año de limitaciones",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGx2U2ExUnpGSGZKVzlWSlMwSDRncXRGVktIWTgxSXVMa2pybVJzVnh0aDJpZER4MmN5YjhxZ3ItWnFXQkFManJVX3FKRWx1d0pHSXowamRQUjJSTFhYeTc1QkRfSVdJN1k1T0tNWV9TZWxhX1A3TkZNR1hXWUcwRXJENnJSWldodTgzcG1OQy12T3dFNVNad0lzaEg3aGNkeTMzRFRTTFg0aE8zZ0E?oc=5",
-   "source": "tvsantiago",
-   "source_id": "optica_es",
-   "published": "2027-01-01T11:22:27+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.663,
-   "also": []
-  },
-  "ee508d0ac6": {
-   "title": "Moreno apela al diálogo y la reconciliación en su primer discurso de Navidad en un Gobierno con Vox, que podría reeditarse en España",
-   "url": "https://elpais.com/espana/andalucia/2026-12-31/moreno-apela-al-dialogo-y-la-reconciliacion-en-su-primer-discurso-de-navidad-en-un-gobierno-con-vox-que-podria-reeditarse-en-espana.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-31T20:02:27+00:00",
-   "summary": "El presidente andaluz despide el año desde la ciudad natal de Lorca para reivindicar la Generación del 27: “El que piensa diferente vale más como persona que como adversario”",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/7X7OSOOODBE6PCBX23Y7VHKFP4.jpeg?auth=d1a2d0261bbae9dc4111b11edf29bdcf6c837c459d975ce1378bfab16eb0c9d8",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.655,
+   "score": 4.612,
    "also": []
   },
   "d76e741fd0": {
@@ -803,7 +729,53 @@
     "ia",
     "tech"
    ],
-   "score": 4.608,
+   "score": 4.6,
+   "also": []
+  },
+  "ee508d0ac6": {
+   "title": "Moreno apela al diálogo y la reconciliación en su primer discurso de Navidad en un Gobierno con Vox, que podría reeditarse en España",
+   "url": "https://elpais.com/espana/andalucia/2026-12-31/moreno-apela-al-dialogo-y-la-reconciliacion-en-su-primer-discurso-de-navidad-en-un-gobierno-con-vox-que-podria-reeditarse-en-espana.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-31T20:02:27+00:00",
+   "summary": "El presidente andaluz despide el año desde la ciudad natal de Lorca para reivindicar la Generación del 27: “El que piensa diferente vale más como persona que como adversario”",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/7X7OSOOODBE6PCBX23Y7VHKFP4.jpeg?auth=d1a2d0261bbae9dc4111b11edf29bdcf6c837c459d975ce1378bfab16eb0c9d8",
+   "topics": [
+    "espana"
+   ],
+   "score": 4.558,
+   "also": []
+  },
+  "2a6007368f": {
+   "title": "Oftalmología villaclareña, ocho mil cirugías en un año de limitaciones",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGx2U2ExUnpGSGZKVzlWSlMwSDRncXRGVktIWTgxSXVMa2pybVJzVnh0aDJpZER4MmN5YjhxZ3ItWnFXQkFManJVX3FKRWx1d0pHSXowamRQUjJSTFhYeTc1QkRfSVdJN1k1T0tNWV9TZWxhX1A3TkZNR1hXWUcwRXJENnJSWldodTgzcG1OQy12T3dFNVNad0lzaEg3aGNkeTMzRFRTTFg0aE8zZ0E?oc=5",
+   "source": "tvsantiago",
+   "source_id": "optica_es",
+   "published": "2027-01-01T11:22:27+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.495,
+   "also": []
+  },
+  "2ba5c668f6": {
+   "title": "Hospital realiza sus dos primeros trasplantes de corneas y devuelve esperanza a jóvenes pacientes",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVUhCVktHc2ZFYU1IOFV0MXhaM29NVHVaMnZVYmRxV2xWekRaS0FaSFgzZU5SdE1PZ2xyWUtxR2Z0aU90UHVaWFN5Zld0dXVwYnZYMEk1UXdOSVB3aVdKSzBaVmZIc1NNOVZ4cFBWeUlqeFBYSVRqNXpId0FuM2tSa3B6Nnc1Y1R4N1pCOXFPajA5VjFFeWx2MXVKTVFoaW5RcWY5YjZ2X1E4cGZNcGQ1WFF0S3E3Zl9vcmtrMUozejVEUklyT0hVLQ?oc=5",
+   "source": "MauleHoy",
+   "source_id": "optica_es",
+   "published": "2026-12-31T20:34:56+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "salud",
+    "optica"
+   ],
+   "score": 4.39,
    "also": []
   },
   "e2f870a4c0": {
@@ -819,7 +791,22 @@
     "salud",
     "espana"
    ],
-   "score": 4.54,
+   "score": 4.384,
+   "also": []
+  },
+  "f8ebe6eb58": {
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2027-01-01T14:07:09+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia"
+   ],
+   "score": 4.342,
    "also": []
   },
   "d9e09f0398": {
@@ -834,23 +821,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.454,
-   "also": []
-  },
-  "d9f04bbd1d": {
-   "title": "El Hospital Oftalmológico de Hai Phong realizó con éxito trasplantes de córnea a dos pacientes.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0VacG9LYmp6a2ZmRUVBWVpKcEZOWFJJVnA3QTJuYWx4ZGtMNnBralg2bUtTTjdvc2RDYmUwUTdmRHhlcTA2SVY5ajZrWnZScVdaN0ZjQl9TU2RKSkFLdktWZnB6NEtTMjJyYXdQbi1tdXMwU1RvWHFUTEtQbXpFajh5azU2ZFNKank1bw?oc=5",
-   "source": "Vietnam.vn",
-   "source_id": "optica_es",
-   "published": "2026-12-31T10:44:44+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "salud",
-    "optica"
-   ],
-   "score": 4.423,
+   "score": 4.325,
    "also": []
   },
   "f8368748ad": {
@@ -865,52 +836,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.381,
-   "also": []
-  },
-  "14d21419cb": {
-   "title": "Tres personas heridas, dos con quemaduras, en un incendio de vivienda en Berja (Almería)",
-   "url": "https://www.elconfidencial.com/espana/andalucia/2027-01-01/incendio-vivienda-berja-heridos-quemaduras-1tna-1tps_4496982/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2027-01-01T08:44:00+00:00",
-   "summary": "El siniestro, registrado en la Rambla de Alcaudique, dejó el inmueble completamente calcinado y obligó a trasladar a los afectados a hospitales cercanos",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/Ul2xk_YZawNZj7S_glZIab48yvk=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3be%2F0ea%2Fbba%2F3be0eabba07c3051ee554bfc129e2a2c.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.368,
-   "also": []
-  },
-  "5163239e9f": {
-   "title": "El Extra de Navidad de la ONCE reparte más de 1.800.000 euros en la Comunidad de Madrid",
-   "url": "https://www.elmundo.es/madrid/2027/01/01/6b37a9eae85ecef4388b4584.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2027-01-01T13:28:14+00:00",
-   "summary": "Gracias a treinta cupones agraciados con el segundo premio (60.000 euros) y otro cupón más premiado con 30.000 euros Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988100473390.jpg",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.338,
-   "also": []
-  },
-  "ac62ee0bd2": {
-   "title": "Feijóo elige Maspalomas para recibir 2027 con Eva Cárdenas y su hijo antes de su mudanza a La Moncloa",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdC02dllnWFlaQUZNNDVXcjc1RjljME4zSzVlLXdmTjUtX3lfOVFESmIyM3FXNHlQUVdsWWNMdmdkbnNXTjlOWW15bjhjMWtxWEhpWkxYekhhMC1CNzhDQmNqUlhvQzdQRTNjMVdobEd1emRybTE4NFZqSGpveVZhNnBKYVZ1TEFHRlJKellzQU5sYktoOG9QdzlyVnpvU3d0NC1rQl9rMDEwQUZwSHZLTVBWeks4Z3VZRERzQ3VKQlVQcmJNdVZHWER1QjFnT3YwVGNUaXFIbEJMQnhrNUFRRWU5WGI2cG1zNEVUNHB3SjVmdHhRZ2x5di1idUZrdEZEbUIzV21LbVLSAfMBQVVfeXFMTUwwNnVCX3RFeGJnWFdpNHV0TVgxejdrTWQ4MGtkMFRvRmhVSGlkbTY4SV8weDN5YXkwN1NxU2F6YkNIQTJJLWtjUXdpNUstcHdFalNXTWRfeC00N05Ddk9BeVNkaVpKaHFCdE9qdUN1Z2pZWEF2YV9KV052dEtCcEU1TWF5YjBzcUFtT0RidWxMT0paUzhQZFhLZGZjRVNfQnNjdTBHalp3aUp4cWEtUk5yNTVFdjVkVEhRM2VKM3RyMGFLRXd5eUEwV1daalZPdzBpNDcyYk53WHE0MjZrZWl6bTJMODdnUnlVazVGeUNBYUlz?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2027-01-01T09:45:56+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "espana"
-   ],
-   "score": 4.299,
+   "score": 4.313,
    "also": []
   },
   "a716b77cef": {
@@ -925,7 +851,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.299,
+   "score": 4.276,
    "also": []
   },
   "f513858bd8": {
@@ -940,7 +866,67 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.291,
+   "score": 4.238,
+   "also": []
+  },
+  "a970cebbf6": {
+   "title": "Hackers de Corea del Norte utilizaron IA estadounidense para robar rostros, archivos y criptomonedas",
+   "url": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-31T17:57:06+00:00",
+   "summary": "Un gran volumen de datos de los propios agentes muestra que utilizaron chatbots en prácticamente todas las fases de una operación que afectó a más de 1.400 víctimas y que, según el FBI, robó 400 millones de dólares Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986453427575.jpg",
+   "topics": [
+    "ia"
+   ],
+   "score": 4.235,
+   "also": []
+  },
+  "d0c3f6369e": {
+   "title": "Oftalmólogo recomienda regalos que incentiven el juego al aire libre para evitar miopía infantil",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU3c0YmZmdGstY1JGM1o0NmQ1SVgtZzJHd1NlaXM0cHJ4dDlpVi1FSlUwajFYRC1IOUlKRUM2NzdWRlBsdXVHejYxb05VeERtbmVKbXVTYmd5aDNlbm54QUVJMjU0SXRSNUh3bXR3WGVBWVpVeE12UVZpMkVpcUlfWmdMZHB4SzlPQ2VYbElHMTRaYXJLX1ZYMjVGdnhuU3J0UGxxdXdPbVBjVTItLU5Ha01KenV2ckoyU2VJYlB6Zi1VRV80N05MVFdHdk9Obkdib3JFMk01YVFfcWpObUMxYTlBb3l0ckxa0gHuAUFVX3lxTFA3TzM5TzRsYW0tT0o0MnRObWhoaElmb2NKUFNWMzFGbXEyMWlkenQ3V0ZKNERtS0dtcFltcXBJMGlDRlhJVllvVEhDbExoYWpDRUg0cDlqaGU2WVg5Y09lcVhVWXdoS29acDhkM21TTDdGaHdhTTdfZGk2N1dGTFJMWmNycTc3WWRzaFFWekpWQ3l0Z0dtU1RNeUttNndEYTJnUVdrQTNyWU0tNkkyemlIcmVwd3lCQ1Nza05TTWJ2VjQ2SXZFUnd6RkRhc19qa0JPY0hDLXZXVGJYSllsaXctUlJTR3EtZG9UdWdnOFE?oc=5",
+   "source": "Diario en Positivo",
+   "source_id": "optica_es",
+   "published": "2026-12-30T10:12:07+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.208,
+   "also": []
+  },
+  "5163239e9f": {
+   "title": "El Extra de Navidad de la ONCE reparte más de 1.800.000 euros en la Comunidad de Madrid",
+   "url": "https://www.elmundo.es/madrid/2027/01/01/6b37a9eae85ecef4388b4584.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2027-01-01T13:28:14+00:00",
+   "summary": "Gracias a treinta cupones agraciados con el segundo premio (60.000 euros) y otro cupón más premiado con 30.000 euros Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988100473390.jpg",
+   "topics": [
+    "espana"
+   ],
+   "score": 4.173,
+   "also": []
+  },
+  "baf1ac2a85": {
+   "title": "Feijóo convoca a todos los partidos, salvo Bildu, a una ronda de contactos desde el 7 enero",
+   "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-31T12:40:58+00:00",
+   "summary": "El líder del PP envía una carta a los grupos en el Congreso para “escuchar sus planteamientos” y explicarles su “proyecto político”. El PSOE afirma que irá, mientras que ERC, Compromís y BNG rechazan acudir",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/AIPI52DYI5FHPNXHDLYLM7TGJA.JPG?auth=a92aae0940a737e34aebdf82828794fdf610900eb3e35f87a57fa16aee389aca",
+   "topics": [
+    "espana"
+   ],
+   "score": 4.169,
    "also": []
   },
   "5c67c6a839": {
@@ -956,52 +942,22 @@
     "optica",
     "economia"
    ],
-   "score": 4.273,
+   "score": 4.165,
    "also": []
   },
-  "baf1ac2a85": {
-   "title": "Feijóo convoca a todos los partidos, salvo Bildu, a una ronda de contactos desde el 7 enero",
-   "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-31T12:40:58+00:00",
-   "summary": "El líder del PP envía una carta a los grupos en el Congreso para “escuchar sus planteamientos” y explicarles su “proyecto político”. El PSOE afirma que irá, mientras que ERC, Compromís y BNG rechazan acudir",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/AIPI52DYI5FHPNXHDLYLM7TGJA.JPG?auth=a92aae0940a737e34aebdf82828794fdf610900eb3e35f87a57fa16aee389aca",
-   "topics": [
-    "espana"
-   ],
-   "score": 4.234,
-   "also": []
-  },
-  "d0c3f6369e": {
-   "title": "Oftalmólogo recomienda regalos que incentiven el juego al aire libre para evitar miopía infantil",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU3c0YmZmdGstY1JGM1o0NmQ1SVgtZzJHd1NlaXM0cHJ4dDlpVi1FSlUwajFYRC1IOUlKRUM2NzdWRlBsdXVHejYxb05VeERtbmVKbXVTYmd5aDNlbm54QUVJMjU0SXRSNUh3bXR3WGVBWVpVeE12UVZpMkVpcUlfWmdMZHB4SzlPQ2VYbElHMTRaYXJLX1ZYMjVGdnhuU3J0UGxxdXdPbVBjVTItLU5Ha01KenV2ckoyU2VJYlB6Zi1VRV80N05MVFdHdk9Obkdib3JFMk01YVFfcWpObUMxYTlBb3l0ckxa0gHuAUFVX3lxTFA3TzM5TzRsYW0tT0o0MnRObWhoaElmb2NKUFNWMzFGbXEyMWlkenQ3V0ZKNERtS0dtcFltcXBJMGlDRlhJVllvVEhDbExoYWpDRUg0cDlqaGU2WVg5Y09lcVhVWXdoS29acDhkM21TTDdGaHdhTTdfZGk2N1dGTFJMWmNycTc3WWRzaFFWekpWQ3l0Z0dtU1RNeUttNndEYTJnUVdrQTNyWU0tNkkyemlIcmVwd3lCQ1Nza05TTWJ2VjQ2SXZFUnd6RkRhc19qa0JPY0hDLXZXVGJYSllsaXctUlJTR3EtZG9UdWdnOFE?oc=5",
-   "source": "Diario en Positivo",
-   "source_id": "optica_es",
-   "published": "2026-12-30T10:12:07+00:00",
+  "ac62ee0bd2": {
+   "title": "Feijóo elige Maspalomas para recibir 2027 con Eva Cárdenas y su hijo antes de su mudanza a La Moncloa",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdC02dllnWFlaQUZNNDVXcjc1RjljME4zSzVlLXdmTjUtX3lfOVFESmIyM3FXNHlQUVdsWWNMdmdkbnNXTjlOWW15bjhjMWtxWEhpWkxYekhhMC1CNzhDQmNqUlhvQzdQRTNjMVdobEd1emRybTE4NFZqSGpveVZhNnBKYVZ1TEFHRlJKellzQU5sYktoOG9QdzlyVnpvU3d0NC1rQl9rMDEwQUZwSHZLTVBWeks4Z3VZRERzQ3VKQlVQcmJNdVZHWER1QjFnT3YwVGNUaXFIbEJMQnhrNUFRRWU5WGI2cG1zNEVUNHB3SjVmdHhRZ2x5di1idUZrdEZEbUIzV21LbVLSAfMBQVVfeXFMTUwwNnVCX3RFeGJnWFdpNHV0TVgxejdrTWQ4MGtkMFRvRmhVSGlkbTY4SV8weDN5YXkwN1NxU2F6YkNIQTJJLWtjUXdpNUstcHdFalNXTWRfeC00N05Ddk9BeVNkaVpKaHFCdE9qdUN1Z2pZWEF2YV9KV052dEtCcEU1TWF5YjBzcUFtT0RidWxMT0paUzhQZFhLZGZjRVNfQnNjdTBHalp3aUp4cWEtUk5yNTVFdjVkVEhRM2VKM3RyMGFLRXd5eUEwV1daalZPdzBpNDcyYk53WHE0MjZrZWl6bTJMODdnUnlVazVGeUNBYUlz?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2027-01-01T09:45:56+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "optica"
+    "espana"
    ],
-   "score": 4.225,
-   "also": []
-  },
-  "2d2f1b348b": {
-   "title": "Publicidad personalizada: cuando lo que es supuestamente útil raya lo inquietante",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/publicidad-personalizada-cuando-util-raya-inquietante",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-31T09:00:00+00:00",
-   "summary": "6 de cada 10 consumidores endilgan a la publicidad personalizada el adjetivo calificativo de inquietante, según Ipsos. La entrada Publicidad personalizada: cuando lo que es supuestamente útil raya lo inquietante se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 4.2,
+   "score": 4.152,
    "also": []
   },
   "4e49879341": {
@@ -1016,7 +972,22 @@
    "topics": [
     "salud"
    ],
-   "score": 4.196,
+   "score": 4.065,
+   "also": []
+  },
+  "5bab3d599d": {
+   "title": "Año nuevo, reivindicaciones viejas: los médicos no dan por cerrado el conflicto",
+   "url": "https://www.diariomedico.com/medicina/profesion/ano-nuevo-reivindicaciones-viejas-medicos-dan-cerrado-conflicto.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2027-01-01T07:00:00+00:00",
+   "summary": "Profesión Rosalía Sierra Huelgas La conflictividad médica no se despide con 2026. El año termina con las reivindicaciones estatales sobre el Estatuto Marco sin resolver y con varios conflictos autonómicos abiertos, aplazados o pendientes de que las negociaciones se traduzcan en acuerdos. El cambio de escenario político abre una expectativa de diálogo , pero las organizaciones médicas no han retirado sus demandas y…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-03/manifestacion-sevilla-sma-efe.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 4.065,
    "also": []
   },
   "8367dda1d6": {
@@ -1031,22 +1002,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.065,
-   "also": []
-  },
-  "6899c472a7": {
-   "title": "El centenario de la Generación del 27: más de 600 actividades para “saldar una deuda histórica”",
-   "url": "https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2027-01-01T04:30:01+00:00",
-   "summary": "Un repaso a la programación impulsada por la comisión gubernamental para los próximos meses, desde la recuperación de su legado hasta su reinterpretación a través de la danza o el teatro",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/SR3JMZH73VEJHCPA522JQA2TZ4.jpg?auth=4035857013722a7800f074217d0fd981d29c2a8d24e89890c6efb85c16e92cad",
-   "topics": [
-    "economia"
-   ],
-   "score": 3.976,
+   "score": 3.983,
    "also": []
   },
   "2a7e22a0a5": {
@@ -1061,23 +1017,22 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.944,
+   "score": 3.917,
    "also": []
   },
-  "6469583416": {
-   "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2026-12-31T20:26:07+00:00",
-   "summary": "",
+  "6899c472a7": {
+   "title": "El centenario de la Generación del 27: más de 600 actividades para “saldar una deuda histórica”",
+   "url": "https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2027-01-01T04:30:01+00:00",
+   "summary": "Un repaso a la programación impulsada por la comisión gubernamental para los próximos meses, desde la recuperación de su legado hasta su reinterpretación a través de la danza o el teatro",
    "ai_summary": null,
-   "image": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/SR3JMZH73VEJHCPA522JQA2TZ4.jpg?auth=4035857013722a7800f074217d0fd981d29c2a8d24e89890c6efb85c16e92cad",
    "topics": [
-    "ia",
-    "tech"
+    "economia"
    ],
-   "score": 3.719,
+   "score": 3.862,
    "also": []
   },
   "208bfa23c4": {
@@ -1093,7 +1048,53 @@
     "optica",
     "ia"
    ],
-   "score": 3.715,
+   "score": 3.703,
+   "also": []
+  },
+  "32179dae9c": {
+   "title": "Tooth loss may increase odds of glaucoma",
+   "url": "https://www.healio.com/news/optometry/20261229/tooth-loss-may-increase-odds-of-glaucoma",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-29T20:22:58+00:00",
+   "summary": "People with severe tooth loss were significantly more likely to have glaucoma and greater retinal layer thinning, according to data published in the Journal of Glaucoma. “The deterioration of oral health, particularly severe tooth loss, has been increasingly recognized as a clinical manifestation of systemic aging and inflammation,” Woo Hyun Jung, MD, of the department of ophthalmology at Seoul National University…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/stock-images/general/m/missing_teeth.jpg?w=300",
+   "topics": [
+    "optica"
+   ],
+   "score": 3.687,
+   "also": []
+  },
+  "6469583416": {
+   "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-31T20:26:07+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "tech"
+   ],
+   "score": 3.64,
+   "also": []
+  },
+  "1324e27295": {
+   "title": "EssilorLuxottica’s Fabrizio Uguzzoni on Prada Vision Playground and the Role of Experience-Led Retail",
+   "url": "http://www.visionmonday.com/business/article/essilorluxotticas-fabrizio-uguzzoni-on-prada-vision-playground-and-the-role-of-experience-led-retail/",
+   "source": "Vision Monday",
+   "source_id": "visionmonday",
+   "published": "2026-12-30T05:24:00+00:00",
+   "summary": "NEW YORK—Earlier this month, EssilorLuxottica and Prada Eyewear hosted the Prada Vision Playground from December 11 to 13, an interactive exhibition space in New York City designed to showcase Prada’s newest Optical Capsule . Beyond a standard retail pop-up, Prada Vision Playground invited attendees to explore sight as an active practice, EssilorLuxottica said, by bringing together optical installations and visual…",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 3.639,
    "also": []
   },
   "8944fc3711": {
@@ -1109,22 +1110,7 @@
     "ia",
     "optica"
    ],
-   "score": 3.697,
-   "also": []
-  },
-  "32179dae9c": {
-   "title": "Tooth loss may increase odds of glaucoma",
-   "url": "https://www.healio.com/news/optometry/20261229/tooth-loss-may-increase-odds-of-glaucoma",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-29T20:22:58+00:00",
-   "summary": "People with severe tooth loss were significantly more likely to have glaucoma and greater retinal layer thinning, according to data published in the Journal of Glaucoma. “The deterioration of oral health, particularly severe tooth loss, has been increasingly recognized as a clinical manifestation of systemic aging and inflammation,” Woo Hyun Jung, MD, of the department of ophthalmology at Seoul National University…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/stock-images/general/m/missing_teeth.jpg?w=300",
-   "topics": [
-    "optica"
-   ],
-   "score": 3.694,
+   "score": 3.637,
    "also": []
   },
   "a1e8725328": {
@@ -1139,38 +1125,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.665,
-   "also": []
-  },
-  "5c93e9f33b": {
-   "title": "Wall Street despide su peor año desde 2022 entre las dudas sobre la IA y el regreso de las subidas de tipos",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVDc4S2FEcGpNRTFFdnRaYXlLRnJCZFhYcDZRSXF6Rzdoa3NKOG92TEZUOHdOc2lRNjRMUlhJM2JIVS01MktkZE1QWFpCam5EQV9QSVdqWTIyckVVU1ZQbGlUb0RMaTllbnNKRkdfcFhvYm1Cc1FmTTdNSHJDbjhMM201Z2dkMTIyV0JVSnRESEQwT1JXZzVHdHcxRTU4VHBhaWVjY1A4RDFPUzUxVFhybzdZZDdZak1BNWYzT01ual9XZ3RRQjVpQTYtdng0d3FTVnlVSFBBbmt0Z0pxTk1uNGtHMFYzUjc3X2toMmhMLUdTdTVPWUJ1OFlxT1FOQmNPam51a0k1Y2dBaGdERzl4UnhfY0rSAf8BQVVfeXFMUGlHekU1MWZGNHNSWTYtSV9IWE1CcFk5RTV5ZDd1anU5N1QwLU5rMmkxelhhUGhZMG00akRVd20tZk9GT0tad0FyaFhrclo4cHZBWDAwZXdmTWNBdUs5WUVCT0lnUmhnamJ2c01PazRGQnE5UW9SWEZ5dkpuZXQ4X1RFSFpJMDVhaDZuRENMMjRfck9NQzNfejBsTVdaTTE4cDE1dk9hRG4wS2hVVjFnQmp5ZkIxMGVrVWVKNHlLZGktUXFDcnVTZGVIci0tdFBSU3NGUlFBUm5TR1lYVklZV280RnQxY1A2ZnhRalFnQXlZWWdhOFJHMzhMM1RJSEZR?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2026-12-31T21:05:08+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "economia"
-   ],
-   "score": 3.652,
-   "also": []
-  },
-  "1324e27295": {
-   "title": "EssilorLuxottica’s Fabrizio Uguzzoni on Prada Vision Playground and the Role of Experience-Led Retail",
-   "url": "http://www.visionmonday.com/business/article/essilorluxotticas-fabrizio-uguzzoni-on-prada-vision-playground-and-the-role-of-experience-led-retail/",
-   "source": "Vision Monday",
-   "source_id": "visionmonday",
-   "published": "2026-12-30T05:24:00+00:00",
-   "summary": "NEW YORK—Earlier this month, EssilorLuxottica and Prada Eyewear hosted the Prada Vision Playground from December 11 to 13, an interactive exhibition space in New York City designed to showcase Prada’s newest Optical Capsule . Beyond a standard retail pop-up, Prada Vision Playground invited attendees to explore sight as an active practice, EssilorLuxottica said, by bringing together optical installations and visual…",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 3.651,
+   "score": 3.591,
    "also": []
   },
   "e8d07a4ca0": {
@@ -1186,7 +1141,38 @@
     "pharma",
     "salud"
    ],
-   "score": 3.634,
+   "score": 3.576,
+   "also": []
+  },
+  "5c93e9f33b": {
+   "title": "Wall Street despide su peor año desde 2022 entre las dudas sobre la IA y el regreso de las subidas de tipos",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVDc4S2FEcGpNRTFFdnRaYXlLRnJCZFhYcDZRSXF6Rzdoa3NKOG92TEZUOHdOc2lRNjRMUlhJM2JIVS01MktkZE1QWFpCam5EQV9QSVdqWTIyckVVU1ZQbGlUb0RMaTllbnNKRkdfcFhvYm1Cc1FmTTdNSHJDbjhMM201Z2dkMTIyV0JVSnRESEQwT1JXZzVHdHcxRTU4VHBhaWVjY1A4RDFPUzUxVFhybzdZZDdZak1BNWYzT01ual9XZ3RRQjVpQTYtdng0d3FTVnlVSFBBbmt0Z0pxTk1uNGtHMFYzUjc3X2toMmhMLUdTdTVPWUJ1OFlxT1FOQmNPam51a0k1Y2dBaGdERzl4UnhfY0rSAf8BQVVfeXFMUGlHekU1MWZGNHNSWTYtSV9IWE1CcFk5RTV5ZDd1anU5N1QwLU5rMmkxelhhUGhZMG00akRVd20tZk9GT0tad0FyaFhrclo4cHZBWDAwZXdmTWNBdUs5WUVCT0lnUmhnamJ2c01PazRGQnE5UW9SWEZ5dkpuZXQ4X1RFSFpJMDVhaDZuRENMMjRfck9NQzNfejBsTVdaTTE4cDE1dk9hRG4wS2hVVjFnQmp5ZkIxMGVrVWVKNHlLZGktUXFDcnVTZGVIci0tdFBSU3NGUlFBUm5TR1lYVklZV280RnQxY1A2ZnhRalFnQXlZWWdhOFJHMzhMM1RJSEZR?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2026-12-31T21:05:08+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "ia",
+    "economia"
+   ],
+   "score": 3.572,
+   "also": []
+  },
+  "fd65ef5270": {
+   "title": "La vivienda y la corrupción: las dos obsesiones del especial de Nochevieja de José Mota en La 1",
+   "url": "https://elpais.com/television/2026-12-31/la-vivienda-y-la-corrupcion-las-dos-obsesiones-del-especial-de-nochevieja-de-jose-mota-en-la-1.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-31T23:43:41+00:00",
+   "summary": "Su humor busca con tanto ahínco ser tan para todos los públicos que no es para todos los públicos. Pero es innegable que toca teclas, aunque no todos bailemos al son",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/YTIHQSQIKZCOHBOPIR66KFSV7U.png?auth=27c4f4d8e0d5f043def539ccdaa10783a714e54e3fe538705fd6c6a2b5377e30",
+   "topics": [
+    "economia"
+   ],
+   "score": 3.545,
    "also": []
   },
   "f27c276324": {
@@ -1201,7 +1187,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.488,
+   "score": 3.45,
    "also": []
   },
   "c43b2c2649": {
@@ -1217,7 +1203,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 3.392,
+   "score": 3.356,
    "also": []
   },
   "0404bf3423": {
@@ -1233,7 +1219,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.333,
+   "score": 3.278,
    "also": []
   },
   "21585847b3": {
@@ -1248,7 +1234,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.301,
+   "score": 3.239,
    "also": []
   },
   "818d39b277": {
@@ -1263,23 +1249,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.301,
-   "also": []
-  },
-  "a6c4c41fb6": {
-   "title": "Las empresas sí sacrifican sus márgenes por los sueldos, pero cotizaciones e inflación devoran la nómina",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMHowZTJ2YTNoRlEybVU3VDl3dnZQRmNVMFN3Z2lmTGRkS3E4UlZqOGVPY09WZV9yZFpFRE9ZV1I3NkhXUGpFX2ZPdjhsV0M5TEJ6cjBZSTJEOWNTV0tNcHJmTFZwdUcwU3g3TEtiNWdHLUhMVmxKTXNrWnRhWVhPUFR0UHZXcE1uVXVKMk56YXppQ1VqWFYtaVBVTk5Bci12d1E3UC1hZ1FsQTEyZzFjMEpCV2p1cVVySnBFOEQ3WmRDeFBQR1UtODJmWlhwelV5YVh2VU8wVTR2RzFBUk5kVjMtR3lBTm5WSGtJcjVYb0hFTndDSnN3WkJzWnRRZw?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2027-01-01T05:05:41+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios",
-    "economia"
-   ],
-   "score": 3.261,
+   "score": 3.239,
    "also": []
   },
   "c9fdbb43c6": {
@@ -1295,7 +1265,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.246,
+   "score": 3.197,
    "also": []
   },
   "6956c31c59": {
@@ -1311,7 +1281,23 @@
     "optica",
     "negocios"
    ],
-   "score": 3.181,
+   "score": 3.171,
+   "also": []
+  },
+  "a6c4c41fb6": {
+   "title": "Las empresas sí sacrifican sus márgenes por los sueldos, pero cotizaciones e inflación devoran la nómina",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMHowZTJ2YTNoRlEybVU3VDl3dnZQRmNVMFN3Z2lmTGRkS3E4UlZqOGVPY09WZV9yZFpFRE9ZV1I3NkhXUGpFX2ZPdjhsV0M5TEJ6cjBZSTJEOWNTV0tNcHJmTFZwdUcwU3g3TEtiNWdHLUhMVmxKTXNrWnRhWVhPUFR0UHZXcE1uVXVKMk56YXppQ1VqWFYtaVBVTk5Bci12d1E3UC1hZ1FsQTEyZzFjMEpCV2p1cVVySnBFOEQ3WmRDeFBQR1UtODJmWlhwelV5YVh2VU8wVTR2RzFBUk5kVjMtR3lBTm5WSGtJcjVYb0hFTndDSnN3WkJzWnRRZw?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2027-01-01T05:05:41+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "economia"
+   ],
+   "score": 3.165,
    "also": []
   },
   "448f79311b": {
@@ -1326,7 +1312,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.172,
+   "score": 3.12,
    "also": []
   },
   "4600a2d7ee": {
@@ -1341,7 +1327,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.168,
+   "score": 3.109,
    "also": []
   },
   "f71e0a61e5": {
@@ -1357,7 +1343,22 @@
     "medtech",
     "tech"
    ],
-   "score": 3.12,
+   "score": 3.084,
+   "also": []
+  },
+  "95da04d4e6": {
+   "title": "Resultados de eeuu",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTV9TNmRtSTEyaEJtSG41Y3duUFAtMm4wRUtpQS00WDZxM3lNdEhpTmgxVkszc1kydm45MEpkVWtPNWpkY1VReDdJdzloVVIybkNjQWJLeU03eml5bnJxMTZsWEtVb3lkQXpuMDdSem9QRFphRW5sbDE1M2Q3akpUM0VLTndfNjdjd0lHVFVqMzAxNXdTdjVXdUROUmpzX2JheGpVLWp3?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2027-01-01T12:38:44+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 3.063,
    "also": []
   },
   "4a8749ec5d": {
@@ -1372,7 +1373,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.109,
+   "score": 2.996,
    "also": []
   },
   "4e080ce4b2": {
@@ -1387,7 +1388,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.1,
+   "score": 2.988,
    "also": []
   },
   "696d074237": {
@@ -1402,52 +1403,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.947,
-   "also": []
-  },
-  "5fbf78adc0": {
-   "title": "España cierra un mes de diciembre con una oleada de ciberataques e incidentes de seguridad",
-   "url": "https://www.elmundo.es/economia/2026/12/31/6b361628e9cf4a8e2d8b459a.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-31T09:01:22+00:00",
-   "summary": "A la espera de un balance cerrado del número total de ciberataques ocurridos en España durante diciembre, la AEPD ya confirmó estos días que había recibido este año más de 8.800 notificaciones de brechas de datos personales, frente a las 2.765 registradas en 2025 Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987076588359.jpg",
-   "topics": [
-    "tech"
-   ],
-   "score": 2.88,
-   "also": []
-  },
-  "491133e276": {
-   "title": "Este es el día en que Cupido estará más ocupado en las apps de citas durante la temporada navideña",
-   "url": "https://www.marketingdirecto.com/digital-general/digital/este-es-dia-cupido-estara-ocupado-apps-citas-temporada-navidena",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2027-01-01T12:00:00+00:00",
-   "summary": "El denominado Dating Sunday (3 de enero de 2027) será previsiblemente el día de mayor actividad en las apps de citas durante la Navidad. La entrada Este es el día en que Cupido estará más ocupado en las apps de citas durante la temporada navideña se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 2.844,
-   "also": []
-  },
-  "f413a48ac3": {
-   "title": "Some loyal Gucci customers shun brand as company stands by CEO",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2027-01-01T08:01:25+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.835,
+   "score": 2.846,
    "also": []
   },
   "7a595d3620": {
@@ -1463,7 +1419,37 @@
     "espana",
     "optica"
    ],
-   "score": 2.811,
+   "score": 2.799,
+   "also": []
+  },
+  "f413a48ac3": {
+   "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2027-01-01T08:01:25+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.743,
+   "also": []
+  },
+  "491133e276": {
+   "title": "Este es el día en que Cupido estará más ocupado en las apps de citas durante la temporada navideña",
+   "url": "https://www.marketingdirecto.com/digital-general/digital/este-es-dia-cupido-estara-ocupado-apps-citas-temporada-navidena",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2027-01-01T12:00:00+00:00",
+   "summary": "El denominado Dating Sunday (3 de enero de 2027) será previsiblemente el día de mayor actividad en las apps de citas durante la Navidad. La entrada Este es el día en que Cupido estará más ocupado en las apps de citas durante la temporada navideña se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 2.74,
    "also": []
   },
   "311a59cc33": {
@@ -1478,22 +1464,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.637,
-   "also": []
-  },
-  "d3faaef9eb": {
-   "title": "Resultados de monaco",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWd1SmluLUgwUnN1U29kZVBJQzA1N0RmSGdqbG5Da3FZNXlIVndqalZhampQXzBZa3M1SHBWMEZLb2hLOEJ2Q3RIM044ZDAydTJOQ2NmaFcxZ1UzUUtQOE5qcTUyRzRyM3ltTTJFLWhvRHVRMU1kZENsel9UUUJkTzN2NHB6NUZ3cWk1Qi0zUmxKMkNqbFpVVUhZa1hwYnRuYXVzUS1jSko?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2027-01-01T04:08:03+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 2.605,
+   "score": 2.549,
    "also": []
   },
   "a19ec59845": {
@@ -1508,7 +1479,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.56,
+   "score": 2.501,
    "also": []
   },
   "ce0e0d63f2": {
@@ -1523,68 +1494,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.469,
-   "also": []
-  },
-  "0e1bab22c1": {
-   "title": "K8 implant reduces GA progression",
-   "url": "https://www.healio.com/news/ophthalmology/20261224/k8-implant-reduces-ga-progression",
-   "source": "Healio (ojos)",
-   "source_id": "healio_eye",
-   "published": "2026-12-29T19:00:00+00:00",
-   "summary": "NEW ORLEANS — An intraocular implant helped slow the rate of geographic atrophy growth, according to a study presented at Retina Subspecialty Day at the American Academy of Ophthalmology meeting. Liangbo L. Shen, MD, told Healio that existing therapies for GA have been important tools but come with limitations. The K8 implant (Inflammasone Therapeutics) might provide a new mechanism to treat GA, he said. {{VIDEO}}…",
-   "ai_summary": null,
-   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/osn1126_aao_shen_video_og.jpg?w=300",
-   "topics": [
-    "optica",
-    "medtech"
-   ],
-   "score": 2.304,
-   "also": []
-  },
-  "80751776fa": {
-   "title": "El ocio de los más jóvenes vive con el «scroll» pegado a los talones",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ocio-jovenes-vive-scroll-pegado-talones",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2026-12-31T13:00:00+00:00",
-   "summary": "Las pantallas representan ya el 41% del tiempo de ocio entre los jóvenes de 10 a 19 años, frente al 24% del conjunto de la población. La entrada El ocio de los más jóvenes vive con el «scroll» pegado a los talones se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 1.874,
-   "also": []
-  },
-  "59861e127f": {
-   "title": "Cleveland Clinic completes first SetPoint System procedure in Ohio",
-   "url": "https://www.medicaldevice-network.com/news/cleveland-clinic-first-setpoint-system-procedure/",
-   "source": "Medical Device Network",
-   "source_id": "mdnetwork",
-   "published": "2026-12-31T08:35:25+00:00",
-   "summary": "SetPoint Medical has announced the treatment of the first patient in Ohio with its SetPoint System at Cleveland Clinic. The post Cleveland Clinic completes first SetPoint System procedure in Ohio appeared first on Medical Device Network .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech"
-   ],
-   "score": 1.614,
-   "also": []
-  },
-  "2ff7981fe4": {
-   "title": "Planet Fitness enlists ‘SNL’ talent for New Year’s ads highlighting humor",
-   "url": "https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/",
-   "source": "Marketing Dive",
-   "source_id": "marketingdive",
-   "published": "2026-12-31T13:30:00+00:00",
-   "summary": "After whiffing on its 2026 New Year’s push, the chain — which also recently refreshed its brand — is doubling down on entertainment and relatability.",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 1.131,
+   "score": 2.417,
    "also": []
   },
   "502740b924": {
@@ -1600,7 +1510,114 @@
     "ia",
     "tech"
    ],
-   "score": 2.457,
+   "score": 2.406,
+   "also": []
+  },
+  "f14a18cad7": {
+   "title": "India delays UPI market-share cap, easing path for PhonePe, Google Pay",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUtuenNTd3V4di1oRlJHTmwzenpkeFdmMXFCWlR6V2JFTGV0bmxLTFZxNXQyZGZwMFJnZE9aai1wYjVMZ2RfalRTdXEyamRyNjdnby0zeEFxcksxUndhYXB5d1JXQmZub3NWR1h5TTJwVWp0aXRSdXhyV19UcFU2dmJOazRyYlZUMjlxdXN1T3hnTjRCaWFuRUFwYzNQbFd5NEVnZ3Fxc3F6U2xwOF9yNTlR?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2026-12-31T17:36:44+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "tech"
+   ],
+   "score": 2.336,
+   "also": []
+  },
+  "0e1bab22c1": {
+   "title": "K8 implant reduces GA progression",
+   "url": "https://www.healio.com/news/ophthalmology/20261224/k8-implant-reduces-ga-progression",
+   "source": "Healio (ojos)",
+   "source_id": "healio_eye",
+   "published": "2026-12-29T19:00:00+00:00",
+   "summary": "NEW ORLEANS — An intraocular implant helped slow the rate of geographic atrophy growth, according to a study presented at Retina Subspecialty Day at the American Academy of Ophthalmology meeting. Liangbo L. Shen, MD, told Healio that existing therapies for GA have been important tools but come with limitations. The K8 implant (Inflammasone Therapeutics) might provide a new mechanism to treat GA, he said. {{VIDEO}}…",
+   "ai_summary": null,
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/osn1126_aao_shen_video_og.jpg?w=300",
+   "topics": [
+    "optica",
+    "medtech"
+   ],
+   "score": 2.3,
+   "also": []
+  },
+  "234f434100": {
+   "title": "Two 510(k)s, One Check, Half the Revenue",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWhTaS1FZ3lGVVVhTF8yQllCNWROVHZUYVBGS1VGc25fVFVua3BYNUpvUG9icTVtTjhmVDFxN1B4Uzg3N1M2SktObV8wWEtYX3ZoNlU5ZGUwLVgwVGNkdVJBaUVXY2NMNUFaMGhxM1Q2cEVWa3dlaUlrbUd6cmh6c2dDcUctYVdmODVGMkJvd2FKU2daYlFzUmRqVXJaRWpQSnV6MW9R?oc=5",
+   "source": "Quantisnow",
+   "source_id": "medtech_search",
+   "published": "2026-12-30T21:50:13+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios",
+    "medtech"
+   ],
+   "score": 1.88,
+   "also": []
+  },
+  "80751776fa": {
+   "title": "El ocio de los más jóvenes vive con el «scroll» pegado a los talones",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ocio-jovenes-vive-scroll-pegado-talones",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-31T13:00:00+00:00",
+   "summary": "Las pantallas representan ya el 41% del tiempo de ocio entre los jóvenes de 10 a 19 años, frente al 24% del conjunto de la población. La entrada El ocio de los más jóvenes vive con el «scroll» pegado a los talones se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 1.845,
+   "also": []
+  },
+  "de2a557c8a": {
+   "title": "El salvavidas de Nochevieja viaja en moto con uvas sin semillas a bordo",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/salvavidas-nochevieja-viaja-moto-uvas-sin-semillas-bordo",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2026-12-31T11:00:00+00:00",
+   "summary": "Según Just Eat España, las uvas blancas sin semillas se cuelan directamente en el top de los productos más pedidos de toda la cesta festiva. La entrada El salvavidas de Nochevieja viaja en moto con uvas sin semillas a bordo se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 1.809,
+   "also": []
+  },
+  "59861e127f": {
+   "title": "Cleveland Clinic completes first SetPoint System procedure in Ohio",
+   "url": "https://www.medicaldevice-network.com/news/cleveland-clinic-first-setpoint-system-procedure/",
+   "source": "Medical Device Network",
+   "source_id": "mdnetwork",
+   "published": "2026-12-31T08:35:25+00:00",
+   "summary": "SetPoint Medical has announced the treatment of the first patient in Ohio with its SetPoint System at Cleveland Clinic. The post Cleveland Clinic completes first SetPoint System procedure in Ohio appeared first on Medical Device Network .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech"
+   ],
+   "score": 1.593,
+   "also": []
+  },
+  "2ff7981fe4": {
+   "title": "Planet Fitness enlists ‘SNL’ talent for New Year’s ads highlighting humor",
+   "url": "https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/",
+   "source": "Marketing Dive",
+   "source_id": "marketingdive",
+   "published": "2026-12-31T13:30:00+00:00",
+   "summary": "After whiffing on its 2026 New Year’s push, the chain — which also recently refreshed its brand — is doubling down on entertainment and relatability.",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 1.113,
    "also": []
   }
  },
@@ -1609,7 +1626,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 203,
+   "count": 204,
    "ok": true,
    "errors": []
   },
@@ -1617,7 +1634,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 77,
+   "count": 78,
    "ok": true,
    "errors": []
   },
@@ -1731,7 +1748,7 @@
    "id": "optica_es",
    "name": "Óptica en prensa española",
    "via": "google-news",
-   "count": 51,
+   "count": 52,
    "ok": true,
    "errors": []
   },
@@ -1819,7 +1836,7 @@
    "id": "mmm",
    "name": "MM+M",
    "via": "google-news",
-   "count": 5,
+   "count": 4,
    "ok": true,
    "errors": []
   },
@@ -1851,7 +1868,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 66,
+   "count": 67,
    "ok": true,
    "errors": []
   },
