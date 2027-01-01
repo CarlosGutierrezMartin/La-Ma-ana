@@ -1,10 +1,10 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T13:43:11.418672+00:00",
+ "generated_at": "2027-01-01T13:58:52.367932+00:00",
  "stats": {
-  "fetched": 1824,
-  "fresh": 602,
-  "stories": 517,
+  "fetched": 1828,
+  "fresh": 606,
+  "stories": 518,
   "selected": 87
  },
  "brief": null,
@@ -29,7 +29,7 @@
     "59533cb14d",
     "bd242eee4f",
     "787488f77b",
-    "aa27d98564"
+    "10ee5d6478"
    ]
   },
   {
@@ -85,11 +85,11 @@
     "0404bf3423",
     "a6c4c41fb6",
     "c9fdbb43c6",
-    "95da04d4e6",
     "4a8749ec5d",
     "4e080ce4b2",
     "696d074237",
-    "f413a48ac3"
+    "f413a48ac3",
+    "d3faaef9eb"
    ]
   },
   {
@@ -181,7 +181,7 @@
     "f513858bd8",
     "2a7e22a0a5",
     "59533cb14d",
-    "aa27d98564",
+    "10ee5d6478",
     "0e1bab22c1",
     "59861e127f"
    ]
@@ -222,7 +222,7 @@
     "optica",
     "pharma"
    ],
-   "score": 12.024,
+   "score": 11.987,
    "also": [
     {
      "source_id": "optometrytimes",
@@ -257,7 +257,7 @@
     "salud",
     "espana"
    ],
-   "score": 8.399,
+   "score": 8.342,
    "also": []
   },
   "d7adba6693": {
@@ -274,7 +274,7 @@
     "tech",
     "negocios"
    ],
-   "score": 8.276,
+   "score": 8.252,
    "also": []
   },
   "b00a960305": {
@@ -290,7 +290,7 @@
     "ia",
     "negocios"
    ],
-   "score": 8.127,
+   "score": 8.104,
    "also": []
   },
   "ed50258aeb": {
@@ -305,7 +305,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.44,
+   "score": 7.39,
    "also": [
     {
      "source_id": "elmundo",
@@ -327,7 +327,7 @@
    "topics": [
     "optica"
    ],
-   "score": 7.439,
+   "score": 7.389,
    "also": []
   },
   "68cfc73614": {
@@ -342,7 +342,7 @@
    "topics": [
     "espana"
    ],
-   "score": 7.217,
+   "score": 7.19,
    "also": []
   },
   "27a01d25ce": {
@@ -357,7 +357,7 @@
    "topics": [
     "salud"
    ],
-   "score": 6.423,
+   "score": 6.403,
    "also": []
   },
   "1acc66a7d4": {
@@ -373,7 +373,7 @@
     "salud",
     "optica"
    ],
-   "score": 6.045,
+   "score": 6.005,
    "also": []
   },
   "5cb0f8b698": {
@@ -386,7 +386,7 @@
    "ai_summary": null,
    "image": "https://images.ecestaticos.com/SOpgK0Ci7ha639MhSlItOaW_8jc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F80c%2Fbd7%2F62c%2F80cbd762c4a89948248e5f820d29cf19.jpg",
    "topics": [],
-   "score": 5.896,
+   "score": 5.854,
    "also": [
     {
      "source_id": "elpais",
@@ -406,7 +406,7 @@
    "ai_summary": null,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988056989380.jpg",
    "topics": [],
-   "score": 5.766,
+   "score": 5.726,
    "also": [
     {
      "source_id": "elconfidencial",
@@ -428,7 +428,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.635,
+   "score": 5.597,
    "also": []
   },
   "80eac440a4": {
@@ -444,7 +444,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.585,
+   "score": 5.556,
    "also": []
   },
   "e5434f8193": {
@@ -460,7 +460,7 @@
     "ia",
     "economia"
    ],
-   "score": 5.568,
+   "score": 5.538,
    "also": []
   },
   "b982fa1a29": {
@@ -477,7 +477,7 @@
     "pharma",
     "salud"
    ],
-   "score": 5.515,
+   "score": 5.497,
    "also": []
   },
   "59533cb14d": {
@@ -492,7 +492,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 5.413,
+   "score": 5.399,
    "also": [
     {
      "source_id": "medtech_search",
@@ -515,7 +515,7 @@
     "tech",
     "ia"
    ],
-   "score": 5.304,
+   "score": 5.288,
    "also": []
   },
   "a89e14a7f4": {
@@ -531,7 +531,7 @@
     "salud",
     "ia"
    ],
-   "score": 5.268,
+   "score": 5.252,
    "also": []
   },
   "787488f77b": {
@@ -547,7 +547,7 @@
     "ia",
     "tech"
    ],
-   "score": 5.261,
+   "score": 5.241,
    "also": []
   },
   "b1979acd38": {
@@ -562,7 +562,7 @@
    "topics": [
     "salud"
    ],
-   "score": 5.137,
+   "score": 5.121,
    "also": []
   },
   "7353ebb9e8": {
@@ -578,7 +578,7 @@
     "economia",
     "ia"
    ],
-   "score": 5.095,
+   "score": 5.08,
    "also": []
   },
   "fd935b01da": {
@@ -594,7 +594,7 @@
     "ia",
     "pharma"
    ],
-   "score": 5.0,
+   "score": 4.992,
    "also": [
     {
      "source_id": "fiercepharma",
@@ -617,23 +617,7 @@
     "tech",
     "espana"
    ],
-   "score": 4.932,
-   "also": []
-  },
-  "aa27d98564": {
-   "title": "Galway medtech firm’s new device successfully used by local hospital surgeon",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd1dLTE5yRk0yUkpKTm53ckotajQtMHdBeEFLU3R4eTd0ZTY2QW80VWZUUXNaWVFuWGxIeXJDZHllV0FaaF9OT1FBZXZvMklsZHltOE9OLU1fbzdyX29BZU1sNFBVRzNWdVUwLXRwMVV6WUhfTEsybnR0QTVSbzIwQ1NkQ1Y2TU13M2Vv?oc=5",
-   "source": "Connacht Tribune",
-   "source_id": "medtech_search",
-   "published": "2027-01-01T11:48:00+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "medtech",
-    "salud"
-   ],
-   "score": 4.913,
+   "score": 4.905,
    "also": []
   },
   "8222d128a0": {
@@ -649,7 +633,23 @@
     "ia",
     "salud"
    ],
-   "score": 4.904,
+   "score": 4.887,
+   "also": []
+  },
+  "10ee5d6478": {
+   "title": "Galway medtech firm’s new device successfully used by local hospital surgeon",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWQycGF1QUdnaVZoRkVWUHQtWWVLakhaVGl5YmRreElQQjBTUDJMaWdPS3VtUU1BTVJrNEVoamc5WGVtWU1FSVc2cFQ3UmttaVV6MERHMHJMcVBrNG54Mmo0ZUhHU3g5WHAwUFJDS0tLUTc3ZC1JeVJlMFMtZnBMWWc0anZlZ2x2WHM0eFYybzM1YWIxU3l3?oc=5",
+   "source": "Ireland Live News",
+   "source_id": "medtech_search",
+   "published": "2027-01-01T11:48:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "medtech",
+    "salud"
+   ],
+   "score": 4.88,
    "also": []
   },
   "330681b50f": {
@@ -664,22 +664,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.849,
-   "also": []
-  },
-  "5ae91e66ea": {
-   "title": "18M de líneas de código, una IA y un sujeto anónimo: ¿se ha publicado en internet la 'gran teoría unificada de las matemáticas'?",
-   "url": "https://www.elconfidencial.com/tecnologia/2027-01-01/gran-teoria-unificada-matematicas-ia-github-1qrt_4496192/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2027-01-01T05:00:00+00:00",
-   "summary": "Un repositorio anónimo de GitHub reúne 18 millones de líneas de código generadas con IA que podrían resolver algunos de los mayores problemas matemáticos de la historia",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/7becj8ooPQrfCs_i9AWygaAOSuo=/0x0:1438x848/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7b6%2Fe0b%2F87f%2F7b6e0b87f3e85bc851dafd30ab8d6115.jpg",
-   "topics": [
-    "ia"
-   ],
-   "score": 4.848,
+   "score": 4.822,
    "also": []
   },
   "50033caf64": {
@@ -694,7 +679,22 @@
    "topics": [
     "economia"
    ],
-   "score": 4.848,
+   "score": 4.822,
+   "also": []
+  },
+  "5ae91e66ea": {
+   "title": "18M de líneas de código, una IA y un sujeto anónimo: ¿se ha publicado en internet la 'gran teoría unificada de las matemáticas'?",
+   "url": "https://www.elconfidencial.com/tecnologia/2027-01-01/gran-teoria-unificada-matematicas-ia-github-1qrt_4496192/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2027-01-01T05:00:00+00:00",
+   "summary": "Un repositorio anónimo de GitHub reúne 18 millones de líneas de código generadas con IA que podrían resolver algunos de los mayores problemas matemáticos de la historia",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/7becj8ooPQrfCs_i9AWygaAOSuo=/0x0:1438x848/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7b6%2Fe0b%2F87f%2F7b6e0b87f3e85bc851dafd30ab8d6115.jpg",
+   "topics": [
+    "ia"
+   ],
+   "score": 4.821,
    "also": []
   },
   "4205963172": {
@@ -710,7 +710,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.83,
+   "score": 4.802,
    "also": []
   },
   "458c2430ab": {
@@ -725,7 +725,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 4.773,
+   "score": 4.747,
    "also": []
   },
   "edeb5331c2": {
@@ -740,22 +740,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.728,
-   "also": []
-  },
-  "2a6007368f": {
-   "title": "Oftalmología villaclareña, ocho mil cirugías en un año de limitaciones",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGx2U2ExUnpGSGZKVzlWSlMwSDRncXRGVktIWTgxSXVMa2pybVJzVnh0aDJpZER4MmN5YjhxZ3ItWnFXQkFManJVX3FKRWx1d0pHSXowamRQUjJSTFhYeTc1QkRfSVdJN1k1T0tNWV9TZWxhX1A3TkZNR1hXWUcwRXJENnJSWldodTgzcG1OQy12T3dFNVNad0lzaEg3aGNkeTMzRFRTTFg0aE8zZ0E?oc=5",
-   "source": "tvsantiago",
-   "source_id": "optica_es",
-   "published": "2027-01-01T11:22:27+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "optica"
-   ],
-   "score": 4.695,
+   "score": 4.696,
    "also": []
   },
   "2f6c08607f": {
@@ -772,7 +757,22 @@
     "salud",
     "negocios"
    ],
-   "score": 4.694,
+   "score": 4.683,
+   "also": []
+  },
+  "2a6007368f": {
+   "title": "Oftalmología villaclareña, ocho mil cirugías en un año de limitaciones",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGx2U2ExUnpGSGZKVzlWSlMwSDRncXRGVktIWTgxSXVMa2pybVJzVnh0aDJpZER4MmN5YjhxZ3ItWnFXQkFManJVX3FKRWx1d0pHSXowamRQUjJSTFhYeTc1QkRfSVdJN1k1T0tNWV9TZWxhX1A3TkZNR1hXWUcwRXJENnJSWldodTgzcG1OQy12T3dFNVNad0lzaEg3aGNkeTMzRFRTTFg0aE8zZ0E?oc=5",
+   "source": "tvsantiago",
+   "source_id": "optica_es",
+   "published": "2027-01-01T11:22:27+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.663,
    "also": []
   },
   "ee508d0ac6": {
@@ -787,7 +787,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.673,
+   "score": 4.655,
    "also": []
   },
   "d76e741fd0": {
@@ -803,7 +803,7 @@
     "ia",
     "tech"
    ],
-   "score": 4.61,
+   "score": 4.608,
    "also": []
   },
   "e2f870a4c0": {
@@ -819,7 +819,7 @@
     "salud",
     "espana"
    ],
-   "score": 4.57,
+   "score": 4.54,
    "also": []
   },
   "d9e09f0398": {
@@ -834,7 +834,7 @@
    "topics": [
     "tech"
    ],
-   "score": 4.478,
+   "score": 4.454,
    "also": []
   },
   "d9f04bbd1d": {
@@ -850,22 +850,7 @@
     "salud",
     "optica"
    ],
-   "score": 4.435,
-   "also": []
-  },
-  "14d21419cb": {
-   "title": "Tres personas heridas, dos con quemaduras, en un incendio de vivienda en Berja (Almería)",
-   "url": "https://www.elconfidencial.com/espana/andalucia/2027-01-01/incendio-vivienda-berja-heridos-quemaduras-1tna-1tps_4496982/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2027-01-01T08:44:00+00:00",
-   "summary": "El siniestro, registrado en la Rambla de Alcaudique, dejó el inmueble completamente calcinado y obligó a trasladar a los afectados a hospitales cercanos",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/Ul2xk_YZawNZj7S_glZIab48yvk=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3be%2F0ea%2Fbba%2F3be0eabba07c3051ee554bfc129e2a2c.jpg",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.395,
+   "score": 4.423,
    "also": []
   },
   "f8368748ad": {
@@ -880,7 +865,22 @@
    "topics": [
     "economia"
    ],
-   "score": 4.394,
+   "score": 4.381,
+   "also": []
+  },
+  "14d21419cb": {
+   "title": "Tres personas heridas, dos con quemaduras, en un incendio de vivienda en Berja (Almería)",
+   "url": "https://www.elconfidencial.com/espana/andalucia/2027-01-01/incendio-vivienda-berja-heridos-quemaduras-1tna-1tps_4496982/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2027-01-01T08:44:00+00:00",
+   "summary": "El siniestro, registrado en la Rambla de Alcaudique, dejó el inmueble completamente calcinado y obligó a trasladar a los afectados a hospitales cercanos",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/Ul2xk_YZawNZj7S_glZIab48yvk=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3be%2F0ea%2Fbba%2F3be0eabba07c3051ee554bfc129e2a2c.jpg",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.368,
    "also": []
   },
   "5163239e9f": {
@@ -895,7 +895,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.37,
+   "score": 4.338,
    "also": []
   },
   "ac62ee0bd2": {
@@ -910,7 +910,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.327,
+   "score": 4.299,
    "also": []
   },
   "a716b77cef": {
@@ -925,7 +925,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.303,
+   "score": 4.299,
    "also": []
   },
   "f513858bd8": {
@@ -940,7 +940,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 4.301,
+   "score": 4.291,
    "also": []
   },
   "5c67c6a839": {
@@ -956,7 +956,7 @@
     "optica",
     "economia"
    ],
-   "score": 4.293,
+   "score": 4.273,
    "also": []
   },
   "baf1ac2a85": {
@@ -971,7 +971,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.246,
+   "score": 4.234,
    "also": []
   },
   "d0c3f6369e": {
@@ -986,22 +986,7 @@
    "topics": [
     "optica"
    ],
-   "score": 4.229,
-   "also": []
-  },
-  "4e49879341": {
-   "title": "Más allá de las CAR-T: una inmunoterapia lista para usar",
-   "url": "https://www.diariomedico.com/medicina/oncologia/mas-alla-car-t-inmunoterapia-lista.html",
-   "source": "Diario Médico",
-   "source_id": "diariomedico",
-   "published": "2027-01-01T07:00:00+00:00",
-   "summary": "Oncología saradomingo Hacia el futuro Hace solo unos años, la idea de poder pertrechar y espolear desde el exterior a las defensas del propio organismo para combatir enfermedades como el cáncer parecía pura ciencia ficción. El argumento de una película futurista. Hoy, sin embargo, la inmunoterapia es una realidad que no solo ya está presente en muchos hospitales sino que aspira a ampliar cada vez más sus horizontes.…",
-   "ai_summary": null,
-   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/la_investigadora_belen_alvarez.jpg",
-   "topics": [
-    "salud"
-   ],
-   "score": 4.221,
+   "score": 4.225,
    "also": []
   },
   "2d2f1b348b": {
@@ -1016,7 +1001,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.21,
+   "score": 4.2,
+   "also": []
+  },
+  "4e49879341": {
+   "title": "Más allá de las CAR-T: una inmunoterapia lista para usar",
+   "url": "https://www.diariomedico.com/medicina/oncologia/mas-alla-car-t-inmunoterapia-lista.html",
+   "source": "Diario Médico",
+   "source_id": "diariomedico",
+   "published": "2027-01-01T07:00:00+00:00",
+   "summary": "Oncología saradomingo Hacia el futuro Hace solo unos años, la idea de poder pertrechar y espolear desde el exterior a las defensas del propio organismo para combatir enfermedades como el cáncer parecía pura ciencia ficción. El argumento de una película futurista. Hoy, sin embargo, la inmunoterapia es una realidad que no solo ya está presente en muchos hospitales sino que aspira a ampliar cada vez más sus horizontes.…",
+   "ai_summary": null,
+   "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/la_investigadora_belen_alvarez.jpg",
+   "topics": [
+    "salud"
+   ],
+   "score": 4.196,
    "also": []
   },
   "8367dda1d6": {
@@ -1031,7 +1031,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.081,
+   "score": 4.065,
    "also": []
   },
   "6899c472a7": {
@@ -1046,7 +1046,7 @@
    "topics": [
     "economia"
    ],
-   "score": 3.998,
+   "score": 3.976,
    "also": []
   },
   "2a7e22a0a5": {
@@ -1061,7 +1061,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 3.949,
+   "score": 3.944,
    "also": []
   },
   "6469583416": {
@@ -1077,7 +1077,7 @@
     "ia",
     "tech"
    ],
-   "score": 3.734,
+   "score": 3.719,
    "also": []
   },
   "208bfa23c4": {
@@ -1093,7 +1093,7 @@
     "optica",
     "ia"
    ],
-   "score": 3.717,
+   "score": 3.715,
    "also": []
   },
   "8944fc3711": {
@@ -1109,7 +1109,7 @@
     "ia",
     "optica"
    ],
-   "score": 3.708,
+   "score": 3.697,
    "also": []
   },
   "32179dae9c": {
@@ -1124,7 +1124,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.695,
+   "score": 3.694,
    "also": []
   },
   "a1e8725328": {
@@ -1139,7 +1139,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.679,
+   "score": 3.665,
    "also": []
   },
   "5c93e9f33b": {
@@ -1155,7 +1155,7 @@
     "ia",
     "economia"
    ],
-   "score": 3.667,
+   "score": 3.652,
    "also": []
   },
   "1324e27295": {
@@ -1170,7 +1170,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.653,
+   "score": 3.651,
    "also": []
   },
   "e8d07a4ca0": {
@@ -1186,7 +1186,7 @@
     "pharma",
     "salud"
    ],
-   "score": 3.645,
+   "score": 3.634,
    "also": []
   },
   "f27c276324": {
@@ -1201,7 +1201,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.495,
+   "score": 3.488,
    "also": []
   },
   "c43b2c2649": {
@@ -1217,7 +1217,7 @@
     "pharma",
     "medtech"
    ],
-   "score": 3.399,
+   "score": 3.392,
    "also": []
   },
   "0404bf3423": {
@@ -1233,7 +1233,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.343,
+   "score": 3.333,
    "also": []
   },
   "21585847b3": {
@@ -1248,7 +1248,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.313,
+   "score": 3.301,
    "also": []
   },
   "818d39b277": {
@@ -1263,7 +1263,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.313,
+   "score": 3.301,
    "also": []
   },
   "a6c4c41fb6": {
@@ -1279,7 +1279,7 @@
     "negocios",
     "economia"
    ],
-   "score": 3.279,
+   "score": 3.261,
    "also": []
   },
   "c9fdbb43c6": {
@@ -1295,22 +1295,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 3.255,
-   "also": []
-  },
-  "95da04d4e6": {
-   "title": "Resultados de eeuu",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTV9TNmRtSTEyaEJtSG41Y3duUFAtMm4wRUtpQS00WDZxM3lNdEhpTmgxVkszc1kydm45MEpkVWtPNWpkY1VReDdJdzloVVIybkNjQWJLeU03eml5bnJxMTZsWEtVb3lkQXpuMDdSem9QRFphRW5sbDE1M2Q3akpUM0VLTndfNjdjd0lHVFVqMzAxNXdTdjVXdUROUmpzX2JheGpVLWp3?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2027-01-01T12:38:44+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 3.204,
+   "score": 3.246,
    "also": []
   },
   "6956c31c59": {
@@ -1326,7 +1311,7 @@
     "optica",
     "negocios"
    ],
-   "score": 3.183,
+   "score": 3.181,
    "also": []
   },
   "448f79311b": {
@@ -1341,7 +1326,7 @@
    "topics": [
     "pharma"
    ],
-   "score": 3.182,
+   "score": 3.172,
    "also": []
   },
   "4600a2d7ee": {
@@ -1356,22 +1341,7 @@
    "topics": [
     "espana"
    ],
-   "score": 3.179,
-   "also": []
-  },
-  "4a8749ec5d": {
-   "title": "Telefónica, Orange y Vodafone suben un 3% de media sus tarifas en 2027 y DIGI las mantiene congeladas",
-   "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2027/01/01/6b37909de85ecead2a8b4570.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2027-01-01T11:45:51+00:00",
-   "summary": "Movistar encarece un 3,2% la factura de sus paquetes convergentes, por debajo del 4,1% de subida que aplicó en 2026 Leer",
-   "ai_summary": null,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982039525720.jpg",
-   "topics": [
-    "negocios"
-   ],
-   "score": 3.13,
+   "score": 3.168,
    "also": []
   },
   "f71e0a61e5": {
@@ -1387,7 +1357,22 @@
     "medtech",
     "tech"
    ],
-   "score": 3.127,
+   "score": 3.12,
+   "also": []
+  },
+  "4a8749ec5d": {
+   "title": "Telefónica, Orange y Vodafone suben un 3% de media sus tarifas en 2027 y DIGI las mantiene congeladas",
+   "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2027/01/01/6b37909de85ecead2a8b4570.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2027-01-01T11:45:51+00:00",
+   "summary": "Movistar encarece un 3,2% la factura de sus paquetes convergentes, por debajo del 4,1% de subida que aplicó en 2026 Leer",
+   "ai_summary": null,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982039525720.jpg",
+   "topics": [
+    "negocios"
+   ],
+   "score": 3.109,
    "also": []
   },
   "4e080ce4b2": {
@@ -1402,7 +1387,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 3.121,
+   "score": 3.1,
    "also": []
   },
   "696d074237": {
@@ -1417,7 +1402,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.966,
+   "score": 2.947,
    "also": []
   },
   "5fbf78adc0": {
@@ -1432,7 +1417,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.887,
+   "score": 2.88,
    "also": []
   },
   "491133e276": {
@@ -1447,7 +1432,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.863,
+   "score": 2.844,
    "also": []
   },
   "f413a48ac3": {
@@ -1462,7 +1447,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.852,
+   "score": 2.835,
    "also": []
   },
   "7a595d3620": {
@@ -1478,7 +1463,7 @@
     "espana",
     "optica"
    ],
-   "score": 2.813,
+   "score": 2.811,
    "also": []
   },
   "311a59cc33": {
@@ -1493,7 +1478,22 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.654,
+   "score": 2.637,
+   "also": []
+  },
+  "d3faaef9eb": {
+   "title": "Resultados de monaco",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWd1SmluLUgwUnN1U29kZVBJQzA1N0RmSGdqbG5Da3FZNXlIVndqalZhampQXzBZa3M1SHBWMEZLb2hLOEJ2Q3RIM044ZDAydTJOQ2NmaFcxZ1UzUUtQOE5qcTUyRzRyM3ltTTJFLWhvRHVRMU1kZENsel9UUUJkTzN2NHB6NUZ3cWk1Qi0zUmxKMkNqbFpVVUhZa1hwYnRuYXVzUS1jSko?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2027-01-01T04:08:03+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.605,
    "also": []
   },
   "a19ec59845": {
@@ -1508,7 +1508,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.571,
+   "score": 2.56,
    "also": []
   },
   "ce0e0d63f2": {
@@ -1523,7 +1523,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.479,
+   "score": 2.469,
    "also": []
   },
   "0e1bab22c1": {
@@ -1539,7 +1539,7 @@
     "optica",
     "medtech"
    ],
-   "score": 2.305,
+   "score": 2.304,
    "also": []
   },
   "80751776fa": {
@@ -1554,7 +1554,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.88,
+   "score": 1.874,
    "also": []
   },
   "59861e127f": {
@@ -1569,7 +1569,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 1.618,
+   "score": 1.614,
    "also": []
   },
   "2ff7981fe4": {
@@ -1584,7 +1584,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.134,
+   "score": 1.131,
    "also": []
   },
   "502740b924": {
@@ -1600,7 +1600,7 @@
     "ia",
     "tech"
    ],
-   "score": 2.467,
+   "score": 2.457,
    "also": []
   }
  },
@@ -1827,7 +1827,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 9,
+   "count": 11,
    "ok": true,
    "errors": []
   },
@@ -1851,7 +1851,7 @@
    "id": "medtech_search",
    "name": "Medical devices en prensa",
    "via": "google-news",
-   "count": 64,
+   "count": 66,
    "ok": true,
    "errors": []
   },
