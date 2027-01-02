@@ -1,11 +1,11 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T12:18:50.145584+00:00",
+ "generated_at": "2027-01-02T12:40:03.650336+00:00",
  "stats": {
   "fetched": 1814,
-  "fresh": 550,
+  "fresh": 549,
   "stories": 477,
-  "selected": 79
+  "selected": 78
  },
  "brief": null,
  "ai_model": null,
@@ -29,7 +29,7 @@
     "884aae1c9e",
     "912ecfb5bf",
     "ac40541129",
-    "816674508e"
+    "d81c860770"
    ]
   },
   {
@@ -45,13 +45,13 @@
     "536ab50691",
     "bbbd88c902",
     "816674508e",
+    "0d7681a70a",
     "8944fc3711",
     "ba73fa04df",
     "0f575e5902",
     "0996929c2a",
     "077445ee34",
-    "d10beda0b8",
-    "bc7c9a9894"
+    "d10beda0b8"
    ]
   },
   {
@@ -81,10 +81,10 @@
     "29001469ef",
     "3197157954",
     "1ab85a61b9",
-    "a9a96c5afc",
+    "174f526a8e",
+    "e3c9725770",
     "0404bf3423",
     "bb657b6a84",
-    "759300e880",
     "602c2be1c3",
     "36b0596a0d"
    ]
@@ -95,15 +95,15 @@
    "short": "Economía",
    "items": [
     "ac40541129",
+    "0d7681a70a",
     "34393c80e5",
     "e506ebad02",
     "ab3ae18e40",
-    "0d7681a70a",
     "29001469ef",
     "3197157954",
     "5c67c6a839",
-    "f81849b45d",
-    "c4e91f4a0f"
+    "c4e91f4a0f",
+    "f81849b45d"
    ]
   },
   {
@@ -168,7 +168,7 @@
     "afa394abde",
     "e9674531d6",
     "f67744cf2a",
-    "9df6979579"
+    "d7182cc6ab"
    ]
   },
   {
@@ -217,7 +217,7 @@
    "topics": [
     "salud"
    ],
-   "score": 9.445,
+   "score": 9.358,
    "also": [
     {
      "source_id": "optica_es",
@@ -239,7 +239,7 @@
    "topics": [
     "ia"
    ],
-   "score": 8.828,
+   "score": 8.744,
    "also": []
   },
   "04cc113dec": {
@@ -255,7 +255,7 @@
     "salud",
     "pharma"
    ],
-   "score": 8.504,
+   "score": 8.433,
    "also": []
   },
   "56ac824caf": {
@@ -271,7 +271,7 @@
     "ia",
     "tech"
    ],
-   "score": 8.401,
+   "score": 8.333,
    "also": []
   },
   "098b75c4a9": {
@@ -286,7 +286,7 @@
    "topics": [
     "espana"
    ],
-   "score": 8.133,
+   "score": 8.056,
    "also": [
     {
      "source_id": "elpais",
@@ -308,7 +308,7 @@
    "topics": [
     "salud"
    ],
-   "score": 7.85,
+   "score": 7.784,
    "also": []
   },
   "933ed1d0a9": {
@@ -324,7 +324,7 @@
     "salud",
     "espana"
    ],
-   "score": 7.273,
+   "score": 7.207,
    "also": []
   },
   "826596027c": {
@@ -339,7 +339,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 6.939,
+   "score": 6.873,
    "also": []
   },
   "29c8c7c973": {
@@ -356,7 +356,7 @@
     "tech",
     "negocios"
    ],
-   "score": 6.814,
+   "score": 6.761,
    "also": []
   },
   "3502a0d868": {
@@ -371,7 +371,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.769,
+   "score": 6.707,
    "also": []
   },
   "045c44b52d": {
@@ -386,7 +386,7 @@
    "topics": [
     "tech"
    ],
-   "score": 6.661,
+   "score": 6.602,
    "also": []
   },
   "c33bdb05d4": {
@@ -401,7 +401,7 @@
    "topics": [
     "medtech"
    ],
-   "score": 6.491,
+   "score": 6.461,
    "also": []
   },
   "884aae1c9e": {
@@ -417,7 +417,7 @@
     "optica",
     "pharma"
    ],
-   "score": 6.304,
+   "score": 6.295,
    "also": [
     {
      "source_id": "medtech_search",
@@ -439,7 +439,7 @@
    "topics": [
     "espana"
    ],
-   "score": 6.262,
+   "score": 6.214,
    "also": []
   },
   "ac40541129": {
@@ -455,7 +455,7 @@
     "espana",
     "economia"
    ],
-   "score": 6.032,
+   "score": 5.996,
    "also": []
   },
   "cff970824d": {
@@ -472,7 +472,7 @@
     "pharma",
     "espana"
    ],
-   "score": 5.865,
+   "score": 5.837,
    "also": []
   },
   "4dbfef8426": {
@@ -487,7 +487,7 @@
    "topics": [
     "espana"
    ],
-   "score": 5.603,
+   "score": 5.56,
    "also": []
   },
   "bbbd88c902": {
@@ -502,7 +502,7 @@
    "topics": [
     "ia"
    ],
-   "score": 5.355,
+   "score": 5.315,
    "also": []
   },
   "0df6a6e404": {
@@ -518,7 +518,22 @@
     "medtech",
     "pharma"
    ],
-   "score": 5.06,
+   "score": 5.012,
+   "also": []
+  },
+  "d81c860770": {
+   "title": "What to watch in 2027: The eye care pipeline for optometrists",
+   "url": "https://www.optometrytimes.com/view/what-to-watch-in-2027-the-eye-care-pipeline-for-optometrists",
+   "source": "Optometry Times",
+   "source_id": "optometrytimes",
+   "published": "2027-01-01T11:00:00+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "optica"
+   ],
+   "score": 4.961,
    "also": []
   },
   "536ab50691": {
@@ -533,7 +548,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.999,
+   "score": 4.96,
    "also": []
   },
   "816674508e": {
@@ -549,22 +564,23 @@
     "optica",
     "ia"
    ],
-   "score": 4.992,
+   "score": 4.955,
    "also": []
   },
-  "d81c860770": {
-   "title": "What to watch in 2027: The eye care pipeline for optometrists",
-   "url": "https://www.optometrytimes.com/view/what-to-watch-in-2027-the-eye-care-pipeline-for-optometrists",
-   "source": "Optometry Times",
-   "source_id": "optometrytimes",
-   "published": "2027-01-01T11:00:00+00:00",
+  "0d7681a70a": {
+   "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2027-01-02T10:03:08+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "optica"
+    "ia",
+    "economia"
    ],
-   "score": 4.98,
+   "score": 4.895,
    "also": []
   },
   "efa94ada62": {
@@ -579,7 +595,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.89,
+   "score": 4.853,
    "also": []
   },
   "d1b956730b": {
@@ -594,7 +610,7 @@
    "topics": [
     "salud"
    ],
-   "score": 4.843,
+   "score": 4.798,
    "also": []
   },
   "b982fa1a29": {
@@ -611,7 +627,7 @@
     "pharma",
     "salud"
    ],
-   "score": 4.628,
+   "score": 4.622,
    "also": []
   },
   "d76e741fd0": {
@@ -642,7 +658,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 4.438,
+   "score": 4.41,
    "also": []
   },
   "ba73fa04df": {
@@ -658,7 +674,7 @@
     "medtech",
     "ia"
    ],
-   "score": 4.428,
+   "score": 4.396,
    "also": []
   },
   "1d927e21ae": {
@@ -673,7 +689,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.367,
+   "score": 4.333,
    "also": []
   },
   "e8981f9bea": {
@@ -688,7 +704,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 4.32,
+   "score": 4.287,
    "also": []
   },
   "0f575e5902": {
@@ -703,7 +719,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.302,
+   "score": 4.262,
    "also": []
   },
   "2e870ed2e3": {
@@ -718,7 +734,7 @@
    "topics": [
     "espana"
    ],
-   "score": 4.135,
+   "score": 4.097,
    "also": []
   },
   "34393c80e5": {
@@ -733,7 +749,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.12,
+   "score": 4.088,
    "also": []
   },
   "e506ebad02": {
@@ -748,22 +764,7 @@
    "topics": [
     "economia"
    ],
-   "score": 4.12,
-   "also": []
-  },
-  "ab3ae18e40": {
-   "title": "El año en que el ahorro perdió poder adquisitivo: el alza de los tipos no ha compensado la inflación",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-02/el-ano-en-que-el-ahorro-perdio-poder-adquisitivo-el-alza-de-los-tipos-no-ha-compensado-la-inflacion.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2027-01-02T04:25:00+00:00",
-   "summary": "Ni el repunte de las letras del Tesoro ni la mejora de los depósitos han bastado para compensar el encarecimiento de la vida, aunque las perspectivas son mejores para 2027",
-   "ai_summary": null,
-   "image": "https://imagenes.elpais.com/resizer/v2/HO5D7P3RUNNPRAE22LT4IWFE5Q.jpg?auth=f6e42d866271441dfa09bde98c9d342d49b71eb8d0a6af25ca0b94015d518d43",
-   "topics": [
-    "economia"
-   ],
-   "score": 4.112,
+   "score": 4.088,
    "also": []
   },
   "a716b77cef": {
@@ -778,7 +779,22 @@
    "topics": [
     "optica"
    ],
-   "score": 4.086,
+   "score": 4.085,
+   "also": []
+  },
+  "ab3ae18e40": {
+   "title": "El año en que el ahorro perdió poder adquisitivo: el alza de los tipos no ha compensado la inflación",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-02/el-ano-en-que-el-ahorro-perdio-poder-adquisitivo-el-alza-de-los-tipos-no-ha-compensado-la-inflacion.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2027-01-02T04:25:00+00:00",
+   "summary": "Ni el repunte de las letras del Tesoro ni la mejora de los depósitos han bastado para compensar el encarecimiento de la vida, aunque las perspectivas son mejores para 2027",
+   "ai_summary": null,
+   "image": "https://imagenes.elpais.com/resizer/v2/HO5D7P3RUNNPRAE22LT4IWFE5Q.jpg?auth=f6e42d866271441dfa09bde98c9d342d49b71eb8d0a6af25ca0b94015d518d43",
+   "topics": [
+    "economia"
+   ],
+   "score": 4.081,
    "also": []
   },
   "643651a46b": {
@@ -794,7 +810,7 @@
     "salud",
     "optica"
    ],
-   "score": 4.047,
+   "score": 4.031,
    "also": []
   },
   "953292800c": {
@@ -809,7 +825,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.023,
+   "score": 4.003,
    "also": []
   },
   "0996929c2a": {
@@ -824,7 +840,7 @@
    "topics": [
     "ia"
    ],
-   "score": 4.013,
+   "score": 3.979,
    "also": []
   },
   "d9f04bbd1d": {
@@ -840,7 +856,7 @@
     "salud",
     "optica"
    ],
-   "score": 3.856,
+   "score": 3.851,
    "also": []
   },
   "077445ee34": {
@@ -855,7 +871,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.835,
+   "score": 3.804,
    "also": []
   },
   "4b509d0eaa": {
@@ -870,7 +886,7 @@
    "topics": [
     "salud"
    ],
-   "score": 3.751,
+   "score": 3.736,
    "also": []
   },
   "d10beda0b8": {
@@ -885,38 +901,7 @@
    "topics": [
     "ia"
    ],
-   "score": 3.749,
-   "also": []
-  },
-  "bc7c9a9894": {
-   "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
-   "url": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_id": "ft",
-   "published": "2027-01-02T05:00:30+00:00",
-   "summary": "Uncertainty over chipmaker’s future performance prompts reassessment at UK fund",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia"
-   ],
-   "score": 3.749,
-   "also": []
-  },
-  "0d7681a70a": {
-   "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2027-01-01T15:39:31+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "ia",
-    "economia"
-   ],
-   "score": 3.458,
+   "score": 3.72,
    "also": []
   },
   "602c2be1c3": {
@@ -932,7 +917,7 @@
     "salud",
     "negocios"
    ],
-   "score": 3.434,
+   "score": 3.402,
    "also": []
   },
   "29001469ef": {
@@ -948,7 +933,7 @@
     "negocios",
     "economia"
    ],
-   "score": 3.381,
+   "score": 3.355,
    "also": []
   },
   "3197157954": {
@@ -964,8 +949,30 @@
     "negocios",
     "economia"
    ],
-   "score": 3.374,
+   "score": 3.348,
    "also": []
+  },
+  "d7182cc6ab": {
+   "title": "Gartner Market Guide for Integrated HR Service Management Solutions, Free ServiceNow Analyst Report",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkJCSXdxUkhxV3FMUGI2Vm1FeUZXTXpyMnFVREhDQkV6R2hBbGZmazYweTdqY3pBa2FTaFNiNkIwZGMwMXQybUNpazlqdERqWko1ZGVTRzFYQW5uUlNyRUc0cXZmYnUtMFkteUZqN25zRl9UMTJ0MDZoLWtFTFJCbkVCbk9zeEJKcnBMQ3VOY3BpWnpSZS1tWWU1UW8zQQ?oc=5",
+   "source": "MM+M",
+   "source_id": "mmm",
+   "published": "2026-12-31T21:06:34+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "pharma"
+   ],
+   "score": 3.333,
+   "also": [
+    {
+     "source_id": "fiercepharma",
+     "source": "Fierce Pharma (marketing)",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS2pURjZCMlhyTUJkdEl0VzB0ZE94Sy1pUUptSUNmZ2d5WUt5WlUzd1FHb3ZSdXF4amF5RDN5TW1NWkkxNW5aWFdrRU4tNFBySHRBMXRIQ0JDMEt3bHZqelhiV2ExSmFzOHNIWVl4X0pMb1QweFpXcHRpWEdaR2dqbHdMWS1ISVAycW9SdTNITTZRTjNfcW5vcFNINUhEUmF2OGlURkh4aEZmVmpRRXJUUFYwWUtNeGxUbVJqVy1WcnRkNU9W?oc=5",
+     "title": "The Business Value of AI for IT Solutions, Free ServiceNow eBook"
+    }
+   ]
   },
   "5c67c6a839": {
    "title": "Caso de oftalmólogos en Guaymas genera paro nacional y movilizaciones médicas en apoyo a acusados",
@@ -980,7 +987,7 @@
     "optica",
     "economia"
    ],
-   "score": 3.279,
+   "score": 3.271,
    "also": []
   },
   "1ab85a61b9": {
@@ -996,23 +1003,22 @@
     "negocios",
     "espana"
    ],
-   "score": 3.25,
+   "score": 3.225,
    "also": []
   },
-  "9df6979579": {
-   "title": "\"The Ultimate Guide to Master Claude in One Week ($21 Value) FREE For a Limited Time\"",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUUdDeC1jMlFpeHRBQnNkdkZSbjFHd0FteDVQV0ZhUmVPMm1MVTNZbmlHMm9aNHFMQ2YtLWhMdEZoaktfY0toZ2xXVE1FNnFYQ0p6SUNZSjlVZVlnYTVGXzN3cEdwYXR3ZWNUVGYxOEg1LTlzUGhLSEhqM2hCV2R0dzdTSDFDY2lhc2pEc0JVaWc2TVN1Q1VPVHdvWXpUMGJnak1UUHYzcXdxZFRLRm9TOGhZYnpkeHUxUS1Nck50OFA2aUZmQWdoTEpKZTJ2RklKNFd3ZTNfUGhCcGFJR1h5ZWYwWE9FcERfUEVfQlZjZnY1Zk5BdU12Qw?oc=5",
-   "source": "Fierce Pharma (marketing)",
-   "source_id": "fiercepharma",
-   "published": "2027-01-01T12:26:16+00:00",
+  "174f526a8e": {
+   "title": "Resultados de LaLIga",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpVS25IUnB0SHlNTkVLVmtZRU5yV182eDA3WEVOQl9KMzZxSGRYLXotaEl6YmFNdWxHa1VFNmNGWGpUUHBVdlhsSFJkN1RoVWo1My1aSzhzekF1VmZZdTgwTkF2dGR2bHBfdWdCMWlYQ3UxUUkxQ1FSbTU0RlZBTlNaRDhyQmxmRl9yY082cjc5UklBRnNNREZmQkZ4dklHazIzRnlmXzJEUQ?oc=5",
+   "source": "elEconomista",
+   "source_id": "eleconomista",
+   "published": "2027-01-02T11:19:22+00:00",
    "summary": "",
    "ai_summary": null,
    "image": null,
    "topics": [
-    "ia",
-    "pharma"
+    "negocios"
    ],
-   "score": 3.164,
+   "score": 3.181,
    "also": []
   },
   "8944fc3711": {
@@ -1028,7 +1034,7 @@
     "ia",
     "optica"
    ],
-   "score": 3.148,
+   "score": 3.144,
    "also": []
   },
   "f27c276324": {
@@ -1043,22 +1049,7 @@
    "topics": [
     "optica"
    ],
-   "score": 3.141,
-   "also": []
-  },
-  "a9a96c5afc": {
-   "title": "Resultados de IKEA",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzJrRHhrcG0xZkRKQkJVUnZoYUhRSWpuWG80YWc3VHFWUTBYNE9STVE0VHRDSEgydEhSRG40UXBEeUhwcnZyMnBVUG1yXzNMY0NlVmdBN0FhWWFsYzhVR3F2a3lzU3JtSnFJcVVER293YV90Z2g4X3J4ZXdJQkpwNFFhRVNnZEljNzZXMTFwZWo0dWdQUlhrS08xSGNYcWtGQmc5Q1hlSQ?oc=5",
-   "source": "elEconomista",
-   "source_id": "eleconomista",
-   "published": "2027-01-02T10:04:27+00:00",
-   "summary": "",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "negocios"
-   ],
-   "score": 3.107,
+   "score": 3.138,
    "also": []
   },
   "96e9262110": {
@@ -1073,7 +1064,7 @@
    "topics": [
     "tech"
    ],
-   "score": 3.068,
+   "score": 3.043,
    "also": []
   },
   "ba03482cae": {
@@ -1088,7 +1079,7 @@
    "topics": [
     "tech"
    ],
-   "score": 3.016,
+   "score": 2.992,
    "also": []
   },
   "4e49879341": {
@@ -1103,7 +1094,7 @@
    "topics": [
     "salud"
    ],
-   "score": 2.991,
+   "score": 2.981,
    "also": []
   },
   "afa394abde": {
@@ -1119,7 +1110,22 @@
     "medtech",
     "pharma"
    ],
-   "score": 2.893,
+   "score": 2.887,
+   "also": []
+  },
+  "e3c9725770": {
+   "title": "BLBT39.SA Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RRnpuN09uMlIxVW1ORFVPSDJ4M2ZwSXItRHFiWmZ3cVozRU5LbEFrYVA2bnhTSm5IVmFHZXZRYzRDQzZYRmEzZzdpRm1ocHMxQjM3ZzdKbkVpVEVkWlpzbGpWM0ozWm5vRVpSR1lkMFRLQQ?oc=5",
+   "source": "Reuters",
+   "source_id": "reuters",
+   "published": "2027-01-02T07:10:13+00:00",
+   "summary": "",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "negocios"
+   ],
+   "score": 2.866,
    "also": []
   },
   "e9674531d6": {
@@ -1135,22 +1141,7 @@
     "medtech",
     "pharma"
    ],
-   "score": 2.855,
-   "also": []
-  },
-  "f81849b45d": {
-   "title": "Santiago Niño Becerra, economista: “La única forma de resolver el problema de la vivienda que hay en España es que haya vivienda social en alquiler y con un periodo de protección de 99 años”",
-   "url": "https://www.elconfidencial.com/economia/2027-01-02/economista-forma-resolver-problema-vivienda-espana-1qrt_4497175/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2027-01-02T10:28:00+00:00",
-   "summary": "Numerosos profesionales del sector barajan varias opciones para encontrar una salida ante un problema cada día más extendido",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/7ojpJcVCXbM2-cFSmMK4GmLoG74=/0x0:1027x648/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8b9%2Ff74%2F524%2F8b9f745248c4dbe6298ea9fa0e3d0662.png",
-   "topics": [
-    "economia"
-   ],
-   "score": 2.854,
+   "score": 2.85,
    "also": []
   },
   "c4e91f4a0f": {
@@ -1166,7 +1157,22 @@
     "espana",
     "economia"
    ],
-   "score": 2.852,
+   "score": 2.834,
+   "also": []
+  },
+  "f81849b45d": {
+   "title": "Santiago Niño Becerra, economista: “La única forma de resolver el problema de la vivienda que hay en España es que haya vivienda social en alquiler y con un periodo de protección de 99 años”",
+   "url": "https://www.elconfidencial.com/economia/2027-01-02/economista-forma-resolver-problema-vivienda-espana-1qrt_4497175/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2027-01-02T10:28:00+00:00",
+   "summary": "Numerosos profesionales del sector barajan varias opciones para encontrar una salida ante un problema cada día más extendido",
+   "ai_summary": null,
+   "image": "https://images.ecestaticos.com/7ojpJcVCXbM2-cFSmMK4GmLoG74=/0x0:1027x648/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8b9%2Ff74%2F524%2F8b9f745248c4dbe6298ea9fa0e3d0662.png",
+   "topics": [
+    "economia"
+   ],
+   "score": 2.827,
    "also": []
   },
   "0404bf3423": {
@@ -1182,7 +1188,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 2.827,
+   "score": 2.823,
    "also": []
   },
   "bb657b6a84": {
@@ -1198,22 +1204,7 @@
     "medtech",
     "negocios"
    ],
-   "score": 2.812,
-   "also": []
-  },
-  "442c1f1da1": {
-   "title": "La «zona silenciosa» o por qué las marcas se anuncian donde nadie las escucha",
-   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/zona-silenciosa-marcas-anuncian-donde-nadie-escucha",
-   "source": "Marketing Directo",
-   "source_id": "marketingdirecto",
-   "published": "2027-01-02T09:00:00+00:00",
-   "summary": "Muchas marcas se anuncian en la denominada \"zona silenciosa\", en canales que atraen poca atención y que disfrutan además de una vida útil muy corta. La entrada La «zona silenciosa» o por qué las marcas se anuncian donde nadie las escucha se publicó primero en Marketing Directo .",
-   "ai_summary": null,
-   "image": null,
-   "topics": [
-    "marketing"
-   ],
-   "score": 2.748,
+   "score": 2.808,
    "also": []
   },
   "818d39b277": {
@@ -1228,7 +1219,22 @@
    "topics": [
     "pharma"
    ],
-   "score": 2.732,
+   "score": 2.727,
+   "also": []
+  },
+  "442c1f1da1": {
+   "title": "La «zona silenciosa» o por qué las marcas se anuncian donde nadie las escucha",
+   "url": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/zona-silenciosa-marcas-anuncian-donde-nadie-escucha",
+   "source": "Marketing Directo",
+   "source_id": "marketingdirecto",
+   "published": "2027-01-02T09:00:00+00:00",
+   "summary": "Muchas marcas se anuncian en la denominada \"zona silenciosa\", en canales que atraen poca atención y que disfrutan además de una vida útil muy corta. La entrada La «zona silenciosa» o por qué las marcas se anuncian donde nadie las escucha se publicó primero en Marketing Directo .",
+   "ai_summary": null,
+   "image": null,
+   "topics": [
+    "marketing"
+   ],
+   "score": 2.723,
    "also": []
   },
   "af6a1c7e9b": {
@@ -1244,7 +1250,7 @@
     "espana",
     "optica"
    ],
-   "score": 2.702,
+   "score": 2.701,
    "also": []
   },
   "f67744cf2a": {
@@ -1260,7 +1266,7 @@
     "pharma",
     "salud"
    ],
-   "score": 2.684,
+   "score": 2.662,
    "also": []
   },
   "6f3fa0dd9f": {
@@ -1275,22 +1281,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.661,
-   "also": []
-  },
-  "210042f779": {
-   "title": "El Centro Dramático Nacional suspende la venta de entradas por un incidente de ciberseguridad",
-   "url": "https://www.elconfidencial.com/tecnologia/2027-01-01/centro-dramatico-nacional-ciberseguridad-1tps_4497135/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2027-01-01T20:52:00+00:00",
-   "summary": "El incidente afecta a la empresa proveedora de venta de entradas, lo que ha motivado la suspensión de la venta de entradas \"en todos los canales\"",
-   "ai_summary": null,
-   "image": "https://images.ecestaticos.com/n7BYykQWI55WQ6AgDwJNne6iZgg=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc23%2Fe6e%2F584%2Fc23e6e5844e27cda47c86208642b1c97.jpg",
-   "topics": [
-    "tech"
-   ],
-   "score": 2.563,
+   "score": 2.658,
    "also": []
   },
   "e205f1c6d7": {
@@ -1305,22 +1296,22 @@
    "topics": [
     "optica"
    ],
-   "score": 2.553,
+   "score": 2.552,
    "also": []
   },
-  "759300e880": {
-   "title": "FKG2y.F Stock Analysis: Prediction, Earnings, Dividend",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFcGxOb2JVaFdHX2QtbmhtSk84OUhGMmcwX2lKSFZONWVqRUU5RDlDWERaTmVyVlVNelI2akhDX0tUcV9hNzdoaUkyVklHMEtGVnNwS2FVU1k5NmxmMGtTU1Z5T2FnV3FlM08ydVh3SQ?oc=5",
-   "source": "Reuters",
-   "source_id": "reuters",
-   "published": "2027-01-02T00:18:06+00:00",
-   "summary": "",
+  "210042f779": {
+   "title": "El Centro Dramático Nacional suspende la venta de entradas por un incidente de ciberseguridad",
+   "url": "https://www.elconfidencial.com/tecnologia/2027-01-01/centro-dramatico-nacional-ciberseguridad-1tps_4497135/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2027-01-01T20:52:00+00:00",
+   "summary": "El incidente afecta a la empresa proveedora de venta de entradas, lo que ha motivado la suspensión de la venta de entradas \"en todos los canales\"",
    "ai_summary": null,
-   "image": null,
+   "image": "https://images.ecestaticos.com/n7BYykQWI55WQ6AgDwJNne6iZgg=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc23%2Fe6e%2F584%2Fc23e6e5844e27cda47c86208642b1c97.jpg",
    "topics": [
-    "negocios"
+    "tech"
    ],
-   "score": 2.497,
+   "score": 2.548,
    "also": []
   },
   "f9e4b66504": {
@@ -1335,7 +1326,7 @@
    "topics": [
     "tech"
    ],
-   "score": 2.452,
+   "score": 2.439,
    "also": []
   },
   "141e9de572": {
@@ -1350,7 +1341,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 2.451,
+   "score": 2.438,
    "also": []
   },
   "5c7e0b588c": {
@@ -1365,7 +1356,7 @@
    "topics": [
     "optica"
    ],
-   "score": 2.395,
+   "score": 2.393,
    "also": []
   },
   "36b0596a0d": {
@@ -1380,7 +1371,7 @@
    "topics": [
     "negocios"
    ],
-   "score": 2.107,
+   "score": 2.098,
    "also": []
   },
   "502740b924": {
@@ -1396,7 +1387,7 @@
     "ia",
     "tech"
    ],
-   "score": 1.99,
+   "score": 1.986,
    "also": []
   },
   "0d1eff61c8": {
@@ -1411,7 +1402,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.959,
+   "score": 1.95,
    "also": []
   },
   "491133e276": {
@@ -1426,7 +1417,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 1.889,
+   "score": 1.881,
    "also": []
   },
   "2ff7981fe4": {
@@ -1441,7 +1432,7 @@
    "topics": [
     "marketing"
    ],
-   "score": 0.967,
+   "score": 0.965,
    "also": []
   }
  },
@@ -1450,7 +1441,7 @@
    "id": "elpais",
    "name": "El País",
    "via": "rss",
-   "count": 213,
+   "count": 214,
    "ok": true,
    "errors": []
   },
@@ -1458,7 +1449,7 @@
    "id": "elmundo",
    "name": "El Mundo",
    "via": "rss",
-   "count": 78,
+   "count": 77,
    "ok": true,
    "errors": []
   },
@@ -1598,7 +1589,9 @@
    "via": "google-news",
    "count": 0,
    "ok": false,
-   "errors": []
+   "errors": [
+    "google-news: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "id": "adweek",
@@ -1668,7 +1661,7 @@
    "id": "fiercepharma",
    "name": "Fierce Pharma (marketing)",
    "via": "google-news",
-   "count": 13,
+   "count": 14,
    "ok": true,
    "errors": []
   },
@@ -1708,7 +1701,7 @@
    "id": "consalud",
    "name": "ConSalud",
    "via": "google-news",
-   "count": 12,
+   "count": 11,
    "ok": true,
    "errors": []
   },
