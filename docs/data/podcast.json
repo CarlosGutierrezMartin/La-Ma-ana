@@ -1,6 +1,302 @@
 {
  "episodes": [
   {
+   "date": "2027-01-02",
+   "file": "2027-01-02.mp3",
+   "title": "La Mañana: Actualidad sanitaria, publicitaria y tecnológica al dos de enero",
+   "duration": 338,
+   "bytes": 2705051,
+   "published": "2027-01-02T12:30:21.506765+00:00",
+   "topics": [
+    "optica",
+    "pharma",
+    "medtech",
+    "marketing",
+    "ia"
+   ],
+   "topic_names": [
+    "Óptica y optometría",
+    "Industria y marketing farmacéutico",
+    "Medical devices",
+    "Marketing y publicidad",
+    "Inteligencia artificial"
+   ],
+   "stories": [
+    "f27c276324",
+    "04cc113dec",
+    "cff970824d",
+    "3502a0d868",
+    "826596027c",
+    "348611e303",
+    "1bf5df37ac",
+    "56ac824caf",
+    "29c8c7c973"
+   ],
+   "story_items": [
+    {
+     "id": "f27c276324",
+     "relevance": 36,
+     "title": "Prevent Blindness Marks National Glaucoma Month With New Educational Resources",
+     "url": "http://www.visionmonday.com/eyecare/article/prevent-blindness-marks-national-glaucoma-month-with-new-educational-resources/",
+     "source": "Vision Monday",
+     "source_id": "visionmonday",
+     "published": "2026-12-31T05:18:00+00:00",
+     "summary": "CHICAGO— Prevent Blindness , a leading patient advocacy organization dedicated to preventing blindness and preserving sight, announced it is marking National Glaucoma Month in January with the release of new educational resources on glaucoma.",
+     "image": null,
+     "topics": [
+      "optica"
+     ],
+     "score": 3.141,
+     "also": []
+    },
+    {
+     "id": "04cc113dec",
+     "relevance": 96,
+     "title": "De combatir el cáncer a regenerar hueso: el hallazgo de una farmacéutica española en Harvard",
+     "url": "https://www.diariomedico.com/farmacia/hospitalaria/combatir-cancer-regenerar-hueso-hallazgo-farmaceutica-espanola-harvard.html",
+     "source": "Diario Médico",
+     "source_id": "diariomedico",
+     "published": "2027-01-02T07:00:00+00:00",
+     "summary": "Farmacia Hospitalaria saradomingo Investigación Nuria Lafuente-Gómez lleva puesta una camisa de un verde vivo. No es una elección casual: es el truco para distinguirla a simple vista de su hermana gemela, Gema, que suele vestir de amarillo. Pero además comparten la ciencia, aunque con objetivos distintos (lo que provoca conversaciones de varias horas entre hermanas). Gema es neuróloga en el Hospital Gregorio Marañón…",
+     "image": "https://statics-diariomedico.uecdn.es/cms/2026-12/la_investigadora_nuria_lafuente-gomez_en_la_sede_de_cris_contra_el_cancer.jpg",
+     "topics": [
+      "salud",
+      "pharma"
+     ],
+     "score": 8.504,
+     "also": []
+    },
+    {
+     "id": "cff970824d",
+     "relevance": 66,
+     "title": "2027, el año del ultimátum sanitario: las profesiones exigen al Gobierno rescatar el Estatuto Marco, la Ley del Medicamento y la LOPS",
+     "url": "https://www.redaccionmedica.com/profesionales/20270101/el-ano-del-ultimatum-sanitario-las-profesiones-exigen-al-gobierno-rescatar-estatuto-marco-la-ley-medicamento-lops/368912_0.html",
+     "source": "Redacción Médica",
+     "source_id": "redaccionmedica",
+     "published": "2027-01-01T16:31:19+00:00",
+     "summary": "Los colegios profesionales exigen al nuevo Gobierno rescatar reformas clave como la Ley del Medicamento, la LOPS y el Estatuto Marco Las profesiones sanitarias urgen a poner fin a la parálisis normativa tras el 29N para garantizar la viabilidad del Sistema Nacional de Salud Y además: Jubilación anticipada, Estatuto Marco y pagas extraordinarias, el adelanto electoral deja en el aire los anhelos sindicales",
+     "image": "https://s1.redaccionmedica.com/k/imgp/cms/sanitaria2000/70234.jpg?p=c:846:476:nowe:47:41/w:1706/h:960&h=W0rbH0Cf",
+     "topics": [
+      "salud",
+      "pharma",
+      "espana"
+     ],
+     "score": 5.865,
+     "also": []
+    },
+    {
+     "id": "3502a0d868",
+     "relevance": 77,
+     "title": "Stryker (NYSE:SYK): A Quality Investing Standout in MedTech",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXhXUEFlMko5Mml0d3ktb2JGWE82SVhrOHVLMGpaZHFzU3luMktGRjRSLWhTcmtHVDYtazFsQkFPSU12ZHp3S0E1cklHZmlKbjdhME9EWlVibW9wRE1hcHp5ZGljQkRKZDVzYnIyZmNFcmRJclkwSnBnRU1yWnNCZ3FfM1NETV9wa1IyZWJuYlRxcnB4SVZHRVoxdUNPc1lUWDlfc1Q0cVFRUQ?oc=5",
+     "source": "ChartMill",
+     "source_id": "medtech_search",
+     "published": "2027-01-02T10:00:59+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "medtech"
+     ],
+     "score": 6.769,
+     "also": []
+    },
+    {
+     "id": "826596027c",
+     "relevance": 79,
+     "title": "En la publicidad de Navidad ya no manda el lujo sino la nostalgia cotidiana",
+     "url": "https://www.marketingdirecto.com/marketing-general/escaparate-album-familiar-por-que-nostalgia-cotidiana-destronado-lujo-publicidad-navidad",
+     "source": "Marketing Directo",
+     "source_id": "marketingdirecto",
+     "published": "2027-01-02T12:00:00+00:00",
+     "summary": "Eduard Farrán, profesor de la Facultad de Artes, Humanidades y Comunicación de la Universidad Internacional de Valencia (VIU), explica que el lujo tradicional ha dejado de ser creíble ante la tensión del poder adquisitivo y el cansancio social La entrada En la publicidad de Navidad ya no manda el lujo sino la nostalgia cotidiana se publicó primero en Marketing Directo .",
+     "image": null,
+     "topics": [
+      "marketing"
+     ],
+     "score": 6.939,
+     "also": []
+    },
+    {
+     "id": "348611e303",
+     "relevance": 50,
+     "title": "Salud mental de los influencers: ansiedad, presión y el lado oculto de crear contenido",
+     "url": "https://www.elmundo.es/yodona/vida-saludable/2027/01/02/6b0ed2b0e85ece0e6e8b457b.html",
+     "source": "El Mundo",
+     "source_id": "elmundo",
+     "published": "2027-01-01T23:04:43+00:00",
+     "summary": "Uno de cada tres jóvenes sueña con ser creador de contenido en las redes sociales. Pero algunos de los que logran el éxito ya quieren bajarse. ¿Qué ocurre cuando tu vida es tu trabajo? Leer",
+     "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963183738623.jpg",
+     "topics": [
+      "marketing"
+     ],
+     "score": 4.438,
+     "also": []
+    },
+    {
+     "id": "1bf5df37ac",
+     "relevance": 100,
+     "title": "Cómo convertir tus conversaciones con ChatGPT o Claude en documentos con la información sintetizada para tenerla a mano",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOTFVU2o1aHZ5YS1YckpQblR1Tzd6WVRMS3Q5cm1BRHdFVEdmMVZrMVBTRU0yMVpYRVNFTkVzYmxsTUtJWkk4T3NNTlp3eVJZek9xMzJZdldpWkNCUnNxbDVqV1VfbGxKcVpOZnFRMUE5OERKb096cWxHQ0pHQl9LOVJuc2NpVUJJb19FT2pEZk9HUkQ3VERWOTg4VzNCaTYxQm9selBoTDRNYzNpal9XRWxRc1IyZWRGTHJ6cnlsczJHdms3VTAxYjI3aEI2ZGtfZHAxdk1sMUZsR2hyUlROVnNDWVRCUGI0a3M2UHQwbC1sY3dfNi1GNGtiZVhSQWRtenczaUNNWVA2SEZXRjNXNFllUmNBUQ?oc=5",
+     "source": "elEconomista",
+     "source_id": "eleconomista",
+     "published": "2027-01-02T11:36:52+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia"
+     ],
+     "score": 8.828,
+     "also": []
+    },
+    {
+     "id": "56ac824caf",
+     "relevance": 95,
+     "title": "US restricts China's access to AI chips following Nvidia scandal",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+     "source": "Reuters",
+     "source_id": "reuters",
+     "published": "2027-01-02T05:49:06+00:00",
+     "summary": "",
+     "image": null,
+     "topics": [
+      "ia",
+      "tech"
+     ],
+     "score": 8.401,
+     "also": []
+    },
+    {
+     "id": "29c8c7c973",
+     "relevance": 77,
+     "title": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+     "url": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
+     "source": "El País",
+     "source_id": "elpais",
+     "published": "2027-01-02T04:45:00+00:00",
+     "summary": "A pesar del enfriamiento de las últimas semanas, la tecnología mantiene su férreo dominio del olimpo corporativo",
+     "image": "https://imagenes.elpais.com/resizer/v2/3KHLE2OOIBFEDE7JT3MQWUJWRM.jpg?auth=9eec9967280d32dc3c12c5ce6e16d3dfc1e8d45dc9e2eb921ffdfecb073eb67f",
+     "topics": [
+      "ia",
+      "tech",
+      "negocios"
+     ],
+     "score": 6.814,
+     "also": []
+    }
+   ],
+   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: ChartMill, Diario Médico, El Mundo, El País, Marketing Directo, Redacción Médica, Reuters, Vision Monday, elEconomista. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
+   "transcript": [
+    {
+     "speaker": "Lucía",
+     "text": "Buenos días, hoy es dos de enero de dos mil veintisiete y comenzamos este repaso informativo en La Mañana."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Comenzamos en el sector de la óptica y la optometría. Según publica Vision Monday, la organización de apoyo a pacientes Prevent Blindness ha anunciado el lanzamiento de nuevos recursos educativos en enero con motivo del Mes Nacional del Glaucoma, patología que figura entre las principales causas mundiales de pérdida de visión irreversible."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El texto cita los últimos registros del Sistema de Vigilancia de la Visión y la Salud Ocular de los Centros para el Control y la Prevención de Enfermedades. A fecha de dos mil veintidós, se estimaba que cuatro coma veintidós millones de estadounidenses vivían con glaucoma, entre ellos un millón y medio con pérdida visual provocada por esta enfermedad."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La organización explica que el glaucoma daña el nervio óptico y suele comenzar afectando a la visión periférica. Al avanzar de forma lenta y silenciosa, muchas personas no perciben la afección hasta que el daño es permanente."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Para responder a esto, Prevent Blindness ofrece herramientas gratuitas en inglés y en español, entre ellas hojas informativas descargables, listas de ayuda económica y gráficos para redes sociales, además de una web actualizada con un cuestionario de evaluación del riesgo visual en adultos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Entre sus materiales en vídeo se incluye el seminario web disponible en YouTube Conversaciones críticas sobre el glaucoma, moderado por Hillary A. Golden, de Glaucoma Coach, y con intervenciones de la doctora Karen Allison, del Centro Médico de la Universidad de Rochester, el doctor Pathik P. Amin, de la Universidad de Illinois Chicago, y la defensora Jeanetta Price."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Asimismo, el programa digital The Glaucoma Community, desarrollado junto a Responsum Health y con financiación de Astellas, cumple siete años sumando más de once mil usuarios registrados y alcanzando a tres coma seis millones de personas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En la industria farmacéutica, Diario Médico informa de un hallazgo científico desarrollado en la Universidad de Harvard por una investigadora farmacéutica española."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El trabajo publicado por el medio especializado recoge una investigación que permite avanzar desde el tratamiento del cáncer hacia la regeneración de tejido óseo."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Continuamos en este ámbito con Redacción Médica, que reporta que el sistema sanitario español inicia dos mil veintisiete a la espera de la formación del nuevo Ejecutivo tras las elecciones del pasado veintinueve de noviembre. Los colegios sanitarios exigen recuperar tres proyectos legislativos que decayeron al cerrarse la legislatura."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Se trata de la reforma del Estatuto Marco, la Ley del Medicamento y la Ley de Ordenación de las Profesiones Sanitarias, conocida como LOPS. Colectivos de médicos, enfermería, farmacia, odontología, psicología, fisioterapia, técnicos y podología demandan resolver problemas como la reclasificación, las nuevas especialidades, el intrusismo y las plantillas."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Desde el sector facultativo, el presidente de la Organización Médica Colegial, Tomás Cobo, reclama un Estatuto Marco que reconozca la singularidad médica y devuelva la ilusión y la dignidad asistencial a estos trabajadores."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Cobo solicita además un Pacto de Estado por la Sanidad para asegurar la calidad asistencial, la equidad territorial y la sostenibilidad del Sistema Nacional de Salud, remarcando que la política sanitaria debe quedar por encima de los ciclos políticos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "En el sector de los dispositivos médicos, la publicación ChartMill sitúa a la compañía Stryker como un valor destacado dentro de los criterios de inversión de calidad en tecnología médica."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En marketing y publicidad, Marketing Directo analiza cómo los anuncios navideños han sustituido los escenarios de lujo por la nostalgia cotidiana, mostrando comedores familiares y hogares modestos."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Eduard Farrán, profesor de Comunicación en la Universidad Internacional de Valencia, del grupo Planeta Formación Universidades, explica que la opulencia ha perdido credibilidad comercial debido a la pérdida de poder adquisitivo y a un consumo guiado por el descarte."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "El docente señala que las marcas recurren a fotografías antiguas o platos tradicionales para conectar con la memoria compartida, sustituyendo el escaparate por el recuerdo biográfico."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Farrán apoya su análisis en la teoría del psicólogo Daniel Kahneman sobre el Sistema Uno, un procesamiento cognitivo rápido e intuitivo que reacciona a estímulos familiares activando la emoción antes de que intervenga el juicio crítico."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "También en publicidad, El Mundo examina la presión y el deterioro de la salud mental entre creadores de contenido digital, a menudo invisibilizados tras una apariencia de éxito continuado."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El rotativo cita cifras del Centro Reina Sofía de Fad Juventud, que indican que un tercio de los jóvenes desearía dedicarse a la creación de contenido y uno de cada diez ya lo intenta."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Ferran Lalueza, profesor de la Universitat Oberta de Catalunya, argumenta que los seguidores perciben a estas figuras como referentes que ganan dinero divirtiéndose, mientras que el texto recuerda los planteamientos de mil novecientos cincuenta y cuatro de Leon Festinger sobre la tendencia humana a la comparación social."
+    },
+    {
+     "speaker": "Álex",
+     "text": "El medio recoge la retirada temporal por ansiedad de la tiktoker Lola Lolita y su regreso por motivos económicos, ante lo cual el psicólogo Víctor Amat advierte de que el sufrimiento emocional corre el riesgo de convertirse en un espectáculo de consumo."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "En el área de inteligencia artificial, elEconomista detalla los pasos para transformar los registros de conversación mantenidos con ChatGPT o Claude en documentos estructurados con la información sintetizada."
+    },
+    {
+     "speaker": "Álex",
+     "text": "La información del medio económico se centra en compilar estos intercambios para conservar resúmenes de consulta inmediata en el flujo de trabajo habitual."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Por su parte, la agencia Reuters informa de que el Gobierno de Estados Unidos ha aplicado nuevas restricciones al acceso de China a microchips de inteligencia artificial a raíz de un escándalo que involucra a la empresa Nvidia."
+    },
+    {
+     "speaker": "Álex",
+     "text": "Terminamos con El País, que expone que el retroceso bursátil de Nvidia en las últimas semanas ha devuelto a Apple el liderazgo en la clasificación de las cien mayores compañías mundiales, certificando el dominio continuado del sector tecnológico."
+    },
+    {
+     "speaker": "Lucía",
+     "text": "Gracias por acompañarnos y que tengan un excelente día."
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "file": "2027-01-01.mp3",
    "title": "La Mañana: balance regulatorio en salud visual y retos tecnológicos para 2027",
@@ -4871,375 +5167,6 @@
     {
      "speaker": "Álex",
      "text": "Hasta aquí la información de hoy, les esperamos mañana con una nueva edición de La Mañana."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "file": "2026-12-18.mp3",
-   "title": "La Mañana: Noticias de tecnología, salud y mercado del 18 de diciembre de 2026",
-   "duration": 740,
-   "bytes": 5918942,
-   "published": "2026-12-18T11:29:53.119391+00:00",
-   "topics": [
-    "optica",
-    "pharma",
-    "medtech",
-    "marketing",
-    "ia"
-   ],
-   "topic_names": [
-    "Óptica y optometría",
-    "Industria y marketing farmacéutico",
-    "Medical devices",
-    "Marketing y publicidad",
-    "Inteligencia artificial"
-   ],
-   "stories": [
-    "26f5cec939",
-    "4777812243",
-    "12c4a4eb1d",
-    "1331b7290a",
-    "a84a320457",
-    "cdc82afe44",
-    "c87db7c8c8",
-    "687bc979a3",
-    "51ece29d8d",
-    "921dbd4ee8",
-    "d9eaeff9fd"
-   ],
-   "story_items": [
-    {
-     "id": "26f5cec939",
-     "relevance": 48,
-     "title": "Zeiss Group Reports Revenue Growth for 2025/26, Keeps Focus on Long-Term Competitiveness",
-     "url": "http://www.visionmonday.com/eyecare/article/zeiss-group-reports-revenue-growth-for-2025-26-keeps-focus-on-long-term-competitiveness/",
-     "source": "Vision Monday",
-     "source_id": "visionmonday",
-     "published": "2026-12-18T05:27:00+00:00",
-     "summary": "OBERKOCHEN, Germany—The Zeiss Group yesterday reported fiscal year 2025/26 revenue of €13.067 billion, compared €11.896 billion in the prior year, marking a 10 percent increase despite enduring what the company called a challenging market environment. Earnings before interest and taxes (EBIT) reached €2.076 billion for fiscal year 2025/26, representing a 34 percent increase from the previous year's €1.552 billion.…",
-     "image": null,
-     "topics": [
-      "optica",
-      "negocios"
-     ],
-     "score": 6.337,
-     "also": []
-    },
-    {
-     "id": "4777812243",
-     "relevance": 91,
-     "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-     "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
-     "source": "STAT",
-     "source_id": "statnews",
-     "published": "2026-12-17T11:45:00+00:00",
-     "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
-     "image": "https://www.statnews.com/wp-content/uploads/2024/03/AdobeStock_421143532_Editorial_Use_Only-1024x576.jpeg",
-     "topics": [
-      "salud",
-      "pharma"
-     ],
-     "score": 12.053,
-     "also": [
-      {
-       "source_id": "reuters",
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
-       "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise"
-      }
-     ]
-    },
-    {
-     "id": "12c4a4eb1d",
-     "relevance": 75,
-     "title": "La sostenibilidad de la industria farmacéutica empieza en su cadena de suministro",
-     "url": "https://elglobalfarma.com/industria/rsc-mas/sostenibilidad-industria-farmaceutica-empieza-cadena-suministro/",
-     "source": "El Global",
-     "source_id": "elglobal",
-     "published": "2026-12-18T11:14:22+00:00",
-     "summary": "ROVI refuerza la evaluación de sus proveedores con criterios ambientales, sociales y éticos, un ámbito cada vez más relevante para que las compañías farmacéuticas extiendan sus compromisos de sostenibilidad The post La sostenibilidad de la industria farmacéutica empieza en su cadena de suministro appeared first on El Globalfarma .",
-     "image": null,
-     "topics": [
-      "pharma"
-     ],
-     "score": 9.955,
-     "also": []
-    },
-    {
-     "id": "1331b7290a",
-     "relevance": 67,
-     "title": "Medtronic steps into IVL space with $80m Spectrumedics investment",
-     "url": "https://www.medicaldevice-network.com/news/medtronic-steps-into-ivl-space-with-80m-spectrumedics-investment/",
-     "source": "Medical Device Network",
-     "source_id": "mdnetwork",
-     "published": "2026-12-17T15:21:39+00:00",
-     "summary": "Under the strategic agreement, Medtronic will have the option to acquire Spectrumedics in future pending certain conditions being met. The post Medtronic steps into IVL space with $80m Spectrumedics investment appeared first on Medical Device Network .",
-     "image": "https://imgproxy.divecdn.com/i8A5VqMEYsHuXAjTLjF66dOSUaYqdgaHljwPz_Sz7zk/g:nowe:0:29/c:1000:564/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NZWR0cm9uaWMuNC4yNi4yNC43XzEwMDAuanBn.webp",
-     "topics": [
-      "medtech"
-     ],
-     "score": 8.967,
-     "also": [
-      {
-       "source_id": "medtechdive",
-       "source": "MedTech Dive",
-       "url": "https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/",
-       "title": "Medtronic invests in IVL firm Spectrumedics"
-      },
-      {
-       "source_id": "medtech_search",
-       "source": "Medical Device Network",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZklGMHB2N0ZrWEx4eGJBSVh6Q2RyVkJ1d0ZvN0ZQQ0J4TlNJQ0h4VkpOMV9VSy0tQVdUcEZnTnAzTGFWWF9Xa09mdXZKVTlyTVFzek5fMmZmSVpoT2ltQzRGVXdES0QtOE16MElrR2Q2SUZrZTZGUlNUdlN1akwzdjBYQmxIWDhvdnRsSk1jX0V0UDZLbWh0VmszVHJTSGE0RGdDQ2xFR0dEQlFK?oc=5",
-       "title": "Medtronic steps into IVL space with $80m Spectrumedics investment"
-      }
-     ]
-    },
-    {
-     "id": "a84a320457",
-     "relevance": 80,
-     "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
-     "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
-     "source": "STAT",
-     "source_id": "statnews",
-     "published": "2026-12-18T09:30:00+00:00",
-     "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
-     "image": "https://www.statnews.com/wp-content/uploads/2026/12/STAT-10-Dec-Draft-1-1024x576.jpg",
-     "topics": [
-      "salud",
-      "marketing"
-     ],
-     "score": 10.686,
-     "also": []
-    },
-    {
-     "id": "cdc82afe44",
-     "relevance": 78,
-     "title": "Meggane Grand (CA Sports Part of Havas): «El reto no es estar en el deporte, sino convertir esa inversión en resultados»",
-     "url": "https://ipmark.com/meggane-grand-ca-sports-havas-patrocinio-deportivo/",
-     "source": "IPMARK",
-     "source_id": "ipmark",
-     "published": "2026-12-18T10:09:07+00:00",
-     "summary": "Meggane Grand, 'strategy director' en CA Sports part of Havas. La entrada Meggane Grand (CA Sports Part of Havas): «El reto no es estar en el deporte, sino convertir esa inversión en resultados» se publicó primero en IPMARK | Información de valor sobre marketing, publicidad, comunicación y tendencias digitales .",
-     "image": null,
-     "topics": [
-      "negocios",
-      "marketing"
-     ],
-     "score": 10.438,
-     "also": []
-    },
-    {
-     "id": "c87db7c8c8",
-     "relevance": 100,
-     "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
-     "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
-     "source": "STAT",
-     "source_id": "statnews",
-     "published": "2026-12-18T09:30:00+00:00",
-     "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
-     "image": "https://www.statnews.com/wp-content/uploads/2026/12/PXL_20261210_011300479-1024x576.jpg",
-     "topics": [
-      "ia",
-      "salud"
-     ],
-     "score": 13.298,
-     "also": []
-    },
-    {
-     "id": "687bc979a3",
-     "relevance": 80,
-     "title": "The shocking methane math of the data center boom",
-     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-     "source": "MIT Technology Review",
-     "source_id": "mittr",
-     "published": "2026-12-18T10:00:00+00:00",
-     "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech"
-     ],
-     "score": 10.684,
-     "also": []
-    },
-    {
-     "id": "51ece29d8d",
-     "relevance": 63,
-     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-     "source": "The Verge",
-     "source_id": "theverge",
-     "published": "2026-12-18T02:01:55+00:00",
-     "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech"
-     ],
-     "score": 8.417,
-     "also": []
-    },
-    {
-     "id": "921dbd4ee8",
-     "relevance": 45,
-     "title": "AI Gives Japan A Path To Legacy Modernization And Manufacturing Reinvention",
-     "url": "https://www.forrester.com/blogs/ai-gives-japan-a-path-to-legacy-modernization-and-manufacturing-reinvention/",
-     "source": "Forrester",
-     "source_id": "forrester",
-     "published": "2026-12-18T04:58:48+00:00",
-     "summary": "AI is making long-deferred modernization more achievable for Japanese enterprises. That was one of my key takeaways from a week of meetings with technology companies in Japan, including Infosys’s Enterprise AI World Tour in Tokyo, which I attended at the company’s invitation. A year ago, I wrote about Japan’s second digital awakening and argued that […]",
-     "image": null,
-     "topics": [
-      "ia",
-      "tech",
-      "marketing"
-     ],
-     "score": 6.035,
-     "also": []
-    },
-    {
-     "id": "d9eaeff9fd",
-     "relevance": 10,
-     "title": "Euromonitor’s Monthly Roundup: December 2026",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmhIVFVYdzFFU3ZCSElFbWY1ZE9wTmJ3bWpHUXdpeHdTejdCdjM2TEtpUnJQMWY0dnhHcm1ZNDZKZ3ZwbWJEVjJjRHJzT2VDa3dlTkJfYjd6Q3NrRjdxYklqRVJWYXZHLVoxX1N0alV1dDNfREVOSGZsaElEOVhOZVp3T0E?oc=5",
-     "source": "Euromonitor",
-     "source_id": "euromonitor",
-     "published": "2026-12-17T18:23:44+00:00",
-     "summary": "",
-     "image": null,
-     "topics": [
-      "marketing"
-     ],
-     "score": 1.389,
-     "also": []
-    }
-   ],
-   "description": "Temas: Óptica y optometría, Industria y marketing farmacéutico, Medical devices, Marketing y publicidad, Inteligencia artificial. Medios: El Global, Euromonitor, Forrester, IPMARK, MIT Technology Review, Medical Device Network, STAT, The Verge, Vision Monday. Guion y voces generados con IA (Google Gemini) a partir de titulares.",
-   "transcript": [
-    {
-     "speaker": "Lucía",
-     "text": "Buenos días, hoy es viernes, 18 de diciembre de 2026."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Comenzamos con los resultados financieros del grupo Zeiss correspondientes al ejercicio fiscal 2025/2026, recogidos por el medio Vision Monday. La compañía alemana facturó 13.067 millones de euros, lo que supone un crecimiento del 10 por ciento frente a los 11.896 millones del ejercicio previo. Su beneficio antes de intereses e impuestos se situó en 2.076 millones de euros, un 34 por ciento más que el año anterior, impulsado por ingresos extraordinarios y el área de semiconductores."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Ese negocio de tecnología para semiconductores creció un 22 por ciento. En cambio, los segmentos dirigidos directamente al mercado tuvieron un comportamiento dispar: mercados de consumo subió un 4 por ciento, calidad industrial e investigación avanzó un 2 por ciento y tecnología médica cayó un 1 por ciento. Su consejero delegado, Andreas Pecher, y el director financiero, Stefan Müller, señalaron que la alta dependencia de los semiconductores supone un riesgo estructural."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Para corregirlo, Zeiss anunció que simplificará y optimizará su estructura organizativa entre divisiones, administración central y filiales por países, buscando ganar eficiencia. La empresa destinó 1.718 millones de euros a investigación y desarrollo, lo que equivale al 13 por ciento de sus ingresos, una cifra que sitúan por encima de la media de la industria óptica y tecnológica."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Pasamos a la industria farmacéutica. Según publica STAT, en una información recogida también por Reuters, Merck y Moderna han comunicado los primeros indicios de eficacia de su vacuna contra el cáncer basada en ARN mensajero en pacientes con cáncer de vejiga. Se trata del tratamiento intismeran autogene, que a principios de este año ya había presentado resultados positivos en fase tres contra el melanoma."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En un ensayo con 210 pacientes diagnosticados con cáncer urotelial con invasión muscular de alto riesgo, los participantes fueron asignados de forma aleatoria para recibir intismeran combinado con la inmunoterapia Keytruda, o bien Keytruda en monoterapia. La combinación superó los resultados de Keytruda administrado en solitario. Marjorie Green, vicepresidenta sénior y responsable de desarrollo clínico oncológico en Merck, destacó a STAT que este avance respalda la aplicación de esta tecnología más allá de un único tumor."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Ambas compañías señalaron que intismeran cumplió los criterios fijados para expandir su programa clínico, aunque por el momento no ofrecieron más detalles concretos sobre los datos numéricos de la investigación."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En España, el periódico El Global informa sobre la gestión de la cadena de suministro en Laboratorios Farmacéuticos ROVI. La compañía ha reforzado el seguimiento de sus proveedores incorporando criterios ambientales, sociales y de buen gobierno mediante la plataforma EcoVadis, que utiliza desde el año 2020. Esta herramienta evalúa a las empresas colaboradoras en cuatro áreas: medioambiente, derechos humanos y prácticas laborales, ética y compras sostenibles."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Durante el ejercicio 2025, ROVI evaluó al 41,27 por ciento de sus proveedores con este sistema, superando el 30,27 por ciento registrado el año anterior. Según su Estado de Información No Financiera Consolidado de 2025, ninguno de los evaluados fue clasificado como de alto riesgo. Además, el protocolo establece que a los proveedores con una calificación inferior a 25 puntos sobre 100 se les aplica un plan de acción con seguimiento continuo."
-    },
-    {
-     "speaker": "Álex",
-     "text": "El informe añade un dato de contexto sobre la cadena de valor: el 97,41 por ciento de los proveedores de ROVI se encuentran ubicados en Europa, un territorio regido por un marco normativo consolidado en derechos laborales y humanos."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En el ámbito del equipamiento médico, Medtronic ha entrado en el segmento de la litotricia intravascular tras acordar una inversión de hasta 80 millones de dólares en Spectrumedics, según publica Medical Device Network, noticia difundida también por MedTech Dive. Medtronic asumirá la distribución internacional del sistema coronario de esta empresa con sede en Singapur y se reserva una opción de compra sujeta a determinados hitos predefinidos."
-    },
-    {
-     "speaker": "Álex",
-     "text": "El dispositivo de Spectrumedics, denominado Sonico-CX, utiliza ondas de presión acústica para tratar lesiones coronarias calcificadas. Obtuvo el marcado CE europeo en enero de 2026 y cuenta con autorizaciones en Latinoamérica y Asia-Pacífico, aunque en Estados Unidos sigue clasificado como dispositivo en investigación pendiente de la aprobación de la FDA. El acuerdo también abarca su cartera en desarrollo para enfermedad arterial periférica."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Con esta operación, Medtronic busca competir directamente con otras grandes firmas en litotricia intravascular. Stryker entró en este mercado en abril de 2026 al adquirir AVS por hasta 835 millones de dólares, logrando la autorización de la FDA el 10 de diciembre para lesiones periféricas. Además, compiten Shockwave Medical, filial de Johnson and Johnson, y Boston Scientific, que recibió el visto bueno de la FDA para su sistema Seismiq 4CE este mismo mes de diciembre."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En marketing y comunicación pública, la revista STAT analiza cómo una investigación académica legítima fue manipulada en redes sociales para difundir que los protectores solares causan cáncer. La polémica surgió a partir de un estudio revisado por pares de la Universidad McGill de Montreal, publicado en 2023 en la revista Cancer Epidemiology, Biomarkers and Prevention por el investigador Ivan Litvinov. El artículo original detectaba una correlación estadística entre un mayor uso de crema solar y tasas más elevadas de cáncer cutáneo."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "La difusión comenzó el 9 de junio, cuando una cuenta anónima en la red social X citó un comunicado universitario y acusó a la Administración de Alimentos y Medicamentos de Estados Unidos de retirar la defensa natural del cuerpo. Esa misma tarde, Nicolas Hulscher, epidemiólogo vinculado a la Fundación McCullough, amplificó el mensaje afirmando que el estudio demostraba que el protector solar causaba cáncer. Hulscher difundió esta tesis a sus 325.000 seguidores en X y 141.000 suscriptores en Substack."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Investigadores de desinformación sanitaria como Timothy Caulfield, de la Universidad de Alberta, explican a STAT que los creadores de contenido aprovechan los matices de la ciencia para generar confusión. STAT destaca que la investigación de McGill no pretendía cuestionar la eficacia del fotoprotector, y advierte de cómo la comunicación institucional de universidades y científicos puede facilitar involuntariamente la manipulación interesada en plataformas digitales."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En el sector del patrocinio y la publicidad, la revista IPMARK publica una entrevista con Meggane Grand, directora de estrategia de CA Sports, la división de marketing deportivo del grupo Havas. Grand defiende que el deporte ha dejado de ser una simple plataforma de visibilidad publicitaria para convertirse en un instrumento orientado a objetivos de negocio, recuerdo de marca y segmentación de audiencias cualificadas."
-    },
-    {
-     "speaker": "Álex",
-     "text": "En su análisis, Grand subraya que la estrategia de una marca debe preceder a la oportunidad comercial de patrocinio. Muchas compañías cometen el error de evaluar propuestas sobrevenidas sin haber definido antes su papel dentro del negocio. Según Grand, es necesario analizar el mercado, la evolución de los públicos, los movimientos de la competencia y las alternativas existentes para decidir si conviene asociarse a una competición, a un deportista individual o a creadores de contenido."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "En el terreno de la inteligencia artificial, STAT informa sobre los límites actuales de los agentes de software en la investigación científica. Durante la conferencia internacional sobre aprendizaje automático celebrada en Sídney, la investigadora Natasha Latysheva, científica de Google DeepMind especializada en genómica, presentó ante el público un supuesto descubrimiento en genética que relacionaba el gen OR6A2 con la enfermedad de Alzheimer, una afirmación que provocó risas entre los asistentes antes de mostrar su diapositiva."
-    },
-    {
-     "speaker": "Álex",
-     "text": "La publicación de STAT detalla que distintos experimentos evidencian que los agentes de inteligencia artificial carecen en la actualidad de la capacidad necesaria para razonar sobre problemas científicos complejos. Pese a las expectativas en torno a su aplicación directa en el sector biomédico, los modelos no disponen de mecanismos fiables de razonamiento científico autónomo según las evaluaciones presentadas en este foro técnico."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Sobre la infraestructura técnica que alimenta la inteligencia artificial, MIT Technology Review alerta sobre el impacto de las emisiones de metano generadas por los centros de datos. Empresas como Anthropic, Google, Meta y OpenAI proyectan abastecer sus instalaciones mediante motores de combustión interna alternativos o de pistón, debido a la imposibilidad de conectarse con rapidez a la red eléctrica o adquirir turbinas convencionales de gas."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Según datos de octubre de la firma Cleanview, estos motores emiten cantidades significativas de metano no quemado debido al fenómeno conocido como escape de metano, donde el combustible queda atrapado fuera de la llama o se fuga entre válvulas. El climatólogo Zeke Hausfather calcula que los centros que utilicen esta tecnología pueden generar un 70 por ciento más de gases de efecto invernadero por megavatio hora que las instalaciones conectadas a la red eléctrica promedio estadounidense."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Hausfather advierte de que, si todos los proyectos en marcha operan a plena capacidad, generarán cientos de millones de toneladas de contaminación adicional al año. El mayor proyecto planificado fuera de la red corresponde a la británica Nscale en Virginia Occidental, con hasta ocho gigavatios de potencia para dar soporte a Anthropic, con quien cerró un acuerdo de 45.000 millones de dólares. Nscale prevé emplear más de 850 motores de Caterpillar, aunque ha frenado temporalmente las obras para cerrar su financiación."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Siguiendo con la energía para la computación, The Verge informa sobre la disputa regulatoria en Luisiana por el centro de datos de Meta en Richland Parish. La Comisión de Servicios Públicos del estado aprobó el miércoles la construcción de siete nuevas centrales eléctricas de gas por parte de la empresa eléctrica local Entergy. Se trata del primer examen a la ley federal aprobada este mes por Donald Trump para regular las autorizaciones energéticas."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Esa norma, conocida como Ley Bipartidista de Empleo y Asequibilidad Estadounidense o BAAJA, exige que los costes de las infraestructuras creadas para centros de datos no recaigan en las tarifas residenciales. La organización ecologista Sierra Club y el comisario Davante Lewis votaron en contra y sostienen que el plan es ilegal. En cambio, los comisarios favorables y el portavoz de Meta, Francis Brennan, defienden que el acuerdo a 20 años cubre todos los gastos de infraestructura."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Según Entergy, el pacto generará 4.000 millones de dólares en beneficios netos para los usuarios, lo que podría reducir las facturas en unos 100 dólares anuales por cliente, e incluye un fondo de tres millones de dólares al año aportado por Meta para ayudar a pagar el recibo eléctrico de familias vulnerables."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Pasamos al análisis de mercados tecnológicos. Según un análisis publicado por la consultora Forrester tras participar en Tokio en el evento Enterprise AI World Tour de Infosys, la inteligencia artificial abre una vía para que las empresas japonesas modernicen sus sistemas heredados y renueven su industria manufacturera. Japón arrastra una severa escasez de talento informático para actualizar infraestructuras corporativas críticas cuyos programadores originales ya se han retirado."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Forrester divide el mercado de servicios de inteligencia artificial corporativa en cuatro segmentos: trabajo, ingeniería, ciberseguridad y negocio. La consultora destaca que la inteligencia artificial para ingeniería permite reconstruir reglas de negocio y dependencias a partir de código antiguo. Citan datos del Ministerio de Economía, Comercio e Industria de Japón, que reflejan que el 74 por ciento de los profesionales tecnológicos del país trabajan en consultoras o empresas de servicios, frente al 35 por ciento en Estados Unidos."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Por este motivo, el análisis de Forrester concluye que las corporaciones niponas dependen extraordinariamente de proveedores externos de tecnología para acometer su transición técnica sin comprometer la continuidad de sus operaciones operativas básicas."
-    },
-    {
-     "speaker": "Álex",
-     "text": "Cerramos este repaso con la consultora Euromonitor, que acaba de publicar su resumen mensual de tendencias y consumo correspondiente a diciembre de 2026."
-    },
-    {
-     "speaker": "Lucía",
-     "text": "Esto ha sido todo por hoy en La Mañana, gracias por escucharnos."
     }
    ]
   }
